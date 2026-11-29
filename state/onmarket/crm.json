@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-11-29T11:51:03+00:00",
+"updated_at": "2026-11-29T11:59:31+00:00",
 "last_sweep": "2026-11-27",
 "county_data": "2026-11-29",
 "active": 1409,
 "gone": 82,
 "scored": 1187,
-"new_today": 2
+"new_today": 0
 },
 "listings": [
 {
@@ -200650,10 +200650,11 @@
 "last_sale_price": 85000.0,
 "homestead": false,
 "sqft_used": 1088,
+"rent_zestimate": 1207,
 "hud_rent": 1420,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15235, 2BR $1,420. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1420,
+"rent_source": "Rent Zestimate",
+"rent_est": 1207,
 "county_arv": 182300.0,
 "county_arv_conf": "high",
 "county_arv_comps": 68,
@@ -200809,8 +200810,8 @@
 "property_tax_note": "Plum Borough, 37.68 mills (2026) on $55,900 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 103,
-"refi_terms": "no refi reaches $200/mo (best $103/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -40,
+"refi_terms": "no refi reaches $200/mo (best $-40/mo at 60% 5yr interest-only)",
 "offer_price": 139500.0,
 "priority_score": 48,
 "dom_bonus": 3,
@@ -200823,7 +200824,7 @@
 "days_on_market": 3,
 "danger": 5
 },
-"score_notes": "ARV $182,300 (county sales (high confidence); $204,020 by $/sqft (3 flip resales (neighborhood)); $160,582 by price/assessed (3 flip resales (neighborhood)); high confidence). Offer $139,500 (90% of $155,000 list); rehab $27,200 (Cosmetic, $25/sqft: county condition average; listing says \"move-in ready\"; listed at 85% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $1,395 (buyer's half of 2.0%). At the offer: flip profit $-31,745 (flip score 0); BRRRR: no refi reaches $200/mo (best $103/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $82,434 / $68,571 / $54,708; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (5 similar flips nearby), 99+ days on market +3, danger +5: similar buys here often got flipped (14 of 93) (+5). Rent used $1,420/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $182,300 (county sales (high confidence); $204,020 by $/sqft (3 flip resales (neighborhood)); $160,582 by price/assessed (3 flip resales (neighborhood)); high confidence). Offer $139,500 (90% of $155,000 list); rehab $27,200 (Cosmetic, $25/sqft: county condition average; listing says \"move-in ready\"; listed at 85% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $1,395 (buyer's half of 2.0%). At the offer: flip profit $-31,745 (flip score 0); BRRRR: no refi reaches $200/mo (best $-40/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $82,434 / $68,571 / $54,708; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (5 similar flips nearby), 99+ days on market +3, danger +5: similar buys here often got flipped (14 of 93) (+5). Rent used $1,207/mo: Rent Zestimate.",
 "address": "108 Katz St",
 "list_price": 155000,
 "price_drop_total": 0
