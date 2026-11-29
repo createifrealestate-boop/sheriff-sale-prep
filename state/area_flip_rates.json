@@ -1,6 +1,6 @@
 {
 "10th Ward -  McKEESPORT": {
-"n": 19,
+"n": 20,
 "flipped": 0,
 "rate": 0.0
 },
@@ -30,9 +30,9 @@
 "rate": 0.0
 },
 "13th Ward - PITTSBURGH": {
-"n": 62,
+"n": 63,
 "flipped": 1,
-"rate": 0.0161
+"rate": 0.0159
 },
 "14th Ward - PITTSBURGH": {
 "n": 20,
@@ -60,9 +60,9 @@
 "rate": 0.0222
 },
 "19th Ward - PITTSBURGH": {
-"n": 250,
+"n": 251,
 "flipped": 14,
-"rate": 0.056
+"rate": 0.0558
 },
 "1st Ward  - DUQUESNE": {
 "n": 18,
@@ -80,9 +80,9 @@
 "rate": 0.0
 },
 "20th Ward - PITTSBURGH": {
-"n": 180,
+"n": 182,
 "flipped": 5,
-"rate": 0.0278
+"rate": 0.0275
 },
 "21st Ward - PITTSBURGH": {
 "n": 11,
@@ -200,9 +200,9 @@
 "rate": 0.0
 },
 "8th Ward  - McKEESPORT": {
-"n": 63,
+"n": 64,
 "flipped": 2,
-"rate": 0.0317
+"rate": 0.0312
 },
 "8th Ward - PITTSBURGH": {
 "n": 10,
@@ -310,9 +310,9 @@
 "rate": 0.0
 },
 "Churchill": {
-"n": 8,
+"n": 9,
 "flipped": 1,
-"rate": 0.125
+"rate": 0.1111
 },
 "Collier": {
 "n": 19,
@@ -335,9 +335,9 @@
 "rate": 0.0
 },
 "Dormont": {
-"n": 29,
+"n": 30,
 "flipped": 5,
-"rate": 0.1724
+"rate": 0.1667
 },
 "Dravosburg": {
 "n": 28,
@@ -415,9 +415,9 @@
 "rate": 0.0
 },
 "Glassport": {
-"n": 103,
+"n": 105,
 "flipped": 1,
-"rate": 0.0097
+"rate": 0.0095
 },
 "Glenfield": {
 "n": 2,
@@ -440,9 +440,9 @@
 "rate": 0.0
 },
 "Harrison": {
-"n": 98,
+"n": 99,
 "flipped": 3,
-"rate": 0.0306
+"rate": 0.0303
 },
 "Haysville": {
 "n": 1,
@@ -470,9 +470,9 @@
 "rate": 0.1481
 },
 "Jefferson Hills": {
-"n": 23,
+"n": 24,
 "flipped": 1,
-"rate": 0.0435
+"rate": 0.0417
 },
 "Kennedy": {
 "n": 23,
@@ -490,7 +490,7 @@
 "rate": 0.25
 },
 "Leetsdale": {
-"n": 22,
+"n": 23,
 "flipped": 0,
 "rate": 0.0
 },
@@ -530,9 +530,9 @@
 "rate": 0.0
 },
 "Monroeville": {
-"n": 101,
+"n": 102,
 "flipped": 7,
-"rate": 0.0693
+"rate": 0.0686
 },
 "Moon": {
 "n": 32,
@@ -550,9 +550,9 @@
 "rate": 0.1333
 },
 "Munhall": {
-"n": 153,
+"n": 154,
 "flipped": 5,
-"rate": 0.0327
+"rate": 0.0325
 },
 "Neville": {
 "n": 17,
@@ -615,9 +615,9 @@
 "rate": 0.0
 },
 "Plum": {
-"n": 91,
+"n": 93,
 "flipped": 14,
-"rate": 0.1538
+"rate": 0.1505
 },
 "Port Vue": {
 "n": 100,
@@ -760,9 +760,9 @@
 "rate": 0.0
 },
 "West Mifflin": {
-"n": 219,
+"n": 220,
 "flipped": 11,
-"rate": 0.0502
+"rate": 0.05
 },
 "West View": {
 "n": 22,
@@ -790,7 +790,7 @@
 "rate": 0.0563
 },
 "Wilkinsburg": {
-"n": 126,
+"n": 127,
 "flipped": 0,
 "rate": 0.0
 },
