@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-11-30T11:56:48+00:00",
+"since": "2026-11-30T11:56:44Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"28 McKelvey Ave, Pittsburgh, PA 15218": {
+"rent": 1459,
+"comp_rent": null,
+"date": "2026-11-30",
+"note": null
+},
+"443 Parkridge Dr, Pittsburgh, PA 15235": {
+"rent": 1491,
+"comp_rent": null,
+"date": "2026-11-30",
+"note": null
+}
+}
+}
