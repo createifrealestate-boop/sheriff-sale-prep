@@ -43,6 +43,50 @@
   "school": "Pittsburgh",
   "fetched": "2026-11-22"
  },
+ "0023E00322000000": {
+  "fmv": 67900,
+  "county": 67900,
+  "land": 13700,
+  "bldg": 54200,
+  "lot": 2052,
+  "cond": "AVERAGE",
+  "muni": "25th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0024C00152000000": {
+  "fmv": 29400,
+  "county": 29400,
+  "land": 9300,
+  "bldg": 20100,
+  "lot": 5618,
+  "cond": "FAIR",
+  "muni": "24th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0024J00257000000": {
+  "fmv": 82800,
+  "county": 82800,
+  "land": 23700,
+  "bldg": 59100,
+  "lot": 1800,
+  "cond": "AVERAGE",
+  "muni": "23rd Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0028E00253000000": {
+  "fmv": 95700,
+  "county": 95700,
+  "land": 20200,
+  "bldg": 75500,
+  "lot": 6890,
+  "cond": "FAIR",
+  "muni": "4th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
  "0032E00360000000": {
   "fmv": 27300,
   "county": 9300,
@@ -76,6 +120,28 @@
   "school": "Keystone Oaks",
   "fetched": "2026-11-22"
  },
+ "0040R00284000000": {
+  "fmv": 69700,
+  "county": 69700,
+  "land": 16000,
+  "bldg": 53700,
+  "lot": 5000,
+  "cond": "AVERAGE",
+  "muni": "28th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0043B00206000000": {
+  "fmv": 31600,
+  "county": 31600,
+  "land": 5600,
+  "bldg": 26000,
+  "lot": 1970,
+  "cond": "AVERAGE",
+  "muni": "McKees Rocks",
+  "school": "Sto-Rox",
+  "fetched": "2026-11-30"
+ },
  "0043E00170000000": {
   "fmv": 37300,
   "county": 19300,
@@ -98,6 +164,28 @@
   "school": "Pittsburgh",
   "fetched": "2026-11-22"
  },
+ "0045E00276000000": {
+  "fmv": 78200,
+  "county": 60200,
+  "land": 15700,
+  "bldg": 62500,
+  "lot": 2835,
+  "cond": "AVERAGE",
+  "muni": "27th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0050M00207000000": {
+  "fmv": 60100,
+  "county": 60100,
+  "land": 31600,
+  "bldg": 28500,
+  "lot": 2024,
+  "cond": "POOR",
+  "muni": "11th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
  "0055F00135000000": {
   "fmv": 50000,
   "county": 50000,
@@ -108,6 +196,17 @@
   "muni": "15th Ward - PITTSBURGH",
   "school": "Pittsburgh",
   "fetched": "2026-11-22"
+ },
+ "0063L00007000000": {
+  "fmv": 93100,
+  "county": 93100,
+  "land": 33200,
+  "bldg": 59900,
+  "lot": 3300,
+  "cond": "AVERAGE",
+  "muni": "Dormont",
+  "school": "Keystone Oaks",
+  "fetched": "2026-11-30"
  },
  "0076K00062000000": {
   "fmv": 64600,
@@ -120,6 +219,39 @@
   "school": "Pittsburgh",
   "fetched": "2026-11-22"
  },
+ "0077N00278000000": {
+  "fmv": 31800,
+  "county": 31800,
+  "land": 17600,
+  "bldg": 14200,
+  "lot": 4800,
+  "cond": "AVERAGE",
+  "muni": "26th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
+ "0079N00172000000": {
+  "fmv": 72200,
+  "county": 72200,
+  "land": 20100,
+  "bldg": 52100,
+  "lot": 5758,
+  "cond": "AVERAGE",
+  "muni": "Reserve",
+  "school": "Shaler Area",
+  "fetched": "2026-11-30"
+ },
+ "0094P00238000000": {
+  "fmv": 79300,
+  "county": 61300,
+  "land": 16200,
+  "bldg": 63100,
+  "lot": 7488,
+  "cond": "AVERAGE",
+  "muni": "29th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
  "0102B00358000000": {
   "fmv": 61700,
   "county": 43700,
@@ -130,6 +262,28 @@
   "muni": "Carnegie",
   "school": "Carlynton",
   "fetched": "2026-11-22"
+ },
+ "0102E00046000000": {
+  "fmv": 105700,
+  "county": 87700,
+  "land": 20700,
+  "bldg": 85000,
+  "lot": 3999,
+  "cond": "AVERAGE",
+  "muni": "Carnegie",
+  "school": "Carlynton",
+  "fetched": "2026-11-30"
+ },
+ "0114B00294000000": {
+  "fmv": 99200,
+  "county": 81200,
+  "land": 40100,
+  "bldg": 59100,
+  "lot": 6510,
+  "cond": "AVERAGE",
+  "muni": "Ross",
+  "school": "North Hills",
+  "fetched": "2026-11-30"
  },
  "0118D00052000000": {
   "fmv": 124900,
@@ -153,6 +307,17 @@
   "school": "Steel Valley",
   "fetched": "2026-11-22"
  },
+ "0130S00278000000": {
+  "fmv": 35200,
+  "county": 35200,
+  "land": 14000,
+  "bldg": 21200,
+  "lot": 4997,
+  "cond": "FAIR",
+  "muni": "Munhall",
+  "school": "Steel Valley",
+  "fetched": "2026-11-30"
+ },
  "0130S00321000000": {
   "fmv": 27200,
   "county": 9200,
@@ -174,6 +339,17 @@
   "muni": "Homestead",
   "school": "Steel Valley",
   "fetched": "2026-11-22"
+ },
+ "0132H00107000000": {
+  "fmv": 80000,
+  "county": 62000,
+  "land": 17800,
+  "bldg": 62200,
+  "lot": 4876,
+  "cond": "AVERAGE",
+  "muni": "Munhall",
+  "school": "Steel Valley",
+  "fetched": "2026-11-30"
  },
  "0132L00213000000": {
   "fmv": 68300,
@@ -197,6 +373,39 @@
   "school": "Chartiers Valley",
   "fetched": "2026-11-22"
  },
+ "0148M00042000000": {
+  "fmv": 99600,
+  "county": 81600,
+  "land": 23900,
+  "bldg": 75700,
+  "lot": 14933,
+  "cond": "AVERAGE",
+  "muni": "Collier",
+  "school": "Chartiers Valley",
+  "fetched": "2026-11-30"
+ },
+ "0159H00100000000": {
+  "fmv": 65600,
+  "county": 47600,
+  "land": 16600,
+  "bldg": 49000,
+  "lot": 3280,
+  "cond": "AVERAGE",
+  "muni": "Avalon",
+  "school": "Northgate",
+  "fetched": "2026-11-30"
+ },
+ "0160E00136000000": {
+  "fmv": 164200,
+  "county": 164200,
+  "land": 17200,
+  "bldg": 147000,
+  "lot": 3588,
+  "cond": "AVERAGE",
+  "muni": "Avalon",
+  "school": "Northgate",
+  "fetched": "2026-11-30"
+ },
  "0162J00094000000": {
   "fmv": 115000,
   "county": 115000,
@@ -208,6 +417,17 @@
   "school": "North Hills",
   "fetched": "2026-11-22"
  },
+ "0162P00145000000": {
+  "fmv": 101600,
+  "county": 101600,
+  "land": 20500,
+  "bldg": 81100,
+  "lot": 10000,
+  "cond": "AVERAGE",
+  "muni": "26th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-11-30"
+ },
  "0173G00275000000": {
   "fmv": 42800,
   "county": 24800,
@@ -218,6 +438,28 @@
   "muni": "Penn Hills",
   "school": "Penn Hills Twp",
   "fetched": "2026-11-22"
+ },
+ "0178G00170000000": {
+  "fmv": 34400,
+  "county": 16400,
+  "land": 6400,
+  "bldg": 28000,
+  "lot": 2970,
+  "cond": "FAIR",
+  "muni": "Swissvale",
+  "school": "Woodland Hills",
+  "fetched": "2026-11-30"
+ },
+ "0179J00320000000": {
+  "fmv": 16800,
+  "county": 16800,
+  "land": 9900,
+  "bldg": 6900,
+  "lot": 2044,
+  "cond": "FAIR",
+  "muni": "Munhall",
+  "school": "Steel Valley",
+  "fetched": "2026-11-30"
  },
  "0179K00091000000": {
   "fmv": 22500,
@@ -262,6 +504,28 @@
   "muni": "Scott",
   "school": "Chartiers Valley",
   "fetched": "2026-11-22"
+ },
+ "0229M00305000000": {
+  "fmv": 42600,
+  "county": 24600,
+  "land": 6400,
+  "bldg": 36200,
+  "lot": 9759,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2026-11-30"
+ },
+ "0230G00133000000": {
+  "fmv": 64500,
+  "county": 46500,
+  "land": 6200,
+  "bldg": 58300,
+  "lot": 7500,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2026-11-30"
  },
  "0230K00074000000": {
   "fmv": 52700,
@@ -329,6 +593,94 @@
   "school": "Wilkinsburg Boro",
   "fetched": "2026-11-22"
  },
+ "0232K00059000000": {
+  "fmv": 7800,
+  "county": 7800,
+  "land": 3400,
+  "bldg": 4400,
+  "lot": 3380,
+  "cond": "UNSOUND",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0232K00157000000": {
+  "fmv": 7500,
+  "county": 7500,
+  "land": 2600,
+  "bldg": 4900,
+  "lot": 1428,
+  "cond": "VERY POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0232K00161000000": {
+  "fmv": 13900,
+  "county": 13900,
+  "land": 2900,
+  "bldg": 11000,
+  "lot": 2180,
+  "cond": "POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0232M00047000000": {
+  "fmv": 40500,
+  "county": 40500,
+  "land": 3900,
+  "bldg": 36600,
+  "lot": 2850,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0232P00059000000": {
+  "fmv": 40600,
+  "county": 40600,
+  "land": 5500,
+  "bldg": 35100,
+  "lot": 10030,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0232R00019000000": {
+  "fmv": 20500,
+  "county": 20500,
+  "land": 3600,
+  "bldg": 16900,
+  "lot": 2211,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233A00213000000": {
+  "fmv": 11500,
+  "county": 11500,
+  "land": 3200,
+  "bldg": 8300,
+  "lot": 3060,
+  "cond": "VERY POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233A00217000000": {
+  "fmv": 8200,
+  "county": 8200,
+  "land": 2700,
+  "bldg": 5500,
+  "lot": 1848,
+  "cond": "VERY POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
  "0233A00310000000": {
   "fmv": 39000,
   "county": 39000,
@@ -340,6 +692,105 @@
   "school": "Wilkinsburg Boro",
   "fetched": "2026-11-22"
  },
+ "0233A00312000000": {
+  "fmv": 18500,
+  "county": 18500,
+  "land": 3100,
+  "bldg": 15400,
+  "lot": 2743,
+  "cond": "POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233E00047000000": {
+  "fmv": 4000,
+  "county": 4000,
+  "land": 2700,
+  "bldg": 1300,
+  "lot": 1845,
+  "cond": "UNSOUND",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233F00254000000": {
+  "fmv": 24100,
+  "county": 24100,
+  "land": 3200,
+  "bldg": 20900,
+  "lot": 2968,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233G00290000000": {
+  "fmv": 24500,
+  "county": 24500,
+  "land": 3800,
+  "bldg": 20700,
+  "lot": 2650,
+  "cond": "AVERAGE",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233J00044000000": {
+  "fmv": 9900,
+  "county": 0,
+  "land": 2100,
+  "bldg": 7800,
+  "lot": 3468,
+  "cond": "POOR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233K00129000000": {
+  "fmv": 3400,
+  "county": 3400,
+  "land": 3100,
+  "bldg": 300,
+  "lot": 2717,
+  "cond": "UNSOUND",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233K00147000000": {
+  "fmv": 12800,
+  "county": 12800,
+  "land": 2700,
+  "bldg": 10100,
+  "lot": 1750,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233K00148000000": {
+  "fmv": 11400,
+  "county": 11400,
+  "land": 2700,
+  "bldg": 8700,
+  "lot": 1750,
+  "cond": "UNSOUND",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
+ "0233K00150000000": {
+  "fmv": 21800,
+  "county": 21800,
+  "land": 2800,
+  "bldg": 19000,
+  "lot": 1863,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
  "0236L00005000000": {
   "fmv": 28200,
   "county": 28200,
@@ -350,6 +801,28 @@
   "muni": "Braddock",
   "school": "Woodland Hills",
   "fetched": "2026-11-22"
+ },
+ "0237P00208000000": {
+  "fmv": 91800,
+  "county": 73800,
+  "land": 18100,
+  "bldg": 73700,
+  "lot": 6250,
+  "cond": "AVERAGE",
+  "muni": "West Mifflin",
+  "school": "West Mifflin Area",
+  "fetched": "2026-11-30"
+ },
+ "0240H00031000000": {
+  "fmv": 38500,
+  "county": 38500,
+  "land": 14200,
+  "bldg": 24300,
+  "lot": 7124,
+  "cond": "FAIR",
+  "muni": "West Mifflin",
+  "school": "West Mifflin Area",
+  "fetched": "2026-11-30"
  },
  "0240S00238000000": {
   "fmv": 63500,
@@ -372,6 +845,39 @@
   "muni": "West Mifflin",
   "school": "West Mifflin Area",
   "fetched": "2026-11-22"
+ },
+ "0247D00272000000": {
+  "fmv": 185500,
+  "county": 167500,
+  "land": 35400,
+  "bldg": 150100,
+  "lot": 9091,
+  "cond": "FAIR",
+  "muni": "Baldwin Boro",
+  "school": "Baldwin Whitehall",
+  "fetched": "2026-11-30"
+ },
+ "0248J00098000000": {
+  "fmv": 167200,
+  "county": 167200,
+  "land": 60300,
+  "bldg": 106900,
+  "lot": 14244,
+  "cond": "GOOD",
+  "muni": "Whitehall",
+  "school": "Baldwin Whitehall",
+  "fetched": "2026-11-30"
+ },
+ "0256N00006000000": {
+  "fmv": 90600,
+  "county": 90600,
+  "land": 26400,
+  "bldg": 64200,
+  "lot": 15487,
+  "cond": "AVERAGE",
+  "muni": "South Fayette",
+  "school": "South Fayette Twp",
+  "fetched": "2026-11-30"
  },
  "0289M00058000000": {
   "fmv": 340200,
@@ -428,6 +934,17 @@
   "school": "Wilkinsburg Boro",
   "fetched": "2026-11-22"
  },
+ "0297E00216000000": {
+  "fmv": 25000,
+  "county": 25000,
+  "land": 8600,
+  "bldg": 16400,
+  "lot": 3600,
+  "cond": "FAIR",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-11-30"
+ },
  "0297F00099000000": {
   "fmv": 43900,
   "county": 25900,
@@ -483,6 +1000,28 @@
   "school": "Upper St Clair",
   "fetched": "2026-11-22"
  },
+ "0331K00037000000": {
+  "fmv": 401600,
+  "county": 401600,
+  "land": 90100,
+  "bldg": 311500,
+  "lot": 12245,
+  "cond": "GOOD",
+  "muni": "Collier",
+  "school": "Chartiers Valley",
+  "fetched": "2026-11-30"
+ },
+ "0331S00004000000": {
+  "fmv": 86400,
+  "county": 86400,
+  "land": 44800,
+  "bldg": 41600,
+  "lot": 64469,
+  "cond": "FAIR",
+  "muni": "Collier",
+  "school": "Chartiers Valley",
+  "fetched": "2026-11-30"
+ },
  "0341D00253000000": {
   "fmv": 65400,
   "county": 65400,
@@ -516,6 +1055,28 @@
   "school": "North Hills",
   "fetched": "2026-11-22"
  },
+ "0362G00151000000": {
+  "fmv": 133400,
+  "county": 133400,
+  "land": 40300,
+  "bldg": 93100,
+  "lot": 8000,
+  "cond": "AVERAGE",
+  "muni": "Oakmont",
+  "school": "Riverview",
+  "fetched": "2026-11-30"
+ },
+ "0369E00257000000": {
+  "fmv": 85600,
+  "county": 67600,
+  "land": 12800,
+  "bldg": 72800,
+  "lot": 13526,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2026-11-30"
+ },
  "0372P00054000000": {
   "fmv": 99800,
   "county": 81800,
@@ -526,6 +1087,17 @@
   "muni": "Forest Hills",
   "school": "Woodland Hills",
   "fetched": "2026-11-22"
+ },
+ "0373P00091000000": {
+  "fmv": 87000,
+  "county": 87000,
+  "land": 23900,
+  "bldg": 63100,
+  "lot": 4200,
+  "cond": "FAIR",
+  "muni": "Forest Hills",
+  "school": "Woodland Hills",
+  "fetched": "2026-11-30"
  },
  "0381N00103000000": {
   "fmv": 12300,
@@ -582,6 +1154,28 @@
   "school": "Bethel Park",
   "fetched": "2026-11-22"
  },
+ "0419C00345000000": {
+  "fmv": 69000,
+  "county": 69000,
+  "land": 12000,
+  "bldg": 57000,
+  "lot": 5406,
+  "cond": "FAIR",
+  "muni": "Coraopolis",
+  "school": "Cornell",
+  "fetched": "2026-11-30"
+ },
+ "0432M00020000000": {
+  "fmv": 131100,
+  "county": 113100,
+  "land": 45300,
+  "bldg": 85800,
+  "lot": 14902,
+  "cond": "AVERAGE",
+  "muni": "Shaler",
+  "school": "Shaler Area",
+  "fetched": "2026-11-30"
+ },
  "0447P00207000000": {
   "fmv": 84400,
   "county": 66400,
@@ -604,6 +1198,17 @@
   "school": "Penn Hills Twp",
   "fetched": "2026-11-22"
  },
+ "0459A00137000000": {
+  "fmv": 58400,
+  "county": 58400,
+  "land": 14100,
+  "bldg": 44300,
+  "lot": 6362,
+  "cond": "AVERAGE",
+  "muni": "North Versailles",
+  "school": "East Allegheny",
+  "fetched": "2026-11-30"
+ },
  "0459A00184000000": {
   "fmv": 56900,
   "county": 38900,
@@ -614,6 +1219,28 @@
   "muni": "North Versailles",
   "school": "East Allegheny",
   "fetched": "2026-11-22"
+ },
+ "0459B00261000000": {
+  "fmv": 72300,
+  "county": 54300,
+  "land": 14200,
+  "bldg": 58100,
+  "lot": 6953,
+  "cond": "AVERAGE",
+  "muni": "North Versailles",
+  "school": "East Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0459P00251000000": {
+  "fmv": 44400,
+  "county": 44400,
+  "land": 14200,
+  "bldg": 30200,
+  "lot": 6716,
+  "cond": "AVERAGE",
+  "muni": "North Versailles",
+  "school": "East Allegheny",
+  "fetched": "2026-11-30"
  },
  "0461L00133000000": {
   "fmv": 81800,
@@ -626,6 +1253,83 @@
   "school": "McKeesport Area",
   "fetched": "2026-11-22"
  },
+ "0463N00196000000": {
+  "fmv": 76100,
+  "county": 58100,
+  "land": 23300,
+  "bldg": 52800,
+  "lot": 8355,
+  "cond": "AVERAGE",
+  "muni": "12th Ward  - McKEESPORT",
+  "school": "McKeesport Area",
+  "fetched": "2026-11-30"
+ },
+ "0464C00236000000": {
+  "fmv": 15000,
+  "county": 15000,
+  "land": 6500,
+  "bldg": 8500,
+  "lot": 4298,
+  "cond": "AVERAGE",
+  "muni": "9th Ward  -  McKEESPORT",
+  "school": "McKeesport Area",
+  "fetched": "2026-11-30"
+ },
+ "0465E00233000000": {
+  "fmv": 44200,
+  "county": 44200,
+  "land": 12100,
+  "bldg": 32100,
+  "lot": 6600,
+  "cond": "AVERAGE",
+  "muni": "Port Vue",
+  "school": "South Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0465R00086000000": {
+  "fmv": 53900,
+  "county": 35900,
+  "land": 16500,
+  "bldg": 37400,
+  "lot": 10728,
+  "cond": "AVERAGE",
+  "muni": "Liberty",
+  "school": "South Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0494M00034000000": {
+  "fmv": 207800,
+  "county": 189800,
+  "land": 35800,
+  "bldg": 172000,
+  "lot": 13937,
+  "cond": "AVERAGE",
+  "muni": "North Fayette",
+  "school": "West Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0519B00057000000": {
+  "fmv": 141700,
+  "county": 123700,
+  "land": 55400,
+  "bldg": 86300,
+  "lot": 15222,
+  "cond": "AVERAGE",
+  "muni": "Ross",
+  "school": "North Hills",
+  "fetched": "2026-11-30"
+ },
+ "0536B00262000000": {
+  "fmv": 47300,
+  "county": 47300,
+  "land": 13000,
+  "bldg": 34300,
+  "lot": 16410,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2026-11-30"
+ },
  "0538M00393000000": {
   "fmv": 56300,
   "county": 56300,
@@ -636,6 +1340,28 @@
   "muni": "Penn Hills",
   "school": "Penn Hills Twp",
   "fetched": "2026-11-22"
+ },
+ "0555E00005000000": {
+  "fmv": 79000,
+  "county": 61000,
+  "land": 15800,
+  "bldg": 63200,
+  "lot": 6250,
+  "cond": "AVERAGE",
+  "muni": "Liberty",
+  "school": "South Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0623C00030000000": {
+  "fmv": 80800,
+  "county": 80800,
+  "land": 71700,
+  "bldg": 9100,
+  "lot": 50094,
+  "cond": "POOR",
+  "muni": "Harmar",
+  "school": "Allegheny Valley",
+  "fetched": "2026-11-30"
  },
  "0637F00271000000": {
   "fmv": 137100,
@@ -648,6 +1374,50 @@
   "school": "Gateway",
   "fetched": "2026-11-22"
  },
+ "0713S00282000000": {
+  "fmv": 88300,
+  "county": 88300,
+  "land": 46100,
+  "bldg": 42200,
+  "lot": 15504,
+  "cond": "POOR",
+  "muni": "McCandless",
+  "school": "North Allegheny",
+  "fetched": "2026-11-30"
+ },
+ "0718S00131000000": {
+  "fmv": 129200,
+  "county": 111200,
+  "land": 30100,
+  "bldg": 99100,
+  "lot": 12600,
+  "cond": "AVERAGE",
+  "muni": "Hampton",
+  "school": "Hampton Township",
+  "fetched": "2026-11-30"
+ },
+ "0719K00393000000": {
+  "fmv": 101400,
+  "county": 101400,
+  "land": 24100,
+  "bldg": 77300,
+  "lot": 7300,
+  "cond": "AVERAGE",
+  "muni": "Hampton",
+  "school": "Hampton Township",
+  "fetched": "2026-11-30"
+ },
+ "0732P00320000000": {
+  "fmv": 69500,
+  "county": 69500,
+  "land": 12600,
+  "bldg": 56900,
+  "lot": 1435,
+  "cond": "AVERAGE",
+  "muni": "Springdale Boro",
+  "school": "Allegheny Valley",
+  "fetched": "2026-11-30"
+ },
  "0746G00187000000": {
   "fmv": 76200,
   "county": 58200,
@@ -658,6 +1428,28 @@
   "muni": "Monroeville",
   "school": "Gateway",
   "fetched": "2026-11-22"
+ },
+ "0746N00168000000": {
+  "fmv": 53900,
+  "county": 53900,
+  "land": 6400,
+  "bldg": 47500,
+  "lot": 3000,
+  "cond": "AVERAGE",
+  "muni": "Pitcairn",
+  "school": "Gateway",
+  "fetched": "2026-11-30"
+ },
+ "0747A00127000000": {
+  "fmv": 38000,
+  "county": 38000,
+  "land": 6300,
+  "bldg": 31700,
+  "lot": 2820,
+  "cond": "FAIR",
+  "muni": "Pitcairn",
+  "school": "Gateway",
+  "fetched": "2026-11-30"
  },
  "0764D00072000000": {
   "fmv": 32800,
@@ -725,6 +1517,28 @@
   "school": "Elizabeth Forward",
   "fetched": "2026-11-22"
  },
+ "1001A00126000000": {
+  "fmv": 58400,
+  "county": 58400,
+  "land": 6800,
+  "bldg": 51600,
+  "lot": 3520,
+  "cond": "GOOD",
+  "muni": "2nd Ward - CLAIRTON",
+  "school": "Clairton City",
+  "fetched": "2026-11-30"
+ },
+ "1132L00254000000": {
+  "fmv": 59300,
+  "county": 59300,
+  "land": 23100,
+  "bldg": 36200,
+  "lot": 6143,
+  "cond": "AVERAGE",
+  "muni": "Elizabeth Twp",
+  "school": "Elizabeth Forward",
+  "fetched": "2026-11-30"
+ },
  "1203L00089000000": {
   "fmv": 189100,
   "county": 171100,
@@ -747,6 +1561,39 @@
   "school": "Deer Lakes",
   "fetched": "2026-11-22"
  },
+ "1506H00165000000": {
+  "fmv": 174900,
+  "county": 156900,
+  "land": 56000,
+  "bldg": 118900,
+  "lot": 19802,
+  "cond": "AVERAGE",
+  "muni": "Richland",
+  "school": "Pine-Richland",
+  "fetched": "2026-11-30"
+ },
+ "1664B00381000000": {
+  "fmv": 149300,
+  "county": 131300,
+  "land": 71200,
+  "bldg": 78100,
+  "lot": 140133,
+  "cond": "AVERAGE",
+  "muni": "Richland",
+  "school": "Pine-Richland",
+  "fetched": "2026-11-30"
+ },
+ "1835G00312000000": {
+  "fmv": 127600,
+  "county": 127600,
+  "land": 54400,
+  "bldg": 73200,
+  "lot": 43560,
+  "cond": "FAIR",
+  "muni": "West Deer",
+  "school": "Deer Lakes",
+  "fetched": "2026-11-30"
+ },
  "2190C00370000000": {
   "fmv": 99700,
   "county": 99700,
@@ -757,5 +1604,16 @@
   "muni": "Richland",
   "school": "Pine-Richland",
   "fetched": "2026-11-22"
+ },
+ "2272F00082000000": {
+  "fmv": 69900,
+  "county": 69900,
+  "land": 36600,
+  "bldg": 33300,
+  "lot": 12532,
+  "cond": "AVERAGE",
+  "muni": "Forward",
+  "school": "Elizabeth Forward",
+  "fetched": "2026-11-30"
  }
 }
