@@ -23,15 +23,22 @@
   "plaintiff_points": -20
  },
  "arv": {
-  "_note": "ARV = the team's own if entered, else the county ARV (scripts/county.py). High confidence: used as is. Low confidence: 85% of it is used and the listing is marked 'needs your ARV'. No county ARV: not scored.",
-  "low_conf_factor": 0.85
+  "_note": "ARV = the team's own if entered, else the county ARV (scripts/county.py). method: 'v1' = original (flips in the neighborhood, else top quarter of sales; linear $/sqft); 'v2' = Dec 2026 fix (flips in distance rings 0.5-2 mi, size exponent, fallback 60th percentile of similar sales). High confidence: used as is. Medium (v2 only: 2 flips, or the two methods disagree): medium_conf_factor. Low (v1 anything else; v2 fallback): low_conf_factor; both marked 'needs your ARV'. ARV over check_multiple x list price is flagged CHECK and marked 'needs your ARV'. size_exp: null = fit from the data each run; weight_size = share of the size-adjusted price vs price/assessed; fallback_pct = percentile used when no flips nearby.",
+  "method": "v1",
+  "low_conf_factor": 0.85,
+  "medium_conf_factor": 0.92,
+  "check_multiple": 1.8,
+  "size_exp": null,
+  "weight_size": 0.5,
+  "fallback_pct": 0.6
  },
  "score": {
   "_note": "Priority = BRRRR 45 + flip 35 + data confidence (up to 20), the Sheriff page's weights, at 90% of list. Plus: 'flips work here' +20 when 2+ flips of a similar house (beds within 1, size within 25%) resold in the same assessor neighborhood in the last 24 months; days on market +3 at 90 days, +6 at 120, +9 at 150, +12 at 180+. Capped at 100.",
   "confidence_points": {
    "high_10_comps": 20,
    "high": 15,
-   "low": 6
+   "low": 6,
+   "medium": 10
   },
   "flip_area_bonus": 20,
   "flip_area_min_flips": 2,
