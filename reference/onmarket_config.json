@@ -67,7 +67,7 @@
   "min_priority": 70
  },
  "gone": {
-  "_note": "A listing missing from a complete weekly sweep, or found in a recently-sold search, moves to Gone. Gone listings are kept for good (our own listing database, user 2026-12-01); the page shows the last 45 days of them unless 'All gone' is picked. Sold price: the parcel's first real county sale from 30 days before the gone date to 270 days after (scripts/onmarket_update.py sold_match); Zillow's recently-sold price is used until the county records the deed.",
+  "_note": "A listing missing from a complete sweep (Mondays and Thursdays), or found in a recently-sold search, moves to Gone. Gone listings are kept for good (our own listing database, user 2026-12-01); the page shows the last 45 days of them unless 'All gone' is picked. Sold price: the parcel's first real county sale from 30 days before the gone date to 270 days after (scripts/onmarket_update.py sold_match); Zillow's recently-sold price is used until the county records the deed.",
   "show_days": 45,
   "sold_window_before_days": 30,
   "sold_window_after_days": 270
