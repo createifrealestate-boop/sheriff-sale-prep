@@ -1,0 +1,33 @@
+name: Probe broker sites (temporary)
+on:
+  push:
+    branches: [probe-broker]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch samples
+        run: |
+          mkdir -p out; UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          while read -r name url; do
+            code=$(curl -sL -A "$UA" -H "Accept: text/html,application/xhtml+xml" -H "Accept-Language: en-US,en;q=0.9" --compressed --max-time 30 -o "out/$name" -w "%{http_code}" "$url")
+            echo "$code $(wc -c < out/$name) $name $url"; sleep 3
+          done <<'LIST'
+          cb_robots.txt https://www.coldwellbankerhomes.com/robots.txt
+          cb_search.html https://www.coldwellbankerhomes.com/pa/15212/?sortId=1
+          cb_search_p2.html https://www.coldwellbankerhomes.com/pa/15212/p_2/?sortId=1
+          cb_county.html https://www.coldwellbankerhomes.com/pa/allegheny-county/?sortId=1
+          cb_detail.html https://www.coldwellbankerhomes.com/pa/pittsburgh/647-rising-main-ave/pid_72212110/
+          cb_pending.html https://www.coldwellbankerhomes.com/pa/pittsburgh/1981-pittview-ave/pid_74660432/
+          cb_sold.html https://www.coldwellbankerhomes.com/pa/15212/recent-sales/
+          cb_sold_detail.html https://www.coldwellbankerhomes.com/pa/pittsburgh/3437-sipe-st/pid_74448977/
+          hh_robots.txt https://www.howardhanna.com/robots.txt
+          hh_home.html https://www.howardhanna.com/
+          hh_zip.html https://www.howardhanna.com/homes/pennsylvania/15212
+          hh_city.html https://www.howardhanna.com/homes/pennsylvania/pittsburgh
+          hh_sitemap.xml https://www.howardhanna.com/sitemap.xml
+          LIST
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: out
