@@ -224,6 +224,30 @@ def score_listing(r, C, rents):
     return out
 
 
+def risky_penalty(r):
+    """Extra danger points for risky listings (reference/onmarket_config.json "risky"): under $40k, or taken back by the
+    plaintiff at Sheriff sale. Run after auction.annotate so the sale outcome is known. Returns the fields to update."""
+    K = CFG["risky"]
+    if r.get("priority_score") is None:
+        return {}
+    pts, why = 0, []
+    if (r.get("price") or 0) < K["under_price"]:
+        pts += K["under_points"]
+        why.append(f"listed under ${K['under_price'] // 1000}k ({K['under_points']:+d})")
+    if r.get("auction_outcome") == "plaintiff":
+        pts += K["plaintiff_points"]
+        why.append(f"taken back by the plaintiff at the {r.get('auction_date') or ''} Sheriff sale ({K['plaintiff_points']:+d})".replace("the  ", "the "))
+    if not pts:
+        return {}
+    sp = dict(r.get("score_points") or {})
+    sp["danger"] = (sp.get("danger") or 0) + pts
+    return {"priority_score": int(max(0, min(100, r["priority_score"] + pts))),
+            "danger_points": (r.get("danger_points") or 0) + pts,
+            "danger_reasons": list(r.get("danger_reasons") or []) + why,
+            "score_points": sp,
+            "score_notes": (r.get("score_notes") or "") + f" Risky listing {pts:+d}: {'; '.join(why)}."}
+
+
 def main():
     ST.mkdir(parents=True, exist_ok=True)
     state = load(ST / "listings.json", {"meta": {}, "listings": {}})
@@ -246,6 +270,7 @@ def main():
             r.pop(k)
         r.update(score_listing(r, C, rents))
         r.update(auction.annotate(r, AH))
+        r.update(risky_penalty(r))
         r["dom"] = dom_today(r)
     meta.update({"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "county_data": C.built})
     json.dump(state, open(ST / "listings.json", "w"), indent=0, default=str)
