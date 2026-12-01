@@ -3,6 +3,7 @@ name: On-Market update
 # then values and scores them with the county's own sales records (scripts/county.py, scripts/onmarket_update.py),
 # sends them to the CRM's On-Market page, emails alerts to the On-Market address, and commits the updated state
 # (including state/onmarket/rent_todo.json, the listings the next Claude run should get a Rent Zestimate for).
+# Broker history from Coldwell Banker (scripts/broker_cb.py) is added before the CRM update.
 # The county data (about 330 MB from WPRDC) is rebuilt weekly and kept in the Actions cache.
 on:
   push:
@@ -57,6 +58,12 @@ jobs:
         run: python3 scripts/hud_safmr.py
       - name: Update listings
         run: python3 scripts/onmarket_update.py
+      - name: Broker history (Coldwell Banker)
+        # MLS history (listed date and price, cuts, pending) for new listings, ones that just left the market,
+        # price changes and a 30-day refresh; scripts/broker_cb.py. Throttled; a block or error never stops the run.
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 scripts/broker_cb.py --minutes 15
       - name: Update CRM On-Market page
         env:
           CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
