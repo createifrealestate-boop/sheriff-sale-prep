@@ -148,6 +148,9 @@ class County:
         self.built, self.P, self.ADDR, self.flips = d["built"], d["P"], d["ADDR"], d["flips"]
         fk = {(f["pid"], f["sale_d"]) for f in self.flips}
         self.C, self.CM = defaultdict(list), defaultdict(list)
+        self.SP = defaultdict(list)  # every recorded sale by parcel: (date, price, sale type)
+        for pid, d_, price, desc in d["S"]:
+            self.SP[pid].append((d_, price, desc))
         for pid, d_, price, desc in d["S"]:
             p = self.P[pid]
             if desc in MARKET and p["sqft"] and p["sqft"] >= 400 and price >= 20000 and p["fmv"]:
@@ -270,6 +273,14 @@ class County:
             out.append({"addr": q["addr"], "buy": f["buy"], "buy_date": f["buy_d"].isoformat(), "sale": f["sale"],
                         "sale_date": f["sale_d"].isoformat(), "days": f["days"], "beds": q["beds"], "sqft": q["sqft"]})
         return sorted(out, key=lambda x: x["sale_date"], reverse=True)
+
+    def sale_between(self, pid, start, end):
+        """First real sale of a parcel recorded from `start` to `end` (dates): {date, price, type} or None.
+        Skips family, corrective and multi-parcel deeds and token prices (under $1,000)."""
+        for d_, price, desc in self.SP.get(pid, []):
+            if start <= d_ <= end and price >= 1000 and desc not in NOT_A_BUY:
+                return {"date": d_.isoformat(), "price": price, "type": desc}
+        return None
 
     def assessed_rec(self, pid):
         """Same shape as state/assessed.json entries, for deal.property_tax."""

@@ -4,8 +4,10 @@ payload, the rent to-do list for the next Claude run, and an alert email. Runs i
 
 State (state/onmarket/):
   raw/*.json        Zillow pulls written by scripts/onmarket_extract.py in a Claude session (deleted after 14 days)
-  listings.json     every tracked listing: {meta, listings: {zpid: {...}}}
+  listings.json     every tracked listing, gone ones kept for good: {meta, listings: {zpid: {...}}}
+                    gone listings get sold_* from the county's sales (sold_match); broker_* come from broker.json
   rents.json        Rent Zestimates by zpid
+  broker.json       Coldwell Banker listing history by zpid (scripts/broker_cb.py, run right after this script)
   rent_todo.json    listings worth a Rent Zestimate (read by the next Claude run)
   crm.json          payload for the CRM's On-Market page (scripts/push_onmarket.py)
   alert_email.json  alert email (only when something new reaches the threshold)
@@ -22,6 +24,7 @@ from county import County  # noqa: E402
 from risk import danger  # noqa: E402
 from rehab_level import level as rehab_level  # noqa: E402
 import auction  # noqa: E402
+import broker_cb as broker  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ST = ROOT / "state" / "onmarket"
@@ -67,6 +70,36 @@ def hud_rent(r, p):
     return per * units, note
 
 
+SOLD_KEYS = ("sold_price", "sold_date", "sold_source", "sold_type", "sold_to_list", "sold_to_first_list", "gone_to_close_days",
+             "sold_check")
+KEEP = {"zpid", "first_seen", "price_history", "status", "line1", "city", "zip", "lat", "lng", "beds", "baths", "sqft", "lot_sqft",
+        "home_type", "url", "price", "last_seen", "dom_floor", "dom_floor_date", "parid", "back_on_market", "gone_date", "gone_reason",
+        "listing_words", *SOLD_KEYS}
+
+
+def sold_match(r, C):
+    """Sold price for a gone listing from the county's own sales: the first real sale of the parcel from 30 days before
+    it left the market to 9 months after (reference/onmarket_config.json "gone"). Deeds reach the county data weeks
+    late, so a listing is checked every run until a sale turns up or the window closes. Returns the fields to update."""
+    G = CFG["gone"]
+    if r.get("status") != "gone" or not r.get("parid") or not r.get("gone_date") or r.get("sold_source") == "county":
+        return {}
+    gone = dt.date.fromisoformat(r["gone_date"])
+    first = dt.date.fromisoformat(r["first_seen"]) if r.get("first_seen") else gone
+    start = max(first, gone - dt.timedelta(days=G["sold_window_before_days"]))
+    end = gone + dt.timedelta(days=G["sold_window_after_days"])
+    s = C.sale_between(r["parid"], start, end)
+    if not s:
+        closed = dt.date.fromisoformat(C.built) > end
+        return {"sold_check": f"no county sale {start} to {end}" if closed else f"waiting for the county sale (checked to {C.built})"}
+    first_price = r.get("broker_original_price") or ((r.get("price_history") or [{}])[0].get("price"))
+    return {"sold_price": s["price"], "sold_date": s["date"], "sold_type": s["type"], "sold_source": "county",
+            "sold_to_list": round(s["price"] / r["price"], 3) if r.get("price") else None,
+            "sold_to_first_list": round(s["price"] / first_price, 3) if first_price else None,
+            "gone_to_close_days": (dt.date.fromisoformat(s["date"]) - gone).days,
+            "sold_check": "found", "gone_reason": "sold"}
+
+
 def in_box(x):
     B = CFG["buy_box"]
     return (x.get("price") or 0) <= B["max_price"] and x.get("home_type") in B["home_types"]
@@ -90,7 +123,7 @@ def apply_raw(L, meta):
             r = L.get(z)
             if x.get("sold"):
                 if r and r.get("status") == "active":
-                    r.update(status="gone", gone_date=day, gone_reason="sold", sold_price=x.get("price"))
+                    r.update(status="gone", gone_date=day, gone_reason="sold", sold_price=x.get("price"), sold_source="Zillow")
                 continue
             if not in_box(x):
                 continue
@@ -99,7 +132,7 @@ def apply_raw(L, meta):
                 r = L[z] = {"zpid": z, "first_seen": day, "price_history": [], "status": "active"}
                 events.append(("new", z))
             elif r.get("status") == "gone":
-                r.update(status="active", gone_date=None, gone_reason=None, sold_price=None)
+                r.update(status="active", gone_date=None, gone_reason=None, **{k: None for k in SOLD_KEYS})
                 r["back_on_market"] = day
                 events.append(("back", z))
             for k in ("line1", "city", "zip", "lat", "lng", "beds", "baths", "sqft", "lot_sqft", "home_type", "url"):
@@ -257,16 +290,13 @@ def main():
     C = County()
     AH = auction.load()  # Sheriff sale history by parcel (every results file in analysis/results)
     json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
-    for z, r in list(L.items()):
-        if r.get("status") == "gone" and r.get("gone_date") and (TODAY - dt.date.fromisoformat(r["gone_date"])).days > CFG["gone"]["keep_days"]:
-            del L[z]
-            continue
+    BR = broker.load()  # Coldwell Banker listing history by zpid (scripts/broker_cb.py)
+    for z, r in L.items():  # gone listings are kept for good (our own listing database)
+        r.update(broker.fields(BR.get(z)))
         if r.get("status") != "active":
+            r.update(sold_match(r, C))
             continue
-        for k in [k for k in r if k not in ("zpid", "first_seen", "price_history", "status", "line1", "city", "zip", "lat", "lng", "beds",
-                                             "baths", "sqft", "lot_sqft", "home_type", "url", "price", "last_seen", "dom_floor",
-                                             "dom_floor_date", "parid", "back_on_market", "gone_date", "gone_reason", "sold_price",
-                                             "listing_words")]:
+        for k in [k for k in r if k not in KEEP and not k.startswith("broker_")]:
             r.pop(k)
         r.update(score_listing(r, C, rents))
         r.update(auction.annotate(r, AH))
@@ -288,11 +318,9 @@ def main():
     todo.sort(key=lambda t: -t["flip_profit"])
     json.dump(todo[:R["todo_max_per_run"]], open(ST / "rent_todo.json", "w"), indent=0)
 
-    # CRM payload: active + recently gone
+    # CRM payload: every listing, gone ones included (the page shows the last 45 days of gone by default)
     show = []
     for z, r in L.items():
-        if r.get("status") == "gone" and (TODAY - dt.date.fromisoformat(r["gone_date"])).days > CFG["gone"]["show_days"]:
-            continue
         p = {k: v for k, v in r.items() if v is not None and k != "dom"}  # the page works out days on market from dom_floor
         p["address"] = r.get("line1")
         p["list_price"] = r.get("price")
