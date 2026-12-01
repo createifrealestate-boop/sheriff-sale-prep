@@ -75,7 +75,8 @@ def live(C):
     if not path.exists():
         return {}
     d = json.load(open(path))
-    items = list(d.values()) if isinstance(d, dict) else d
+    items = d.get("listings", d) if isinstance(d, dict) else d
+    items = list(items.values()) if isinstance(items, dict) else items
     items = [x for x in items if isinstance(x, dict) and x.get("parid") in C.P and x.get("price")]
     rows = []
     for x in items:
