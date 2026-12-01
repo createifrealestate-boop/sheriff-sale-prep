@@ -113,16 +113,22 @@
 | fallback_pct 0.6 (no flips) | 485 | 14.8% | 65% | -10.6% |
 | fallback_pct 0.7 (no flips) | 485 | 12.3% | 71% | -6.1% |
 
-## Current On Market listings (0)
+## Current On Market listings (1404)
 
 ARV / list price (median, listings $40k+):
 
 | size | v1 | v2 |
 |---|---|---|
+| 1,200-1,599 | 1.27 (n 430) | 1.31 (n 437) |
+| 1,600-1,999 | 1.4 (n 192) | 1.36 (n 198) |
+| 2,000+ | 1.46 (n 92) | 1.46 (n 92) |
+| <1,200 | 1.15 (n 468) | 1.18 (n 470) |
 
-Paths v1: {}; v2: {}
-Confidence v1: {'high': 0, 'medium': 0, 'low': 0, None: 0}; v2: {'high': 0, 'medium': 0, 'low': 0, None: 0}
-v2 'check' flags (ARV > 1.8x list): 0
+Paths v1: {'none': 138, 'fallback': 992, 'flips': 274}; v2: {'none': 123, 'flips': 1067, 'fallback': 214}
+Confidence v1: {'high': 494, 'medium': 0, 'low': 772, None: 138}; v2: {'high': 318, 'medium': 749, 'low': 214, None: 123}
+v2 'check' flags (ARV > 1.8x list): 311
 
 Spot checks:
 
+- 938 Greenfield Ave: list $179,900; v1 $390,800 (high); v2 $390,600 (high). $430,388 by size-adjusted price, $350,741 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.6 mi away); high confidence; CHECK: ARV is 2.2x the list price
+- 2040 Laketon Rd: list $20,000; v1 $208,700 (high); v2 $186,700 (high). $208,262 by size-adjusted price, $165,112 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence; CHECK: ARV is 9.3x the list price
