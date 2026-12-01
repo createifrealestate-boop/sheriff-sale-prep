@@ -16,6 +16,12 @@
   "hide_under": 40000,
   "_hide_note": "Listings under $40k and land (no living area per Zillow or the county) stay in the data but are hidden on the page by filters that are on by default, and are left out of alert emails (user 2026-11-21; $50k lowered to $40k the same day)."
  },
+ "risky": {
+  "_note": "Extra danger points on the On-Market priority (user 2026-12-01): a list price under $40k, or a parcel the plaintiff (bank, lender or taxing body) took back at its most recent Sheriff sale. Added after the Sheriff-sale history is matched. The deep dive skips these listings entirely.",
+  "under_price": 40000,
+  "under_points": -20,
+  "plaintiff_points": -20
+ },
  "arv": {
   "_note": "ARV = the team's own if entered, else the county ARV (scripts/county.py). High confidence: used as is. Low confidence: 85% of it is used and the listing is marked 'needs your ARV'. No county ARV: not scored.",
   "low_conf_factor": 0.85
