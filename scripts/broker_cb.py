@@ -6,7 +6,8 @@ at what price, every price cut, and whether it went pending. Runs in GitHub Acti
 page result is kept in state/onmarket/broker.json so nothing is fetched twice without a reason.
 
 Which listings get a fetch, in this order:
-  1. never looked up (new listings; the backfill works through the old ones within the time budget)
+  1. never looked up (new listings; the backfill works through the old ones within the time budget), and
+     listings that left the market in the last 60 days before we ever looked them up
   2. gone since the last look (read once more: pending, sold or withdrawn)
   3. list price changed on Zillow since the last look
   4. active and last looked at 30+ days ago
@@ -33,6 +34,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 PAUSE = 3.0
 REFRESH_DAYS = 30
 NOT_FOUND_RETRY_DAYS = 14
+GONE_LOOKUP_DAYS = 60
 MAX_PAGES = 15
 
 
@@ -193,6 +195,8 @@ def todo(L, B, today, only_new=False):
         if b is None:
             if r.get("status") == "active":
                 out.append((0, z))
+            elif r.get("gone_date") and (today - dt.date.fromisoformat(r["gone_date"])).days <= GONE_LOOKUP_DAYS:
+                out.append((1, z))  # left before we ever looked it up: read once (pending vs withdrawn)
             continue
         if only_new:
             continue
