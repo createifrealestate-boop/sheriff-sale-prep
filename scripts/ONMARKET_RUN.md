@@ -9,7 +9,9 @@ CRM update and alert email. Nobody is watching: don't ask questions, make the re
   `createifrealestate-boop`, repo `sheriff-sale-prep`, access `push`) and clone once to `/home/claude/sheriff-sale-prep`.
 - Note the start time: `T=$(date -u +%Y-%m-%dT%H:%M:%SZ)`. Every Zillow call after it is collected automatically
   from this session's transcript by `scripts/onmarket_extract.py`; there is no need to copy results anywhere.
-- Kind of run: **sweep** if `state/onmarket/listings.json` has no `meta.last_sweep`, or it is 7+ days old;
+- Kind of run (twice-weekly sweep, user 2026-12-01): **sweep** if `state/onmarket/listings.json` has no
+  `meta.last_sweep`, or today (New York date, `TZ=America/New_York date +%a`) is Monday or Thursday and
+  `meta.last_sweep` is not today, or `meta.last_sweep` is 4+ days old (catches a missed sweep day);
   otherwise **daily**.
 
 ## 1. Zillow searches (`zillow_property_search`)
