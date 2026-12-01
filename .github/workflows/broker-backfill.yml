@@ -19,6 +19,10 @@ jobs:
     timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
+        with:
+          # newest main, not the commit at trigger time: a run that waited in the concurrency queue must see
+          # the state the run before it saved (Dec 1: a queued resend sent stale broker data)
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
