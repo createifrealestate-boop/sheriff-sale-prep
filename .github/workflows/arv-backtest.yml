@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: onmarket
+  group: arv-backtest
   cancel-in-progress: false
 jobs:
   backtest:
