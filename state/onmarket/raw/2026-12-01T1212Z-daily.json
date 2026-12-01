@@ -1,0 +1,100 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-01T12:12:08+00:00",
+"since": "2026-12-01T12:11:56Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"1100 Reiss Ln, North Versailles, PA 15137": {
+"rent": 1724,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"141 Mount Vernon Ave, Pittsburgh, PA 15229": {
+"rent": 1706,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"136 Colson Dr, Pittsburgh, PA 15236": {
+"rent": 1920,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"212 Provost Rd, Pittsburgh, PA 15227": {
+"rent": 1379,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"652 Garden City Dr, Monroeville, PA 15146": {
+"rent": 1692,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"4214 New Texas Rd, Pittsburgh, PA 15239": {
+"rent": 1439,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"2440 Potomac Ave, Pittsburgh, PA 15216": {
+"rent": 1964,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"226 Waterman Rd, Clairton, PA 15025": {
+"rent": 1247,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"22 E Prospect Ave, Pittsburgh, PA 15205": {
+"rent": 1402,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"5010 Orinoco St, Pittsburgh, PA 15207": {
+"rent": 1093,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"114 Sherman St, Creighton, PA 15030": {
+"rent": 1192,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"727 Vermont Ave, Glassport, PA 15045": {
+"rent": 1414,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"297 Mahoning Ave, North Versailles, PA 15137": {
+"rent": 1439,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"312 Cape May Ave, Pittsburgh, PA 15216": {
+"rent": 1272,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+},
+"324 Moore Ave, Pittsburgh, PA 15210": {
+"rent": 1608,
+"comp_rent": null,
+"date": "2026-12-01",
+"note": null
+}
+}
+}
