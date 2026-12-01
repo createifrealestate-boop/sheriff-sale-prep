@@ -7,27 +7,42 @@ Data: Property Assessments (residential parcels, card 1) + Property Sale Transac
 them (about 330 MB) and writes a compact cache (cache/county.pkl.gz, kept by the workflow's actions/cache, not
 committed). Everything else loads that cache.
 
-ARV method (backtested on 483 flip resales from 2025-26: median miss 12%, 70% within 20%, bias -3%; reads high
-under $100k): the average of
-  (a) price per sqft of renovated comps x the subject's sqft, and
-  (b) price / county assessed value of renovated comps x the subject's assessed value,
-where renovated comps = flip resales nearby if there are 2+, else the top quarter of similar sales.
-Comps: same assessor neighborhood (else municipality), last 18 months, same number of units, size within
-+-30% (+-35% for b). Confidence is "high" when (a) and (b) agree within 25% and the ARV is $100k+.
+ARV, two methods side by side (reference/onmarket_config.json arv.method picks one; scripts/arv_backtest.py compares them):
+  v1 (Oct 2026; backtested on flip-comp houses only: median miss 12%): flip resales in the assessor neighborhood (else
+     municipality) if 2+, else the TOP QUARTER of all similar sales; linear $/sqft; "high" when $/sqft and
+     price/assessed agree within 25% (they share comps, so they nearly always do).
+  v2 (Dec 2026): flip resales of similar houses (same units, size +-30%, beds +-1) in distance rings 0.5 / 1 / 1 (24 mo)
+     / 1.5 / 2 miles (past 1 mile, same school district), from parcel centroids; 3+ flips = high, 2 = medium. Each
+     comp size-adjusted as price x (subject sqft / comp sqft)^b, b fit from the data (~0.6). No flips within 2 miles:
+     the 60th percentile of similar sales (size +-20%, beds +-1) within 1 mile, low confidence. Parcels without
+     coordinates use neighborhood / municipality. Both: blended with price/assessed; ARV > 1.8x list is flagged CHECK.
 
 A flip = a buy (real price, not a family/corrective/multi-parcel/quit-claim deed) resold as a market sale
 60-548 days later for 1.4x+, $25k+ more and $50k+.
 
 Usage:
   python3 scripts/county.py build [workdir]          # download + build the cache (workflow, weekly)
+  python3 scripts/county.py xy [workdir]             # parcel centroids only (cache/county_xy.pkl.gz)
   python3 scripts/county.py sheriff state/crm.json   # add county_arv* fields to the Sheriff payload in place
 """
-import csv, datetime as dt, gzip, json, os, pickle, re, statistics as st, subprocess, sys
+import csv, datetime as dt, gzip, json, math, os, pickle, re, statistics as st, subprocess, sys
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = Path(os.environ.get("COUNTY_CACHE") or ROOT / "cache" / "county.pkl.gz")
+XY_CACHE = CACHE.with_name("county_xy.pkl.gz")
+# Parcel centroids (lat/lon by PARID), for limiting comps by distance. First file that parses wins.
+CENTROIDS = [
+    "https://data.wprdc.org/dataset/2536e5e2-253b-4c58-969d-687828bb94c6/resource/adf1fd38-c374-4c4e-9094-5e53bd12419f/download/parcelcentroid2022_08wgs.csv",
+    "https://data.wprdc.org/dataset/6bb2a968-761d-48cf-ac5b-c1fc80b4fe6a/resource/42231cab-8341-48d6-b695-47612dd6514a/download/parcelcoords.csv",
+]
+try:
+    ARV_CFG = json.load(open(ROOT / "reference" / "onmarket_config.json"))["arv"]
+except Exception:
+    ARV_CFG = {}
+MI_LAT, MI_LON = 69.0, 52.6          # miles per degree at Pittsburgh's latitude
+G_LAT, G_LON = 0.01, 0.013           # grid cell, about 0.69 x 0.68 miles
 ASSESS_DUMP = "https://data.wprdc.org/datastore/dump/9a1c60bd-f9f7-4aba-aeb7-af8c3aaa44e5"
 SALES = {2023: "9fbceb58-5bc1-4ad6-b93f-8147a9b34c5c", 2024: "9366b400-e4a2-403f-ab14-64cf708ec2f7",
          2025: "57b84145-f9eb-493b-a78f-9bc803413d99", 2026: "0bd13902-f2ee-4340-b7c8-c54ebd0f6bd0"}
@@ -138,6 +153,48 @@ def build(work):
     with gzip.open(CACHE, "wb", compresslevel=5) as f:
         pickle.dump(data, f, protocol=pickle.HIGHEST_PROTOCOL)
     print(f"county cache: {len(P)} residential parcels, {len(S)} sales, {len(flips)} flips -> {CACHE} ({CACHE.stat().st_size / 1e6:.1f} MB)")
+    build_xy(work, set(P))
+
+
+def _pick(cols, names):
+    low = {c.lower().strip(): c for c in cols}
+    return next((low[n] for n in names if n in low), None)
+
+
+def build_xy(work, parids=None):
+    """Parcel centroids -> cache/county_xy.pkl.gz ({PARID: (lat, lon)}). Tries each CENTROIDS file until one parses."""
+    work = Path(work); work.mkdir(parents=True, exist_ok=True)
+    for i, url in enumerate(CENTROIDS):
+        dest = work / f"centroids_{i}.csv"
+        try:
+            _download(url, dest)
+        except Exception as e:
+            print(f"centroids: could not download {url}: {e}")
+            continue
+        rd = csv.DictReader(open(dest, newline="", encoding="utf-8", errors="replace"))
+        cols = rd.fieldnames or []
+        kid = _pick(cols, ["parid", "pin", "parcel_id", "mapblocklo"])
+        klat = _pick(cols, ["latitude", "lat", "intptlat", "y"])
+        klon = _pick(cols, ["longitude", "lon", "long", "intptlon", "x"])
+        print(f"centroids file {i}: columns {cols[:25]} -> id={kid} lat={klat} lon={klon}")
+        if not (kid and klat and klon):
+            continue
+        XY = {}
+        for r in rd:
+            lat, lon = _num(r[klat]), _num(r[klon])
+            if lat is None or lon is None or not (40.0 < lat < 41.0 and -80.6 < lon < -79.4):
+                continue
+            XY[(r[kid] or "").strip().upper().replace("-", "")] = (lat, lon)
+        if len(XY) < 100000:
+            print(f"centroids file {i}: only {len(XY)} usable points, skipping")
+            continue
+        with gzip.open(XY_CACHE, "wb", compresslevel=5) as f:
+            pickle.dump(XY, f, protocol=pickle.HIGHEST_PROTOCOL)
+        cov = f"; {sum(1 for p in parids if p in XY) / max(1, len(parids)):.1%} of residential parcels have one" if parids else ""
+        print(f"centroids: {len(XY)} parcels -> {XY_CACHE}{cov}")
+        return True
+    print("::warning::no parcel centroids: ARV falls back to assessor neighborhood / municipality")
+    return False
 
 
 # ---------------------------------------------------------------- queries
@@ -155,7 +212,7 @@ class County:
             p = self.P[pid]
             if desc in MARKET and p["sqft"] and p["sqft"] >= 400 and price >= 20000 and p["fmv"]:
                 c = {"pid": pid, "d": d_, "price": price, "sqft": p["sqft"], "beds": p["beds"], "units": p["units"],
-                     "ppsf": price / p["sqft"], "ratio": price / p["fmv"], "flip": (pid, d_) in fk}
+                     "ppsf": price / p["sqft"], "ratio": price / p["fmv"], "flip": (pid, d_) in fk, "school": p["school"]}
                 self.C[p["nb"]].append(c)
                 self.CM[p["muni"]].append(c)
         self.HZ = None
@@ -172,6 +229,33 @@ class County:
         self.FN = defaultdict(list)
         for f in self.flips:
             self.FN[self.P[f["pid"]]["nb"]].append(f)
+        # parcel coordinates (optional) + a grid of comps for distance searches
+        self.XY = {}
+        if XY_CACHE.exists():
+            with gzip.open(XY_CACHE, "rb") as f:
+                self.XY = pickle.load(f)
+        self.G = defaultdict(list)
+        for cs in self.C.values():
+            for c in cs:
+                xy = self.XY.get(c["pid"])
+                if xy:
+                    c["lat"], c["lon"] = xy
+                    self.G[(int(xy[0] // G_LAT), int(xy[1] // G_LON))].append(c)
+        self.size_exp = ARV_CFG.get("size_exp") or self.fit_size_exp()
+
+    def fit_size_exp(self, months=36):
+        """Price ~ sqft^b within an assessor neighborhood: least squares on log price vs log sqft, neighborhood means removed.
+        Single-family market sales of $50k+ in the last `months`. Clamped to 0.3-1.0."""
+        lo = dt.date.fromisoformat(self.built) - dt.timedelta(days=int(months * 30.5))
+        sxy = sxx = 0.0
+        for cs in self.C.values():
+            pts = [(math.log(c["sqft"]), math.log(c["price"])) for c in cs if c["units"] == 1 and c["price"] >= 50000 and c["d"] >= lo]
+            if len(pts) < 5:
+                continue
+            mx, my = sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts)
+            sxy += sum((x - mx) * (y - my) for x, y in pts)
+            sxx += sum((x - mx) ** 2 for x, _ in pts)
+        return round(min(1.0, max(0.3, sxy / sxx)), 3) if sxx else 0.6
 
     # parcel lookup ---------------------------------------------------
     def match(self, line1, zip5=None):
@@ -212,27 +296,39 @@ class County:
         xs = sorted(xs)
         return xs[min(len(xs) - 1, int(f * len(xs)))]
 
-    def _method(self, p, pid, when, sqft, tol, key, base):
+    def _method(self, p, pid, when, sqft, tol, key, base, hide_flips=False):
         for scope in ("nb", "muni"):
             cs = self._cands(p, pid, when, 18, tol, scope, sqft)
-            fl = [c[key] for c in cs if c["flip"]]
+            fl = [c[key] for c in cs if c["flip"] and not hide_flips]
             if len(fl) >= 2:
                 return st.median(fl) * base, f"{len(fl)} flip resales ({'neighborhood' if scope == 'nb' else 'municipality'})", cs
             if len(cs) >= 5:
                 return self._q([c[key] for c in cs], 0.75) * base, f"top quarter of {len(cs)} sales ({'neighborhood' if scope == 'nb' else 'municipality'})", cs
         return None, None, []
 
-    def arv(self, pid, when=None, sqft=None):
-        """County ARV for a parcel as of `when` (default today). sqft overrides the county's living area."""
-        when = when or dt.date.today()
+    def arv(self, pid, when=None, sqft=None, list_price=None, method=None, hide_flips=False):
+        """County ARV for a parcel as of `when` (default today). sqft overrides the county's living area.
+        method: "v2" (distance rings, size exponent; the default once switched in reference/onmarket_config.json arv.method)
+        or "v1" (the original). hide_flips (backtest only) treats no sale as a flip, to test the fallback path."""
+        method = method or ARV_CFG.get("method", "v1")
+        r = (self.arv_v2 if method == "v2" else self.arv_v1)(pid, when or dt.date.today(), sqft, hide_flips)
+        if r.get("county_arv") and list_price:
+            mult = r["county_arv"] / list_price
+            r["county_arv_check"] = mult > ARV_CFG.get("check_multiple", 1.8)
+            if r["county_arv_check"]:
+                r["county_arv_note"] += f"; CHECK: ARV is {mult:.1f}x the list price"
+        return r
+
+    def arv_v1(self, pid, when, sqft=None, hide_flips=False):
+        """The original method (Oct 2026): flips in the neighborhood/municipality, else the top quarter of sales; linear $/sqft."""
         p = self.P.get(pid)
         if not p:
             return {"county_arv": None, "county_arv_note": "not a residential parcel in county records"}
         sqft = sqft or p["sqft"]
         if not sqft or not p["fmv"]:
             return {"county_arv": None, "county_arv_note": "county record has no living area or assessment"}
-        a, ma, ca = self._method(p, pid, when, sqft, 0.30, "ppsf", sqft)
-        b, mb, cb = self._method(p, pid, when, sqft, 0.35, "ratio", p["fmv"])
+        a, ma, ca = self._method(p, pid, when, sqft, 0.30, "ppsf", sqft, hide_flips)
+        b, mb, cb = self._method(p, pid, when, sqft, 0.35, "ratio", p["fmv"], hide_flips)
         est = (a + b) / 2 if a and b else (a or b)
         if not est:
             return {"county_arv": None, "county_arv_note": "too few comparable sales nearby"}
@@ -244,12 +340,114 @@ class County:
         top = sorted(comps, key=lambda c: (not c["flip"], -c["d"].toordinal()))[:8]
         return {
             "county_arv": round(est, -2), "county_arv_conf": conf, "county_arv_comps": len(comps),
-            "county_arv_flips": sum(1 for c in comps if c["flip"]),
+            "county_arv_flips": sum(1 for c in comps if c["flip"] and not hide_flips),
+            "county_arv_method": "flips" if "flip" in (ma or mb or "") else "fallback",
+            "county_arv_parts": [a, b],
             "county_arv_note": (f"${a:,.0f} by $/sqft ({ma}); ${b:,.0f} by price/assessed ({mb})" if a and b else
                                 f"${est:,.0f} by {'$/sqft' if a else 'price/assessed'} ({ma or mb})")
                                + f"; {conf} confidence" + (f": {', '.join(why)}" if why else ""),
             "county_arv_top": [{"addr": self.P[c["pid"]]["addr"], "date": c["d"].isoformat(), "price": c["price"],
                                 "sqft": c["sqft"], "beds": c["beds"], "flip": c["flip"]} for c in top],
+        }
+
+    # v2 ----------------------------------------------------------------
+    FLIP_RINGS = [(0.5, 18), (1.0, 18), (1.0, 24), (1.5, 24), (2.0, 24)]    # (miles, months), widened in this order
+    FALLBACK_RINGS = [(0.5, 18), (1.0, 18), (1.0, 24)]
+    NO_XY_RINGS = [("nb", 18), ("nb", 24), ("muni", 24)]                     # parcels without coordinates
+
+    def _pool(self, p, pid, when, ring, months):
+        """Sales before `when` within `ring` miles (or 'nb'/'muni') and `months`, with their distance in miles."""
+        lo = when - dt.timedelta(days=int(months * 30.5))
+        xy = self.XY.get(pid)
+        if ring in ("nb", "muni") or not xy:
+            pool = self.C[p["nb"]] if ring == "nb" else self.CM[p["muni"]]
+            return [(c, None) for c in pool if lo <= c["d"] < when and c["pid"] != pid]
+        lat, lon = xy
+        gi, gj, k = int(lat // G_LAT), int(lon // G_LON), int(ring / 0.68) + 1
+        out = []
+        for i in range(gi - k, gi + k + 1):
+            for j in range(gj - k, gj + k + 1):
+                for c in self.G.get((i, j), ()):
+                    if not (lo <= c["d"] < when) or c["pid"] == pid:
+                        continue
+                    d = math.hypot((c["lat"] - lat) * MI_LAT, (c["lon"] - lon) * MI_LON)
+                    # past a mile, stay in the same school district (rivers and district lines split markets)
+                    if d <= ring and (ring <= 1.0 or c["school"] == p["school"]):
+                        out.append((c, d))
+        return out
+
+    @staticmethod
+    def _like(c, p, sqft, tol, beds_tol):
+        return (c["units"] == p["units"] and (1 - tol) * sqft <= c["sqft"] <= (1 + tol) * sqft
+                and (beds_tol is None or c["beds"] is None or p["beds"] is None or abs(c["beds"] - p["beds"]) <= beds_tol))
+
+    def arv_v2(self, pid, when, sqft=None, hide_flips=False):
+        """Flip resales of similar houses (same units, size +-30%, beds +-1) in widening distance rings: 3+ flips is the
+        normal case; 2 flips is medium confidence. Each comp's price is size-adjusted as price x (subject/comp sqft)^b.
+        No flips within 2 miles: the 60th percentile of similar sales (size +-20%, beds +-1) within a mile, low confidence."""
+        p = self.P.get(pid)
+        if not p:
+            return {"county_arv": None, "county_arv_note": "not a residential parcel in county records"}
+        sqft = sqft or p["sqft"]
+        if not sqft or not p["fmv"]:
+            return {"county_arv": None, "county_arv_note": "county record has no living area or assessment"}
+        b, w = self.size_exp, ARV_CFG.get("weight_size", 0.5)
+        has_xy = pid in self.XY
+        rings = self.FLIP_RINGS if has_xy else self.NO_XY_RINGS
+        where = lambda r, m: (f"within {r:g} mi" if isinstance(r, float) else "same neighborhood" if r == "nb" else "same municipality") + f", {m} months"
+        pick, two = None, None
+        for r, m in rings:
+            cs = [(c, d) for c, d in self._pool(p, pid, when, r, m) if c["flip"] and not hide_flips and self._like(c, p, sqft, 0.30, 1)]
+            if len(cs) >= 3:
+                pick = (cs, r, m)
+                break
+            if len(cs) == 2 and not two:
+                two = (cs, r, m)
+        pick = pick or two
+        if pick:
+            cs, r, m = pick
+            kind, q = "flips", None
+            label = f"{len(cs)} flip resales {where(r, m)}"
+        else:
+            for r, m in (self.FALLBACK_RINGS if has_xy else self.NO_XY_RINGS):
+                cs = [(c, d) for c, d in self._pool(p, pid, when, r, m) if self._like(c, p, sqft, 0.20, 1)]
+                if len(cs) >= 5:
+                    break
+            else:
+                return {"county_arv": None, "county_arv_note": "too few comparable sales nearby", "county_arv_method": None}
+            kind, q = "fallback", ARV_CFG.get("fallback_pct", 0.60)
+            label = f"{q:.0%} percentile of {len(cs)} similar sales {where(r, m)} (no flips nearby)"
+        sz = [c["price"] * (sqft / c["sqft"]) ** b for c, _ in cs]
+        ra = [c["ratio"] for c, _ in cs]
+        a = st.median(sz) if q is None else self._q(sz, q)
+        bb = (st.median(ra) if q is None else self._q(ra, q)) * p["fmv"]
+        est = w * a + (1 - w) * bb
+        agree = abs(a - bb) / est
+        why = []
+        if kind == "fallback":
+            conf = "low"
+            why.append("no flips of a similar house within 2 miles")
+        else:
+            conf = "high" if len(cs) >= 3 else "medium"
+            if len(cs) < 3:
+                why.append("only 2 flips")
+            if agree >= 0.25:
+                conf = "medium"; why.append(f"the two methods differ by {agree:.0%}")
+            if est < 100000:
+                conf = "medium" if conf == "high" else conf; why.append("under $100k, where it tends to read high")
+        dists = [d for _, d in cs if d is not None]
+        top = sorted(cs, key=lambda x: (x[1] if x[1] is not None else 9, -x[0]["d"].toordinal()))[:8]
+        return {
+            "county_arv": round(est, -2), "county_arv_conf": conf, "county_arv_comps": len(cs),
+            "county_arv_flips": len(cs) if kind == "flips" else 0, "county_arv_method": kind,
+            "county_arv_radius_mi": r if isinstance(r, float) else None,
+            "county_arv_parts": [a, bb],
+            "county_arv_note": f"${a:,.0f} by size-adjusted price, ${bb:,.0f} by price/assessed ({label}"
+                               + (f", median {st.median(dists):.1f} mi away" if dists else "") + f"); {conf} confidence"
+                               + (f": {', '.join(why)}" if why else ""),
+            "county_arv_top": [{"addr": self.P[c["pid"]]["addr"], "date": c["d"].isoformat(), "price": c["price"],
+                                "sqft": c["sqft"], "beds": c["beds"], "flip": c["flip"] and not hide_flips,
+                                "miles": round(d, 2) if d is not None else None} for c, d in top],
         }
 
     def flips_like(self, pid, beds=None, sqft=None, months=24, when=None):
@@ -312,6 +510,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "build":
         build(sys.argv[2] if len(sys.argv) > 2 else "/tmp/county")
+    elif cmd == "xy":
+        build_xy(sys.argv[2] if len(sys.argv) > 2 else "/tmp/county")
     elif cmd == "sheriff":
         sheriff(sys.argv[2])
     else:
