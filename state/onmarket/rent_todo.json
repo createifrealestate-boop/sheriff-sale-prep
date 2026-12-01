@@ -1,8 +1,58 @@
 [
 {
+"zpid": "11603168",
+"query": "1100 Reiss Ln, North Versailles, PA 15137",
+"flip_profit": 52108
+},
+{
+"zpid": "11408337",
+"query": "141 Mount Vernon Ave, Pittsburgh, PA 15229",
+"flip_profit": 39454
+},
+{
+"zpid": "11506437",
+"query": "136 Colson Dr, Pittsburgh, PA 15236",
+"flip_profit": 2797
+},
+{
+"zpid": "11306188",
+"query": "212 Provost Rd, Pittsburgh, PA 15227",
+"flip_profit": -8354
+},
+{
+"zpid": "11569673",
+"query": "652 Garden City Dr, Monroeville, PA 15146",
+"flip_profit": -20321
+},
+{
 "zpid": "11625899",
 "query": "4214 New Texas Rd, Pittsburgh, PA 15239",
 "flip_profit": -20504
+},
+{
+"zpid": "11453076",
+"query": "2440 Potomac Ave, Pittsburgh, PA 15216",
+"flip_profit": -22826
+},
+{
+"zpid": "11605376",
+"query": "226 Waterman Rd, Clairton, PA 15025",
+"flip_profit": -24156
+},
+{
+"zpid": "11479852",
+"query": "22 E Prospect Ave, Pittsburgh, PA 15205",
+"flip_profit": -24284
+},
+{
+"zpid": "11550182",
+"query": "5010 Orinoco St, Pittsburgh, PA 15207",
+"flip_profit": -31146
+},
+{
+"zpid": "11648562",
+"query": "114 Sherman St, Creighton, PA 15030",
+"flip_profit": -31934
 },
 {
 "zpid": "11543673",
@@ -10,8 +60,18 @@
 "flip_profit": -32960
 },
 {
+"zpid": "11498159",
+"query": "297 Mahoning Ave, North Versailles, PA 15137",
+"flip_profit": -37163
+},
+{
 "zpid": "11445455",
 "query": "312 Cape May Ave, Pittsburgh, PA 15216",
 "flip_profit": -39566
+},
+{
+"zpid": "11435792",
+"query": "324 Moore Ave, Pittsburgh, PA 15210",
+"flip_profit": -39881
 }
 ]
