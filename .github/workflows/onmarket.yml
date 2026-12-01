@@ -52,6 +52,8 @@ jobs:
           age=$(( ( $(date -u +%s) - $(date -u -d "$built" +%s) ) / 86400 ))
           if [ ! -f cache/county.pkl.gz ] || [ "$age" -ge 7 ]; then
             python3 scripts/county.py build /tmp/county && date -u +%F > cache/county.built
+          elif [ ! -f cache/county_xy.pkl.gz ]; then
+            python3 scripts/county.py xy /tmp/county || true
           else
             echo "county data from $built ($age days old)"
           fi

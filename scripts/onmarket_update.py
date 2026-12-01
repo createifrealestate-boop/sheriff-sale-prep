@@ -205,7 +205,7 @@ def score_listing(r, C, rents):
         out.update({"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.", "needs_arv": True,
                     "priority_score": None})
         return out
-    a = C.arv(pid, sqft=sqft)
+    a = C.arv(pid, sqft=sqft, list_price=r["price"])
     out.update(a)
     dpts, dwhy = danger(C.assessed_rec(pid), C.area, price=r["price"], arv=a.get("county_arv"))
     out.update({"danger_points": dpts, "danger_reasons": dwhy, "area_flip_rate": (C.area.get(p["muni"]) or {}).get("rate")})
@@ -218,10 +218,12 @@ def score_listing(r, C, rents):
         out.update({"score_notes": f"No county ARV ({a.get('county_arv_note')}): needs your ARV.", "needs_arv": True,
                     "priority_score": None, "property_tax": tax, "property_tax_note": tax_note})
         return out
-    hi = a["county_arv_conf"] == "high"
-    arv = a["county_arv"] if hi else round(a["county_arv"] * A["low_conf_factor"], -2)
-    out.update({"arv": arv, "arv_source": "county sales (high confidence)" if hi else f"county sales x {A['low_conf_factor']:.0%} (low confidence)",
-                "needs_arv": not hi})
+    conf = a["county_arv_conf"]
+    hi = conf == "high"
+    fac = 1.0 if hi else A.get(f"{conf}_conf_factor", A["low_conf_factor"])
+    arv = round(a["county_arv"] * fac, -2)
+    out.update({"arv": arv, "arv_source": "county sales (high confidence)" if hi else f"county sales x {fac:.0%} ({conf} confidence)",
+                "needs_arv": not hi or bool(a.get("county_arv_check"))})
     offer = round(r["price"] * DM["on_market"]["offer_pct_of_list"], -2)
     costs = market_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
@@ -230,7 +232,7 @@ def score_listing(r, C, rents):
     uw = underwrite(offer, arv, sqft, rent, p["fmv"], None, tax, tax_note, costs=costs, level=lvl)
     W = DM["scores"]["total_weights"]
     cp = S["confidence_points"]
-    conf_pts = (cp["high_10_comps"] if a["county_arv_comps"] >= 10 else cp["high"]) if hi else cp["low"]
+    conf_pts = (cp["high_10_comps"] if a["county_arv_comps"] >= 10 else cp["high"]) if hi else cp.get(conf, cp["low"])
     flip_pts, brrrr_pts = W["flip"] * uw["flip_score"] / 100, W["brrrr"] * uw["brrrr_score"] / 100
     dom = dom_today(r)
     dom_pts = max([b for d, b in S["dom_bonus"] if dom is not None and dom >= d] or [0])
