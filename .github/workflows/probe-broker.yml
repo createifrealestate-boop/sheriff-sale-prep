@@ -2,6 +2,8 @@ name: Probe broker sites (temporary)
 on:
   push:
     branches: [probe-broker]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -21,13 +23,12 @@ jobs:
           cb_pending.html https://www.coldwellbankerhomes.com/pa/pittsburgh/1981-pittview-ave/pid_74660432/
           cb_sold.html https://www.coldwellbankerhomes.com/pa/15212/recent-sales/
           cb_sold_detail.html https://www.coldwellbankerhomes.com/pa/pittsburgh/3437-sipe-st/pid_74448977/
-          hh_robots.txt https://www.howardhanna.com/robots.txt
-          hh_home.html https://www.howardhanna.com/
-          hh_zip.html https://www.howardhanna.com/homes/pennsylvania/15212
-          hh_city.html https://www.howardhanna.com/homes/pennsylvania/pittsburgh
-          hh_sitemap.xml https://www.howardhanna.com/sitemap.xml
           LIST
-      - uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v4
         with:
-          name: probe
-          path: out
+          path: repo
+      - name: Save pages to branch
+        run: |
+          mkdir -p repo/probe && cp out/* repo/probe/ && cd repo
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe && git commit -qm "probe pages [skip ci]" && git push -q
