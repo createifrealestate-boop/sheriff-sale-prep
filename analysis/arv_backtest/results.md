@@ -6,8 +6,8 @@
 |---|---|---|---|---|---|---|
 | v1 | 97% | 488 | 12.2% | 43% | 70% | -2.8% |
 | v1 no flips | 97% | 488 | 11.3% | 46% | 72% | -2.8% |
-| v2 | 97% | 486 | 13.1% | 39% | 71% | -5.4% |
-| v2 no flips | 96% | 485 | 14.8% | 34% | 65% | -10.6% |
+| v2 | 97% | 486 | 12.6% | 42% | 71% | -4.5% |
+| v2 no flips | 96% | 485 | 12.3% | 43% | 71% | -6.1% |
 
 ## v1
 
@@ -52,77 +52,83 @@
 
 | group | n | median miss | within 20% | median bias |
 |---|---|---|---|---|
-| path: fallback | 107 | 14.1% | 72% | -7.7% |
+| path: fallback | 107 | 12.6% | 70% | -2.3% |
 | path: flips | 379 | 12.7% | 71% | -5.0% |
 | conf: high | 176 | 9.2% | 76% | -5.2% |
-| conf: low | 107 | 14.1% | 72% | -7.7% |
+| conf: low | 107 | 12.6% | 70% | -2.3% |
 | conf: medium | 203 | 14.6% | 66% | -4.9% |
-| size: 1,200-1,599 | 168 | 13.0% | 71% | -3.2% |
-| size: 1,600-1,999 | 101 | 13.2% | 73% | -7.9% |
-| size: 2,000+ | 68 | 13.6% | 66% | -3.3% |
-| size: <1,200 | 149 | 13.2% | 72% | -8.8% |
-| price: $100-199k | 150 | 14.1% | 65% | +1.5% |
-| price: $200-299k | 186 | 11.5% | 77% | -5.3% |
-| price: $300k+ | 137 | 13.0% | 72% | -11.4% |
-| price: <$100k | 13 | 23.9% | 46% | +23.9% |
-| radius: 0.5 mi | 98 | 13.0% | 76% | -8.2% |
-| radius: 1 mi | 252 | 13.9% | 69% | -4.9% |
+| size: 1,200-1,599 | 168 | 13.0% | 70% | -2.7% |
+| size: 1,600-1,999 | 101 | 13.2% | 73% | -7.3% |
+| size: 2,000+ | 68 | 15.1% | 62% | +0.4% |
+| size: <1,200 | 149 | 12.0% | 74% | -7.0% |
+| price: $100-199k | 150 | 13.5% | 66% | +1.9% |
+| price: $200-299k | 186 | 11.1% | 77% | -5.1% |
+| price: $300k+ | 137 | 13.1% | 71% | -10.0% |
+| price: <$100k | 13 | 32.9% | 38% | +32.9% |
+| radius: 0.5 mi | 98 | 11.9% | 76% | -5.7% |
+| radius: 1 mi | 252 | 13.4% | 68% | -4.2% |
 | radius: 1.5 mi | 76 | 12.5% | 75% | -5.9% |
 | radius: 2 mi | 54 | 14.5% | 68% | -5.1% |
-| radius: n/a | 6 | 6.9% | 83% | +5.4% |
-| part_size_adjusted_or_ppsf alone | 486 | 16.7% | 57% | -3.4% |
-| part_price_to_assessed alone | 486 | 14.2% | 61% | -6.8% |
+| radius: n/a | 6 | 7.8% | 83% | +7.8% |
+| part_size_adjusted_or_ppsf alone | 486 | 16.4% | 57% | -2.1% |
+| part_price_to_assessed alone | 486 | 13.8% | 62% | -5.9% |
 
 ## v2 no flips
 
 | group | n | median miss | within 20% | median bias |
 |---|---|---|---|---|
-| path: fallback | 485 | 14.8% | 65% | -10.6% |
-| conf: low | 485 | 14.8% | 65% | -10.6% |
-| size: 1,200-1,599 | 168 | 13.1% | 71% | -9.1% |
-| size: 1,600-1,999 | 101 | 16.1% | 60% | -13.0% |
-| size: 2,000+ | 67 | 12.7% | 70% | -3.4% |
-| size: <1,200 | 149 | 16.2% | 60% | -14.4% |
-| price: $100-199k | 150 | 16.1% | 60% | -9.8% |
-| price: $200-299k | 186 | 13.8% | 65% | -12.2% |
-| price: $300k+ | 136 | 13.0% | 72% | -11.0% |
-| price: <$100k | 13 | 19.3% | 62% | +5.1% |
-| radius: 0.5 mi | 412 | 14.5% | 65% | -11.2% |
-| radius: 1 mi | 67 | 16.7% | 64% | -9.9% |
-| radius: n/a | 6 | 6.9% | 83% | +5.4% |
-| part_size_adjusted_or_ppsf alone | 485 | 17.0% | 58% | -10.2% |
-| part_price_to_assessed alone | 485 | 17.2% | 58% | -13.0% |
+| path: fallback | 485 | 12.3% | 71% | -6.1% |
+| conf: low | 485 | 12.3% | 71% | -6.1% |
+| size: 1,200-1,599 | 168 | 11.3% | 74% | -5.0% |
+| size: 1,600-1,999 | 101 | 15.3% | 64% | -9.0% |
+| size: 2,000+ | 67 | 12.0% | 67% | +2.7% |
+| size: <1,200 | 149 | 12.3% | 74% | -9.2% |
+| price: $100-199k | 150 | 13.8% | 67% | -2.9% |
+| price: $200-299k | 186 | 11.5% | 73% | -8.1% |
+| price: $300k+ | 136 | 10.9% | 76% | -7.0% |
+| price: <$100k | 13 | 24.3% | 46% | +24.3% |
+| radius: 0.5 mi | 412 | 12.2% | 72% | -6.6% |
+| radius: 1 mi | 67 | 13.2% | 64% | -4.8% |
+| radius: n/a | 6 | 7.8% | 83% | +7.8% |
+| part_size_adjusted_or_ppsf alone | 485 | 15.0% | 63% | -4.5% |
+| part_price_to_assessed alone | 485 | 14.4% | 62% | -7.9% |
 
 ## v2 tuning sweep (in-sample)
 
 | setting | n | median miss | within 20% | median bias |
 |---|---|---|---|---|
-| size_exp 0.4 | 486 | 12.8% | 72% | -6.7% |
-| size_exp 0.5 | 486 | 12.8% | 72% | -6.5% |
-| size_exp 0.6 | 486 | 13.0% | 72% | -6.2% |
-| size_exp 0.7 | 486 | 13.1% | 71% | -5.7% |
-| size_exp 0.8 | 486 | 13.2% | 71% | -5.2% |
-| size_exp 1.0 | 486 | 13.2% | 70% | -4.7% |
-| weight_size 0.0 | 486 | 14.2% | 61% | -6.8% |
-| weight_size 0.3 | 486 | 12.7% | 68% | -6.2% |
-| weight_size 0.5 | 486 | 13.1% | 71% | -5.4% |
-| weight_size 0.7 | 486 | 14.1% | 66% | -4.5% |
-| weight_size 1.0 | 486 | 16.7% | 57% | -3.4% |
+| size_exp 0.4 | 486 | 12.4% | 71% | -5.1% |
+| size_exp 0.5 | 486 | 12.5% | 71% | -5.3% |
+| size_exp 0.6 | 486 | 12.5% | 71% | -5.0% |
+| size_exp 0.7 | 486 | 12.7% | 71% | -4.5% |
+| size_exp 0.8 | 486 | 12.8% | 70% | -4.3% |
+| size_exp 1.0 | 486 | 12.8% | 70% | -3.6% |
+| weight_size 0.0 | 486 | 13.8% | 62% | -5.9% |
+| weight_size 0.3 | 486 | 12.3% | 68% | -5.1% |
+| weight_size 0.5 | 486 | 12.6% | 71% | -4.5% |
+| weight_size 0.7 | 486 | 13.3% | 66% | -3.2% |
+| weight_size 1.0 | 486 | 16.4% | 57% | -2.1% |
 | fallback_pct 0.4 (no flips) | 485 | 23.3% | 41% | -21.8% |
 | fallback_pct 0.5 (no flips) | 485 | 18.4% | 55% | -15.8% |
 | fallback_pct 0.6 (no flips) | 485 | 14.8% | 65% | -10.6% |
 | fallback_pct 0.7 (no flips) | 485 | 12.3% | 71% | -6.1% |
 
-## Current On Market listings (0)
+## Current On Market listings (1436)
 
 ARV / list price (median, listings $40k+):
 
 | size | v1 | v2 |
 |---|---|---|
+| 1,200-1,599 | 1.27 (n 440) | 1.31 (n 447) |
+| 1,600-1,999 | 1.4 (n 194) | 1.39 (n 200) |
+| 2,000+ | 1.46 (n 95) | 1.5 (n 95) |
+| <1,200 | 1.16 (n 483) | 1.2 (n 485) |
 
-Paths v1: {}; v2: {}
-Confidence v1: {'high': 0, 'medium': 0, 'low': 0, None: 0}; v2: {'high': 0, 'medium': 0, 'low': 0, None: 0}
-v2 'check' flags (ARV > 1.8x list): 0
+Paths v1: {'none': 139, 'fallback': 1018, 'flips': 279}; v2: {'none': 124, 'flips': 1090, 'fallback': 222}
+Confidence v1: {'high': 505, 'medium': 0, 'low': 792, None: 139}; v2: {'high': 327, 'medium': 763, 'low': 222, None: 124}
+v2 'check' flags (ARV > 1.8x list): 76
 
 Spot checks:
 
+- 938 Greenfield Ave: list $179,900; v1 $390,800 (high); v2 $390,600 (high). $430,388 by size-adjusted price, $350,741 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.6 mi away); high confidence
+- 2040 Laketon Rd: list $20,000; v1 $208,700 (high); v2 $186,700 (high). $208,262 by size-adjusted price, $165,112 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence
