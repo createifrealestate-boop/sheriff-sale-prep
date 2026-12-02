@@ -173,7 +173,7 @@ def report(res):
             a, b = lv["v1_arv_over_list_by_size"][k], lv["v2_arv_over_list_by_size"].get(k, {})
             L.append(f"| {k} | {a['median']} (n {a['n']}) | {b.get('median')} (n {b.get('n')}) |")
         L += ["", f"Paths v1: {lv['v1_paths']}; v2: {lv['v2_paths']}", f"Confidence v1: {lv['v1_conf']}; v2: {lv['v2_conf']}",
-              f"v2 'check' flags (ARV > 1.8x list): {lv['v2_check_flags']}", "", "Spot checks:", ""]
+              f"v2 'check' flags (ARV over arv.check_multiple x list, $40k+ listings): {lv['v2_check_flags']}", "", "Spot checks:", ""]
         for r in lv["spot"]:
             L.append(f"- {r['addr']}: list ${r['price']:,}; v1 ${r['v1'] or 0:,.0f} ({r['v1_conf']}); v2 ${r['v2'] or 0:,.0f} ({r['v2_conf']}). {r['v2_note']}")
     return "\n".join(L) + "\n"
