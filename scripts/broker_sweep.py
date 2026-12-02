@@ -24,7 +24,7 @@ Outputs: state/broker_sweep/acceptance.csv (one row per sold listing) and summar
 Usage: python3 scripts/broker_sweep.py [--minutes 150] [--no-search]
        python3 scripts/broker_sweep.py --summary   (outputs only, no requests)
 """
-import csv, datetime as dt, json, re, statistics as S, sys, time
+import csv, datetime as dt, json, re, zlib, statistics as S, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -179,7 +179,9 @@ def queue(L, today):
             out.append((3, pid))
         elif s not in ("Sold", "Off market") and (t - dt.date.fromisoformat(last)).days >= REFRESH_DAYS:
             out.append((4, pid))
-    return [p for _, p in sorted(out, key=lambda x: (x[0], -int(x[1]) if x[1].isdigit() else 0))]
+    # Within a group, a fixed pseudo-random order (not newest first), so a partly read backlog is a fair sample:
+    # newest-first read mostly quick, pricey sales on the first night (no sale over 90 days among 2,037).
+    return [p for _, p in sorted(out, key=lambda x: (x[0], zlib.crc32(x[1].encode())))]
 
 
 def slim(d):
