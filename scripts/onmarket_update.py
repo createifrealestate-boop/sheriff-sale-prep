@@ -318,6 +318,10 @@ def main():
     todo.sort(key=lambda t: -t["flip_profit"])
     json.dump(todo[:R["todo_max_per_run"]], open(ST / "rent_todo.json", "w"), indent=0)
 
+    # seller motivation (scripts/motivation.py); kept on gone listings as it was when they left (acceptance model)
+    for z, r in L.items():
+        r.update(broker.add_motivation(r, BR.get(z), TODAY))
+
     # CRM payload: every listing, gone ones included (the page shows the last 45 days of gone by default)
     show = []
     for z, r in L.items():
