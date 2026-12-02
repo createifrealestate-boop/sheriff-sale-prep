@@ -1,6 +1,6 @@
 name: Broker history backfill
-# Looks up Coldwell Banker history for every On-Market listing that has none yet (run once on 2026-12-01 for the
-# ~1,400 listings already active; the daily On-Market update covers new ones). Same throttle as the daily step.
+# Works through the whole broker queue (scripts/broker_cb.py) with a long time budget: used 2026-12-01 to look up the
+# ~1,400 listings already active, and 2026-12-02 to re-read them all for the listing description. Same throttle as the daily step.
 # Shares the On-Market concurrency group so it never runs alongside the daily update.
 on:
   workflow_dispatch:
@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Broker history
-        run: python3 scripts/broker_cb.py --only-new --minutes "${{ inputs.minutes }}"
+        run: python3 scripts/broker_cb.py --minutes "${{ inputs.minutes }}"
       - name: Update CRM On-Market page
         env:
           CRM_API_KEY: ${{ secrets.CRM_API_KEY }}

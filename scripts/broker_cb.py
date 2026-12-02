@@ -10,7 +10,8 @@ Which listings get a fetch, in this order:
      listings that left the market in the last 60 days before we ever looked them up
   2. gone since the last look (read once more: pending, sold or withdrawn)
   3. list price changed on Zillow since the last look
-  4. active and last looked at 30+ days ago
+  4. active and read before 2026-12-02 (page description not kept yet; one-time re-read), then
+     active and last looked at 30+ days ago
 Finding the page: the ZIP's search pages sorted by price, low first (/pa/<zip>/p_<n>/?sortId=1, 24 a page), are read
 until the prices pass the listing's; the result whose house number and street (or house number and spot on the
 map) match is the one. Search pages are kept for the run, so listings in one ZIP share them.
@@ -25,6 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from county import split_line1, _SUFX  # noqa: E402
+import motivation  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ST = ROOT / "state" / "onmarket"
@@ -79,7 +81,8 @@ def _money(s):
 
 def parse_detail(h):
     """Detail page -> MLS #, status, listed date and price for this listing run, every MLS event, photos."""
-    out = {"mls": None, "status": None, "list_price": None, "date_posted": None, "photos": 0, "photo_urls": [], "history": []}
+    out = {"mls": None, "status": None, "list_price": None, "date_posted": None, "photos": 0, "photo_urls": [], "history": [],
+           "description": None}
     for ld in _lds(h):
         for g in ld.get("@graph") or []:
             t = g.get("@type")
@@ -87,6 +90,9 @@ def parse_detail(h):
                 imgs = g.get("image") or []
                 out.update(photos=len(imgs), photo_urls=imgs[:40], date_posted=(g.get("datePosted") or "")[:10] or None,
                            list_price=(g.get("offers") or {}).get("price"))
+                desc = H.unescape(g.get("description") or "")
+                desc = re.sub(r"^Discover the property .*? for sale\.\s*", "", desc).strip()  # site boilerplate
+                out["description"] = desc[:4000] or None
     m = re.search(r"MLS ID:\s*(?:<[^>]+>\s*)*(\d+)", h) or re.search(r"MLS#\s*(\d+)", h)
     out["mls"] = m.group(1) if m else None
     m = re.search(r'property-status-indicator-text">([^<]*)<', h)
@@ -109,6 +115,8 @@ def parse_detail(h):
     ev = [x["event"].lower() for x in run]
     out["went_pending"] = any(("pending" in e or "contingent" in e or "under contract" in e) for e in ev) or "pending" in out["status"].lower()
     out["back_on_market"] = any("back on market" in e for e in ev)
+    ls = motivation.last_sale(hist, dt.date.fromisoformat(out["list_date"]) if out["list_date"] else None)
+    out["last_sale_date"], out["last_sale_price"] = (ls["date"], ls.get("price")) if ls else (None, None)
     return out
 
 
@@ -208,8 +216,10 @@ def todo(L, B, today, only_new=False):
             out.append((1, z))
         elif r.get("status") == "active" and r.get("price") != b.get("zillow_price"):
             out.append((2, z))
+        elif r.get("status") == "active" and "description" not in (b.get("detail") or {"description": 1}):
+            out.append((3, z))  # read before 2026-12-02, when the description was not kept yet
         elif r.get("status") == "active" and (today - last).days >= REFRESH_DAYS:
-            out.append((3, z))
+            out.append((3.5, z))
     # newest listings first within a group, so a daily run always covers what came in today
     return [z for _, z in sorted(out, key=lambda t: (t[0], -(int(dt.date.fromisoformat(L[t[1]].get("first_seen") or "2000-01-01").toordinal()))))]
 
@@ -224,7 +234,16 @@ def fields(b):
             "broker_prior_listings": d.get("prior_listings"), "broker_went_pending": d.get("went_pending"),
             "broker_photos": d.get("photos"), "broker_photo_urls": d.get("photo_urls") or [],
             "broker_history": [x for x in (d.get("history") or []) if x.get("source", "").upper() == "MLS"][-30:],
-            "broker_note": b.get("note")}
+            "broker_note": b.get("note"), "broker_remarks": d.get("description"),
+            "broker_last_sale_date": d.get("last_sale_date"), "broker_last_sale_price": d.get("last_sale_price")}
+
+
+def add_motivation(r, b, today):
+    """Motivation score for an active listing, from its fields and the broker page's full history and description."""
+    if r.get("status") != "active":
+        return {}
+    d = (b or {}).get("detail") or {}
+    return motivation.score(r, today, history=d.get("history"), description=d.get("description"))
 
 
 def main():
@@ -267,12 +286,15 @@ def main():
     # carry the broker fields into this run's listings and CRM payload
     for z, r in L.items():
         r.update(fields(B.get(z)))
+        r.update(add_motivation(r, B.get(z), today))
     json.dump(state, open(ST / "listings.json", "w"), indent=0, default=str)
     crm = ST / "crm.json"
     if crm.exists():
         P = json.load(open(crm))
         for p in P["listings"]:
+            r = L.get(str(p["zpid"])) or {}
             p.update({k: v for k, v in fields(B.get(str(p["zpid"]))).items() if v is not None})
+            p.update({k: v for k, v in r.items() if k.startswith("motivation_")})
         json.dump(P, open(crm, "w"), indent=0, default=str)
     print(json.dumps({"queue": len(queue), "looked_up": done, "found": found, "requests": F.n, "left": len(queue) - done,
                       "stop": stop or "done"}))
