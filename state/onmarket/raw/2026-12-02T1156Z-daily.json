@@ -1,0 +1,34 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-02T11:56:44+00:00",
+"since": "2026-12-02T11:56:37Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"2782 Columbia Ave, Pittsburgh, PA 15221": {
+"rent": 1408,
+"comp_rent": null,
+"date": "2026-12-02",
+"note": null
+},
+"422 Oakhurst Ave, North Versailles, PA 15137": {
+"rent": 1489,
+"comp_rent": null,
+"date": "2026-12-02",
+"note": null
+},
+"4984 Doyle Rd, Pittsburgh, PA 15227": {
+"rent": 1361,
+"comp_rent": null,
+"date": "2026-12-02",
+"note": null
+},
+"163 Canna Way, Homestead, PA 15120": {
+"rent": 1462,
+"comp_rent": null,
+"date": "2026-12-02",
+"note": null
+}
+}
+}
