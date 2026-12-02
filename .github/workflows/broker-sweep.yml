@@ -1,0 +1,41 @@
+name: Broker sweep (Allegheny County)
+# Open-work item 3. Every Allegheny County listing on Coldwell Banker, active and recently sold: status log (pending,
+# back on market, off market), MLS price history, days on market, sale-to-asking (scripts/broker_sweep.py).
+# Runs at night US Eastern, well before the On-Market update, so the two never hit the site at the same time.
+# The first runs work through the backlog of listing pages (~10k); after that each run reads only what changed.
+on:
+  schedule:
+    - cron: "23 5 * * *"   # 00:23 ET
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Time budget in minutes (search pages ~30 min, the rest for listing pages)"
+        default: "150"
+permissions:
+  contents: write
+concurrency:
+  group: broker-sweep
+  cancel-in-progress: false
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sweep
+        run: python3 scripts/broker_sweep.py --minutes "${{ inputs.minutes || '150' }}"
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/broker_sweep
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Broker sweep $(date -u +%FT%H%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::error::could not push the broker sweep state"; exit 1
