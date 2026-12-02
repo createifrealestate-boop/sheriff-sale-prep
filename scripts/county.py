@@ -7,15 +7,16 @@ Data: Property Assessments (residential parcels, card 1) + Property Sale Transac
 them (about 330 MB) and writes a compact cache (cache/county.pkl.gz, kept by the workflow's actions/cache, not
 committed). Everything else loads that cache.
 
-ARV, two methods side by side (reference/onmarket_config.json arv.method picks one; scripts/arv_backtest.py compares them):
+ARV, two methods side by side (reference/onmarket_config.json arv.method picks one, v2 live since Dec 2 2026;
+scripts/arv_backtest.py compares them; as scored, v2 reads ~10% under real flip resales and overshoots by 10%+ on 15%):
   v1 (Oct 2026; backtested on flip-comp houses only: median miss 12%): flip resales in the assessor neighborhood (else
      municipality) if 2+, else the TOP QUARTER of all similar sales; linear $/sqft; "high" when $/sqft and
      price/assessed agree within 25% (they share comps, so they nearly always do).
   v2 (Dec 2026): flip resales of similar houses (same units, size +-30%, beds +-1) in distance rings 0.5 / 1 / 1 (24 mo)
      / 1.5 / 2 miles (past 1 mile, same school district), from parcel centroids; 3+ flips = high, 2 = medium. Each
      comp size-adjusted as price x (subject sqft / comp sqft)^b, b fit from the data (~0.6). No flips within 2 miles:
-     the 60th percentile of similar sales (size +-20%, beds +-1) within 1 mile, low confidence. Parcels without
-     coordinates use neighborhood / municipality. Both: blended with price/assessed; ARV > 1.8x list is flagged CHECK.
+     the 70th percentile of similar sales (size +-20%, beds +-1) within 1 mile, low confidence. Parcels without
+     coordinates use neighborhood / municipality. Both: blended with price/assessed; ARV > 2.5x list ($40k+ listings) is flagged CHECK.
 
 A flip = a buy (real price, not a family/corrective/multi-parcel/quit-claim deed) resold as a market sale
 60-548 days later for 1.4x+, $25k+ more and $50k+.
@@ -312,9 +313,9 @@ class County:
         or "v1" (the original). hide_flips (backtest only) treats no sale as a flip, to test the fallback path."""
         method = method or ARV_CFG.get("method", "v1")
         r = (self.arv_v2 if method == "v2" else self.arv_v1)(pid, when or dt.date.today(), sqft, hide_flips)
-        if r.get("county_arv") and list_price:
+        if r.get("county_arv") and list_price and list_price >= ARV_CFG.get("check_min_list", 40000):
             mult = r["county_arv"] / list_price
-            r["county_arv_check"] = mult > ARV_CFG.get("check_multiple", 1.8)
+            r["county_arv_check"] = mult > ARV_CFG.get("check_multiple", 2.5)
             if r["county_arv_check"]:
                 r["county_arv_note"] += f"; CHECK: ARV is {mult:.1f}x the list price"
         return r
@@ -384,7 +385,7 @@ class County:
     def arv_v2(self, pid, when, sqft=None, hide_flips=False):
         """Flip resales of similar houses (same units, size +-30%, beds +-1) in widening distance rings: 3+ flips is the
         normal case; 2 flips is medium confidence. Each comp's price is size-adjusted as price x (subject/comp sqft)^b.
-        No flips within 2 miles: the 60th percentile of similar sales (size +-20%, beds +-1) within a mile, low confidence."""
+        No flips within 2 miles: the 70th percentile of similar sales (size +-20%, beds +-1) within a mile, low confidence."""
         p = self.P.get(pid)
         if not p:
             return {"county_arv": None, "county_arv_note": "not a residential parcel in county records"}
@@ -415,7 +416,7 @@ class County:
                     break
             else:
                 return {"county_arv": None, "county_arv_note": "too few comparable sales nearby", "county_arv_method": None}
-            kind, q = "fallback", ARV_CFG.get("fallback_pct", 0.60)
+            kind, q = "fallback", ARV_CFG.get("fallback_pct", 0.70)
             label = f"{q:.0%} percentile of {len(cs)} similar sales {where(r, m)} (no flips nearby)"
         sz = [c["price"] * (sqft / c["sqft"]) ** b for c, _ in cs]
         ra = [c["ratio"] for c, _ in cs]

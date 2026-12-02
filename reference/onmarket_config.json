@@ -23,14 +23,15 @@
   "plaintiff_points": -20
  },
  "arv": {
-  "_note": "ARV = the team's own if entered, else the county ARV (scripts/county.py). method: 'v1' = original (flips in the neighborhood, else top quarter of sales; linear $/sqft); 'v2' = Dec 2026 fix (flips in distance rings 0.5-2 mi, size exponent, fallback 60th percentile of similar sales). High confidence: used as is. Medium (v2 only: 2 flips, or the two methods disagree): medium_conf_factor. Low (v1 anything else; v2 fallback): low_conf_factor; both marked 'needs your ARV'. ARV over check_multiple x list price is flagged CHECK and marked 'needs your ARV'. size_exp: null = fit from the data each run; weight_size = share of the size-adjusted price vs price/assessed; fallback_pct = percentile used when no flips nearby.",
-  "method": "v1",
+  "_note": "ARV = the team's own if entered, else the county ARV (scripts/county.py). method: 'v2' (live since Dec 2 2026: flips of similar houses in distance rings 0.5-2 mi, size exponent, else the fallback_pct percentile of similar sales within 1 mi) or 'v1' (original: flips in the neighborhood, else top quarter of sales; linear $/sqft). High confidence (3+ flips): used as is. Medium (2 flips, or the two measures differ 25%+, or under $100k): x medium_conf_factor. Low (no flips nearby): x low_conf_factor. Medium and low are marked 'needs your ARV'. ARV over check_multiple x list price on listings of check_min_list+ is flagged CHECK and marked 'needs your ARV'. size_exp: null = fit from the data each run; weight_size = share of the size-adjusted price vs price/assessed. Backtest Dec 2 2026 (503 flips 2025-26, as scored): median miss 15%, reads 10% under the resale, over by 10%+ on 15% (v1: 19%). User prefers ARV low rather than high.",
+  "method": "v2",
   "low_conf_factor": 0.85,
   "medium_conf_factor": 0.92,
-  "check_multiple": 1.8,
+  "check_multiple": 2.5,
   "size_exp": null,
   "weight_size": 0.5,
-  "fallback_pct": 0.6
+  "fallback_pct": 0.7,
+  "check_min_list": 40000
  },
  "score": {
   "_note": "Priority = BRRRR 45 + flip 35 + data confidence (up to 20), the Sheriff page's weights, at 90% of list. Plus: 'flips work here' +20 when 2+ flips of a similar house (beds within 1, size within 25%) resold in the same assessor neighborhood in the last 24 months; days on market +3 at 90 days, +6 at 120, +9 at 150, +12 at 180+. Capped at 100.",
