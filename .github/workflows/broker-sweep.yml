@@ -11,6 +11,9 @@ on:
       minutes:
         description: "Time budget in minutes (search pages ~30 min, the rest for listing pages)"
         default: "150"
+      search:
+        description: "Also read the search pages (status snapshot); false = listing pages only"
+        default: "true"
 permissions:
   contents: write
 concurrency:
@@ -28,7 +31,17 @@ jobs:
         with:
           python-version: "3.12"
       - name: Sweep
-        run: python3 scripts/broker_sweep.py --minutes "${{ inputs.minutes || '150' }}"
+        # Paused by the user Dec 2 to spread the load: until RESUME_DETAILS, nightly runs only take the
+        # status snapshot from the search pages (~500 requests) and read no listing pages.
+        env:
+          RESUME_DETAILS: "2026-12-07"
+        run: |
+          MIN="${{ inputs.minutes || '150' }}"; ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ] && [[ "$(date -u +%F)" < "$RESUME_DETAILS" ]]; then
+            MIN=0; echo "Listing pages paused until $RESUME_DETAILS (search snapshot only)"
+          fi
+          [ "${{ inputs.search }}" = "false" ] && ARGS="--no-search"
+          python3 scripts/broker_sweep.py --minutes "$MIN" $ARGS
       - name: Acceptance model
         if: always()
         continue-on-error: true
