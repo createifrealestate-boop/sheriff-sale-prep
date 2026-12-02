@@ -126,7 +126,7 @@ ARV / list price (median, listings $40k+):
 
 Paths v1: {'none': 139, 'fallback': 1018, 'flips': 279}; v2: {'none': 124, 'flips': 1090, 'fallback': 222}
 Confidence v1: {'high': 505, 'medium': 0, 'low': 792, None: 139}; v2: {'high': 327, 'medium': 763, 'low': 222, None: 124}
-v2 'check' flags (ARV > 1.8x list): 76
+v2 'check' flags (ARV over arv.check_multiple x list, $40k+ listings): 76
 
 Spot checks:
 
