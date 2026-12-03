@@ -436,8 +436,8 @@ keys = set(A.area_key)
 for h, g in NBG.items():
     if "Pittsburgh: " + h in keys:
         feats.append({"type": "Feature", "properties": {"area_key": "Pittsburgh: " + h}, "geometry": g.__geo_interface__})
-mpolys = [(f["properties"]["name"], shape(f["geometry"])) for f in MUG]
-used = set()
+mpolys = [(f["properties"]["label"], shape(f["geometry"])) for f in MUG]  # label: names repeat (Elizabeth borough/township)
+used, muni_map = set(), {}
 for a in A[A.kind == "Municipality"].area_key:
     votes = defaultdict(int)
     for pid in par[a]["pids"]:
@@ -451,12 +451,15 @@ for a in A[A.kind == "Municipality"].area_key:
     if votes:
         nm = max(votes, key=votes.get)
         used.add(nm)
+        muni_map[nm] = a
         g = next(g for n, g in mpolys if n == nm)
         feats.append({"type": "Feature", "properties": {"area_key": a}, "geometry": g.__geo_interface__})
     else:
         print("no polygon for", a)
 for nm, g in mpolys:  # towns too small to model: drawn grey on the map
-    if nm not in used and nm != "PITTSBURGH":
-        feats.append({"type": "Feature", "properties": {"area_key": None, "label": AL.muni_name(nm)}, "geometry": g.__geo_interface__})
+    if nm not in used and not nm.upper().startswith("PITTSBURGH"):
+        feats.append({"type": "Feature", "properties": {"area_key": None, "label": nm}, "geometry": g.__geo_interface__})
 json.dump({"type": "FeatureCollection", "features": feats}, open(OUT / "area_boundaries.geojson", "w"), separators=(",", ":"))
+
+json.dump(muni_map, open(OUT / "muni_polygons.json", "w"), indent=0)  # WPRDC label -> area_key (CRM map build)
 print("wrote", OUT, len(recs), "areas,", len(feats), "map shapes")
