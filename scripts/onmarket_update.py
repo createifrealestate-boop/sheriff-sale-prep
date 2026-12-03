@@ -24,6 +24,7 @@ from county import County  # noqa: E402
 from risk import danger  # noqa: E402
 from rehab_level import level as rehab_level  # noqa: E402
 import auction  # noqa: E402
+import area_lookup  # noqa: E402
 import broker_cb as broker  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -191,6 +192,8 @@ def score_listing(r, C, rents):
                     "last_sale_date": p["last_sale"] or None, "last_sale_price": p["last_price"], "homestead": p["homestead"]})
         if p["units"] > CFG["buy_box"]["max_units"]:
             out["out_of_box"] = "more than 4 units"
+        xy = (C.XY.get(pid) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
+        out["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]  # key of the CRM's AreaInsight (Market insights)
     sqft = r.get("sqft") or (p or {}).get("sqft")
     out["sqft_used"] = sqft
     rv = rents.get(r["zpid"]) or {}
@@ -323,6 +326,13 @@ def main():
     # seller motivation (scripts/motivation.py); kept on gone listings as it was when they left (acceptance model)
     for z, r in L.items():
         r.update(broker.add_motivation(r, BR.get(z), TODAY))
+
+    # market area (CRM AreaInsight key) for listings scored before area_name existed, gone ones included
+    for z, r in L.items():
+        p = C.P.get(r.get("parid")) if r.get("parid") else None
+        if p and not r.get("area_name"):
+            xy = (C.XY.get(r["parid"]) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
+            r["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]
 
     # CRM payload: every listing, gone ones included (the page shows the last 45 days of gone by default)
     show = []

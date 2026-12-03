@@ -1,0 +1,284 @@
+{
+ "run_date": "2026-12-03",
+ "county_data": "2026-12-03",
+ "areas": 181,
+ "zillow_rent_cal": 0.922,
+ "windows": {
+  "county_sales_from": "2024-06-01",
+  "flips_from": "2024-01-01",
+  "house_sales_from": "2025-12-01"
+ },
+ "sweep_sold": 6141,
+ "sweep_matched": 10670,
+ "offer_by_price": [
+  {
+   "asking_price": "Under $50k",
+   "order": 0,
+   "sales": 155,
+   "typical_sale_pct": 89.0,
+   "share_le90_pct": 54.8,
+   "share_le80_pct": 29.0,
+   "sale_pct_first_ask": 77.8
+  },
+  {
+   "asking_price": "$50\u2013100k",
+   "order": 1,
+   "sales": 332,
+   "typical_sale_pct": 93.0,
+   "share_le90_pct": 41.6,
+   "share_le80_pct": 20.5,
+   "sale_pct_first_ask": 84.9
+  },
+  {
+   "asking_price": "$100\u2013150k",
+   "order": 2,
+   "sales": 497,
+   "typical_sale_pct": 98.1,
+   "share_le90_pct": 20.7,
+   "share_le80_pct": 6.6,
+   "sale_pct_first_ask": 95.0
+  },
+  {
+   "asking_price": "$150\u2013200k",
+   "order": 3,
+   "sales": 797,
+   "typical_sale_pct": 99.0,
+   "share_le90_pct": 11.3,
+   "share_le80_pct": 2.4,
+   "sale_pct_first_ask": 97.1
+  },
+  {
+   "asking_price": "$200\u2013350k",
+   "order": 4,
+   "sales": 2208,
+   "typical_sale_pct": 100.0,
+   "share_le90_pct": 5.0,
+   "share_le80_pct": 0.9,
+   "sale_pct_first_ask": 99.0
+  },
+  {
+   "asking_price": "$350k+",
+   "order": 5,
+   "sales": 2152,
+   "typical_sale_pct": 99.4,
+   "share_le90_pct": 5.2,
+   "share_le80_pct": 0.8,
+   "sale_pct_first_ask": 98.7
+  }
+ ],
+ "offer_by_days": [
+  {
+   "time_on_market": "Under 2 weeks",
+   "order": 0,
+   "sales": 204,
+   "typical_sale_pct": 100.0,
+   "share_le90_pct": 28.4,
+   "share_le80_pct": 12.3,
+   "sale_pct_first_ask": 100.0
+  },
+  {
+   "time_on_market": "2\u20134 weeks",
+   "order": 1,
+   "sales": 139,
+   "typical_sale_pct": 95.2,
+   "share_le90_pct": 30.2,
+   "share_le80_pct": 10.1,
+   "sale_pct_first_ask": 93.3
+  },
+  {
+   "time_on_market": "1\u20132 months",
+   "order": 2,
+   "sales": 239,
+   "typical_sale_pct": 95.0,
+   "share_le90_pct": 30.1,
+   "share_le80_pct": 11.3,
+   "sale_pct_first_ask": 92.9
+  },
+  {
+   "time_on_market": "2\u20133 months",
+   "order": 3,
+   "sales": 119,
+   "typical_sale_pct": 94.7,
+   "share_le90_pct": 31.9,
+   "share_le80_pct": 17.6,
+   "sale_pct_first_ask": 87.6
+  },
+  {
+   "time_on_market": "3\u20136 months",
+   "order": 4,
+   "sales": 146,
+   "typical_sale_pct": 90.9,
+   "share_le90_pct": 43.2,
+   "share_le80_pct": 24.0,
+   "sale_pct_first_ask": 75.0
+  },
+  {
+   "time_on_market": "6 months +",
+   "order": 5,
+   "sales": 80,
+   "typical_sale_pct": 89.1,
+   "share_le90_pct": 53.8,
+   "share_le80_pct": 23.8,
+   "sale_pct_first_ask": 71.0
+  }
+ ],
+ "offer_by_cuts": [
+  {
+   "price_cuts": "No cuts",
+   "order": 0,
+   "sales": 564,
+   "typical_sale_pct": 97.6,
+   "share_le90_pct": 28.0,
+   "share_le80_pct": 13.1,
+   "sale_pct_first_ask": 97.6
+  },
+  {
+   "price_cuts": "1 cut",
+   "order": 1,
+   "sales": 155,
+   "typical_sale_pct": 91.7,
+   "share_le90_pct": 41.9,
+   "share_le80_pct": 15.5,
+   "sale_pct_first_ask": 82.7
+  },
+  {
+   "price_cuts": "2 cuts",
+   "order": 2,
+   "sales": 97,
+   "typical_sale_pct": 88.9,
+   "share_le90_pct": 53.6,
+   "share_le80_pct": 28.9,
+   "sale_pct_first_ask": 71.5
+  },
+  {
+   "price_cuts": "3+ cuts",
+   "order": 3,
+   "sales": 111,
+   "typical_sale_pct": 94.1,
+   "share_le90_pct": 36.9,
+   "share_le80_pct": 13.5,
+   "sale_pct_first_ask": 68.8
+  }
+ ],
+ "offer_by_assessed": [
+  {
+   "ask_vs_assessed": "At or under assessed",
+   "order": 0,
+   "sales": 121,
+   "typical_sale_pct": 92.3,
+   "share_le90_pct": 45.5,
+   "share_le80_pct": 31.4,
+   "sale_pct_first_ask": 81.9
+  },
+  {
+   "ask_vs_assessed": "1\u20131.5\u00d7 assessed",
+   "order": 1,
+   "sales": 170,
+   "typical_sale_pct": 94.6,
+   "share_le90_pct": 34.7,
+   "share_le80_pct": 18.2,
+   "sale_pct_first_ask": 83.4
+  },
+  {
+   "ask_vs_assessed": "1.5\u20132\u00d7",
+   "order": 2,
+   "sales": 208,
+   "typical_sale_pct": 94.8,
+   "share_le90_pct": 35.1,
+   "share_le80_pct": 10.6,
+   "sale_pct_first_ask": 88.9
+  },
+  {
+   "ask_vs_assessed": "2\u20133\u00d7",
+   "order": 3,
+   "sales": 260,
+   "typical_sale_pct": 96.2,
+   "share_le90_pct": 30.0,
+   "share_le80_pct": 12.7,
+   "sale_pct_first_ask": 93.0
+  },
+  {
+   "ask_vs_assessed": "3\u00d7+",
+   "order": 4,
+   "sales": 168,
+   "typical_sale_pct": 94.9,
+   "share_le90_pct": 30.4,
+   "share_le80_pct": 10.1,
+   "sale_pct_first_ask": 91.8
+  }
+ ],
+ "offer_by_class": [
+  {
+   "class": "A",
+   "order": 0,
+   "sales": 4,
+   "typical_sale_pct": 93.8,
+   "share_le90_pct": 50.0,
+   "share_le80_pct": 25.0,
+   "sale_pct_first_ask": 90.8
+  },
+  {
+   "class": "B+",
+   "order": 1,
+   "sales": 16,
+   "typical_sale_pct": 94.8,
+   "share_le90_pct": 37.5,
+   "share_le80_pct": 18.8,
+   "sale_pct_first_ask": 87.9
+  },
+  {
+   "class": "B",
+   "order": 2,
+   "sales": 23,
+   "typical_sale_pct": 95.2,
+   "share_le90_pct": 26.1,
+   "share_le80_pct": 17.4,
+   "sale_pct_first_ask": 92.0
+  },
+  {
+   "class": "B-",
+   "order": 3,
+   "sales": 50,
+   "typical_sale_pct": 98.3,
+   "share_le90_pct": 36.0,
+   "share_le80_pct": 20.0,
+   "sale_pct_first_ask": 94.7
+  },
+  {
+   "class": "C+",
+   "order": 4,
+   "sales": 74,
+   "typical_sale_pct": 94.5,
+   "share_le90_pct": 36.5,
+   "share_le80_pct": 17.6,
+   "sale_pct_first_ask": 90.4
+  },
+  {
+   "class": "C",
+   "order": 5,
+   "sales": 160,
+   "typical_sale_pct": 94.9,
+   "share_le90_pct": 34.4,
+   "share_le80_pct": 13.8,
+   "sale_pct_first_ask": 90.3
+  },
+  {
+   "class": "C-",
+   "order": 6,
+   "sales": 238,
+   "typical_sale_pct": 95.6,
+   "share_le90_pct": 31.1,
+   "share_le80_pct": 9.7,
+   "sale_pct_first_ask": 89.6
+  },
+  {
+   "class": "D",
+   "order": 7,
+   "sales": 340,
+   "typical_sale_pct": 94.2,
+   "share_le90_pct": 34.1,
+   "share_le80_pct": 17.4,
+   "sale_pct_first_ask": 89.0
+  }
+ ]
+}
