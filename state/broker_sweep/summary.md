@@ -1,6 +1,6 @@
 # Broker sweep, Allegheny County (Coldwell Banker) — 2026-12-02
 
-- Listings tracked: 12,615; active now 5,560 (pending/contingent 1,441, with price cuts 1,122 of 2,185 read)
+- Listings tracked: 12,615; active now 5,560 (pending/contingent 1,441, with price cuts 2,818 of 5,534 read)
 - Back on market after pending (seen so far): 0; went off market unsold: 0
 - Sold tracked: 7,055; with full MLS history: 7,040
 
