@@ -1,0 +1,718 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-03T12:14:56+00:00",
+"since": "2026-12-03T12:13:41Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"107 Maryland Ave, Pittsburgh, PA 15209": {
+"rent": 1369,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"612 Fremont St, Pittsburgh, PA 15209": {
+"rent": 1507,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"909 McLaughlin Run Rd, Bridgeville, PA 15017": {
+"rent": 1602,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"14 Gray Ln, Sewickley, PA 15143": {
+"rent": 1607,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2368 Buena Vista St, Pittsburgh, PA 15218": {
+"rent": 1476,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"715 Greensburg Pike, North Versailles, PA 15137": {
+"rent": 1194,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1502 Arlington Ave, Pittsburgh, PA 15210": {
+"rent": 1208,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2727 Centre Ave, Pittsburgh, PA 15219": {
+"rent": null,
+"comp_rent": 2650,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"3369 Francisco St, Pittsburgh, PA 15204": {
+"rent": 2736,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"221 Evaline St, Pittsburgh, PA 15235": {
+"rent": 1689,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3426 Webster Ave, Pittsburgh, PA 15219": {
+"rent": 2330,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"11 Fairfield Ct, Pittsburgh, PA 15201": {
+"rent": 3212,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2420 Patterson St, Pittsburgh, PA 15203": {
+"rent": 1434,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"337 Eicher Rd, Pittsburgh, PA 15237": {
+"rent": 1675,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"91 Lincoln Ave, Crafton, PA 15205": {
+"rent": 2165,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3009 Universal St, Pittsburgh, PA 15204": {
+"rent": 1740,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8 Terrace Rd, Carnegie, PA 15106": {
+"rent": 1495,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"7031 Chaucer St, Pittsburgh, PA 15208": {
+"rent": null,
+"comp_rent": 1600,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"217 Shackelford Dr, Monroeville, PA 15146": {
+"rent": 1740,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"5 Ambridge Ave, Ambridge, PA 15003": {
+"rent": 1386,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"170 Spring Grove Rd, Pittsburgh, PA 15235": {
+"rent": 1661,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"112 Friday Rd, Pittsburgh, PA 15209": {
+"rent": 1600,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"173 Monastery Ave, Pittsburgh, PA 15203": {
+"rent": 1877,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2108 Barnsdale Ave, McKeesport, PA 15132": {
+"rent": 1091,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1119 Scorer St, Pittsburgh, PA 15207": {
+"rent": 1468,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"104 Fulton Pl, Pittsburgh, PA 15210": {
+"rent": 1565,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"115 Saint Joseph Way, Pittsburgh, PA 15203": {
+"rent": 1571,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3936 Meadowbrook Blvd, Pittsburgh, PA 15227": {
+"rent": 2066,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"7770 Mount Carmel Rd, Verona, PA 15147": {
+"rent": null,
+"comp_rent": 1350,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"3947 Meadowbrook Blvd, Pittsburgh, PA 15227": {
+"rent": 1911,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2817 Beaver St, McKeesport, PA 15132": {
+"rent": 1248,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"202 Crestview Rd, Pittsburgh, PA 15235": {
+"rent": 1300,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"5201 Glenwood Ave, Pittsburgh, PA 15207": {
+"rent": 1549,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"549 Guylyn Dr, Pittsburgh, PA 15235": {
+"rent": 1452,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"695 Park Ave, Pittsburgh, PA 15221": {
+"rent": 1723,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"405 Highland Ave, Pittsburgh, PA 15229": {
+"rent": 1740,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1408 Evandale Rd, Pittsburgh, PA 15212": {
+"rent": null,
+"comp_rent": 1700,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"5163 Baptist Rd, Pittsburgh, PA 15236": {
+"rent": 1338,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"519 Ridge Ave, Mc Kees Rocks, PA 15136": {
+"rent": 1184,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"516 Mary St, Pittsburgh, PA 15209": {
+"rent": 1452,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"146 W Patty Ln, Monroeville, PA 15146": {
+"rent": 1842,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2517 Irwin St, McKeesport, PA 15132": {
+"rent": 1083,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"180 Provost Rd, Pittsburgh, PA 15227": {
+"rent": 1821,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8144 Lincoln Rd, Verona, PA 15147": {
+"rent": 1704,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"417 Castle Shannon Blvd, Pittsburgh, PA 15234": {
+"rent": 1868,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"709 Fairview Ave, McKeesport, PA 15132": {
+"rent": 883,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"212 Fairview Ave, East Pittsburgh, PA 15112": {
+"rent": 1734,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"106 Carrick Ave, Pittsburgh, PA 15210": {
+"rent": 1489,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1821 Abraham St, McKeesport, PA 15132": {
+"rent": 1056,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2412 Patterson St, Pittsburgh, PA 15203": {
+"rent": 1692,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8110 Westmoreland Ave, Pittsburgh, PA 15218": {
+"rent": 1338,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"602 Boden St, Turtle Creek, PA 15145": {
+"rent": 1711,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8018 Lincoln Rd, Verona, PA 15147": {
+"rent": 1658,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2405 Cronemeyer St, McKeesport, PA 15132": {
+"rent": 988,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1215 Rebecca Ave, Pittsburgh, PA 15221": {
+"rent": 1738,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"904 Coalmont St, Braddock, PA 15104": {
+"rent": 1183,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2113 Orchard St, Homestead, PA 15120": {
+"rent": 1453,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2511 Mercantile St, McKeesport, PA 15132": {
+"rent": 1074,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2500 Carson St, McKeesport, PA 15132": {
+"rent": 1174,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"309 36th St, McKeesport, PA 15132": {
+"rent": 1185,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"206 Pinecastle Ave, Pittsburgh, PA 15234": {
+"rent": 1487,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2035 Fairlawn St, Pittsburgh, PA 15221": {
+"rent": null,
+"comp_rent": 1400,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"3516 Bevan Rd, North Versailles, PA 15137": {
+"rent": 1554,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8108 Westmoreland Ave, Pittsburgh, PA 15218": {
+"rent": 1455,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3477 York St, Homestead, PA 15120": {
+"rent": 1535,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3320 Spring Garden Rd, Pittsburgh, PA 15212": {
+"rent": 1517,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"385 2nd St, Pitcairn, PA 15140": {
+"rent": 1364,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"4202 Main St, Homestead, PA 15120": {
+"rent": 1529,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1814 Oakhurst St, Pittsburgh, PA 15210": {
+"rent": 1082,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"106 Marshall Dr, Penn Hills, PA 15235": {
+"rent": 1652,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"378 Ohio Ave, Clairton, PA 15025": {
+"rent": 1012,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"8611 Pershing St, Pittsburgh, PA 15235": {
+"rent": 1163,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"200 Koegler Ave, Pittsburgh, PA 15227": {
+"rent": 2209,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"425 California Ave, Monroeville, PA 15146": {
+"rent": 1718,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"135 Jucunda St, Pittsburgh, PA 15210": {
+"rent": 1709,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"231 Webster Dr, Pittsburgh, PA 15235": {
+"rent": 1491,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"800 6th St, Mc Kees Rocks, PA 15136": {
+"rent": 1093,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"633 Tingley Ave, Pittsburgh, PA 15202": {
+"rent": 1883,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"3444 McClure Ave, Pittsburgh, PA 15212": {
+"rent": 1600,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"4737 Interboro Ave, Pittsburgh, PA 15207": {
+"rent": 1680,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1507 Grant St, Braddock, PA 15104": {
+"rent": 1049,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1318 Romine Ave, McKeesport, PA 15133": {
+"rent": null,
+"comp_rent": 1150,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"1163 Prescott St, White Oak, PA 15131": {
+"rent": 1420,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2133 Saint Leo St, Pittsburgh, PA 15203": {
+"rent": 2003,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"7145 Race St, Pittsburgh, PA 15208": {
+"rent": 2196,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"810 Hartman St, McKeesport, PA 15132": {
+"rent": 1040,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1421 Meadow St, McKeesport, PA 15132": {
+"rent": 1032,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"621 Springdale Dr, Pittsburgh, PA 15235": {
+"rent": 1440,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1180 Ridge Ave, Braddock, PA 15104": {
+"rent": null,
+"comp_rent": 1350,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"418 Commonwealth Ave, Duquesne, PA 15110": {
+"rent": null,
+"comp_rent": 1500,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"2111 S Braddock Ave, Pittsburgh, PA 15218": {
+"rent": 1520,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"157 Mills Ave, Braddock, PA 15104": {
+"rent": 1480,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1312 Malden St, Pittsburgh, PA 15212": {
+"rent": 1443,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"502 Center St, McKeesport, PA 15132": {
+"rent": 1418,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"414 Grant Ave, Duquesne, PA 15110": {
+"rent": 1185,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"210 19th St, Pittsburgh, PA 15215": {
+"rent": 1494,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"123 Frederick St, Mount Oliver, PA 15210": {
+"rent": 1378,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2050 Laketon Rd, Pittsburgh, PA 15221": {
+"rent": 1210,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"5405 Kent Way, Pittsburgh, PA 15201": {
+"rent": 1608,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"524 5th Ave, Carnegie, PA 15106": {
+"rent": 1383,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"432 Daytona St, Pittsburgh, PA 15210": {
+"rent": 1249,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"31 Conestoga St, Pittsburgh, PA 15204": {
+"rent": 1678,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2118 Elsie St, Pittsburgh, PA 15210": {
+"rent": 1445,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"271 Kohen St, Pittsburgh, PA 15234": {
+"rent": 1573,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2812 Kenilworth St, Pittsburgh, PA 15226": {
+"rent": 1602,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1550 Glenn Way, Mc Kees Rocks, PA 15136": {
+"rent": 1512,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"122 S Joslyn Dr, Pittsburgh, PA 15235": {
+"rent": 1644,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"121 Carrick Ave, Pittsburgh, PA 15210": {
+"rent": 1350,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2715 Ellis St, Pittsburgh, PA 15214": {
+"rent": 1545,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2510 Oak St, McKeesport, PA 15132": {
+"rent": 1099,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2862 Ardsley Ave, Pittsburgh, PA 15226": {
+"rent": 1785,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"209 5th Ave, Carnegie, PA 15106": {
+"rent": null,
+"comp_rent": 2450,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"1025 McElhinny Ave, Pittsburgh, PA 15207": {
+"rent": null,
+"comp_rent": 1450,
+"date": "2026-12-03",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"307 Outlook St, Pittsburgh, PA 15227": {
+"rent": 1877,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"822 Lamont St, Mc Kees Rocks, PA 15136": {
+"rent": 1039,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"1400 Reuben St, Pittsburgh, PA 15212": {
+"rent": 1868,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"315 Onyx St, Pittsburgh, PA 15210": {
+"rent": 1348,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+},
+"2116 Calvin St, McKeesport, PA 15132": {
+"rent": 1335,
+"comp_rent": null,
+"date": "2026-12-03",
+"note": null
+}
+}
+}
