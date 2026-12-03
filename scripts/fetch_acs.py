@@ -21,8 +21,13 @@ VARS = {
 def get(year, geo):
     url = (f"https://api.census.gov/data/{year}/acs/acs5?get=NAME,{','.join(VARS)}"
            f"&for={geo}&in=state:42%20county:003")
-    with urllib.request.urlopen(url, timeout=60) as r:
-        rows = json.load(r)
+    req = urllib.request.Request(url, headers={"User-Agent": "create-if-analysis/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        body = r.read().decode("utf-8", "replace")
+    try:
+        rows = json.loads(body)
+    except ValueError:
+        raise RuntimeError(f"not JSON from {url}: {body[:300]!r}")
     head, out = rows[0], {}
     for row in rows[1:]:
         d = dict(zip(head, row))
