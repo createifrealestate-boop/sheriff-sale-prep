@@ -25,9 +25,19 @@
 "flip_profit": 28744
 },
 {
+"zpid": "11496892",
+"query": "715 Greensburg Pike, North Versailles, PA 15137",
+"flip_profit": 21823
+},
+{
 "zpid": "11315931",
 "query": "1502 Arlington Ave, Pittsburgh, PA 15210",
 "flip_profit": 19618
+},
+{
+"zpid": "11261006",
+"query": "2727 Centre Ave, Pittsburgh, PA 15219",
+"flip_profit": 18149
 },
 {
 "zpid": "11482479",
@@ -35,9 +45,19 @@
 "flip_profit": 16722
 },
 {
+"zpid": "11416089",
+"query": "221 Evaline St, Pittsburgh, PA 15235",
+"flip_profit": 15281
+},
+{
 "zpid": "11403158",
 "query": "3426 Webster Ave, Pittsburgh, PA 15219",
 "flip_profit": 13178
+},
+{
+"zpid": "11275859",
+"query": "11 Fairfield Ct, Pittsburgh, PA 15201",
+"flip_profit": 8950
 },
 {
 "zpid": "11308050",
@@ -70,6 +90,11 @@
 "flip_profit": -1886
 },
 {
+"zpid": "11627519",
+"query": "217 Shackelford Dr, Monroeville, PA 15146",
+"flip_profit": -3269
+},
+{
 "zpid": "11641885",
 "query": "5 Ambridge Ave, Ambridge, PA 15003",
 "flip_profit": -4502
@@ -85,14 +110,14 @@
 "flip_profit": -6453
 },
 {
+"zpid": "11315256",
+"query": "173 Monastery Ave, Pittsburgh, PA 15203",
+"flip_profit": -7948
+},
+{
 "zpid": "11501350",
 "query": "2108 Barnsdale Ave, McKeesport, PA 15132",
 "flip_profit": -8646
-},
-{
-"zpid": "11315256",
-"query": "173 Monastery Ave, Pittsburgh, PA 15203",
-"flip_profit": -12884
 },
 {
 "zpid": "11296765",
@@ -128,6 +153,16 @@
 "zpid": "11463220",
 "query": "2817 Beaver St, McKeesport, PA 15132",
 "flip_profit": -16116
+},
+{
+"zpid": "11491442",
+"query": "202 Crestview Rd, Pittsburgh, PA 15235",
+"flip_profit": -16174
+},
+{
+"zpid": "11551076",
+"query": "5201 Glenwood Ave, Pittsburgh, PA 15207",
+"flip_profit": -16360
 },
 {
 "zpid": "11532455",
@@ -185,6 +220,11 @@
 "flip_profit": -21130
 },
 {
+"zpid": "11358432",
+"query": "417 Castle Shannon Blvd, Pittsburgh, PA 15234",
+"flip_profit": -22394
+},
+{
 "zpid": "11425360",
 "query": "709 Fairview Ave, McKeesport, PA 15132",
 "flip_profit": -22400
@@ -198,11 +238,6 @@
 "zpid": "11645529",
 "query": "106 Carrick Ave, Pittsburgh, PA 15210",
 "flip_profit": -23164
-},
-{
-"zpid": "11463462",
-"query": "2025 Allison St, McKeesport, PA 15132",
-"flip_profit": -23532
 },
 {
 "zpid": "11463530",
@@ -245,11 +280,6 @@
 "flip_profit": -25737
 },
 {
-"zpid": "11491442",
-"query": "202 Crestview Rd, Pittsburgh, PA 15235",
-"flip_profit": -26066
-},
-{
 "zpid": "11294094",
 "query": "2113 Orchard St, Homestead, PA 15120",
 "flip_profit": -26408
@@ -270,9 +300,19 @@
 "flip_profit": -26965
 },
 {
+"zpid": "11306656",
+"query": "206 Pinecastle Ave, Pittsburgh, PA 15234",
+"flip_profit": -27059
+},
+{
 "zpid": "11378316",
 "query": "2035 Fairlawn St, Pittsburgh, PA 15221",
 "flip_profit": -27626
+},
+{
+"zpid": "11498176",
+"query": "3516 Bevan Rd, North Versailles, PA 15137",
+"flip_profit": -27785
 },
 {
 "zpid": "11381889",
@@ -295,6 +335,11 @@
 "flip_profit": -28379
 },
 {
+"zpid": "11296148",
+"query": "4202 Main St, Homestead, PA 15120",
+"flip_profit": -28748
+},
+{
 "zpid": "11557190",
 "query": "1814 Oakhurst St, Pittsburgh, PA 15210",
 "flip_profit": -28809
@@ -313,11 +358,6 @@
 "zpid": "11377272",
 "query": "8611 Pershing St, Pittsburgh, PA 15235",
 "flip_profit": -29342
-},
-{
-"zpid": "11306656",
-"query": "206 Pinecastle Ave, Pittsburgh, PA 15234",
-"flip_profit": -29582
 },
 {
 "zpid": "11354148",
@@ -445,6 +485,11 @@
 "flip_profit": -33373
 },
 {
+"zpid": "11417182",
+"query": "2050 Laketon Rd, Pittsburgh, PA 15221",
+"flip_profit": -33408
+},
+{
 "zpid": "11614832",
 "query": "5405 Kent Way, Pittsburgh, PA 15201",
 "flip_profit": -33543
@@ -468,11 +513,6 @@
 "zpid": "11308396",
 "query": "2118 Elsie St, Pittsburgh, PA 15210",
 "flip_profit": -35575
-},
-{
-"zpid": "11551076",
-"query": "5201 Glenwood Ave, Pittsburgh, PA 15207",
-"flip_profit": -36106
 },
 {
 "zpid": "11306567",
@@ -510,6 +550,16 @@
 "flip_profit": -37515
 },
 {
+"zpid": "11653247",
+"query": "2862 Ardsley Ave, Pittsburgh, PA 15226",
+"flip_profit": -37571
+},
+{
+"zpid": "11255693",
+"query": "209 5th Ave, Carnegie, PA 15106",
+"flip_profit": -37638
+},
+{
 "zpid": "11353034",
 "query": "1025 McElhinny Ave, Pittsburgh, PA 15207",
 "flip_profit": -37719
@@ -528,11 +578,6 @@
 "zpid": "11604247",
 "query": "1400 Reuben St, Pittsburgh, PA 15212",
 "flip_profit": -38544
-},
-{
-"zpid": "11415394",
-"query": "331 McCutcheon Ln, Pittsburgh, PA 15235",
-"flip_profit": -38759
 },
 {
 "zpid": "466761052",
