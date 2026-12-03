@@ -1,6 +1,6 @@
 """Census ACS 5-year figures for Allegheny County, by municipality (county subdivision) and census tract.
 
-Used by the area cash-flow analysis (analysis/areas/). Runs in GitHub Actions (the Claude workspace can't reach
+Used by the area cash-flow analysis. Runs in GitHub Actions (the Claude workspace cannot reach Census sites).
 api.census.gov). No API key needed at this volume. Writes reference/acs_allegheny.json.
 
 Variables: median gross rent (all, 1/2/3 bedrooms), median home value, renter share, median household income,
@@ -11,54 +11,47 @@ import datetime as dt, json, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VARS = {
-    "B25064_001E": "rent_median", "B25031_003E": "rent_1br", "B25031_004E": "rent_2br", "B25031_005E": "rent_3br",
-    "B25077_001E": "value_median", "B25003_001E": "tenure_total", "B25003_003E": "renters", "B19013_001E": "income_median",
-    "B25002_001E": "units", "B25002_003E": "vacant", "B17001_001E": "pov_total", "B17001_002E": "pov_below",
-}
+TABLES = "B25064,B25031,B25077,B25003,B19013,B25002,B17001"
+# Census Reporter column ids (table + 3-digit column)
+COLS = {"rent_median": "B25064001", "rent_1br": "B25031003", "rent_2br": "B25031004", "rent_3br": "B25031005",
+        "value_median": "B25077001", "income_median": "B19013001", "units": "B25002001"}
 
 
-def get(year, geo):
-    url = (f"https://api.census.gov/data/{year}/acs/acs5?get=NAME,{','.join(VARS)}"
-           f"&for={geo}&in=state:42%20county:003")
+def get(level):
+    """level: '060' municipalities (county subdivisions) or '140' tracts, within Allegheny County (05000US42003).
+    Census Reporter (api.censusreporter.org) serves the Census ACS tables without a key; api.census.gov now needs one."""
+    url = f"https://api.censusreporter.org/1.0/data/show/latest?table_ids={TABLES}&geo_ids={level}|05000US42003"
     req = urllib.request.Request(url, headers={"User-Agent": "create-if-analysis/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=120) as r:
         body = r.read().decode("utf-8", "replace")
     try:
-        rows = json.loads(body)
+        d = json.loads(body)
     except ValueError:
         raise RuntimeError(f"not JSON from {url}: {body[:300]!r}")
-    head, out = rows[0], {}
-    for row in rows[1:]:
-        d = dict(zip(head, row))
-        key = d.get("tract") or d.get("county subdivision")
-        rec = {"name": d["NAME"].split(",")[0]}
-        for v, k in VARS.items():
-            try:
-                x = float(d[v])
-                rec[k] = x if x >= 0 else None  # negative = Census "no data" codes
-            except (TypeError, ValueError):
-                rec[k] = None
-        t, ren = rec.pop("tenure_total"), rec.pop("renters")
+    out = {}
+    for geoid, tabs in d["data"].items():
+        est = {}
+        for t in tabs.values():
+            est.update(t.get("estimate") or {})
+        g = lambda c: est.get(c)
+        rec = {"name": d["geography"][geoid]["name"].split(",")[0], "geoid": geoid}
+        for k, c in COLS.items():
+            rec[k] = g(c)
+        t, ren = g("B25003001"), g("B25003003")
         rec["renter_share"] = round(ren / t, 3) if t and ren is not None else None
-        u, v = rec.get("units"), rec.pop("vacant")
+        u, v = g("B25002001"), g("B25002003")
         rec["vacancy"] = round(v / u, 3) if u and v is not None else None
-        p, b = rec.pop("pov_total"), rec.pop("pov_below")
+        p, b = g("B17001001"), g("B17001002")
         rec["poverty"] = round(b / p, 3) if p and b is not None else None
-        out[key] = rec
-    return out
+        out[geoid.split("US")[-1]] = rec
+    return out, d.get("release", {}).get("name", "")
 
 
 def main():
-    for year in (2024, 2023):
-        try:
-            munis, tracts = get(year, "county%20subdivision:*"), get(year, "tract:*")
-            break
-        except Exception as e:  # newest year not out yet
-            print(f"ACS {year}: {e}")
-    else:
-        raise SystemExit("no ACS year worked")
-    out = {"source": f"US Census ACS 5-year {year} (api.census.gov)", "built": dt.date.today().isoformat(),
+    munis, rel = get("060")
+    tracts, _ = get("140")
+    year = rel
+    out = {"source": f"US Census {rel} via Census Reporter (api.censusreporter.org)", "built": dt.date.today().isoformat(),
            "note": "Gross rent includes utilities; all renters, not only recent movers, so it runs below asking rents.",
            "munis": munis, "tracts": tracts}
     p = ROOT / "reference" / "acs_allegheny.json"
