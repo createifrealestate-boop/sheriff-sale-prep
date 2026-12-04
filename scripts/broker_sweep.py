@@ -20,6 +20,8 @@ Each run:
   so a page is only fetched again for a reason.
 
 State: state/broker_sweep/listings.jsonl, one listing per line (sorted by pid, so git stores small diffs).
+Photos: state/broker_sweep/photos.jsonl keeps each listing's richest gallery (up to 30, short form; photo_url() expands)
+and description, for the comp tool. Listings with no photo record are read after everything else: pending, active, sold.
 Outputs: state/broker_sweep/acceptance.csv (one row per sold listing) and summary.json / summary.md.
 Usage: python3 scripts/broker_sweep.py [--minutes 150] [--no-search]
        python3 scripts/broker_sweep.py --summary   (outputs only, no requests)
@@ -33,6 +35,8 @@ from broker_cb import BASE, Blocked, Fetcher, parse_detail, parse_search, _lds  
 ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "state" / "broker_sweep"
 FILE = DIR / "listings.jsonl"
+PHOTOS = DIR / "photos.jsonl"   # pid -> gallery + description, for the comp tool (open-work 6)
+MAX_PHOTOS = 30
 AREA = "allegheny-county"
 REFRESH_DAYS = 30
 MAX_PAGES = 400
@@ -55,6 +59,53 @@ def save(L):
     with open(FILE, "w") as f:
         for pid in sorted(L, key=lambda p: int(p) if p.isdigit() else 0):
             f.write(json.dumps(L[pid], sort_keys=True, separators=(",", ":"), default=str) + "\n")
+
+
+def load_photos():
+    out = {}
+    if PHOTOS.exists():
+        for line in open(PHOTOS):
+            if line.strip():
+                r = json.loads(line)
+                out[r["pid"]] = r
+    return out
+
+
+def save_photos(P):
+    DIR.mkdir(parents=True, exist_ok=True)
+    with open(PHOTOS, "w") as f:
+        for pid in sorted(P, key=lambda p: int(p) if p.isdigit() else 0):
+            f.write(json.dumps(P[pid], sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n")
+
+
+def short_url(u):
+    """https://m1.cbhomes.com/p/716/1761444/7c26FA0A8DE44Ff/full.webp -> m1/716/1761444/7c26FA0A8DE44Ff (photo_url() undoes it)."""
+    m = re.match(r"https://([a-z0-9]+)\.cbhomes\.com/p/(\d+)/(\d+)/([A-Za-z0-9]+)/[a-z0-9]+\.webp$", u or "")
+    return "/".join(m.groups()) if m else u
+
+
+def photo_url(s, size="full"):
+    """size: full (large), pdm23tp (medium), s23cc (thumbnail)."""
+    if s.startswith("http"):
+        return s
+    host, a, mls, h = s.split("/")
+    return f"https://{host}.cbhomes.com/p/{a}/{mls}/{h}/{size}.webp"
+
+
+def keep_photos(P, pid, d, today, status):
+    """Keep the richest gallery seen: Coldwell Banker shows the full gallery while a house is for sale and often
+    only one photo once it has sold, so a later read never replaces a bigger gallery with a smaller one."""
+    urls = [short_url(u) for u in (d.get("photo_urls") or [])][:MAX_PHOTOS]
+    old = P.get(pid)
+    rec = old or {"pid": pid, "first_photo_read": today}
+    rec["last_photo_read"], rec["photos_now"] = today, len(urls)
+    if not old or len(urls) > len(old.get("photos") or []):
+        rec.update(photos=urls, photos_from_status=status, photos_date=today)
+    if d.get("description") and (not old or not old.get("desc") or status != "Sold"):
+        rec["desc"] = d["description"]
+    if d.get("mls"):
+        rec["mls"] = d["mls"]
+    P[pid] = rec
 
 
 # ------------------------------------------------------------------ parsing (pure; tested on saved pages)
@@ -161,7 +212,19 @@ def mark_off_market(L, active, sold, today):
     return n
 
 
-def queue(L, today):
+PHOTO_ORDER = {"pending": 5, "active": 6, "sold": 7}
+
+
+def photo_group(status):
+    t = (status or "").lower()
+    if t == "sold":
+        return PHOTO_ORDER["sold"]
+    if t == "off market":
+        return None
+    return PHOTO_ORDER["pending"] if re.search(r"pending|contingent|contract", t) else PHOTO_ORDER["active"]
+
+
+def queue(L, today, P=None):
     t = dt.date.fromisoformat(today)
     out = []
     for pid, r in L.items():
@@ -179,6 +242,8 @@ def queue(L, today):
             out.append((3, pid))
         elif s not in ("Sold", "Off market") and (t - dt.date.fromisoformat(last)).days >= REFRESH_DAYS:
             out.append((4, pid))
+        elif P is not None and pid not in P and photo_group(s) is not None:
+            out.append((photo_group(s), pid))  # photo backfill: pending first (they sell soonest), then active, then sold
     # Within a group, a fixed pseudo-random order (not newest first), so a partly read backlog is a fair sample:
     # newest-first read mostly quick, pricey sales on the first night (no sale over 90 days among 2,037).
     return [p for _, p in sorted(out, key=lambda x: (x[0], zlib.crc32(x[1].encode())))]
@@ -193,8 +258,8 @@ def slim(d):
     return out
 
 
-def read_details(F, L, today):
-    q = queue(L, today)
+def read_details(F, L, today, P=None):
+    q = queue(L, today, P)
     done = 0
     for pid in q:
         r = L[pid]
@@ -204,7 +269,10 @@ def read_details(F, L, today):
             r["page_gone"] = today
         else:
             r["url"] = final or r["url"]
-            r["detail"] = slim(parse_detail(h))
+            full = parse_detail(h)
+            r["detail"] = slim(full)
+            if P is not None:
+                keep_photos(P, pid, full, today, (r.get("log") or [{}])[-1].get("s"))
         done += 1
     return len(q), done
 
@@ -302,6 +370,7 @@ def summary_md(o):
 def main():
     today = dt.date.today().isoformat()
     L = load()
+    P = load_photos()
     if "--summary" in sys.argv:
         print(json.dumps(summarize(L, today)["sold_all"]))
         return
@@ -318,7 +387,7 @@ def main():
             else:
                 print("::warning::active sweep incomplete; no listing marked off market this run")
         F.deadline = start + mins * 60
-        n, done = read_details(F, L, today)
+        n, done = read_details(F, L, today, P)
         stop = f"{done} of {n} listing pages read"
     except TimeoutError:
         stop = "time budget used"
@@ -327,8 +396,18 @@ def main():
         print(f"::warning::Coldwell Banker {e}; stopping until the next run")
     finally:
         save(L)
+        save_photos(P)
         o = summarize(L, today)
-    print(json.dumps({"requests": F.n, "stop": stop, "left_in_queue": len(queue(L, today)),
+    from collections import Counter
+    left = queue(L, today, P)
+    by = Counter()
+    for pid in left:
+        s_ = (L[pid].get("log") or [{}])[-1].get("s")
+        by[("photos " + ("pending" if photo_group(s_) == 5 else "active" if photo_group(s_) == 6 else "sold")) if pid not in P and photo_group(s_) else "other"] += 1
+    gal = [len(r.get("photos") or []) for r in P.values()]
+    print(json.dumps({"photo_records": len(P), "with_5plus_photos": sum(g >= 5 for g in gal),
+                      "one_photo_or_none": sum(g <= 1 for g in gal), "left_by_kind": dict(by)}))
+    print(json.dumps({"requests": F.n, "stop": stop, "left_in_queue": len(left),
                       "tracked": o["listings_tracked"], "sold_with_history": o["sold_with_history"], "sold_all": o["sold_all"]}))
 
 
