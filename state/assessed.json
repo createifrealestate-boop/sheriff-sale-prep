@@ -65,6 +65,17 @@
   "school": "Pittsburgh",
   "fetched": "2026-11-30"
  },
+ "0024G00104000000": {
+  "fmv": 72700,
+  "county": 72700,
+  "land": 10600,
+  "bldg": 62100,
+  "lot": 3867,
+  "cond": "GOOD",
+  "muni": "24th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-12-04"
+ },
  "0024J00257000000": {
   "fmv": 82800,
   "county": 82800,
@@ -208,6 +219,17 @@
   "school": "Keystone Oaks",
   "fetched": "2026-11-30"
  },
+ "0072M00258000000": {
+  "fmv": 76300,
+  "county": 58300,
+  "land": 10000,
+  "bldg": 66300,
+  "lot": 3300,
+  "cond": "AVERAGE",
+  "muni": "McKees Rocks",
+  "school": "Sto-Rox",
+  "fetched": "2026-12-04"
+ },
  "0076K00062000000": {
   "fmv": 64600,
   "county": 64600,
@@ -240,6 +262,17 @@
   "muni": "Reserve",
   "school": "Shaler Area",
   "fetched": "2026-11-30"
+ },
+ "0085M00216000000": {
+  "fmv": 889000,
+  "county": 889000,
+  "land": 101600,
+  "bldg": 787400,
+  "lot": 11781,
+  "cond": "GOOD",
+  "muni": "14th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2026-12-04"
  },
  "0094P00238000000": {
   "fmv": 79300,
@@ -1242,6 +1275,17 @@
   "school": "East Allegheny",
   "fetched": "2026-11-30"
  },
+ "0460G00047000000": {
+  "fmv": 91600,
+  "county": 73600,
+  "land": 24900,
+  "bldg": 66700,
+  "lot": 58632,
+  "cond": "AVERAGE",
+  "muni": "White Oak",
+  "school": "McKeesport Area",
+  "fetched": "2026-12-04"
+ },
  "0461L00133000000": {
   "fmv": 81800,
   "county": 63800,
@@ -1341,6 +1385,17 @@
   "school": "Penn Hills Twp",
   "fetched": "2026-11-22"
  },
+ "0540C00007000000": {
+  "fmv": 120700,
+  "county": 120700,
+  "land": 12300,
+  "bldg": 108400,
+  "lot": 8306,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2026-12-04"
+ },
  "0555E00005000000": {
   "fmv": 79000,
   "county": 61000,
@@ -1406,6 +1461,17 @@
   "muni": "Hampton",
   "school": "Hampton Township",
   "fetched": "2026-11-30"
+ },
+ "0722S00001000000": {
+  "fmv": 244500,
+  "county": 244500,
+  "land": 40000,
+  "bldg": 204500,
+  "lot": 20000,
+  "cond": "AVERAGE",
+  "muni": "Indiana",
+  "school": "Fox Chapel Area",
+  "fetched": "2026-12-04"
  },
  "0732P00320000000": {
   "fmv": 69500,
