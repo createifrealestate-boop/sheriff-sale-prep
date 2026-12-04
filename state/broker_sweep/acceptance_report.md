@@ -78,7 +78,7 @@
 | $100-200k / 90-180 days / no cuts | 48 | 97% | 92%–101% | 4% | 4% | 17% | 42% |
 | under $50k / 30-90 days / no cuts | 28 | 90% | 80%–100% | 25% | 36% | 46% | 64% |
 
-## On-Market listings where sellers have taken the deepest discounts (1386 active listings scored)
+## On-Market listings where sellers have taken the deepest discounts (1404 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
 | 312 Johnston Ave, 15207 | $49,900 | 93 | 0 | 86% | $36,078–$49,900 | under $50k / 90-180 days (35) |
