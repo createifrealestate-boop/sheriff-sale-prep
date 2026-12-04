@@ -113,6 +113,11 @@ def build(work):
             "bldg": _num(r["FAIRMARKETBUILDING"]), "county": _num(r["COUNTYTOTAL"]), "lot": _num(r["LOTAREA"]),
             "homestead": (r["HOMESTEADFLAG"] or "").strip() == "HOM", "last_sale": (r["SALEDATE"] or "")[:10],
             "last_price": _num(r["SALEPRICE"]),
+            # extra house details for the comp tool (scripts/comps.py)
+            "fb": _num(r["FULLBATHS"]), "hb": _num(r["HALFBATHS"]), "style": sys.intern((r.get("STYLEDESC") or "").strip()),
+            "stories": _num(r.get("STORIES")), "bsmt": sys.intern((r.get("BASEMENTDESC") or "").strip()),
+            "garage": _num(r.get("BSMTGARAGE")), "cdu": sys.intern((r.get("CDUDESC") or "").strip()),
+            "city": sys.intern((r.get("PROPERTYCITY") or "").strip()),
         }
         if hn and street:
             ADDR[f"{hn}|{street}|{z}"].append(r["PARID"])
@@ -149,7 +154,7 @@ def build(work):
                     break
                 if r[3] not in NOT_A_BUY:
                     break
-    data = {"built": dt.date.today().isoformat(), "P": P, "ADDR": dict(ADDR), "S": S, "flips": flips}
+    data = {"built": dt.date.today().isoformat(), "v": 2, "P": P, "ADDR": dict(ADDR), "S": S, "flips": flips}
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     with gzip.open(CACHE, "wb", compresslevel=5) as f:
         pickle.dump(data, f, protocol=pickle.HIGHEST_PROTOCOL)
@@ -204,6 +209,8 @@ class County:
         with gzip.open(path, "rb") as f:
             d = pickle.load(f)
         self.built, self.P, self.ADDR, self.flips = d["built"], d["P"], d["ADDR"], d["flips"]
+        self.version = d.get("v", 1)  # 2 = keeps the comp-tool house details (fb, hb, style, bsmt, garage, ...)
+        self.S = d["S"]
         fk = {(f["pid"], f["sale_d"]) for f in self.flips}
         self.C, self.CM = defaultdict(list), defaultdict(list)
         self.SP = defaultdict(list)  # every recorded sale by parcel: (date, price, sale type)

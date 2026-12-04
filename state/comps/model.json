@@ -1,0 +1,3692 @@
+{
+ "areas": {
+  "Aleppo": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 294000.0,
+   "n": 39
+  },
+  "Aspinwall": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0782,
+    "beds": 0.0622,
+    "fb": 0.1029,
+    "garage": 0.0714,
+    "grade": 0.256,
+    "hb": 0.0507,
+    "lsqft": 0.3512
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 446000.0,
+   "n": 64
+  },
+  "Avalon": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.1421,
+    "beds": 0.0563,
+    "fb": 0.0945,
+    "garage": 0.0347,
+    "grade": 0.3229,
+    "hb": 0.1017,
+    "lsqft": 0.3116
+   },
+   "garage": 8000,
+   "half_bath": 8000,
+   "median_price": 227000.0,
+   "n": 74
+  },
+  "Baldwin Boro": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.1577,
+    "beds": 0.0534,
+    "fb": 0.1055,
+    "garage": 0.0695,
+    "grade": 0.1783,
+    "hb": 0.0826,
+    "lsqft": 0.3037
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 225000.0,
+   "n": 414
+  },
+  "Baldwin Twp": {
+   "bath": 17500,
+   "bed": 9000,
+   "coef": {
+    "age": -0.1036,
+    "beds": 0.0493,
+    "fb": 0.1221,
+    "garage": 0.0777,
+    "grade": 0.264,
+    "hb": 0.0736,
+    "lsqft": 0.3416
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 221000.0,
+   "n": 50
+  },
+  "Bell Acres": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 629000.0,
+   "n": 28
+  },
+  "Bellevue": {
+   "bath": 18500,
+   "bed": 1500,
+   "coef": {
+    "age": -0.0692,
+    "beds": 0.0059,
+    "fb": 0.128,
+    "garage": 0.1023,
+    "grade": 0.3316,
+    "hb": 0.0951,
+    "lsqft": 0.3483
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 230000.0,
+   "n": 91
+  },
+  "Ben Avon": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 333000.0,
+   "n": 28
+  },
+  "Ben Avon Heights": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 537000.0,
+   "n": 6
+  },
+  "Bethel Park": {
+   "bath": 20000,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0804,
+    "beds": 0.0191,
+    "fb": 0.0965,
+    "garage": 0.0431,
+    "grade": 0.2824,
+    "hb": 0.0648,
+    "lsqft": 0.4077
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 314000.0,
+   "n": 610
+  },
+  "Blawnox": {
+   "bath": 19500,
+   "bed": 9500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 14500,
+   "half_bath": 8000,
+   "median_price": 242000.0,
+   "n": 23
+  },
+  "Brackenridge": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0644,
+    "beds": 0.0622,
+    "fb": 0.1067,
+    "garage": 0.0858,
+    "grade": 0.2842,
+    "hb": 0.0631,
+    "lsqft": 0.3183
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 135000.0,
+   "n": 54
+  },
+  "Braddock": {
+   "bath": 4500,
+   "bed": 2000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 3500,
+   "half_bath": 2000,
+   "median_price": 56000.0,
+   "n": 5
+  },
+  "Braddock Hills": {
+   "bath": 13000,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9500,
+   "half_bath": 6500,
+   "median_price": 161000.0,
+   "n": 27
+  },
+  "Bradford Woods": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 562000.0,
+   "n": 27
+  },
+  "Brentwood": {
+   "bath": 14500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.1556,
+    "beds": 0.0403,
+    "fb": 0.0973,
+    "garage": 0.0722,
+    "grade": 0.3595,
+    "hb": 0.0359,
+    "lsqft": 0.3693
+   },
+   "garage": 11000,
+   "half_bath": 6500,
+   "median_price": 183000.0,
+   "n": 205
+  },
+  "Bridgeville": {
+   "bath": 16500,
+   "bed": 8500,
+   "coef": {
+    "age": -0.1462,
+    "beds": 0.0449,
+    "fb": 0.1315,
+    "garage": 0.0922,
+    "grade": 0.2807,
+    "hb": 0.0899,
+    "lsqft": 0.2686
+   },
+   "garage": 12500,
+   "half_bath": 8000,
+   "median_price": 208000.0,
+   "n": 94
+  },
+  "Carnegie": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0763,
+    "beds": 0.0534,
+    "fb": 0.0866,
+    "garage": 0.1126,
+    "grade": 0.2577,
+    "hb": 0.1106,
+    "lsqft": 0.3028
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 226000.0,
+   "n": 140
+  },
+  "Castle Shannon": {
+   "bath": 17500,
+   "bed": 8500,
+   "coef": {
+    "age": -0.116,
+    "beds": 0.0636,
+    "fb": 0.0893,
+    "garage": 0.1133,
+    "grade": 0.1922,
+    "hb": 0.0626,
+    "lsqft": 0.2881
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 217000.0,
+   "n": 156
+  },
+  "Chalfant": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8500,
+   "half_bath": 5500,
+   "median_price": 140000.0,
+   "n": 12
+  },
+  "Cheswick": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0837,
+    "beds": 0.0574,
+    "fb": 0.1068,
+    "garage": 0.0722,
+    "grade": 0.2464,
+    "hb": 0.0776,
+    "lsqft": 0.3083
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 225000.0,
+   "n": 43
+  },
+  "Churchill": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0895,
+    "beds": 0.0603,
+    "fb": 0.1005,
+    "garage": 0.0306,
+    "grade": 0.2501,
+    "hb": 0.055,
+    "lsqft": 0.3371
+   },
+   "garage": 9000,
+   "half_bath": 8000,
+   "median_price": 289000.0,
+   "n": 89
+  },
+  "Clairton": {
+   "bath": 6500,
+   "bed": 3000,
+   "coef": {
+    "age": -0.1468,
+    "beds": 0.0327,
+    "fb": 0.0774,
+    "garage": 0.0659,
+    "grade": 0.3185,
+    "hb": 0.0917,
+    "lsqft": 0.3376
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 83000.0,
+   "n": 81
+  },
+  "Collier": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0384,
+    "beds": 0.0742,
+    "fb": 0.0936,
+    "garage": 0.0371,
+    "grade": 0.2933,
+    "hb": 0.1103,
+    "lsqft": 0.3079
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 449000.0,
+   "n": 154
+  },
+  "Coraopolis": {
+   "bath": 13000,
+   "bed": 6500,
+   "coef": {
+    "age": -0.1222,
+    "beds": 0.0507,
+    "fb": 0.1733,
+    "garage": 0.0341,
+    "grade": 0.2734,
+    "hb": 0.0458,
+    "lsqft": 0.2693
+   },
+   "garage": 5500,
+   "half_bath": 6500,
+   "median_price": 165000.0,
+   "n": 92
+  },
+  "Crafton": {
+   "bath": 16500,
+   "bed": 8000,
+   "coef": {
+    "age": -0.0825,
+    "beds": 0.0442,
+    "fb": 0.1134,
+    "garage": 0.0648,
+    "grade": 0.2556,
+    "hb": 0.0888,
+    "lsqft": 0.3684
+   },
+   "garage": 12500,
+   "half_bath": 8000,
+   "median_price": 206000.0,
+   "n": 81
+  },
+  "Crescent": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0898,
+    "beds": 0.0605,
+    "fb": 0.1351,
+    "garage": 0.0554,
+    "grade": 0.2536,
+    "hb": 0.0944,
+    "lsqft": 0.2871
+   },
+   "garage": 12000,
+   "half_bath": 8000,
+   "median_price": 211000.0,
+   "n": 43
+  },
+  "Dormont": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1736,
+    "beds": 0.0624,
+    "fb": 0.0804,
+    "garage": 0.0546,
+    "grade": 0.1583,
+    "hb": 0.0845,
+    "lsqft": 0.4395
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 275000.0,
+   "n": 188
+  },
+  "Dravosburg": {
+   "bath": 10500,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 133000.0,
+   "n": 15
+  },
+  "Duquesne": {
+   "bath": 6500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 82000.0,
+   "n": 37
+  },
+  "East Deer": {
+   "bath": 14500,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11000,
+   "half_bath": 7000,
+   "median_price": 181000.0,
+   "n": 23
+  },
+  "East McKeesport": {
+   "bath": 9000,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6500,
+   "half_bath": 4500,
+   "median_price": 111000.0,
+   "n": 33
+  },
+  "Edgewood": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0368,
+    "beds": 0.0365,
+    "fb": 0.1188,
+    "garage": 0.0411,
+    "grade": 0.2429,
+    "hb": 0.0837,
+    "lsqft": 0.3383
+   },
+   "garage": 14500,
+   "half_bath": 8000,
+   "median_price": 346000.0,
+   "n": 66
+  },
+  "Edgeworth": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0969,
+    "beds": 0.0494,
+    "fb": 0.1139,
+    "garage": 0.083,
+    "grade": 0.2318,
+    "hb": 0.108,
+    "lsqft": 0.3807
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 1065000.0,
+   "n": 49
+  },
+  "Elizabeth Boro": {
+   "bath": 12500,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9500,
+   "half_bath": 6000,
+   "median_price": 155000.0,
+   "n": 15
+  },
+  "Elizabeth Twp": {
+   "bath": 15500,
+   "bed": 8000,
+   "coef": {
+    "age": -0.0737,
+    "beds": 0.0856,
+    "fb": 0.1022,
+    "garage": 0.0939,
+    "grade": 0.263,
+    "hb": 0.0866,
+    "lsqft": 0.3565
+   },
+   "garage": 11500,
+   "half_bath": 8000,
+   "median_price": 195000.0,
+   "n": 201
+  },
+  "Emsworth": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 223000.0,
+   "n": 34
+  },
+  "Etna": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.1397,
+    "beds": 0.0475,
+    "fb": 0.0979,
+    "garage": 0.067,
+    "grade": 0.282,
+    "hb": 0.0139,
+    "lsqft": 0.3073
+   },
+   "garage": 8000,
+   "half_bath": 2000,
+   "median_price": 135000.0,
+   "n": 51
+  },
+  "Fawn": {
+   "bath": 15000,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11500,
+   "half_bath": 7500,
+   "median_price": 190000.0,
+   "n": 32
+  },
+  "Findlay": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0356,
+    "beds": 0.0452,
+    "fb": 0.0951,
+    "garage": -0.0197,
+    "grade": 0.2366,
+    "hb": 0.0515,
+    "lsqft": 0.3384
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 339000.0,
+   "n": 128
+  },
+  "Forest Hills": {
+   "bath": 19000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0645,
+    "beds": 0.0355,
+    "fb": 0.1278,
+    "garage": 0.065,
+    "grade": 0.2412,
+    "hb": 0.1017,
+    "lsqft": 0.3454
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 236000.0,
+   "n": 140
+  },
+  "Forward": {
+   "bath": 13500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10000,
+   "half_bath": 6500,
+   "median_price": 168000.0,
+   "n": 21
+  },
+  "Fox Chapel": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0841,
+    "beds": 0.0524,
+    "fb": 0.0829,
+    "garage": 0.0414,
+    "grade": 0.262,
+    "hb": 0.0667,
+    "lsqft": 0.3558
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 1005000.0,
+   "n": 102
+  },
+  "Franklin Park": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0318,
+    "beds": 0.0767,
+    "fb": 0.1114,
+    "garage": -0.0065,
+    "grade": 0.2046,
+    "hb": 0.0887,
+    "lsqft": 0.3181
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 597000.0,
+   "n": 289
+  },
+  "Frazer": {
+   "bath": 16000,
+   "bed": 8000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 12000,
+   "half_bath": 8000,
+   "median_price": 200000.0,
+   "n": 12
+  },
+  "Glassport": {
+   "bath": 7500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0992,
+    "beds": 0.0357,
+    "fb": 0.1288,
+    "garage": 0.0708,
+    "grade": 0.2604,
+    "hb": 0.072,
+    "lsqft": 0.3224
+   },
+   "garage": 6000,
+   "half_bath": 4000,
+   "median_price": 97000.0,
+   "n": 46
+  },
+  "Glen Osborne": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 408000.0,
+   "n": 16
+  },
+  "Glenfield": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 135000.0,
+   "n": 3
+  },
+  "Greentree": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0622,
+    "beds": 0.0517,
+    "fb": 0.0992,
+    "garage": 0.0787,
+    "grade": 0.2101,
+    "hb": 0.0735,
+    "lsqft": 0.3557
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 317000.0,
+   "n": 107
+  },
+  "Hampton": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0782,
+    "beds": 0.0873,
+    "fb": 0.0751,
+    "garage": 0.0443,
+    "grade": 0.2652,
+    "hb": 0.0747,
+    "lsqft": 0.3365
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 399000.0,
+   "n": 331
+  },
+  "Harmar": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1212,
+    "beds": 0.0519,
+    "fb": 0.1051,
+    "garage": 0.0636,
+    "grade": 0.2535,
+    "hb": 0.0803,
+    "lsqft": 0.3473
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 276000.0,
+   "n": 51
+  },
+  "Harrison": {
+   "bath": 14000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0461,
+    "beds": 0.0395,
+    "fb": 0.1303,
+    "garage": 0.0363,
+    "grade": 0.2992,
+    "hb": 0.1158,
+    "lsqft": 0.3286
+   },
+   "garage": 6500,
+   "half_bath": 7000,
+   "median_price": 178000.0,
+   "n": 165
+  },
+  "Haysville": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 281000.0,
+   "n": 1
+  },
+  "Heidelberg": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 214000.0,
+   "n": 26
+  },
+  "Homestead": {
+   "bath": 6000,
+   "bed": 3000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4500,
+   "half_bath": 3000,
+   "median_price": 73000.0,
+   "n": 20
+  },
+  "Indiana": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0606,
+    "beds": 0.0396,
+    "fb": 0.069,
+    "garage": 0.0973,
+    "grade": 0.2648,
+    "hb": 0.0349,
+    "lsqft": 0.4801
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 416000.0,
+   "n": 121
+  },
+  "Ingram": {
+   "bath": 15500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.1395,
+    "beds": 0.0625,
+    "fb": 0.1349,
+    "garage": 0.0809,
+    "grade": 0.2599,
+    "hb": 0.0203,
+    "lsqft": 0.2858
+   },
+   "garage": 11500,
+   "half_bath": 4000,
+   "median_price": 191000.0,
+   "n": 62
+  },
+  "Jefferson Hills": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1003,
+    "beds": 0.0615,
+    "fb": 0.0841,
+    "garage": 0.0833,
+    "grade": 0.2138,
+    "hb": 0.1,
+    "lsqft": 0.3411
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 357000.0,
+   "n": 191
+  },
+  "Kennedy": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1406,
+    "beds": 0.0502,
+    "fb": 0.1176,
+    "garage": 0.0681,
+    "grade": 0.0832,
+    "hb": 0.069,
+    "lsqft": 0.3997
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 299000.0,
+   "n": 154
+  },
+  "Kilbuck": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 452000.0,
+   "n": 20
+  },
+  "Leet": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 316000.0,
+   "n": 39
+  },
+  "Leetsdale": {
+   "bath": 10500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7500,
+   "half_bath": 5000,
+   "median_price": 129000.0,
+   "n": 18
+  },
+  "Liberty": {
+   "bath": 9500,
+   "bed": 5500,
+   "coef": {
+    "age": -0.1218,
+    "beds": 0.0519,
+    "fb": 0.0676,
+    "garage": 0.0689,
+    "grade": 0.2803,
+    "hb": 0.0631,
+    "lsqft": 0.3553
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 134000.0,
+   "n": 43
+  },
+  "Lincoln": {
+   "bath": 15000,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11500,
+   "half_bath": 7500,
+   "median_price": 190000.0,
+   "n": 11
+  },
+  "Marshall": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0629,
+    "beds": 0.0782,
+    "fb": 0.0756,
+    "garage": 0.0089,
+    "grade": 0.2336,
+    "hb": 0.0554,
+    "lsqft": 0.4361
+   },
+   "garage": 5500,
+   "half_bath": 8000,
+   "median_price": 598000.0,
+   "n": 211
+  },
+  "McKees Rocks": {
+   "bath": 7500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.1271,
+    "beds": 0.0708,
+    "fb": 0.087,
+    "garage": 0.1101,
+    "grade": 0.2506,
+    "hb": 0.0362,
+    "lsqft": 0.2574
+   },
+   "garage": 5500,
+   "half_bath": 3500,
+   "median_price": 94000.0,
+   "n": 67
+  },
+  "McKeesport": {
+   "bath": 7000,
+   "bed": 1500,
+   "coef": {
+    "age": -0.1522,
+    "beds": 0.0187,
+    "fb": 0.0993,
+    "garage": 0.0763,
+    "grade": 0.208,
+    "hb": 0.0773,
+    "lsqft": 0.3305
+   },
+   "garage": 5500,
+   "half_bath": 3500,
+   "median_price": 90000.0,
+   "n": 147
+  },
+  "Mccandless": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0096,
+    "beds": 0.0699,
+    "fb": 0.0868,
+    "garage": 0.0162,
+    "grade": 0.2715,
+    "hb": 0.039,
+    "lsqft": 0.3494
+   },
+   "garage": 6500,
+   "half_bath": 8000,
+   "median_price": 406000.0,
+   "n": 481
+  },
+  "Mcdonald": {
+   "bath": 15500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11500,
+   "half_bath": 7500,
+   "median_price": 192000.0,
+   "n": 6
+  },
+  "Millvale": {
+   "bath": 9000,
+   "bed": 4500,
+   "coef": {
+    "age": -0.1192,
+    "beds": 0.0707,
+    "fb": 0.1001,
+    "garage": 0.063,
+    "grade": 0.2574,
+    "hb": 0.091,
+    "lsqft": 0.2722
+   },
+   "garage": 7000,
+   "half_bath": 4500,
+   "median_price": 114000.0,
+   "n": 43
+  },
+  "Monroeville": {
+   "bath": 19500,
+   "bed": 10000,
+   "coef": {
+    "age": -0.2269,
+    "beds": 0.091,
+    "fb": 0.0764,
+    "garage": 0.0479,
+    "grade": 0.1244,
+    "hb": 0.0279,
+    "lsqft": 0.382
+   },
+   "garage": 12000,
+   "half_bath": 7000,
+   "median_price": 249000.0,
+   "n": 484
+  },
+  "Moon": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0365,
+    "beds": 0.066,
+    "fb": 0.075,
+    "garage": 0.0251,
+    "grade": 0.2315,
+    "hb": 0.0149,
+    "lsqft": 0.4275
+   },
+   "garage": 9000,
+   "half_bath": 5500,
+   "median_price": 351000.0,
+   "n": 415
+  },
+  "Mt. Oliver": {
+   "bath": 8500,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6500,
+   "half_bath": 4500,
+   "median_price": 107000.0,
+   "n": 37
+  },
+  "Mt.Lebanon": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0332,
+    "beds": 0.0217,
+    "fb": 0.1059,
+    "garage": -0.0154,
+    "grade": 0.2086,
+    "hb": 0.0754,
+    "lsqft": 0.4361
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 450000.0,
+   "n": 626
+  },
+  "Munhall": {
+   "bath": 12500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.1954,
+    "beds": 0.0404,
+    "fb": 0.1526,
+    "garage": 0.117,
+    "grade": 0.2977,
+    "hb": 0.1024,
+    "lsqft": 0.1807
+   },
+   "garage": 9500,
+   "half_bath": 6500,
+   "median_price": 157000.0,
+   "n": 199
+  },
+  "Neville": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8500,
+   "half_bath": 5500,
+   "median_price": 139000.0,
+   "n": 25
+  },
+  "North Braddock": {
+   "bath": 6500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 81000.0,
+   "n": 18
+  },
+  "North Fayette": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0856,
+    "beds": 0.1065,
+    "fb": 0.078,
+    "garage": 0.0621,
+    "grade": 0.2314,
+    "hb": 0.054,
+    "lsqft": 0.3107
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 321000.0,
+   "n": 237
+  },
+  "North Versailles": {
+   "bath": 12500,
+   "bed": 6000,
+   "coef": {
+    "age": -0.1145,
+    "beds": 0.0397,
+    "fb": 0.1473,
+    "garage": 0.0385,
+    "grade": 0.2418,
+    "hb": 0.0684,
+    "lsqft": 0.2791
+   },
+   "garage": 6000,
+   "half_bath": 6000,
+   "median_price": 154000.0,
+   "n": 174
+  },
+  "O'Hara": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1007,
+    "beds": 0.0617,
+    "fb": 0.103,
+    "garage": 0.0878,
+    "grade": 0.2067,
+    "hb": 0.076,
+    "lsqft": 0.4013
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 455000.0,
+   "n": 177
+  },
+  "Oakdale": {
+   "bath": 19000,
+   "bed": 9500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 235000.0,
+   "n": 29
+  },
+  "Oakmont": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0695,
+    "beds": 0.056,
+    "fb": 0.0866,
+    "garage": 0.1125,
+    "grade": 0.2407,
+    "hb": 0.0698,
+    "lsqft": 0.4249
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 383000.0,
+   "n": 147
+  },
+  "Ohio": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0366,
+    "beds": 0.0479,
+    "fb": 0.0897,
+    "garage": 0.0341,
+    "grade": 0.265,
+    "hb": 0.0396,
+    "lsqft": 0.3636
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 520000.0,
+   "n": 134
+  },
+  "Penn Hills": {
+   "bath": 14000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0916,
+    "beds": 0.0517,
+    "fb": 0.1343,
+    "garage": 0.0999,
+    "grade": 0.3345,
+    "hb": 0.0612,
+    "lsqft": 0.2782
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 175000.0,
+   "n": 854
+  },
+  "Pine": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0164,
+    "beds": 0.0487,
+    "fb": 0.0856,
+    "garage": -0.02,
+    "grade": 0.227,
+    "hb": 0.063,
+    "lsqft": 0.4386
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 678000.0,
+   "n": 290
+  },
+  "Pitcairn": {
+   "bath": 8000,
+   "bed": 4000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6000,
+   "half_bath": 4000,
+   "median_price": 102000.0,
+   "n": 23
+  },
+  "Pittsburgh: (unplaced)": {
+   "bath": 12000,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9000,
+   "half_bath": 6000,
+   "median_price": 147000.0,
+   "n": 15
+  },
+  "Pittsburgh: Allegheny West": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 653000.0,
+   "n": 3
+  },
+  "Pittsburgh: Allentown": {
+   "bath": 5500,
+   "bed": 2500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4000,
+   "half_bath": 2500,
+   "median_price": 68000.0,
+   "n": 29
+  },
+  "Pittsburgh: Arlington": {
+   "bath": 6000,
+   "bed": 3000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4500,
+   "half_bath": 3000,
+   "median_price": 76000.0,
+   "n": 20
+  },
+  "Pittsburgh: Banksville": {
+   "bath": 19000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.1232,
+    "beds": 0.0234,
+    "fb": 0.1132,
+    "garage": 0.0727,
+    "grade": 0.2406,
+    "hb": 0.063,
+    "lsqft": 0.3458
+   },
+   "garage": 14500,
+   "half_bath": 8000,
+   "median_price": 239000.0,
+   "n": 75
+  },
+  "Pittsburgh: Beechview": {
+   "bath": 13000,
+   "bed": 6500,
+   "coef": {
+    "age": -0.1108,
+    "beds": 0.0591,
+    "fb": 0.0995,
+    "garage": 0.1051,
+    "grade": 0.3315,
+    "hb": 0.0919,
+    "lsqft": 0.2812
+   },
+   "garage": 10000,
+   "half_bath": 6500,
+   "median_price": 164000.0,
+   "n": 150
+  },
+  "Pittsburgh: Beltzhoover": {
+   "bath": 8500,
+   "bed": 4000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6000,
+   "half_bath": 4000,
+   "median_price": 103000.0,
+   "n": 10
+  },
+  "Pittsburgh: Bloomfield": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0936,
+    "beds": 0.0466,
+    "fb": 0.1041,
+    "garage": 0.0606,
+    "grade": 0.2534,
+    "hb": 0.0913,
+    "lsqft": 0.31
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 310000.0,
+   "n": 94
+  },
+  "Pittsburgh: Bluff": {
+   "bath": 7500,
+   "bed": 4000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6000,
+   "half_bath": 4000,
+   "median_price": 96000.0,
+   "n": 8
+  },
+  "Pittsburgh: Bon Air": {
+   "bath": 14500,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 179000.0,
+   "n": 27
+  },
+  "Pittsburgh: Brighton Heights": {
+   "bath": 15000,
+   "bed": 5000,
+   "coef": {
+    "age": -0.1868,
+    "beds": 0.0258,
+    "fb": 0.0724,
+    "garage": 0.0614,
+    "grade": 0.2687,
+    "hb": 0.0332,
+    "lsqft": 0.4015
+   },
+   "garage": 12000,
+   "half_bath": 6500,
+   "median_price": 198000.0,
+   "n": 109
+  },
+  "Pittsburgh: Brookline": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0789,
+    "beds": 0.0973,
+    "fb": 0.0907,
+    "garage": 0.0968,
+    "grade": 0.2487,
+    "hb": 0.0641,
+    "lsqft": 0.3497
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 214000.0,
+   "n": 297
+  },
+  "Pittsburgh: California-Kirkbride": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 214000.0,
+   "n": 5
+  },
+  "Pittsburgh: Carrick": {
+   "bath": 10000,
+   "bed": 3500,
+   "coef": {
+    "age": -0.1354,
+    "beds": 0.0267,
+    "fb": 0.1508,
+    "garage": 0.1094,
+    "grade": 0.24,
+    "hb": 0.0983,
+    "lsqft": 0.2292
+   },
+   "garage": 7500,
+   "half_bath": 5000,
+   "median_price": 128000.0,
+   "n": 163
+  },
+  "Pittsburgh: Central Lawrenceville": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0861,
+    "beds": 0.0647,
+    "fb": 0.1312,
+    "garage": -0.0062,
+    "grade": 0.2248,
+    "hb": 0.0798,
+    "lsqft": 0.3342
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 400000.0,
+   "n": 116
+  },
+  "Pittsburgh: Central Northside": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0668,
+    "beds": 0.0567,
+    "fb": 0.0935,
+    "garage": 0.0814,
+    "grade": 0.2657,
+    "hb": 0.0966,
+    "lsqft": 0.3679
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 480000.0,
+   "n": 51
+  },
+  "Pittsburgh: Central Oakland": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 453000.0,
+   "n": 2
+  },
+  "Pittsburgh: Chartiers City": {
+   "bath": 12500,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9000,
+   "half_bath": 6000,
+   "median_price": 154000.0,
+   "n": 6
+  },
+  "Pittsburgh: Crafton Heights": {
+   "bath": 14000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.1008,
+    "beds": 0.0515,
+    "fb": 0.0942,
+    "garage": 0.0791,
+    "grade": 0.25,
+    "hb": 0.093,
+    "lsqft": 0.2832
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 172000.0,
+   "n": 53
+  },
+  "Pittsburgh: Crawford-Roberts": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 254000.0,
+   "n": 14
+  },
+  "Pittsburgh: Duquesne Heights": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0822,
+    "beds": 0.0417,
+    "fb": 0.0831,
+    "garage": 0.0682,
+    "grade": 0.2568,
+    "hb": 0.0761,
+    "lsqft": 0.3475
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 254000.0,
+   "n": 52
+  },
+  "Pittsburgh: East Allegheny": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 351000.0,
+   "n": 31
+  },
+  "Pittsburgh: East Carnegie": {
+   "bath": 8000,
+   "bed": 4000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6000,
+   "half_bath": 4000,
+   "median_price": 99000.0,
+   "n": 5
+  },
+  "Pittsburgh: East Hills": {
+   "bath": 9000,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7000,
+   "half_bath": 4500,
+   "median_price": 113000.0,
+   "n": 6
+  },
+  "Pittsburgh: East Liberty": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 598000.0,
+   "n": 33
+  },
+  "Pittsburgh: Elliott": {
+   "bath": 6500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 82000.0,
+   "n": 27
+  },
+  "Pittsburgh: Esplen": {
+   "bath": 10000,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7500,
+   "half_bath": 5000,
+   "median_price": 127000.0,
+   "n": 1
+  },
+  "Pittsburgh: Fairywood": {
+   "bath": 7000,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5500,
+   "half_bath": 3500,
+   "median_price": 88000.0,
+   "n": 4
+  },
+  "Pittsburgh: Fineview": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 213000.0,
+   "n": 7
+  },
+  "Pittsburgh: Friendship": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 382000.0,
+   "n": 5
+  },
+  "Pittsburgh: Garfield": {
+   "bath": 15500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.1077,
+    "beds": 0.0615,
+    "fb": 0.1364,
+    "garage": 0.0864,
+    "grade": 0.2851,
+    "hb": 0.0774,
+    "lsqft": 0.3142
+   },
+   "garage": 11500,
+   "half_bath": 7500,
+   "median_price": 192000.0,
+   "n": 41
+  },
+  "Pittsburgh: Greenfield": {
+   "bath": 19500,
+   "bed": 10000,
+   "coef": {
+    "age": -0.138,
+    "beds": 0.0695,
+    "fb": 0.1333,
+    "garage": 0.0707,
+    "grade": 0.2385,
+    "hb": 0.0613,
+    "lsqft": 0.2686
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 247000.0,
+   "n": 148
+  },
+  "Pittsburgh: Hays": {
+   "bath": 5500,
+   "bed": 3000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4000,
+   "half_bath": 3000,
+   "median_price": 69000.0,
+   "n": 2
+  },
+  "Pittsburgh: Hazelwood": {
+   "bath": 8500,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0799,
+    "beds": 0.0414,
+    "fb": 0.1222,
+    "garage": 0.0912,
+    "grade": 0.3191,
+    "hb": 0.0767,
+    "lsqft": 0.2491
+   },
+   "garage": 6500,
+   "half_bath": 4500,
+   "median_price": 109000.0,
+   "n": 45
+  },
+  "Pittsburgh: Highland Park": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.039,
+    "beds": 0.0398,
+    "fb": 0.0869,
+    "garage": 0.0797,
+    "grade": 0.2535,
+    "hb": 0.0721,
+    "lsqft": 0.3424
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 543000.0,
+   "n": 85
+  },
+  "Pittsburgh: Homewood North": {
+   "bath": 6000,
+   "bed": 3000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4500,
+   "half_bath": 3000,
+   "median_price": 77000.0,
+   "n": 11
+  },
+  "Pittsburgh: Homewood South": {
+   "bath": 11500,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8500,
+   "half_bath": 5500,
+   "median_price": 142000.0,
+   "n": 6
+  },
+  "Pittsburgh: Homewood West": {
+   "bath": 4500,
+   "bed": 2000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 3500,
+   "half_bath": 2000,
+   "median_price": 55000.0,
+   "n": 1
+  },
+  "Pittsburgh: Knoxville": {
+   "bath": 7000,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 85000.0,
+   "n": 28
+  },
+  "Pittsburgh: Larimer": {
+   "bath": 14500,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 179000.0,
+   "n": 11
+  },
+  "Pittsburgh: Lincoln Place": {
+   "bath": 14000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.1499,
+    "beds": 0.0428,
+    "fb": 0.1449,
+    "garage": 0.0788,
+    "grade": 0.2081,
+    "hb": 0.067,
+    "lsqft": 0.3425
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 176000.0,
+   "n": 67
+  },
+  "Pittsburgh: Lincoln-Lemington-Belmar": {
+   "bath": 7500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5500,
+   "half_bath": 3500,
+   "median_price": 93000.0,
+   "n": 24
+  },
+  "Pittsburgh: Lower Lawrenceville": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0664,
+    "beds": 0.0451,
+    "fb": 0.1041,
+    "garage": 0.0884,
+    "grade": 0.2716,
+    "hb": 0.057,
+    "lsqft": 0.3397
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 449000.0,
+   "n": 46
+  },
+  "Pittsburgh: Manchester": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 261000.0,
+   "n": 21
+  },
+  "Pittsburgh: Marshall-Shadeland": {
+   "bath": 8000,
+   "bed": 4000,
+   "coef": {
+    "age": -0.1267,
+    "beds": 0.0646,
+    "fb": 0.0978,
+    "garage": 0.0522,
+    "grade": 0.2945,
+    "hb": 0.1071,
+    "lsqft": 0.2777
+   },
+   "garage": 5500,
+   "half_bath": 4000,
+   "median_price": 100000.0,
+   "n": 52
+  },
+  "Pittsburgh: Middle Hill": {
+   "bath": 9000,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7000,
+   "half_bath": 4500,
+   "median_price": 115000.0,
+   "n": 13
+  },
+  "Pittsburgh: Morningside": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0565,
+    "beds": 0.0634,
+    "fb": 0.0998,
+    "garage": 0.0759,
+    "grade": 0.2213,
+    "hb": 0.0868,
+    "lsqft": 0.3561
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 309000.0,
+   "n": 62
+  },
+  "Pittsburgh: Mount Washington": {
+   "bath": 16500,
+   "bed": 8000,
+   "coef": {
+    "age": -0.0846,
+    "beds": 0.0782,
+    "fb": 0.1692,
+    "garage": 0.1047,
+    "grade": 0.2875,
+    "hb": 0.0516,
+    "lsqft": 0.3063
+   },
+   "garage": 12000,
+   "half_bath": 8000,
+   "median_price": 203000.0,
+   "n": 141
+  },
+  "Pittsburgh: Mt. Oliver": {
+   "bath": 10500,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 131000.0,
+   "n": 6
+  },
+  "Pittsburgh: New Homestead": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 223000.0,
+   "n": 16
+  },
+  "Pittsburgh: North Oakland": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 756000.0,
+   "n": 8
+  },
+  "Pittsburgh: Northview Heights": {
+   "bath": 5000,
+   "bed": 2500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4000,
+   "half_bath": 2500,
+   "median_price": 65000.0,
+   "n": 1
+  },
+  "Pittsburgh: Oakwood": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 227000.0,
+   "n": 15
+  },
+  "Pittsburgh: Overbrook": {
+   "bath": 9500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.1476,
+    "beds": 0.0842,
+    "fb": 0.0584,
+    "garage": 0.0889,
+    "grade": 0.2323,
+    "hb": 0.1165,
+    "lsqft": 0.33
+   },
+   "garage": 9500,
+   "half_bath": 6500,
+   "median_price": 162000.0,
+   "n": 87
+  },
+  "Pittsburgh: Perry North": {
+   "bath": 13500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.1067,
+    "beds": 0.0575,
+    "fb": 0.1043,
+    "garage": 0.0827,
+    "grade": 0.2841,
+    "hb": 0.0846,
+    "lsqft": 0.3131
+   },
+   "garage": 10000,
+   "half_bath": 6500,
+   "median_price": 168000.0,
+   "n": 52
+  },
+  "Pittsburgh: Perry South": {
+   "bath": 10500,
+   "bed": 5500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8000,
+   "half_bath": 5500,
+   "median_price": 132000.0,
+   "n": 36
+  },
+  "Pittsburgh: Point Breeze": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.108,
+    "beds": 0.048,
+    "fb": 0.103,
+    "garage": 0.0769,
+    "grade": 0.2765,
+    "hb": 0.0714,
+    "lsqft": 0.3162
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 664000.0,
+   "n": 96
+  },
+  "Pittsburgh: Point Breeze North": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 288000.0,
+   "n": 16
+  },
+  "Pittsburgh: Polish Hill": {
+   "bath": 17000,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 12500,
+   "half_bath": 8000,
+   "median_price": 212000.0,
+   "n": 13
+  },
+  "Pittsburgh: Regent Square": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 470000.0,
+   "n": 20
+  },
+  "Pittsburgh: Ridgemont": {
+   "bath": 13500,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10000,
+   "half_bath": 7000,
+   "median_price": 171000.0,
+   "n": 14
+  },
+  "Pittsburgh: Shadyside": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0721,
+    "beds": 0.0322,
+    "fb": 0.1134,
+    "garage": 0.0724,
+    "grade": 0.2003,
+    "hb": 0.0741,
+    "lsqft": 0.4351
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 815000.0,
+   "n": 100
+  },
+  "Pittsburgh: Sheraden": {
+   "bath": 9500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.1275,
+    "beds": 0.0292,
+    "fb": 0.1358,
+    "garage": 0.0839,
+    "grade": 0.3004,
+    "hb": 0.0742,
+    "lsqft": 0.3273
+   },
+   "garage": 7000,
+   "half_bath": 5000,
+   "median_price": 119000.0,
+   "n": 47
+  },
+  "Pittsburgh: South Oakland": {
+   "bath": 18500,
+   "bed": 9500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 232000.0,
+   "n": 22
+  },
+  "Pittsburgh: South Side Flats": {
+   "bath": 20000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0932,
+    "beds": 0.025,
+    "fb": 0.1192,
+    "garage": 0.0972,
+    "grade": 0.2407,
+    "hb": 0.0743,
+    "lsqft": 0.3537
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 276000.0,
+   "n": 128
+  },
+  "Pittsburgh: South Side Slopes": {
+   "bath": 12500,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0902,
+    "beds": 0.0459,
+    "fb": 0.1338,
+    "garage": 0.1111,
+    "grade": 0.264,
+    "hb": 0.0784,
+    "lsqft": 0.3193
+   },
+   "garage": 9500,
+   "half_bath": 6000,
+   "median_price": 156000.0,
+   "n": 65
+  },
+  "Pittsburgh: Spring Garden": {
+   "bath": 10500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8000,
+   "half_bath": 5000,
+   "median_price": 129000.0,
+   "n": 8
+  },
+  "Pittsburgh: Spring Hill-City View": {
+   "bath": 12000,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9000,
+   "half_bath": 6000,
+   "median_price": 150000.0,
+   "n": 22
+  },
+  "Pittsburgh: Squirrel Hill North": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0989,
+    "beds": 0.0462,
+    "fb": 0.1125,
+    "garage": 0.0563,
+    "grade": 0.2412,
+    "hb": 0.0557,
+    "lsqft": 0.3802
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 814000.0,
+   "n": 109
+  },
+  "Pittsburgh: Squirrel Hill South": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1214,
+    "beds": 0.0552,
+    "fb": 0.098,
+    "garage": 0.0519,
+    "grade": 0.2561,
+    "hb": 0.0588,
+    "lsqft": 0.3811
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 496000.0,
+   "n": 206
+  },
+  "Pittsburgh: Stanton Heights": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.087,
+    "beds": 0.0529,
+    "fb": 0.0884,
+    "garage": 0.0464,
+    "grade": 0.3184,
+    "hb": 0.0826,
+    "lsqft": 0.3192
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 276000.0,
+   "n": 102
+  },
+  "Pittsburgh: Strip District": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 1810000.0,
+   "n": 6
+  },
+  "Pittsburgh: Summer Hill": {
+   "bath": 17500,
+   "bed": 8500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13000,
+   "half_bath": 8000,
+   "median_price": 217000.0,
+   "n": 15
+  },
+  "Pittsburgh: Swisshelm Park": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 254000.0,
+   "n": 26
+  },
+  "Pittsburgh: Terrace Village": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 320000.0,
+   "n": 1
+  },
+  "Pittsburgh: Troy Hill": {
+   "bath": 15000,
+   "bed": 6000,
+   "coef": {
+    "age": -0.105,
+    "beds": 0.0326,
+    "fb": 0.1387,
+    "garage": 0.1342,
+    "grade": 0.2563,
+    "hb": 0.1063,
+    "lsqft": 0.3071
+   },
+   "garage": 11000,
+   "half_bath": 7500,
+   "median_price": 186000.0,
+   "n": 45
+  },
+  "Pittsburgh: Upper Hill": {
+   "bath": 11500,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 8500,
+   "half_bath": 6000,
+   "median_price": 145000.0,
+   "n": 17
+  },
+  "Pittsburgh: Upper Lawrenceville": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0675,
+    "beds": 0.055,
+    "fb": 0.117,
+    "garage": 0.0659,
+    "grade": 0.2601,
+    "hb": 0.0914,
+    "lsqft": 0.333
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 382000.0,
+   "n": 71
+  },
+  "Pittsburgh: West End": {
+   "bath": 12000,
+   "bed": 6000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9000,
+   "half_bath": 6000,
+   "median_price": 147000.0,
+   "n": 3
+  },
+  "Pittsburgh: West Oakland": {
+   "bath": 18000,
+   "bed": 9000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 227000.0,
+   "n": 12
+  },
+  "Pittsburgh: Westwood": {
+   "bath": 16500,
+   "bed": 8500,
+   "coef": {
+    "age": -0.1207,
+    "beds": 0.0578,
+    "fb": 0.1151,
+    "garage": 0.0798,
+    "grade": 0.2647,
+    "hb": 0.0863,
+    "lsqft": 0.3211
+   },
+   "garage": 12500,
+   "half_bath": 8000,
+   "median_price": 207000.0,
+   "n": 59
+  },
+  "Pittsburgh: Windgap": {
+   "bath": 13500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10000,
+   "half_bath": 6500,
+   "median_price": 167000.0,
+   "n": 19
+  },
+  "Pleasant Hills": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": 0.0062,
+    "beds": 0.0628,
+    "fb": 0.0866,
+    "garage": 0.0595,
+    "grade": 0.2419,
+    "hb": 0.0632,
+    "lsqft": 0.3588
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 270000.0,
+   "n": 177
+  },
+  "Plum": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0877,
+    "beds": 0.0468,
+    "fb": 0.0938,
+    "garage": 0.058,
+    "grade": 0.2688,
+    "hb": 0.0657,
+    "lsqft": 0.3554
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 254000.0,
+   "n": 478
+  },
+  "Port Vue": {
+   "bath": 8500,
+   "bed": 4000,
+   "coef": {
+    "age": -0.0877,
+    "beds": 0.0367,
+    "fb": 0.1501,
+    "garage": 0.0896,
+    "grade": 0.2281,
+    "hb": 0.1051,
+    "lsqft": 0.3472
+   },
+   "garage": 6500,
+   "half_bath": 4500,
+   "median_price": 107000.0,
+   "n": 76
+  },
+  "Rankin": {
+   "bath": 6500,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5000,
+   "half_bath": 3500,
+   "median_price": 82000.0,
+   "n": 6
+  },
+  "Reserve": {
+   "bath": 18000,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0907,
+    "beds": 0.0273,
+    "fb": 0.1139,
+    "garage": 0.075,
+    "grade": 0.3419,
+    "hb": 0.0745,
+    "lsqft": 0.2782
+   },
+   "garage": 13500,
+   "half_bath": 8000,
+   "median_price": 226000.0,
+   "n": 73
+  },
+  "Richland": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0302,
+    "beds": 0.047,
+    "fb": 0.0972,
+    "garage": 0.0382,
+    "grade": 0.27,
+    "hb": 0.0521,
+    "lsqft": 0.3875
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 423000.0,
+   "n": 216
+  },
+  "Robinson": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0646,
+    "beds": 0.048,
+    "fb": 0.0958,
+    "garage": -0.0119,
+    "grade": 0.1779,
+    "hb": 0.0876,
+    "lsqft": 0.474
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 360000.0,
+   "n": 247
+  },
+  "Ross": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0389,
+    "beds": 0.0622,
+    "fb": 0.0954,
+    "garage": 0.0454,
+    "grade": 0.3425,
+    "hb": 0.0721,
+    "lsqft": 0.253
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 306000.0,
+   "n": 617
+  },
+  "Rosslyn Farms": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 592000.0,
+   "n": 8
+  },
+  "Scott": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0966,
+    "beds": 0.0543,
+    "fb": 0.111,
+    "garage": 0.1054,
+    "grade": 0.2929,
+    "hb": 0.0874,
+    "lsqft": 0.2899
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 273000.0,
+   "n": 307
+  },
+  "Sewickley": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0434,
+    "beds": 0.0422,
+    "fb": 0.1034,
+    "garage": 0.0533,
+    "grade": 0.2923,
+    "hb": 0.0912,
+    "lsqft": 0.3092
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 512000.0,
+   "n": 84
+  },
+  "Sewickley Heights": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 1509000.0,
+   "n": 15
+  },
+  "Sewickley Hills": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 837000.0,
+   "n": 15
+  },
+  "Shaler": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.1057,
+    "beds": 0.0433,
+    "fb": 0.0772,
+    "garage": 0.0667,
+    "grade": 0.2139,
+    "hb": 0.0503,
+    "lsqft": 0.3885
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 301000.0,
+   "n": 563
+  },
+  "Sharpsburg": {
+   "bath": 10500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7500,
+   "half_bath": 5000,
+   "median_price": 129000.0,
+   "n": 23
+  },
+  "South Fayette": {
+   "bath": 8500,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0466,
+    "beds": 0.0976,
+    "fb": 0.0222,
+    "garage": 0.021,
+    "grade": 0.2784,
+    "hb": -0.0477,
+    "lsqft": 0.4382
+   },
+   "garage": 8000,
+   "half_bath": 1500,
+   "median_price": 381000.0,
+   "n": 394
+  },
+  "South Park": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0507,
+    "beds": 0.0508,
+    "fb": 0.0788,
+    "garage": 0.034,
+    "grade": 0.2296,
+    "hb": 0.072,
+    "lsqft": 0.4335
+   },
+   "garage": 10500,
+   "half_bath": 8000,
+   "median_price": 297000.0,
+   "n": 268
+  },
+  "South Versailles": {
+   "bath": 4000,
+   "bed": 2000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 3000,
+   "half_bath": 2000,
+   "median_price": 52000.0,
+   "n": 1
+  },
+  "Springdale Boro": {
+   "bath": 13000,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0858,
+    "beds": 0.0578,
+    "fb": 0.1232,
+    "garage": 0.0797,
+    "grade": 0.2393,
+    "hb": 0.0916,
+    "lsqft": 0.2782
+   },
+   "garage": 9500,
+   "half_bath": 6500,
+   "median_price": 160000.0,
+   "n": 60
+  },
+  "Springdale Twp": {
+   "bath": 15500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11500,
+   "half_bath": 7500,
+   "median_price": 193000.0,
+   "n": 21
+  },
+  "Stowe": {
+   "bath": 11000,
+   "bed": 5500,
+   "coef": {
+    "age": -0.106,
+    "beds": 0.0654,
+    "fb": 0.1339,
+    "garage": 0.0349,
+    "grade": 0.2918,
+    "hb": 0.0681,
+    "lsqft": 0.2672
+   },
+   "garage": 5000,
+   "half_bath": 5500,
+   "median_price": 140000.0,
+   "n": 92
+  },
+  "Swissvale": {
+   "bath": 15500,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0395,
+    "beds": 0.0527,
+    "fb": 0.1024,
+    "garage": 0.0206,
+    "grade": 0.2226,
+    "hb": 0.0729,
+    "lsqft": 0.2705
+   },
+   "garage": 4000,
+   "half_bath": 7500,
+   "median_price": 191000.0,
+   "n": 144
+  },
+  "Tarentum": {
+   "bath": 9500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0994,
+    "beds": 0.0392,
+    "fb": 0.0975,
+    "garage": 0.0599,
+    "grade": 0.3165,
+    "hb": 0.0671,
+    "lsqft": 0.2857
+   },
+   "garage": 7000,
+   "half_bath": 5000,
+   "median_price": 119000.0,
+   "n": 43
+  },
+  "Thornburg": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 568000.0,
+   "n": 7
+  },
+  "Trafford": {
+   "bath": 14000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 10500,
+   "half_bath": 7000,
+   "median_price": 174000.0,
+   "n": 1
+  },
+  "Turtle Creek": {
+   "bath": 9000,
+   "bed": 4500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 6500,
+   "half_bath": 4500,
+   "median_price": 112000.0,
+   "n": 35
+  },
+  "Upper St. Clair": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0225,
+    "beds": 0.0217,
+    "fb": 0.0853,
+    "garage": 0.0147,
+    "grade": 0.2151,
+    "hb": 0.0281,
+    "lsqft": 0.5337
+   },
+   "garage": 7500,
+   "half_bath": 8000,
+   "median_price": 490000.0,
+   "n": 415
+  },
+  "Verona": {
+   "bath": 12500,
+   "bed": 6500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 9500,
+   "half_bath": 6500,
+   "median_price": 158000.0,
+   "n": 27
+  },
+  "Versailles": {
+   "bath": 9500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7000,
+   "half_bath": 5000,
+   "median_price": 119000.0,
+   "n": 21
+  },
+  "Wall": {
+   "bath": 5000,
+   "bed": 2500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4000,
+   "half_bath": 2500,
+   "median_price": 65000.0,
+   "n": 4
+  },
+  "West Deer": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.128,
+    "beds": 0.0406,
+    "fb": 0.1088,
+    "garage": 0.0855,
+    "grade": 0.2604,
+    "hb": 0.1127,
+    "lsqft": 0.2924
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 319000.0,
+   "n": 200
+  },
+  "West Elizabeth": {
+   "bath": 7000,
+   "bed": 3500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 5500,
+   "half_bath": 3500,
+   "median_price": 89000.0,
+   "n": 5
+  },
+  "West Homestead": {
+   "bath": 15000,
+   "bed": 7500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 11000,
+   "half_bath": 7500,
+   "median_price": 185000.0,
+   "n": 35
+  },
+  "West Mifflin": {
+   "bath": 13000,
+   "bed": 7000,
+   "coef": {
+    "age": -0.2174,
+    "beds": 0.0594,
+    "fb": 0.0711,
+    "garage": 0.057,
+    "grade": 0.2206,
+    "hb": 0.0157,
+    "lsqft": 0.3748
+   },
+   "garage": 10000,
+   "half_bath": 3000,
+   "median_price": 174000.0,
+   "n": 346
+  },
+  "West View": {
+   "bath": 19000,
+   "bed": 9500,
+   "coef": {
+    "age": -0.0743,
+    "beds": 0.0589,
+    "fb": 0.1001,
+    "garage": 0.0999,
+    "grade": 0.255,
+    "hb": 0.051,
+    "lsqft": 0.356
+   },
+   "garage": 14500,
+   "half_bath": 8000,
+   "median_price": 238000.0,
+   "n": 108
+  },
+  "Whitaker": {
+   "bath": 9500,
+   "bed": 5000,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 7000,
+   "half_bath": 5000,
+   "median_price": 120000.0,
+   "n": 23
+  },
+  "White Oak": {
+   "bath": 14500,
+   "bed": 500,
+   "coef": {
+    "age": -0.1533,
+    "beds": 0.0027,
+    "fb": 0.1548,
+    "garage": 0.0434,
+    "grade": 0.2162,
+    "hb": 0.0869,
+    "lsqft": 0.3373
+   },
+   "garage": 8000,
+   "half_bath": 7000,
+   "median_price": 180000.0,
+   "n": 133
+  },
+  "Whitehall": {
+   "bath": 20000,
+   "bed": 10000,
+   "coef": {
+    "age": -0.0561,
+    "beds": 0.0809,
+    "fb": 0.0997,
+    "garage": 0.006,
+    "grade": 0.1795,
+    "hb": 0.0485,
+    "lsqft": 0.4218
+   },
+   "garage": 1500,
+   "half_bath": 8000,
+   "median_price": 258000.0,
+   "n": 322
+  },
+  "Wilkins": {
+   "bath": 15000,
+   "bed": 7500,
+   "coef": {
+    "age": -0.1557,
+    "beds": 0.0648,
+    "fb": 0.1318,
+    "garage": 0.0508,
+    "grade": 0.2903,
+    "hb": 0.0826,
+    "lsqft": 0.2652
+   },
+   "garage": 10000,
+   "half_bath": 7500,
+   "median_price": 190000.0,
+   "n": 138
+  },
+  "Wilkinsburg": {
+   "bath": 13500,
+   "bed": 4000,
+   "coef": {
+    "age": -0.2409,
+    "beds": 0.0235,
+    "fb": 0.0829,
+    "garage": 0.0499,
+    "grade": 0.2448,
+    "hb": 0.0823,
+    "lsqft": 0.4309
+   },
+   "garage": 8500,
+   "half_bath": 7000,
+   "median_price": 170000.0,
+   "n": 146
+  },
+  "Wilmerding": {
+   "bath": 5000,
+   "bed": 2500,
+   "coef": {
+    "age": -0.0787,
+    "beds": 0.0484,
+    "fb": 0.1066,
+    "garage": 0.0709,
+    "grade": 0.2646,
+    "hb": 0.072,
+    "lsqft": 0.3435
+   },
+   "garage": 4000,
+   "half_bath": 2500,
+   "median_price": 63000.0,
+   "n": 15
+  }
+ },
+ "condition": {
+  "average": 0.868,
+  "distressed": 0.426,
+  "n_asis": 775,
+  "n_reno": 776,
+  "renovated": 1.0
+ },
+ "counts": {
+  "active": 4117,
+  "county_deeds": 43824,
+  "no_parcel": 1959,
+  "pending": 1460,
+  "rows": 49935,
+  "sold": 44358,
+  "sold_matched": 5138,
+  "sold_mls_only": 1917,
+  "with_photos": 0
+ },
+ "county": {
+  "bath": 20000,
+  "bed": 10000,
+  "coef": {
+   "age": -0.0787,
+   "beds": 0.0484,
+   "fb": 0.1066,
+   "garage": 0.0709,
+   "grade": 0.2646,
+   "hb": 0.072,
+   "lsqft": 0.3435
+  },
+  "garage": 15000,
+  "half_bath": 8000,
+  "median_price": 263000.0,
+  "n": 20009
+ },
+ "county_data": "2026-12-04",
+ "run_date": "2026-12-04",
+ "size_exp": 0.74,
+ "time_index": {
+  "2023-01": 0.8432,
+  "2023-02": 0.8568,
+  "2023-03": 0.88,
+  "2023-04": 0.8937,
+  "2023-05": 0.8986,
+  "2023-06": 0.8987,
+  "2023-07": 0.8988,
+  "2023-08": 0.8988,
+  "2023-09": 0.8986,
+  "2023-10": 0.8985,
+  "2023-11": 0.8985,
+  "2023-12": 0.8987,
+  "2024-01": 0.9035,
+  "2024-02": 0.9137,
+  "2024-03": 0.9239,
+  "2024-04": 0.9295,
+  "2024-05": 0.9297,
+  "2024-06": 0.9435,
+  "2024-07": 0.9528,
+  "2024-08": 0.9663,
+  "2024-09": 0.9555,
+  "2024-10": 0.9497,
+  "2024-11": 0.945,
+  "2024-12": 0.9457,
+  "2025-01": 0.9505,
+  "2025-02": 0.9545,
+  "2025-03": 0.9667,
+  "2025-04": 0.9745,
+  "2025-05": 0.9778,
+  "2025-06": 0.9776,
+  "2025-07": 0.9776,
+  "2025-08": 0.9761,
+  "2025-09": 0.9759,
+  "2025-10": 0.9676,
+  "2025-11": 0.9648,
+  "2025-12": 0.9568,
+  "2026-01": 0.9604,
+  "2026-02": 0.9672,
+  "2026-03": 0.9816,
+  "2026-04": 0.9974,
+  "2026-05": 1.0078,
+  "2026-06": 1.0109,
+  "2026-07": 1.009,
+  "2026-08": 1.0047,
+  "2026-09": 1.0018,
+  "2026-10": 1.0
+ },
+ "time_index_month": "2026-10",
+ "time_index_n": {
+  "2023-01": 689,
+  "2023-02": 698,
+  "2023-03": 969,
+  "2023-04": 890,
+  "2023-05": 1067,
+  "2023-06": 1246,
+  "2023-07": 1057,
+  "2023-08": 1000,
+  "2023-09": 927,
+  "2023-10": 868,
+  "2023-11": 739,
+  "2023-12": 657,
+  "2024-01": 555,
+  "2024-02": 634,
+  "2024-03": 832,
+  "2024-04": 858,
+  "2024-05": 1089,
+  "2024-06": 1094,
+  "2024-07": 1129,
+  "2024-08": 959,
+  "2024-09": 843,
+  "2024-10": 917,
+  "2024-11": 766,
+  "2024-12": 745,
+  "2025-01": 633,
+  "2025-02": 661,
+  "2025-03": 852,
+  "2025-04": 957,
+  "2025-05": 988,
+  "2025-06": 1164,
+  "2025-07": 1022,
+  "2025-08": 981,
+  "2025-09": 863,
+  "2025-10": 936,
+  "2025-11": 745,
+  "2025-12": 715,
+  "2026-01": 601,
+  "2026-02": 603,
+  "2026-03": 725,
+  "2026-04": 946,
+  "2026-05": 1058,
+  "2026-06": 1253,
+  "2026-07": 1137,
+  "2026-08": 1020,
+  "2026-09": 954,
+  "2026-10": 330
+ }
+}

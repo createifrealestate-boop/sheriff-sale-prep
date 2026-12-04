@@ -1,0 +1,71 @@
+name: Comps data (daily)
+# Comp tool (open-work 6): county deeds + Coldwell Banker sweep -> state/comps/ (scripts/comps.py) -> CRM CompSale /
+# CompModel (scripts/push_comps.py -> Base44 ingestComps). Runs after the nightly broker sweep (05:23 UTC, 150 min).
+# Only changed rows are sent; the first load (~50k rows) may take more than one run.
+on:
+  schedule:
+    - cron: "37 8 * * *"   # 08:37 UTC = 03:37 ET
+  workflow_dispatch:
+    inputs:
+      push:
+        description: "Send to the CRM"
+        type: boolean
+        default: true
+      all:
+        description: "Resend every row (wipes CompSale first)"
+        type: boolean
+        default: false
+      minutes:
+        description: "Time budget for sending rows"
+        default: "240"
+permissions:
+  contents: write
+concurrency:
+  group: comps
+  cancel-in-progress: false
+jobs:
+  comps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: wk
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore county data
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: county-${{ steps.wk.outputs.week }}
+          restore-keys: county-
+      - name: Build county data if missing, old or without comp details
+        run: |
+          built=$(cat cache/county.built 2>/dev/null || echo 2000-01-01)
+          age=$(( ( $(date -u +%s) - $(date -u -d "$built" +%s) ) / 86400 ))
+          ver=$(python3 -c "import gzip,pickle;print(pickle.load(gzip.open('cache/county.pkl.gz')).get('v',1))" 2>/dev/null || echo 0)
+          if [ ! -f cache/county.pkl.gz ] || [ "$age" -ge 7 ] || [ "$ver" -lt 2 ]; then
+            python3 scripts/county.py build /tmp/county && date -u +%F > cache/county.built
+          fi
+          [ -f cache/county_xy.pkl.gz ] || python3 scripts/county.py xy /tmp/county
+          echo "county data from $(cat cache/county.built 2>/dev/null)"
+      - name: Comps data
+        run: python3 scripts/comps.py
+      - name: Send to the CRM
+        if: ${{ github.event_name == 'schedule' || inputs.push }}
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+        run: python3 scripts/push_comps.py --minutes "${{ inputs.minutes || '240' }}" ${{ inputs.all && '--all' || '' }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/comps/model.json state/comps/pushed.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Comps data $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
