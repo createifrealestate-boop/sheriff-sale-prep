@@ -724,66 +724,66 @@
   }
  },
  "live": {
-  "n": 1436,
+  "n": 1480,
   "v1_arv_over_list_by_size": {
    "1,200-1,599": {
-    "n": 440,
-    "median": 1.27
+    "n": 456,
+    "median": 1.28
    },
    "1,600-1,999": {
-    "n": 194,
+    "n": 199,
     "median": 1.4
    },
    "2,000+": {
-    "n": 95,
+    "n": 99,
     "median": 1.46
    },
    "<1,200": {
-    "n": 483,
+    "n": 498,
     "median": 1.16
    }
   },
   "v1_paths": {
-   "none": 139,
-   "fallback": 1018,
-   "flips": 279
+   "none": 140,
+   "fallback": 1047,
+   "flips": 293
   },
   "v1_conf": {
-   "high": 505,
+   "high": 523,
    "medium": 0,
-   "low": 792,
-   "null": 139
+   "low": 817,
+   "null": 140
   },
   "v2_arv_over_list_by_size": {
    "1,200-1,599": {
-    "n": 447,
-    "median": 1.31
+    "n": 463,
+    "median": 1.32
    },
    "1,600-1,999": {
-    "n": 200,
-    "median": 1.39
+    "n": 205,
+    "median": 1.4
    },
    "2,000+": {
-    "n": 95,
+    "n": 99,
     "median": 1.5
    },
    "<1,200": {
-    "n": 485,
+    "n": 501,
     "median": 1.2
    }
   },
   "v2_paths": {
    "none": 124,
-   "flips": 1090,
-   "fallback": 222
+   "flips": 1129,
+   "fallback": 227
   },
   "v2_conf": {
-   "high": 327,
-   "medium": 763,
-   "low": 222,
+   "high": 340,
+   "medium": 789,
+   "low": 227,
    "null": 124
   },
-  "v2_check_flags": 76,
+  "v2_check_flags": 81,
   "spot": [
    {
     "addr": "938 Greenfield Ave",
@@ -832,7 +832,7 @@
    {
     "addr": "417 Alexander St",
     "zip": "15136",
-    "price": 70000,
+    "price": 64900,
     "sqft": 848,
     "v1": 78100.0,
     "v1_conf": "low",
