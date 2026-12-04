@@ -162,15 +162,26 @@ class Fetcher:
         self.last = time.time()
         self.n += 1
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html", "Accept-Language": "en-US"})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                return resp.geturl(), resp.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 429):
-                raise Blocked(f"HTTP {e.code} on {url}")
-            if e.code in (404, 410):
-                return None, None
-            raise
+        # A slow answer raises socket timeouts, which Python spells TimeoutError, the same name the callers use for their
+        # own time budget: wait and retry twice, then stop the run as Blocked so it isn't mistaken for "budget used".
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    return resp.geturl(), resp.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 429):
+                    raise Blocked(f"HTTP {e.code} on {url}")
+                if e.code in (404, 410):
+                    return None, None
+                if e.code >= 500 and attempt < 2:
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                raise
+            except (TimeoutError, urllib.error.URLError, ConnectionError) as e:
+                if attempt < 2:
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                raise Blocked(f"no answer after 3 tries ({type(e).__name__}) on {url}")
 
     def search_page(self, zip5, n):
         key = (zip5, n)
