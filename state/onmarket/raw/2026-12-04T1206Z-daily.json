@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-04T12:06:31+00:00",
+"since": "2026-12-04T12:06:26Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"7 Bryn Mawr Rd, Pittsburgh, PA 15221": {
+"rent": 1458,
+"comp_rent": null,
+"date": "2026-12-04",
+"note": null
+},
+"3325 Slope St, Pittsburgh, PA 15204": {
+"rent": null,
+"comp_rent": 1800,
+"date": "2026-12-04",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"1233 Lebanon School Rd, West Mifflin, PA 15122": {
+"rent": 1552,
+"comp_rent": null,
+"date": "2026-12-04",
+"note": null
+}
+}
+}
