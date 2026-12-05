@@ -1,4 +1,4 @@
-# Acceptance model (first version) — 2026-12-04
+# Acceptance model (first version) — 2026-12-05
 
 7,038 Allegheny County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
 
@@ -81,18 +81,18 @@
 ## On-Market listings where sellers have taken the deepest discounts (1404 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
-| 312 Johnston Ave, 15207 | $49,900 | 93 | 0 | 86% | $36,078–$49,900 | under $50k / 90-180 days (35) |
-| 932 Excelsior St, 15210 | $41,900 | 98 | 3 | 86% | $30,294–$41,900 | under $50k / 90-180 days (35) |
-| 360 Mitchell Ave, 15025 | $19,900 | 92 | 2 | 86% | $14,388–$19,900 | under $50k / 90-180 days (35) |
-| 619 E 3rd Ave, 15084 | $49,900 | 95 | 2 | 86% | $36,078–$49,900 | under $50k / 90-180 days (35) |
-| 1521 Brinton Ave, 15104 | $40,000 | 99 | 1 | 86% | $28,920–$40,000 | under $50k / 90-180 days (35) |
-| 417 Card Ave, 15148 | $40,000 | 94 | 0 | 86% | $28,920–$40,000 | under $50k / 90-180 days (35) |
-| 134 Rinne St, 15210 | $21,000 | 124 | 1 | 86% | $15,183–$21,000 | under $50k / 90-180 days (35) |
-| 401 Wabana St, 15214 | $34,900 | 107 | 5 | 86% | $25,233–$34,900 | under $50k / 90-180 days (35) |
-| 805 Oak St, 15110 | $16,900 | 115 | 2 | 86% | $12,219–$16,900 | under $50k / 90-180 days (35) |
-| 57 Lower Rd, 15215 | $22,900 | 143 | 7 | 86% | $16,557–$22,900 | under $50k / 90-180 days (35) |
-| 721 Monongahela Ave, 15045 | $30,000 | 162 | 3 | 86% | $21,690–$30,000 | under $50k / 90-180 days (35) |
-| 613 Center St, 15132 | $37,900 | 154 | 1 | 86% | $27,402–$37,900 | under $50k / 90-180 days (35) |
-| 724 Hemlock Aly, 15045 | $30,000 | 159 | 2 | 86% | $21,690–$30,000 | under $50k / 90-180 days (35) |
-| 670 Princeton Blvd, 15221 | $49,000 | 148 | 0 | 86% | $35,427–$49,000 | under $50k / 90-180 days (35) |
-| 1529 Marie St, 15221 | $20,000 | 159 | 0 | 86% | $14,460–$20,000 | under $50k / 90-180 days (35) |
+| 312 Johnston Ave, 15207 | $49,900 | 94 | 0 | 86% | $36,078–$49,900 | under $50k / 90-180 days (35) |
+| 932 Excelsior St, 15210 | $41,900 | 99 | 3 | 86% | $30,294–$41,900 | under $50k / 90-180 days (35) |
+| 360 Mitchell Ave, 15025 | $19,900 | 93 | 2 | 86% | $14,388–$19,900 | under $50k / 90-180 days (35) |
+| 619 E 3rd Ave, 15084 | $49,900 | 96 | 2 | 86% | $36,078–$49,900 | under $50k / 90-180 days (35) |
+| 1521 Brinton Ave, 15104 | $40,000 | 100 | 1 | 86% | $28,920–$40,000 | under $50k / 90-180 days (35) |
+| 417 Card Ave, 15148 | $40,000 | 95 | 0 | 86% | $28,920–$40,000 | under $50k / 90-180 days (35) |
+| 134 Rinne St, 15210 | $21,000 | 125 | 1 | 86% | $15,183–$21,000 | under $50k / 90-180 days (35) |
+| 401 Wabana St, 15214 | $34,900 | 108 | 5 | 86% | $25,233–$34,900 | under $50k / 90-180 days (35) |
+| 805 Oak St, 15110 | $16,900 | 116 | 2 | 86% | $12,219–$16,900 | under $50k / 90-180 days (35) |
+| 57 Lower Rd, 15215 | $22,900 | 144 | 7 | 86% | $16,557–$22,900 | under $50k / 90-180 days (35) |
+| 721 Monongahela Ave, 15045 | $30,000 | 163 | 3 | 86% | $21,690–$30,000 | under $50k / 90-180 days (35) |
+| 613 Center St, 15132 | $37,900 | 155 | 1 | 86% | $27,402–$37,900 | under $50k / 90-180 days (35) |
+| 724 Hemlock Aly, 15045 | $30,000 | 160 | 2 | 86% | $21,690–$30,000 | under $50k / 90-180 days (35) |
+| 670 Princeton Blvd, 15221 | $49,000 | 149 | 0 | 86% | $35,427–$49,000 | under $50k / 90-180 days (35) |
+| 1529 Marie St, 15221 | $20,000 | 160 | 0 | 86% | $14,460–$20,000 | under $50k / 90-180 days (35) |
