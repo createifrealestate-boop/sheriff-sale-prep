@@ -1,0 +1,34 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-05T12:00:53+00:00",
+"since": "2026-12-05T12:00:47Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"78 Kittanning Pike, Pittsburgh, PA 15215": {
+"rent": 1649,
+"comp_rent": null,
+"date": "2026-12-05",
+"note": null
+},
+"141 Zara St, Pittsburgh, PA 15210": {
+"rent": 1613,
+"comp_rent": null,
+"date": "2026-12-05",
+"note": null
+},
+"1816 Wesley St, McKeesport, PA 15132": {
+"rent": 1053,
+"comp_rent": null,
+"date": "2026-12-05",
+"note": null
+},
+"7980 Aber Rd APT 1, Verona, PA 15147": {
+"rent": null,
+"comp_rent": null,
+"date": "2026-12-05",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\n\\nWhat is the Zestimate\\n\\nThe Zestimate"
+}
+}
+}
