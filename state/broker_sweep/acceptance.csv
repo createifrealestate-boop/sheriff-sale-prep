@@ -1,8 +1,8 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
-68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,358,,12000,,1.0
-71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,206,,52000,,1.0
-71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,181,,225000,,1.0
-73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,104,,525000,,1.0
+68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,359,,12000,,1.0
+71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,207,,52000,,1.0
+71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,182,,225000,,1.0
+73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,105,,525000,,1.0
 66160590,"1503 Beechview Ave, Beechview 15216",15216,SingleFamilyResidence,6,Sold,2025-07-01,315000.0,315000.0,0,0.0,,False,336,2026-06-02,277250.0,0.8802,0.8802
 66692011,"6222 Pleasant St, South Park 15129",15129,SingleFamilyResidence,4,Sold,2025-07-31,194900.0,159900.0,4,0.1796,,False,306,2026-06-02,150000.0,0.9381,0.7696
 68022888,"861 Vista St, Pittsburgh 15212",15212,SingleFamilyResidence,2,Sold,2025-10-16,29900.0,19900.0,1,0.3344,,False,229,2026-06-02,15500.0,0.7789,0.5184
