@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-06T11:50:04+00:00",
+"updated_at": "2026-12-06T12:01:07+00:00",
 "last_sweep": "2026-12-03",
 "county_data": "2026-11-30",
 "active": 1419,
 "gone": 167,
 "scored": 1217,
-"new_today": 4
+"new_today": 0
 },
 "listings": [
 {
@@ -5481,7 +5481,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -9608,7 +9608,7 @@
 "motivation_reasons": [
 "Down 8% from $65,000 in 1 cut",
 "1 cut in the last 45 days (latest 5 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 60000,
@@ -10055,7 +10055,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, contractor special, handyman special, tlc"
+"Listing says: contractor special, as-is, handyman special, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 59000,
@@ -18459,7 +18459,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: as-is, handyman special, investor special"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -19998,7 +19998,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, seller will not repair, vacant"
+"Listing says: as-is, needs work, vacant, seller will not repair"
 ],
 "address": "1602 Bevan Rd",
 "list_price": 109900,
@@ -67813,7 +67813,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -74345,7 +74345,7 @@
 "words": 10
 },
 "motivation_reasons": [
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -122763,7 +122763,7 @@
 "Down 10% from $129,900 in 1 cut",
 "1 cut in the last 45 days (latest 12 days ago)",
 "60 days on the market",
-"Listing says: as-is, contractor special, handyman special, fixer upper"
+"Listing says: contractor special, as-is, handyman special, fixer upper"
 ],
 "address": "1303 Pennsylvania Ave",
 "list_price": 117500,
@@ -173301,7 +173301,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 22 days ago)",
 "126 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: as-is, handyman special, investor special",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -189030,7 +189030,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "123 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -301226,7 +301226,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 8 days ago)",
-"Listing says: contractor special, handyman special, as-is, fixer upper, tlc"
+"Listing says: handyman special, contractor special, as-is, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -331691,6 +331691,55 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-06",
 "parid": "0045K00140000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1178-new-hampshire-dr/pid_75011078/",
+"broker_checked": "2026-12-06",
+"broker_mls": "1785409",
+"broker_status": "Active",
+"broker_list_date": "2026-12-05",
+"broker_original_price": 180000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 28,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1785409/0eDAbeB3974a42e/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/7F110BD0872941A/full.webp",
+"https://m.cbhomes.com/p/716/1785409/aC8e631c93d942b/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/8f8c0B640cE94af/full.webp",
+"https://m.cbhomes.com/p/716/1785409/11b01aF8a94A498/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/c14A01D01543427/full.webp",
+"https://m.cbhomes.com/p/716/1785409/84d2284C219D461/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/557a61136ADf467/full.webp",
+"https://m.cbhomes.com/p/716/1785409/FD7262D36a434c2/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/c948e326D03e435/full.webp",
+"https://m.cbhomes.com/p/716/1785409/df2e8bdED9684E7/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/03dff3deA30C449/full.webp",
+"https://m.cbhomes.com/p/716/1785409/D57a3DFfa217415/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/9D35493F67d0499/full.webp",
+"https://m.cbhomes.com/p/716/1785409/98B87809183540C/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/D9Cb79C67cD945e/full.webp",
+"https://m.cbhomes.com/p/716/1785409/8c1990dff4684f4/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/3c8c4308650A429/full.webp",
+"https://m.cbhomes.com/p/716/1785409/5dAC1Cf3585b4F5/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/0E72D117EB934Bc/full.webp",
+"https://m.cbhomes.com/p/716/1785409/E6D6F675004d473/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/16c5e5e0E9374C6/full.webp",
+"https://m.cbhomes.com/p/716/1785409/9079EEc408934EA/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/391dfc75799A469/full.webp",
+"https://m.cbhomes.com/p/716/1785409/C9F1E490fAF6486/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/52a93880F932430/full.webp",
+"https://m.cbhomes.com/p/716/1785409/13B98B013348433/full.webp",
+"https://m1.cbhomes.com/p/716/1785409/6cC785b82Be14FE/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-05",
+"event": "Listed",
+"price": 180000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Charming Brick Colonial with Space, Parking & Potential! This well-maintained two-story home is tucked away on a quiet street while offering convenient access to the city and all it has to offer! Featuring a private, level backyard, oversized two-car detached garage, and an extended driveway providing additional off-street parking. New garage doors in 2021. Inside, you'll find an eat-in kitchen with an abundance of cabinets, flexible living and dining room options, and three nicely sized bedrooms with one full bath. The lower level offers a finished game room, laundry area, and the potential for a half bath. New carpet in select areas. Enjoy the covered back deck overlooking the backyard, perfect for relaxing or entertaining. A wonderful opportunity to add your personal touches and make this home your own with a little updating!",
 "ideal_box": false,
 "municipality": "27th Ward - PITTSBURGH",
 "neighborhood": "WARD 27 - MARSHALL - SHADELAND",
@@ -331830,56 +331879,7 @@
 "motivation_reasons": [],
 "address": "1178 New Hampshire Dr",
 "list_price": 180000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1178-new-hampshire-dr/pid_75011078/",
-"broker_checked": "2026-12-06",
-"broker_mls": "1785409",
-"broker_status": "Active",
-"broker_list_date": "2026-12-05",
-"broker_original_price": 180000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 28,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1785409/0eDAbeB3974a42e/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/7F110BD0872941A/full.webp",
-"https://m.cbhomes.com/p/716/1785409/aC8e631c93d942b/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/8f8c0B640cE94af/full.webp",
-"https://m.cbhomes.com/p/716/1785409/11b01aF8a94A498/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/c14A01D01543427/full.webp",
-"https://m.cbhomes.com/p/716/1785409/84d2284C219D461/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/557a61136ADf467/full.webp",
-"https://m.cbhomes.com/p/716/1785409/FD7262D36a434c2/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/c948e326D03e435/full.webp",
-"https://m.cbhomes.com/p/716/1785409/df2e8bdED9684E7/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/03dff3deA30C449/full.webp",
-"https://m.cbhomes.com/p/716/1785409/D57a3DFfa217415/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/9D35493F67d0499/full.webp",
-"https://m.cbhomes.com/p/716/1785409/98B87809183540C/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/D9Cb79C67cD945e/full.webp",
-"https://m.cbhomes.com/p/716/1785409/8c1990dff4684f4/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/3c8c4308650A429/full.webp",
-"https://m.cbhomes.com/p/716/1785409/5dAC1Cf3585b4F5/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/0E72D117EB934Bc/full.webp",
-"https://m.cbhomes.com/p/716/1785409/E6D6F675004d473/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/16c5e5e0E9374C6/full.webp",
-"https://m.cbhomes.com/p/716/1785409/9079EEc408934EA/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/391dfc75799A469/full.webp",
-"https://m.cbhomes.com/p/716/1785409/C9F1E490fAF6486/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/52a93880F932430/full.webp",
-"https://m.cbhomes.com/p/716/1785409/13B98B013348433/full.webp",
-"https://m1.cbhomes.com/p/716/1785409/6cC785b82Be14FE/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-05",
-"event": "Listed",
-"price": 180000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Charming Brick Colonial with Space, Parking & Potential! This well-maintained two-story home is tucked away on a quiet street while offering convenient access to the city and all it has to offer! Featuring a private, level backyard, oversized two-car detached garage, and an extended driveway providing additional off-street parking. New garage doors in 2021. Inside, you'll find an eat-in kitchen with an abundance of cabinets, flexible living and dining room options, and three nicely sized bedrooms with one full bath. The lower level offers a finished game room, laundry area, and the potential for a half bath. New carpet in select areas. Enjoy the covered back deck overlooking the backyard, perfect for relaxing or entertaining. A wonderful opportunity to add your personal touches and make this home your own with a little updating!"
+"price_drop_total": 0
 },
 {
 "zpid": "11415468",
@@ -331909,6 +331909,53 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-06",
 "parid": "0295J00386000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/7980-aber-rd/pid_74992235/",
+"broker_checked": "2026-12-06",
+"broker_mls": "1785457",
+"broker_status": "Active",
+"broker_list_date": "2026-12-04",
+"broker_original_price": 160000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 24,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1785457/9aD871F7F8F6481/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/6454d10fA4ED420/full.webp",
+"https://m.cbhomes.com/p/716/1785457/8BF32BB6a885450/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/2F9eeC74D6CF40e/full.webp",
+"https://m.cbhomes.com/p/716/1785457/53CC1C527D81482/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/13C8BBf45565463/full.webp",
+"https://m.cbhomes.com/p/716/1785457/ACF40C50e304452/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/74Ec25181b274bB/full.webp",
+"https://m.cbhomes.com/p/716/1785457/f098A11FD3864E2/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/D88d051fcFfE4fD/full.webp",
+"https://m.cbhomes.com/p/716/1785457/93187bE38F86437/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/4b65DFA5015141A/full.webp",
+"https://m.cbhomes.com/p/716/1785457/aC50A81893aC4ac/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/84844be946C24D0/full.webp",
+"https://m.cbhomes.com/p/716/1785457/005197Fd2FC6466/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/a15A93d42F6F440/full.webp",
+"https://m.cbhomes.com/p/716/1785457/beF5B811C31E4B4/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/dA921f2482984a5/full.webp",
+"https://m.cbhomes.com/p/716/1785457/495B2C31a359402/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/9EDe40433219497/full.webp",
+"https://m.cbhomes.com/p/716/1785457/94097956D9CC45F/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/6615B2D315064D5/full.webp",
+"https://m.cbhomes.com/p/716/1785457/12785a4d98094Ec/full.webp",
+"https://m1.cbhomes.com/p/716/1785457/645358d3dc1b4B6/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-04",
+"event": "Listed",
+"price": 160000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home to 7980 Aber Road. This brick colonial sits on a generous half acre in Penn Hills, with a deep, open backyard bordered by trees. Room to play, garden, and gather under the retractable patio awning. Inside, 4 bedrooms and 1.5 baths give everyone their own space. The updated kitchen is the heart of the home: espresso shaker cabinets, granite counters, a glass mosaic backsplash, and stainless appliances including a gas range. It opens to a bright living room and dining area with newer plank flooring throughout the main level. Upstairs, three bedrooms feature durable plank floors and the full bath has been refreshed. Move right in and make it yours. The walk-out lower level is drywalled and ready for your finishing touches, a chance to add a family room, office, or gym. Parking is easy with two driveways plus an integral garage. Appliances included along with a newer high-efficiency HVAC and blown-in insulation. Close to shopping, dining, and major routes. Schedule your showing today.",
+"broker_last_sale_date": "2007-05-25",
+"broker_last_sale_price": 100000.0,
 "ideal_box": false,
 "municipality": "Penn Hills",
 "neighborhood": "PENN HILLS TOWNSHIP",
@@ -331922,10 +331969,11 @@
 "homestead": true,
 "area_name": "Penn Hills",
 "sqft_used": 1924.0,
+"rent_zestimate": 2038,
 "hud_rent": 1870,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15147, 4BR $1,870. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1870,
+"rent_source": "Rent Zestimate",
+"rent_est": 2038,
 "county_arv": 223000.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -331994,10 +332042,15 @@
 "mao_flip_60k": 52651,
 "property_tax": 4082,
 "property_tax_note": "Penn Hills Township, 45.97 mills (2026) on $88,800 assessed",
+"brrrr_cash_left": 100533,
 "brrrr_score": 0,
-"refi_ok": false,
-"refi_cash_flow": 171,
-"refi_terms": "no refi reaches $200/mo (best $171/mo at 60% 5yr interest-only)",
+"refi_terms": "65% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 209,
+"refi_dscr": 1.67,
+"refi_ok": true,
+"mao_brrrr_0k": 51514,
+"mao_brrrr_15k": 65313,
+"mao_brrrr_30k": 79113,
 "offer_price": 144000.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -332010,7 +332063,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $205,200 (county sales x 92% (medium confidence); $184,992 by size-adjusted price, $261,013 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 34%). Offer $144,000 (90% of $160,000 list); rehab $48,100 (Cosmetic, $25/sqft: county condition average; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $2,160 (buyer's half of 3.0%). At the offer: flip profit $-39,296 (flip score 0); BRRRR: no refi reaches $200/mo (best $171/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $80,250 / $66,451 / $52,651; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,870/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $205,200 (county sales x 92% (medium confidence); $184,992 by size-adjusted price, $261,013 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 34%). Offer $144,000 (90% of $160,000 list); rehab $48,100 (Cosmetic, $25/sqft: county condition average; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $2,160 (buyer's half of 3.0%). At the offer: flip profit $-39,296 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $209/mo, $100,533 left (BRRRR score 0). MAO flip $80,250 / $66,451 / $52,651; MAO BRRRR $51,514 / $65,313 / $79,113. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $2,038/mo: Rent Zestimate.",
 "motivation_score": 5,
 "motivation_points": {
 "owner": 5
@@ -332020,54 +332073,7 @@
 ],
 "address": "7980 Aber Rd",
 "list_price": 160000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/7980-aber-rd/pid_74992235/",
-"broker_checked": "2026-12-06",
-"broker_mls": "1785457",
-"broker_status": "Active",
-"broker_list_date": "2026-12-04",
-"broker_original_price": 160000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 24,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1785457/9aD871F7F8F6481/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/6454d10fA4ED420/full.webp",
-"https://m.cbhomes.com/p/716/1785457/8BF32BB6a885450/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/2F9eeC74D6CF40e/full.webp",
-"https://m.cbhomes.com/p/716/1785457/53CC1C527D81482/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/13C8BBf45565463/full.webp",
-"https://m.cbhomes.com/p/716/1785457/ACF40C50e304452/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/74Ec25181b274bB/full.webp",
-"https://m.cbhomes.com/p/716/1785457/f098A11FD3864E2/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/D88d051fcFfE4fD/full.webp",
-"https://m.cbhomes.com/p/716/1785457/93187bE38F86437/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/4b65DFA5015141A/full.webp",
-"https://m.cbhomes.com/p/716/1785457/aC50A81893aC4ac/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/84844be946C24D0/full.webp",
-"https://m.cbhomes.com/p/716/1785457/005197Fd2FC6466/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/a15A93d42F6F440/full.webp",
-"https://m.cbhomes.com/p/716/1785457/beF5B811C31E4B4/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/dA921f2482984a5/full.webp",
-"https://m.cbhomes.com/p/716/1785457/495B2C31a359402/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/9EDe40433219497/full.webp",
-"https://m.cbhomes.com/p/716/1785457/94097956D9CC45F/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/6615B2D315064D5/full.webp",
-"https://m.cbhomes.com/p/716/1785457/12785a4d98094Ec/full.webp",
-"https://m1.cbhomes.com/p/716/1785457/645358d3dc1b4B6/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-04",
-"event": "Listed",
-"price": 160000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home to 7980 Aber Road. This brick colonial sits on a generous half acre in Penn Hills, with a deep, open backyard bordered by trees. Room to play, garden, and gather under the retractable patio awning. Inside, 4 bedrooms and 1.5 baths give everyone their own space. The updated kitchen is the heart of the home: espresso shaker cabinets, granite counters, a glass mosaic backsplash, and stainless appliances including a gas range. It opens to a bright living room and dining area with newer plank flooring throughout the main level. Upstairs, three bedrooms feature durable plank floors and the full bath has been refreshed. Move right in and make it yours. The walk-out lower level is drywalled and ready for your finishing touches, a chance to add a family room, office, or gym. Parking is easy with two driveways plus an integral garage. Appliances included along with a newer high-efficiency HVAC and blown-in insulation. Close to shopping, dining, and major routes. Schedule your showing today.",
-"broker_last_sale_date": "2007-05-25",
-"broker_last_sale_price": 100000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11415884",
@@ -332097,6 +332103,53 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-06",
 "parid": "0296A00044000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3006-graham-blvd/pid_75012019/",
+"broker_checked": "2026-12-06",
+"broker_mls": "1785645",
+"broker_status": "Active",
+"broker_list_date": "2026-12-05",
+"broker_original_price": 150000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 26,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1785645/910883458f9d46F/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/8265d3e5defe438/full.webp",
+"https://m.cbhomes.com/p/716/1785645/d2e588ADAfC54A6/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/38DfFd8039cD445/full.webp",
+"https://m.cbhomes.com/p/716/1785645/5d43ef65E9124d4/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/0a052D6Db7c945e/full.webp",
+"https://m.cbhomes.com/p/716/1785645/438Ec105d9164a1/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/4c34bB37E1F7423/full.webp",
+"https://m.cbhomes.com/p/716/1785645/A2a0B95D7A0f492/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/9D09A36AF32a4bF/full.webp",
+"https://m.cbhomes.com/p/716/1785645/71Df0c399aA44b3/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/254BeC91451F488/full.webp",
+"https://m.cbhomes.com/p/716/1785645/42ECE63275714cE/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/4CcFb459c4a4450/full.webp",
+"https://m.cbhomes.com/p/716/1785645/D4B34928fb48447/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/4213Bb4240104C7/full.webp",
+"https://m.cbhomes.com/p/716/1785645/bD066dea6FC141f/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/73413125Af9743B/full.webp",
+"https://m.cbhomes.com/p/716/1785645/1ab804C2748f4ad/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/15ACac83C62447A/full.webp",
+"https://m.cbhomes.com/p/716/1785645/73Fc8ffEc4e94E5/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/83d751bD1Ee147f/full.webp",
+"https://m.cbhomes.com/p/716/1785645/1E7B18593C984Cb/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/35ab38355b83491/full.webp",
+"https://m.cbhomes.com/p/716/1785645/52419A0a33974BB/full.webp",
+"https://m1.cbhomes.com/p/716/1785645/4cFffD2Eb0be4ea/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-05",
+"event": "Listed",
+"price": 150000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Solid Brick 2 story home with amazing potential. Fenced in yard, detached garage, covered side porch and off street additionalparking Investment opportunity. Home is sold as-is",
 "ideal_box": false,
 "municipality": "Penn Hills",
 "neighborhood": "PENN HILLS TOWNSHIP",
@@ -332270,54 +332323,7 @@
 ],
 "address": "3006 Graham Blvd",
 "list_price": 150000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3006-graham-blvd/pid_75012019/",
-"broker_checked": "2026-12-06",
-"broker_mls": "1785645",
-"broker_status": "Active",
-"broker_list_date": "2026-12-05",
-"broker_original_price": 150000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 26,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1785645/910883458f9d46F/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/8265d3e5defe438/full.webp",
-"https://m.cbhomes.com/p/716/1785645/d2e588ADAfC54A6/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/38DfFd8039cD445/full.webp",
-"https://m.cbhomes.com/p/716/1785645/5d43ef65E9124d4/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/0a052D6Db7c945e/full.webp",
-"https://m.cbhomes.com/p/716/1785645/438Ec105d9164a1/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/4c34bB37E1F7423/full.webp",
-"https://m.cbhomes.com/p/716/1785645/A2a0B95D7A0f492/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/9D09A36AF32a4bF/full.webp",
-"https://m.cbhomes.com/p/716/1785645/71Df0c399aA44b3/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/254BeC91451F488/full.webp",
-"https://m.cbhomes.com/p/716/1785645/42ECE63275714cE/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/4CcFb459c4a4450/full.webp",
-"https://m.cbhomes.com/p/716/1785645/D4B34928fb48447/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/4213Bb4240104C7/full.webp",
-"https://m.cbhomes.com/p/716/1785645/bD066dea6FC141f/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/73413125Af9743B/full.webp",
-"https://m.cbhomes.com/p/716/1785645/1ab804C2748f4ad/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/15ACac83C62447A/full.webp",
-"https://m.cbhomes.com/p/716/1785645/73Fc8ffEc4e94E5/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/83d751bD1Ee147f/full.webp",
-"https://m.cbhomes.com/p/716/1785645/1E7B18593C984Cb/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/35ab38355b83491/full.webp",
-"https://m.cbhomes.com/p/716/1785645/52419A0a33974BB/full.webp",
-"https://m1.cbhomes.com/p/716/1785645/4cFffD2Eb0be4ea/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-05",
-"event": "Listed",
-"price": 150000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Solid Brick 2 story home with amazing potential. Fenced in yard, detached garage, covered side porch and off street additionalparking Investment opportunity. Home is sold as-is"
+"price_drop_total": 0
 },
 {
 "zpid": "11469193",
@@ -332348,6 +332354,52 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-06",
 "parid": "0390A00102000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/5146-mcannulty/pid_75011312/",
+"broker_checked": "2026-12-06",
+"broker_mls": "1785568",
+"broker_status": "Active",
+"broker_list_date": "2026-12-05",
+"broker_original_price": 189900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 23,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1785568/8f225bEc28FC45F/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/0eBE0f2250Cd4c7/full.webp",
+"https://m.cbhomes.com/p/716/1785568/aFDbA1B8B242430/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/a7f118B0E5334F7/full.webp",
+"https://m.cbhomes.com/p/716/1785568/65451c0A164a47d/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/086c07D8F3194ff/full.webp",
+"https://m.cbhomes.com/p/716/1785568/a39674a20b0744b/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/4B1A2cDd9b4243a/full.webp",
+"https://m.cbhomes.com/p/716/1785568/A2D902ee43e14A5/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/5a0c9dCd7627410/full.webp",
+"https://m.cbhomes.com/p/716/1785568/130FA3ec2c5847B/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/821cE88f5065446/full.webp",
+"https://m.cbhomes.com/p/716/1785568/13ED976645f6465/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/DD2080f1cA5b4cd/full.webp",
+"https://m.cbhomes.com/p/716/1785568/43281c97BF4b419/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/5d3c31419E524C3/full.webp",
+"https://m.cbhomes.com/p/716/1785568/1837D60AF7724A2/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/3C24777105ea48d/full.webp",
+"https://m.cbhomes.com/p/716/1785568/D2c625aa68654E5/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/abA882c88e68411/full.webp",
+"https://m.cbhomes.com/p/716/1785568/44A06Bbf672e4Bb/full.webp",
+"https://m1.cbhomes.com/p/716/1785568/0a646071b62E4DF/full.webp",
+"https://m.cbhomes.com/p/716/1785568/Ec71781B5fA04B7/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-05",
+"event": "Listed",
+"price": 189900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This wonderfully maintained brick ranch is perfectly situated on a spacious corner lot, where you're greeted by the lovely curb appeal. The sun-drenched living room welcomes you inside where the classic layout offers the comfort of one-level living. Step into the renovated kitchen and dining area featuring stainless steel appliances, updated cabinetry, and easy-to-maintain luxury vinyl plank flooring. Plenty of room for a convenient table set to make meal time a breeze. The main level is rounded out with two bedrooms featuring new wall to wall carpet, and an updated full bath. All complemented by fresh paint that creates a bright, welcoming canvas for your personal style. The spacious back patio with privacy screen is the perfect place to relax or gather. Plus, back yard has ample space for pets and gardening. The basement adds even more versatility with a large space perfect for a game room, gym, workshop, or whatever you imagine. Plus a laundry area and Pittsburgh potty that could easily be walled-off. All conveniently located about 5 minutes to Caste Village or South Park and across the street from the elementary school. You'll love the easy living afforded by this home - nothing to do but move in and relax!",
+"broker_last_sale_date": "2011-04-28",
+"broker_last_sale_price": 87500.0,
 "ideal_box": true,
 "municipality": "Baldwin Boro",
 "neighborhood": "BALDWIN BOROUGH",
@@ -332486,53 +332538,7 @@
 ],
 "address": "5146 McAnnulty Rd",
 "list_price": 189900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/5146-mcannulty/pid_75011312/",
-"broker_checked": "2026-12-06",
-"broker_mls": "1785568",
-"broker_status": "Active",
-"broker_list_date": "2026-12-05",
-"broker_original_price": 189900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 23,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1785568/8f225bEc28FC45F/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/0eBE0f2250Cd4c7/full.webp",
-"https://m.cbhomes.com/p/716/1785568/aFDbA1B8B242430/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/a7f118B0E5334F7/full.webp",
-"https://m.cbhomes.com/p/716/1785568/65451c0A164a47d/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/086c07D8F3194ff/full.webp",
-"https://m.cbhomes.com/p/716/1785568/a39674a20b0744b/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/4B1A2cDd9b4243a/full.webp",
-"https://m.cbhomes.com/p/716/1785568/A2D902ee43e14A5/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/5a0c9dCd7627410/full.webp",
-"https://m.cbhomes.com/p/716/1785568/130FA3ec2c5847B/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/821cE88f5065446/full.webp",
-"https://m.cbhomes.com/p/716/1785568/13ED976645f6465/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/DD2080f1cA5b4cd/full.webp",
-"https://m.cbhomes.com/p/716/1785568/43281c97BF4b419/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/5d3c31419E524C3/full.webp",
-"https://m.cbhomes.com/p/716/1785568/1837D60AF7724A2/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/3C24777105ea48d/full.webp",
-"https://m.cbhomes.com/p/716/1785568/D2c625aa68654E5/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/abA882c88e68411/full.webp",
-"https://m.cbhomes.com/p/716/1785568/44A06Bbf672e4Bb/full.webp",
-"https://m1.cbhomes.com/p/716/1785568/0a646071b62E4DF/full.webp",
-"https://m.cbhomes.com/p/716/1785568/Ec71781B5fA04B7/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-05",
-"event": "Listed",
-"price": 189900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This wonderfully maintained brick ranch is perfectly situated on a spacious corner lot, where you're greeted by the lovely curb appeal. The sun-drenched living room welcomes you inside where the classic layout offers the comfort of one-level living. Step into the renovated kitchen and dining area featuring stainless steel appliances, updated cabinetry, and easy-to-maintain luxury vinyl plank flooring. Plenty of room for a convenient table set to make meal time a breeze. The main level is rounded out with two bedrooms featuring new wall to wall carpet, and an updated full bath. All complemented by fresh paint that creates a bright, welcoming canvas for your personal style. The spacious back patio with privacy screen is the perfect place to relax or gather. Plus, back yard has ample space for pets and gardening. The basement adds even more versatility with a large space perfect for a game room, gym, workshop, or whatever you imagine. Plus a laundry area and Pittsburgh potty that could easily be walled-off. All conveniently located about 5 minutes to Caste Village or South Park and across the street from the elementary school. You'll love the easy living afforded by this home - nothing to do but move in and relax!",
-"broker_last_sale_date": "2011-04-28",
-"broker_last_sale_price": 87500.0
+"price_drop_total": 0
 }
 ]
 }
