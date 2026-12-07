@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-07T11:51:50+00:00",
+"updated_at": "2026-12-07T12:14:00+00:00",
 "last_sweep": "2026-12-07",
 "county_data": "2026-12-07",
 "active": 1383,
 "gone": 211,
 "scored": 1182,
-"new_today": 8
+"new_today": 0
 },
 "listings": [
 {
@@ -10057,7 +10057,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: handyman special, contractor special, as-is, tlc"
+"Listing says: handyman special, as-is, contractor special, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 59000,
@@ -17556,6 +17556,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 1605 Martha Street in Munhall! This two-story home features a covered front porch, spacious living room, separate dining room, and kitchen with access to the rear porch. Upstairs are three bedrooms, including a third bedroom accessed through an adjoining bedroom, offering flexible use as a home office, dressing room, or additional sleeping space. A full basement provides additional storage and utility space. Conveniently located near the Waterfront's shopping, dining, and entertainment, with easy access to major routes. Whether you're looking to make a home your own or expand your investment portfolio, this property offers plenty of potential.",
 "ideal_box": false,
 "municipality": "Munhall",
@@ -17672,8 +17673,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "1605 Martha St",
 "list_price": 89900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11416111",
@@ -18465,7 +18465,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: handyman special, investor special, as-is"
+"Listing says: handyman special, as-is, investor special"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -51035,6 +51035,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 4417 Third Street in Versailles Boro! This beautifully remodeled 3-bedroom, 2-full-bath home offers modern updates and is situated on a double lot. The brand-new kitchen has been completely updated with new cabinetry, electrical, and plumbing, creating a stylish and functional space for everyday living. Enjoy a fully remodeled bathroom, new luxury vinyl plank (LVP) flooring throughout, and fresh paint that gives the entire home a clean, move-in-ready feel. With thoughtful improvements and contemporary finishes, this home is a fantastic opportunity for anyone looking for updated living space. Conveniently located near local shopping, dining and parks, this refreshed home is ready for its next owner.",
 "broker_last_sale_date": "2026-07-14",
 "broker_last_sale_price": 87500.0,
@@ -51158,8 +51159,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "4417 3rd St",
 "list_price": 165000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11373432",
@@ -96599,6 +96599,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Offering exceptional turn-key value in Marshall Shadeland! Tucked away in a quiet nook at the end of a dead-end street in Marshall Shadeland, this charming three-bedroom, one-bath brick home offers a private retreat just minutes from Route 65, Downtown Pittsburgh, the North Shore, stadiums, Riverview Park, and the Three Rivers Heritage Trail. The location qualifies for local homebuyer grant opportunities, making your path to homeownership more affordable. Inside, the cozy living room centers around a decorative fireplace and offers a coat closet and warmth from the original wood bannister. A formal dining room provides an abundance of natural light and flows into the kitchen, which provides convenient side-door access to Malden Street. Up on the second floor, you will find three comfortably sized bedrooms and a full bath, while the walk-out basement supplies dedicated laundry facilities alongside ample dry storage and flexible utility space. Outside, a covered back porch overlooks a generous, fully fenced-in yard that is perfect for a dog and ideal for relaxation or entertaining. There is a narrow strip of yard that is fenced-in separate from the main yard area, perfect for a garden. The property includes a large storage shed located past the fence. A small front yard is shaded by hedges and provides walk-out access to the lower level. This home is close to the proposed Esplanade project in the nearby Chateau neighborhood.  Square footage does not include the basement, which is dry and great for storage or additional living space.",
 "broker_last_sale_date": "2023-06-28",
 "broker_last_sale_price": 106000.0,
@@ -96726,8 +96727,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "1312 Malden St",
 "list_price": 115000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11493768",
@@ -103948,6 +103948,9 @@
 "source": "MLS"
 }
 ],
+"broker_remarks": "HEY STEELERS FANS!! CHECK THIS OUT! BLACK AND YELLOW, BLACK AND YELLOW!     Welcome to 610 Transverse Avenue, offering a refreshed interior, comfortable living spaces, and convenient access to neighborhood amenities. Recent improvements throughout the home include new luxury vinyl plank flooring on the main level and new carpeting upstairs.     The living area provides a comfortable space to relax, while the updated kitchen features granite countertops and updated cabinetry, shelving and new stainless steel appliances, combining style with everyday functionality. Upstairs, you'll find two additional bedrooms featuring comfortable new carpeting and flexible space to suit your needs.     Outside, the fenced backyard offers room for outdoor enjoyment, gardening, or entertaining. Steps to Transverse Park, with its playground, open green space, sports areas, hockey rink, and covered picnic facilities, this home offers access to a variety of recreational opportunities.     Conveniently located within walking distance of Mt. Oliver's business district, including shops, restaurants, a post office, and library. Nearby bus stops and easy access to the South Side, Downtown, Oakland, and South Hills make this a great central location.  With recent renovations already completed, inviting indoor and outdoor spaces, and neighborhood amenities nearby, 610 Transverse Avenue offers an appealing combination of comfort, convenience, and value. Don't miss the opportunity to make this home your own!",
+"broker_last_sale_date": "2018-01-02",
+"broker_last_sale_price": 20187.0,
 "back_on_market": "2026-12-07",
 "ideal_box": true,
 "municipality": "Mt. Oliver",
@@ -104103,10 +104106,7 @@
 ],
 "address": "610 Transverse Ave",
 "list_price": 99000,
-"price_drop_total": 6000,
-"broker_remarks": "HEY STEELERS FANS!! CHECK THIS OUT! BLACK AND YELLOW, BLACK AND YELLOW!     Welcome to 610 Transverse Avenue, offering a refreshed interior, comfortable living spaces, and convenient access to neighborhood amenities. Recent improvements throughout the home include new luxury vinyl plank flooring on the main level and new carpeting upstairs.     The living area provides a comfortable space to relax, while the updated kitchen features granite countertops and updated cabinetry, shelving and new stainless steel appliances, combining style with everyday functionality. Upstairs, you'll find two additional bedrooms featuring comfortable new carpeting and flexible space to suit your needs.     Outside, the fenced backyard offers room for outdoor enjoyment, gardening, or entertaining. Steps to Transverse Park, with its playground, open green space, sports areas, hockey rink, and covered picnic facilities, this home offers access to a variety of recreational opportunities.     Conveniently located within walking distance of Mt. Oliver's business district, including shops, restaurants, a post office, and library. Nearby bus stops and easy access to the South Side, Downtown, Oakland, and South Hills make this a great central location.  With recent renovations already completed, inviting indoor and outdoor spaces, and neighborhood amenities nearby, 610 Transverse Avenue offers an appealing combination of comfort, convenience, and value. Don't miss the opportunity to make this home your own!",
-"broker_last_sale_date": "2018-01-02",
-"broker_last_sale_price": 20187.0
+"price_drop_total": 6000
 },
 {
 "zpid": "11304525",
@@ -104943,6 +104943,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This charming 2-bedroom, 1-bath home is full of updates and ready for its next owner! Step inside to find a beautifully updated kitchen, spacious living areas, and a finished basement that provides the perfect space for a family room, home office, gym, or game room. Outside, you'll love spending summer days in your private pool, making this home ideal for relaxing or entertaining friends and family. Nestled in a quiet neighborhood, this property offers the perfect balance of peaceful living while remaining conveniently close to shopping, dining, parks, and major roadways. Bonus enjoy lower electrical bills due to the solar panels installed on the property!!!",
 "broker_last_sale_date": "2024-03-08",
 "broker_last_sale_price": 103520.0,
@@ -105075,8 +105076,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "715 Burbridge St",
 "list_price": 109000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11542523",
@@ -111663,6 +111663,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to this adorable 2 bed, 1 bath bungalow located in Millvale. Situated high on top of the hill with AMAZING views, just minutes from Lawrenceville, and Route 28, under 15 minutes to downtown Pittsburgh- this area is flowing with local shopping, breweries and nightlife!! Enjoy your coffee on the main floor balcony that opens directly off the kitchen. Upper and lower decks have been recently washed and stained. The upper floor features two bedrooms and beautiful oak hardwood flooring throughout. Kitchen with stainless steel appliances, bathroom, hot water heater, electrical panel, A/C, ceiling fans, and leaf guards have all been updated within the last 2 years. Add a possible bedroom below grade with separate entrance in basement for additional use and value. Fantastic investment for students or young professionals at a great price. A must see little gem in the city. PUBLIC OPEN HOUSE: SATURDAY, OCTOBER 3, 2026; 1-3PM.",
 "broker_last_sale_date": "2024-07-15",
 "broker_last_sale_price": 111100.0,
@@ -111810,8 +111811,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "130 Logan St",
 "list_price": 142000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11294853",
@@ -117597,6 +117597,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Investors! This historic four-bedroom two bath home is ready to be renovated and be a money maker for you! Owner just added a 200-amp electric panel, New Furnace and central air! Zoned Two Family/Multi Family. Would also be a beautiful renovated single-family home. Current layout is a one-bedroom, one-bathroom main level unit and upstairs is a three-bedroom, one-bathroom unit. Located in Bellevue just a block away from Ohio River Boulevard. Short drive to Downtown, North Hills Shopping, Sewickley and the Pittsburgh International Airport.",
 "broker_last_sale_date": "2025-04-23",
 "broker_last_sale_price": 95000.0,
@@ -117784,8 +117785,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "188 Kendall Ave",
 "list_price": 145000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11462637",
@@ -123076,7 +123076,7 @@
 "Down 10% from $129,900 in 1 cut",
 "1 cut in the last 45 days (latest 13 days ago)",
 "61 days on the market",
-"Listing says: contractor special, handyman special, as-is, fixer upper"
+"Listing says: handyman special, as-is, contractor special, fixer upper"
 ],
 "address": "1303 Pennsylvania Ave",
 "list_price": 117500,
@@ -134970,10 +134970,11 @@
 "homestead": true,
 "area_name": "Pittsburgh: Beechview",
 "sqft_used": 1122,
+"rent_zestimate": 1564,
 "hud_rent": 1410,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15216, 2BR $1,410. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1410,
+"rent_source": "Rent Zestimate",
+"rent_est": 1564,
 "county_arv": 203800.0,
 "county_arv_conf": "high",
 "county_arv_comps": 9,
@@ -135101,8 +135102,8 @@
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $60,700 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 73,
-"refi_terms": "no refi reaches $200/mo (best $73/mo at 60% 5yr interest-only)",
+"refi_cash_flow": 176,
+"refi_terms": "no refi reaches $200/mo (best $176/mo at 60% 5yr interest-only)",
 "offer_price": 138600.0,
 "priority_score": 15,
 "dom_bonus": 0,
@@ -135115,7 +135116,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $203,800 (county sales (high confidence); $217,421 by size-adjusted price, $190,218 by price/assessed (9 flip resales within 1.5 mi, 24 months, median 1.2 mi away); high confidence). Offer $138,600 (90% of $154,000 list); rehab $50,500 (Medium, $45/sqft: county condition average; listed at 76% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $3,465 (buyer's half of 5.0%). At the offer: flip profit $-38,664 (flip score 0); BRRRR: no refi reaches $200/mo (best $73/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $76,007 / $62,334 / $48,660; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,410/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $203,800 (county sales (high confidence); $217,421 by size-adjusted price, $190,218 by price/assessed (9 flip resales within 1.5 mi, 24 months, median 1.2 mi away); high confidence). Offer $138,600 (90% of $154,000 list); rehab $50,500 (Medium, $45/sqft: county condition average; listed at 76% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $3,465 (buyer's half of 5.0%). At the offer: flip profit $-38,664 (flip score 0); BRRRR: no refi reaches $200/mo (best $176/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $76,007 / $62,334 / $48,660; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,564/mo: Rent Zestimate.",
 "motivation_score": 30,
 "motivation_points": {
 "cuts": 15,
@@ -137099,6 +137100,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Easily Accessible & beautifully maintained, this solid brick ranch offers comfort, space and outstanding outdoor living. The easy one-level layout features two bedrooms and a full bath, while the expansive lower level provides incredible flexibility for storage, a workshop, home gym or future finished living space. Outside, the large deck overlooks an exceptionally spacious fenced yard-perfect for entertaining, gardening, pets or simply relaxing. A generously sized driveway and one-car garage provide plenty of off-street parking. Conveniently located near shopping, dining and major roadways, this move-in-ready home is a fantastic opportunity with room to make it your own! AHS 1 year home warranty.",
 "ideal_box": true,
 "municipality": "West Mifflin",
@@ -137230,8 +137232,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "718 Laura Ave",
 "list_price": 155000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11269743",
@@ -145140,6 +145141,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 7213 Race Street!! Full of character and modern appeal, this beautifully maintained 4-bedroom, 2 full-bath home offers the perfect combination of style, space, and comfort. From the inviting front porch to the distinctive exposed brick accents, this home is filled with charm and unique architectural details that today's buyers are seeking.  Step inside to an open floor plan designed for both everyday living and entertaining. The spacious layout flows seamlessly between living and dining areas, creating an inviting atmosphere for gatherings with family and friends. Natural light and exposed brick elements add warmth and character throughout the home.  The standout feature is the private third-floor owner's suite, offering a spacious retreat complete with a large full bathroom, relaxing Jacuzzi tub, and generous closet space. Three additional bedrooms provide flexibility for family, guests, a home office, or hobby space.  Outside, you'll find a backyard shed perfect for additional storage.  If you're looking for a home that combines classic charm with modern functionality, 7213 Race Street is a must-see. With its open layout, unique character, spacious owner's suite, and desirable features throughout, this home is ready to welcome its next owner. Schedule your private tour today and discover everything this exceptional property has to offer.",
 "ideal_box": false,
 "municipality": "13th Ward - PITTSBURGH",
@@ -145279,8 +145281,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "7213 Race St",
 "list_price": 170000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "466079161",
@@ -159918,6 +159919,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "MORE SPACE. MORE FLEXIBILITY. MORE THAN YOU EXPECT. 3000 Vernon Avenue offers a combination that's hard to find this close to Pittsburgh-a double lot, a main-level primary suite, a detached two-car garage, additional off-street parking, and plenty of functional living space. Inside, natural light fills a comfortable floor plan with room to spread out. The spacious living room flows into the dining room, creating an easy setup for everyday living and entertaining. The kitchen features designer cabinetry and stainless steel appliances, including the refrigerator and dishwasher, along with a gas range. Just off the kitchen, the mudroom/office adds valuable flexibility as a home office, everyday entry, or additional storage space. One of the home's standout features is the main-level primary suite, complete with a lighted walk-in closet and private bath featuring a walk-in shower, heated floor, and exhaust fan with heater. Upstairs, two generously sized bedrooms with ceiling fans provide additional space for family, guests, hobbies, or a home office. Step outside and you'll find even more to appreciate. Situated on a double lot, the property provides room to garden, entertain, play, or simply enjoy having more outdoor space. The detached two-car garage offers valuable room for vehicles, storage, a workshop, or hobbies, while two additional off-street parking spaces add even more everyday convenience. The covered front porch provides a comfortable spot to sit back and enjoy the neighborhood. Located in the Brentwood area of Pittsburgh, you'll have convenient access to shopping, restaurants, parks, public transportation, and Downtown Pittsburgh. Three bedrooms. A main-level primary suite. A double lot. A two-car garage. Extra parking. And convenient access to the city. There's more to 3000 Vernon Avenue than you might expect-come take a closer look and see how the space could work for you.",
 "ideal_box": true,
 "municipality": "Brentwood",
@@ -160079,8 +160081,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "3000 Vernon Ave",
 "list_price": 193900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11383076",
@@ -173780,7 +173781,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 23 days ago)",
 "127 days on the market",
-"Listing says: handyman special, investor special, as-is",
+"Listing says: handyman special, as-is, investor special",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -180123,6 +180124,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Looking for a home with character, outdoor living space, and convenient access to Pittsburgh? This inviting property in Emsworth and the Avonworth School District offers all that and more. It is located approximately 15 minutes from downtown Pittsburgh and is just 4 minutes from Avonworth Community Park and Pool. Marmo Park and its recreational opportunities are a short 10 minute walk in this sidewalk community. Enjoy a welcoming living room featuring a decorative fireplace and beautiful bamboo hardwood floors that continue into the spacious dining room. The dining room with its charming window seat is the perfect spot for everyday living and entertaining. The generously sized kitchen was enlarged during a 2009 renovation. It offers abundant cabinet storage and direct access to the composite rear deck with PVC railings. The expansive 18' x 7' covered front porch with 9-foot ceilings provides a wonderful place to enjoy your morning coffee, unwind after a long day, or host family and friends throughout the warmer months. The second floor features two bedrooms and a full bathroom with a tub/shower, ceramic tile flooring, and two linen cabinets. An additional third-floor bonus room offers flexible space for an additional bedroom, home office, hobby room, reading retreat, or other uses to suit your needs. The walkout lower level adds valuable functionality with a half bath, laundry area, abundant storage space, and convenient access to the backyard. Important mechanical updates include a brand-new roof in 2026 and a furnace replaced in 2022. With inviting indoor spaces, relaxing outdoor areas, and a location that puts city conveniences and community recreation within easy reach, this home is ready for its next chapter!",
 "ideal_box": true,
 "municipality": "Emsworth",
@@ -180285,8 +180287,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "169 Allegheny Ave",
 "list_price": 195000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11327973",
@@ -225398,6 +225399,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Spacious 1,962 Sq Ft. home built in 1920. Basement features 2 beds, 1 bath, and small kitchen. Living room and hallway gutted, ready for wiring and insulation. Kitchen partially demo'd with cabinets and countertops. One-year-old roof, HVAC, and hot water tank in place. Small partially fenced backyard and driveway parking. No plumbing or foundation issues.",
 "broker_last_sale_date": "1999-11-12",
 "broker_last_sale_price": 42900.0,
@@ -225544,8 +225546,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "226 Parkfield St",
 "list_price": 65000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11501350",
@@ -229776,6 +229777,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Turnkey Investment Opportunity in Mt. Oliver! Tenant-occupied and cash-flowing from day one, this well-maintained brick 4-bedroom, 2-bath home is an excellent addition to any investment portfolio. Featuring spacious room sizes, a functional layout, and strong rental appeal, this property offers immediate income with minimal hassle. Conveniently located just minutes from Downtown Pittsburgh, major highways, shopping, dining, public transportation, and local amenities. Whether you're a seasoned investor or looking to grow your portfolio, this turnkey rental is a great opportunity in a high-demand location.",
 "broker_last_sale_date": "2016-12-14",
 "broker_last_sale_price": 13000.0,
@@ -229931,8 +229933,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "420 Walnut St",
 "list_price": 147500,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11615593",
@@ -257654,6 +257655,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "An excellent opportunity to own a diamond in the rough flip or long term home opportunity in a quickly growing area of McKeesport. New plumbing and electrical updates, so some of the work has been started for you! Situated tucked back away from the road, this property offers a large yard and a private drive while also being convenient to East McKeesport Pittsburgh Boulevard and all the surrounding areas. This property needs the care and eye of a skilled contractor or resourceful home buyer with some ingenuity, but could be turned into a gem of a portfolio or a home! Come with a fresh eye and see all the potential this property has to offer.",
 "broker_last_sale_date": "2025-09-24",
 "broker_last_sale_price": 23000.0,
@@ -257780,8 +257782,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "3012 Cronemeyer St",
 "list_price": 36900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11457399",
@@ -272074,6 +272075,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Investor opportunity in Mount Oliver! This tenant-occupied 3-bedroom, 1-bath property provides immediate rental income with long-term value-add potential. Offered as-is and reflecting deferred maintenance and future capital improvements, it is well-suited for an investor looking to enhance value over time while maintaining existing cash flow. Additional features include an oversized lot and off-street parking in the rear. Conveniently located in the Pittsburgh 15210 market with easy access to transportation and downtown Pittsburgh.",
 "broker_last_sale_date": "2016-11-21",
 "broker_last_sale_price": 29500.0,
@@ -272245,8 +272247,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "517 Margaret St",
 "list_price": 99900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11542724",
@@ -286548,6 +286549,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome home to this spacious and charming residence in the heart of Homestead! Featuring generous living areas, large bedrooms, and plenty of room to grow, this home offers the perfect blend of comfort, character, and convenience. Enjoy relaxing on the welcoming front porch, entertaining family and friends in the expansive living spaces, and taking advantage of the flexible floor plan that can adapt to your family's needs. Natural light fills the home, creating a warm and inviting atmosphere throughout. Ideally located just minutes from The Waterfront, shopping, dining, parks, schools, and major commuting routes, you'll enjoy easy access to everything the Pittsburgh area has to offer while still enjoying the feel of a neighborhood community.  Whether you're a first-time homebuyer looking for extra space or a growing family searching for your forever home, this property delivers exceptional value and endless possibilities. Don't miss your opportunity to make this beautiful house your next home.  Schedule your showing today!",
 "broker_last_sale_date": "2000-04-18",
 "broker_last_sale_price": 3606.0,
@@ -286595,8 +286597,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-07)",
 "address": "628 E 9th Ave",
 "list_price": 199000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11382040",
@@ -301790,7 +301791,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 9 days ago)",
-"Listing says: handyman special, contractor special, as-is, fixer upper, tlc"
+"Listing says: contractor special, handyman special, as-is, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -333178,6 +333179,69 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-07",
 "parid": "0467C00103000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/glassport/12-ohio-ave/pid_75014197/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1785659",
+"broker_status": "Active",
+"broker_list_date": "2026-12-06",
+"broker_original_price": 105500.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 46,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1785659/e89A024178f0488/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/d0614B08F7d8471/full.webp",
+"https://m.cbhomes.com/p/716/1785659/0775fBc107CB4a0/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/6CC65Be671574F2/full.webp",
+"https://m.cbhomes.com/p/716/1785659/eA1b1dd100bF48E/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/73CF414A431649a/full.webp",
+"https://m.cbhomes.com/p/716/1785659/Fe35c32681E841C/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/2B53d24f2662485/full.webp",
+"https://m.cbhomes.com/p/716/1785659/c02016ff467c45B/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/27E4bF33aaCC4B1/full.webp",
+"https://m.cbhomes.com/p/716/1785659/78Bb626806414c2/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/AD1ef65560a546a/full.webp",
+"https://m.cbhomes.com/p/716/1785659/8Cf48ef91A8f42F/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/4bf2EE6CCCCF452/full.webp",
+"https://m.cbhomes.com/p/716/1785659/150cBC790B6140F/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/12069eEb07D0401/full.webp",
+"https://m.cbhomes.com/p/716/1785659/4B139574da4C4eC/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/c8b55BD0BF3f48b/full.webp",
+"https://m.cbhomes.com/p/716/1785659/69695Fd859874Ee/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/2d5e85995Ea44b1/full.webp",
+"https://m.cbhomes.com/p/716/1785659/c31749CdFd8244D/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/a7EeAf59F65C4Ec/full.webp",
+"https://m.cbhomes.com/p/716/1785659/cE1A9f16c72b4aD/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/9DF70339354d4fB/full.webp",
+"https://m.cbhomes.com/p/716/1785659/A0A4BA855E0B4b8/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/458A18B82C80408/full.webp",
+"https://m.cbhomes.com/p/716/1785659/4f11c806CEFD41b/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/61e27F4dA6Fa474/full.webp",
+"https://m.cbhomes.com/p/716/1785659/ac971c6A602A4a9/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/77B7c084838743B/full.webp",
+"https://m.cbhomes.com/p/716/1785659/d2f43c33F96d49C/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/143c925978f3497/full.webp",
+"https://m.cbhomes.com/p/716/1785659/E85bE086B0e24bd/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/37335b1854D748b/full.webp",
+"https://m.cbhomes.com/p/716/1785659/44dae1c019F54bB/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/d6711a79c594422/full.webp",
+"https://m.cbhomes.com/p/716/1785659/C62B5a3c35a04CD/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/1BAcAAe5F4244d9/full.webp",
+"https://m.cbhomes.com/p/716/1785659/51B5109A3afF4e0/full.webp",
+"https://m1.cbhomes.com/p/716/1785659/9439565f63Ac4FA/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-06",
+"event": "Listed",
+"price": 105500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This 2-bedroom, 1.5-bath Cape Cod is full of charm, character, and inviting spaces! From the welcoming front porch complete with classic white rocking chairs to the beautiful original hardwood floors, this home offers a cozy atmosphere you'll love. The living room features a gas fireplace, while the ample-sized formal dining room provides the perfect setting for gatherings. A bonus breakfast room with a pantry closet adds extra functionality and storage. The cozy, well-appointed kitchen comes complete with appliances. Upstairs, you'll find a spacious primary bedroom featuring a convenient office nook, walk-in cedar-lined closet, and additional rafter storage. The generously sized second bedroom also offers rafter storage, along with a full bathroom completing the upper level. The lower level provides a partially finished game room, laundry area with washer and dryer included, and a tiled shower and toilet. There is an additional storage room tucked beneath the front porch, perfect for storing canned goods and extra supplies along with storage under the steps. Step outside and enjoy your morning coffee or unwind with the evening newspaper on the 16x24 Trex deck overlooking the flat backyard. A large 2-car detached garage provides plenty of room for parking, hobbies, or additional storage. Recent improvement includes new electrical service.",
+"broker_last_sale_date": "2007-02-06",
+"broker_last_sale_price": 65000.0,
 "ideal_box": false,
 "municipality": "Glassport",
 "neighborhood": "GLASSPORT BOROUGH",
@@ -333191,10 +333255,11 @@
 "homestead": false,
 "area_name": "Glassport",
 "sqft_used": 1095.0,
+"rent_zestimate": 1663,
 "hud_rent": 1100,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15045, 2BR $1,100. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1100,
+"rent_source": "Rent Zestimate",
+"rent_est": 1663,
 "county_arv": 125600.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -333286,23 +333351,28 @@
 "mao_flip_60k": 7346,
 "property_tax": 3747,
 "property_tax_note": "Glassport Borough, 55.92 mills (2026) on $67,000 assessed",
-"brrrr_score": 0,
-"refi_ok": false,
-"refi_cash_flow": -78,
-"refi_terms": "no refi reaches $200/mo (best $-78/mo at 60% 5yr interest-only)",
+"brrrr_cash_left": 61818,
+"brrrr_score": 18,
+"refi_terms": "75% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 205,
+"refi_dscr": 1.73,
+"refi_ok": true,
+"mao_brrrr_0k": 37867,
+"mao_brrrr_15k": 51730,
+"mao_brrrr_30k": 65593,
 "offer_price": 95000.0,
-"priority_score": 25,
+"priority_score": 33,
 "dom_bonus": 0,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 0.0,
+"brrrr": 8.1,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 20,
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $125,600 (county sales (high confidence); $115,881 by size-adjusted price, $135,337 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.4 mi away); high confidence). Offer $95,000 (90% of $105,500 list); rehab $27,400 (Cosmetic, $25/sqft: county condition average; listed at 84% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $950 (buyer's half of 2.0%). At the offer: flip profit $-34,842 (flip score 0); BRRRR: no refi reaches $200/mo (best $-78/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $35,072 / $21,209 / $7,346; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (2 similar flips nearby), danger -10: similar buys here rarely got flipped (1 of 106) (-10). Rent used $1,100/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $125,600 (county sales (high confidence); $115,881 by size-adjusted price, $135,337 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.4 mi away); high confidence). Offer $95,000 (90% of $105,500 list); rehab $27,400 (Cosmetic, $25/sqft: county condition average; listed at 84% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $950 (buyer's half of 2.0%). At the offer: flip profit $-34,842 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 5 pts @ 6.0%, $205/mo, $61,818 left (BRRRR score 18). MAO flip $35,072 / $21,209 / $7,346; MAO BRRRR $37,867 / $51,730 / $65,593. Points: BRRRR 8/45, flip 0/35, confidence 15/20, flips work here +20 (2 similar flips nearby), danger -10: similar buys here rarely got flipped (1 of 106) (-10). Rent used $1,663/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "owner": 5,
@@ -333314,70 +333384,7 @@
 ],
 "address": "12 Ohio Ave",
 "list_price": 105500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/glassport/12-ohio-ave/pid_75014197/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1785659",
-"broker_status": "Active",
-"broker_list_date": "2026-12-06",
-"broker_original_price": 105500.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 46,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1785659/e89A024178f0488/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/d0614B08F7d8471/full.webp",
-"https://m.cbhomes.com/p/716/1785659/0775fBc107CB4a0/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/6CC65Be671574F2/full.webp",
-"https://m.cbhomes.com/p/716/1785659/eA1b1dd100bF48E/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/73CF414A431649a/full.webp",
-"https://m.cbhomes.com/p/716/1785659/Fe35c32681E841C/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/2B53d24f2662485/full.webp",
-"https://m.cbhomes.com/p/716/1785659/c02016ff467c45B/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/27E4bF33aaCC4B1/full.webp",
-"https://m.cbhomes.com/p/716/1785659/78Bb626806414c2/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/AD1ef65560a546a/full.webp",
-"https://m.cbhomes.com/p/716/1785659/8Cf48ef91A8f42F/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/4bf2EE6CCCCF452/full.webp",
-"https://m.cbhomes.com/p/716/1785659/150cBC790B6140F/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/12069eEb07D0401/full.webp",
-"https://m.cbhomes.com/p/716/1785659/4B139574da4C4eC/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/c8b55BD0BF3f48b/full.webp",
-"https://m.cbhomes.com/p/716/1785659/69695Fd859874Ee/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/2d5e85995Ea44b1/full.webp",
-"https://m.cbhomes.com/p/716/1785659/c31749CdFd8244D/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/a7EeAf59F65C4Ec/full.webp",
-"https://m.cbhomes.com/p/716/1785659/cE1A9f16c72b4aD/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/9DF70339354d4fB/full.webp",
-"https://m.cbhomes.com/p/716/1785659/A0A4BA855E0B4b8/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/458A18B82C80408/full.webp",
-"https://m.cbhomes.com/p/716/1785659/4f11c806CEFD41b/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/61e27F4dA6Fa474/full.webp",
-"https://m.cbhomes.com/p/716/1785659/ac971c6A602A4a9/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/77B7c084838743B/full.webp",
-"https://m.cbhomes.com/p/716/1785659/d2f43c33F96d49C/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/143c925978f3497/full.webp",
-"https://m.cbhomes.com/p/716/1785659/E85bE086B0e24bd/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/37335b1854D748b/full.webp",
-"https://m.cbhomes.com/p/716/1785659/44dae1c019F54bB/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/d6711a79c594422/full.webp",
-"https://m.cbhomes.com/p/716/1785659/C62B5a3c35a04CD/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/1BAcAAe5F4244d9/full.webp",
-"https://m.cbhomes.com/p/716/1785659/51B5109A3afF4e0/full.webp",
-"https://m1.cbhomes.com/p/716/1785659/9439565f63Ac4FA/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-06",
-"event": "Listed",
-"price": 105500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This 2-bedroom, 1.5-bath Cape Cod is full of charm, character, and inviting spaces! From the welcoming front porch complete with classic white rocking chairs to the beautiful original hardwood floors, this home offers a cozy atmosphere you'll love. The living room features a gas fireplace, while the ample-sized formal dining room provides the perfect setting for gatherings. A bonus breakfast room with a pantry closet adds extra functionality and storage. The cozy, well-appointed kitchen comes complete with appliances. Upstairs, you'll find a spacious primary bedroom featuring a convenient office nook, walk-in cedar-lined closet, and additional rafter storage. The generously sized second bedroom also offers rafter storage, along with a full bathroom completing the upper level. The lower level provides a partially finished game room, laundry area with washer and dryer included, and a tiled shower and toilet. There is an additional storage room tucked beneath the front porch, perfect for storing canned goods and extra supplies along with storage under the steps. Step outside and enjoy your morning coffee or unwind with the evening newspaper on the 16x24 Trex deck overlooking the flat backyard. A large 2-car detached garage provides plenty of room for parking, hobbies, or additional storage. Recent improvement includes new electrical service.",
-"broker_last_sale_date": "2007-02-06",
-"broker_last_sale_price": 65000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11437790",
@@ -333405,6 +333412,54 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-07",
 "parid": "0341C00145000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1511-hiland-ave/pid_74653467/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1782519",
+"broker_status": "Active",
+"broker_list_date": "2026-11-06",
+"broker_original_price": 130000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 25,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1782519/497169080Ef4471/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/1F322c9424Fd41f/full.webp",
+"https://m.cbhomes.com/p/716/1782519/f7A501b24B6f460/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/57B723e0089B498/full.webp",
+"https://m.cbhomes.com/p/716/1782519/1bf568d98B3B44e/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/84AA887f12ca46d/full.webp",
+"https://m.cbhomes.com/p/716/1782519/055b752C0D18495/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/84c8e3f297e1428/full.webp",
+"https://m.cbhomes.com/p/716/1782519/D22Bb138236346d/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/7aA601d00129461/full.webp",
+"https://m.cbhomes.com/p/716/1782519/cc2406b6b6A6432/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/30C6c35B73064C0/full.webp",
+"https://m.cbhomes.com/p/716/1782519/a4D26a99185b4a9/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/eC718F0363494Ac/full.webp",
+"https://m.cbhomes.com/p/716/1782519/fcC078e92000424/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/e41Ca7a7E1354Fe/full.webp",
+"https://m.cbhomes.com/p/716/1782519/59377c7d541d4c5/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/faCB54660f644b2/full.webp",
+"https://m.cbhomes.com/p/716/1782519/A3F75de8749146a/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/048Cbe6F8cD84e7/full.webp",
+"https://m.cbhomes.com/p/716/1782519/a8afd732b7cc4fD/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/C680052598F2424/full.webp",
+"https://m.cbhomes.com/p/716/1782519/07AC7A0F9B3c494/full.webp",
+"https://m1.cbhomes.com/p/716/1782519/E7Efe16F63A844E/full.webp",
+"https://m.cbhomes.com/p/716/1782519/F3E54c01Cf7B4a4/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-06",
+"event": "Listed",
+"price": 130000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 1511 Hiland Ave, a charming 2-bedroom, 1-bathroom bungalow perfectly situated in the highly walkable community of Coraopolis. Uniquely straddling two streets, this property offers the rare and highly desirable convenience of rear off-street parking. Blending classic character with modern updates, this home features a traditional floor plan designed for both comfortable everyday living and effortless entertaining. Step inside to find an oversized living room anchored by a beautiful fireplace, perfect for displaying your favorite holiday decor. The updated kitchen is a true highlight of the home, boasting ample cabinetry, a refrigerator, range, and a seamless flow into the separate formal dining room. From both the kitchen and dining room, you can step out onto a spacious deck that is absolutely ideal for outdoor gatherings and summer BBQs. Both bedrooms are designed with smart storage solutions to make moving in quick and easy; the primary bedroom features a classic cedar-lined closet, while the second bedroom includes convenient built-in dressers. Downstairs, a full lower level awaits your finishing touches, offering incredible potential to add a game room, home office, or additional living space. Conveniently located just minutes from local shopping, the Pittsburgh International Airport, Route 65, and I-376, this home provides the perfect balance of neighborhood charm and commuter-friendly access. Why rent when owning a spacious, updated home with room to grow can be this affordable? Don't miss this fantastic opportunity!",
+"broker_last_sale_date": "2023-04-03",
+"broker_last_sale_price": 80000.0,
 "ideal_box": true,
 "municipality": "Coraopolis",
 "neighborhood": "81702",
@@ -333574,55 +333629,7 @@
 "motivation_reasons": [],
 "address": "1511 Hiland Ave",
 "list_price": 130000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1511-hiland-ave/pid_74653467/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1782519",
-"broker_status": "Active",
-"broker_list_date": "2026-11-06",
-"broker_original_price": 130000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 25,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1782519/497169080Ef4471/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/1F322c9424Fd41f/full.webp",
-"https://m.cbhomes.com/p/716/1782519/f7A501b24B6f460/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/57B723e0089B498/full.webp",
-"https://m.cbhomes.com/p/716/1782519/1bf568d98B3B44e/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/84AA887f12ca46d/full.webp",
-"https://m.cbhomes.com/p/716/1782519/055b752C0D18495/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/84c8e3f297e1428/full.webp",
-"https://m.cbhomes.com/p/716/1782519/D22Bb138236346d/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/7aA601d00129461/full.webp",
-"https://m.cbhomes.com/p/716/1782519/cc2406b6b6A6432/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/30C6c35B73064C0/full.webp",
-"https://m.cbhomes.com/p/716/1782519/a4D26a99185b4a9/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/eC718F0363494Ac/full.webp",
-"https://m.cbhomes.com/p/716/1782519/fcC078e92000424/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/e41Ca7a7E1354Fe/full.webp",
-"https://m.cbhomes.com/p/716/1782519/59377c7d541d4c5/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/faCB54660f644b2/full.webp",
-"https://m.cbhomes.com/p/716/1782519/A3F75de8749146a/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/048Cbe6F8cD84e7/full.webp",
-"https://m.cbhomes.com/p/716/1782519/a8afd732b7cc4fD/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/C680052598F2424/full.webp",
-"https://m.cbhomes.com/p/716/1782519/07AC7A0F9B3c494/full.webp",
-"https://m1.cbhomes.com/p/716/1782519/E7Efe16F63A844E/full.webp",
-"https://m.cbhomes.com/p/716/1782519/F3E54c01Cf7B4a4/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-06",
-"event": "Listed",
-"price": 130000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 1511 Hiland Ave, a charming 2-bedroom, 1-bathroom bungalow perfectly situated in the highly walkable community of Coraopolis. Uniquely straddling two streets, this property offers the rare and highly desirable convenience of rear off-street parking. Blending classic character with modern updates, this home features a traditional floor plan designed for both comfortable everyday living and effortless entertaining. Step inside to find an oversized living room anchored by a beautiful fireplace, perfect for displaying your favorite holiday decor. The updated kitchen is a true highlight of the home, boasting ample cabinetry, a refrigerator, range, and a seamless flow into the separate formal dining room. From both the kitchen and dining room, you can step out onto a spacious deck that is absolutely ideal for outdoor gatherings and summer BBQs. Both bedrooms are designed with smart storage solutions to make moving in quick and easy; the primary bedroom features a classic cedar-lined closet, while the second bedroom includes convenient built-in dressers. Downstairs, a full lower level awaits your finishing touches, offering incredible potential to add a game room, home office, or additional living space. Conveniently located just minutes from local shopping, the Pittsburgh International Airport, Route 65, and I-376, this home provides the perfect balance of neighborhood charm and commuter-friendly access. Why rent when owning a spacious, updated home with room to grow can be this affordable? Don't miss this fantastic opportunity!",
-"broker_last_sale_date": "2023-04-03",
-"broker_last_sale_price": 80000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11506561",
@@ -333649,6 +333656,68 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-07",
 "parid": "0471B00226000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/114-senate-dr/pid_73910304/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1776095",
+"broker_status": "Active",
+"broker_list_date": "2026-09-24",
+"broker_original_price": 199900.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 27,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1776095/97D53c1434dA4F2/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/1bB5c94c3245492/full.webp",
+"https://m.cbhomes.com/p/716/1776095/036E5B0332b946A/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/5548664654264cd/full.webp",
+"https://m.cbhomes.com/p/716/1776095/9cDe68020Ec94b7/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/0055C728B6d8403/full.webp",
+"https://m.cbhomes.com/p/716/1776095/C0dBD2e5D1734aC/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/5f4E8ba81a5A489/full.webp",
+"https://m.cbhomes.com/p/716/1776095/8416e45AFce448D/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/41E08A7F356C497/full.webp",
+"https://m.cbhomes.com/p/716/1776095/0073ad7DBd19470/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/0B8409b57F604CA/full.webp",
+"https://m.cbhomes.com/p/716/1776095/b20E31D0C0Ff43a/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/0971AE289eDe464/full.webp",
+"https://m.cbhomes.com/p/716/1776095/87C255e644204bD/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/13F57C86af9a42F/full.webp",
+"https://m.cbhomes.com/p/716/1776095/2bCC2C4765C2438/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/B91E8869AC9f4Ee/full.webp",
+"https://m.cbhomes.com/p/716/1776095/A5d42F68616d4dD/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/6b3ac78507144d9/full.webp",
+"https://m.cbhomes.com/p/716/1776095/b8214517397c472/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/121CC56D970447F/full.webp",
+"https://m.cbhomes.com/p/716/1776095/ea805A1D836043b/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/DB196283a45F442/full.webp",
+"https://m.cbhomes.com/p/716/1776095/323404777E2e49c/full.webp",
+"https://m1.cbhomes.com/p/716/1776095/46dFe4C6367c4b1/full.webp",
+"https://m.cbhomes.com/p/716/1776095/61e2E1FF62684C2/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-24",
+"event": "Listed",
+"price": 199900.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-20",
+"event": "Price Reduced",
+"price": 197000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-12",
+"event": "Price Reduced",
+"price": 189900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home to this adorable two-story brick Colonial nestled in the heart of Pleasant Hills..... Offering timeless curb appeal and a traditional floor plan, this well-maintained residence features three comfortable bedrooms and plenty of living space for everyday living and entertaining. The main level boasts a welcoming formal living room, a formal dining room, and an eat-in kitchen perfect for casual family meals. A convenient first-floor powder room adds functionality, while the attached garage, located just off the kitchen, provides easy access and convenience. Upstairs, you'll find three bedrooms and a full bath, creating a comfortable retreat for family and guests. The unfinished basement offers abundant storage and endless possibilities for future finishing, while the expansive room beneath the garage provides additional space ideal for a workshop, hobby room, fitness area, or extra storage. Situated in a desirable location close to shopping, dining, parks, and major commuter routes and West Jefferson Hills Schools, this charming home combines classic character, practical living space, and outstanding potential. Don't miss the opportunity to make this delightful Colonial your own!",
+"broker_last_sale_date": "2006-08-08",
+"broker_last_sale_price": 100000.0,
 "ideal_box": false,
 "municipality": "Pleasant Hills",
 "neighborhood": "PLEASANT HILLS BOROUGH",
@@ -333822,69 +333891,7 @@
 ],
 "address": "114 Senate Dr",
 "list_price": 189900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/114-senate-dr/pid_73910304/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1776095",
-"broker_status": "Active",
-"broker_list_date": "2026-09-24",
-"broker_original_price": 199900.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 27,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1776095/97D53c1434dA4F2/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/1bB5c94c3245492/full.webp",
-"https://m.cbhomes.com/p/716/1776095/036E5B0332b946A/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/5548664654264cd/full.webp",
-"https://m.cbhomes.com/p/716/1776095/9cDe68020Ec94b7/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/0055C728B6d8403/full.webp",
-"https://m.cbhomes.com/p/716/1776095/C0dBD2e5D1734aC/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/5f4E8ba81a5A489/full.webp",
-"https://m.cbhomes.com/p/716/1776095/8416e45AFce448D/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/41E08A7F356C497/full.webp",
-"https://m.cbhomes.com/p/716/1776095/0073ad7DBd19470/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/0B8409b57F604CA/full.webp",
-"https://m.cbhomes.com/p/716/1776095/b20E31D0C0Ff43a/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/0971AE289eDe464/full.webp",
-"https://m.cbhomes.com/p/716/1776095/87C255e644204bD/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/13F57C86af9a42F/full.webp",
-"https://m.cbhomes.com/p/716/1776095/2bCC2C4765C2438/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/B91E8869AC9f4Ee/full.webp",
-"https://m.cbhomes.com/p/716/1776095/A5d42F68616d4dD/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/6b3ac78507144d9/full.webp",
-"https://m.cbhomes.com/p/716/1776095/b8214517397c472/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/121CC56D970447F/full.webp",
-"https://m.cbhomes.com/p/716/1776095/ea805A1D836043b/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/DB196283a45F442/full.webp",
-"https://m.cbhomes.com/p/716/1776095/323404777E2e49c/full.webp",
-"https://m1.cbhomes.com/p/716/1776095/46dFe4C6367c4b1/full.webp",
-"https://m.cbhomes.com/p/716/1776095/61e2E1FF62684C2/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-24",
-"event": "Listed",
-"price": 199900.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-20",
-"event": "Price Reduced",
-"price": 197000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-12",
-"event": "Price Reduced",
-"price": 189900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home to this adorable two-story brick Colonial nestled in the heart of Pleasant Hills..... Offering timeless curb appeal and a traditional floor plan, this well-maintained residence features three comfortable bedrooms and plenty of living space for everyday living and entertaining. The main level boasts a welcoming formal living room, a formal dining room, and an eat-in kitchen perfect for casual family meals. A convenient first-floor powder room adds functionality, while the attached garage, located just off the kitchen, provides easy access and convenience. Upstairs, you'll find three bedrooms and a full bath, creating a comfortable retreat for family and guests. The unfinished basement offers abundant storage and endless possibilities for future finishing, while the expansive room beneath the garage provides additional space ideal for a workshop, hobby room, fitness area, or extra storage. Situated in a desirable location close to shopping, dining, parks, and major commuter routes and West Jefferson Hills Schools, this charming home combines classic character, practical living space, and outstanding potential. Don't miss the opportunity to make this delightful Colonial your own!",
-"broker_last_sale_date": "2006-08-08",
-"broker_last_sale_price": 100000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11325242",
@@ -333912,6 +333919,91 @@
 "dom_floor": 120,
 "dom_floor_date": "2026-12-07",
 "parid": "0160C00158000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/573-dawson-ave/pid_72523819/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1764829",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-07-15",
+"broker_original_price": 250000.0,
+"broker_price_cuts": 5,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 32,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1764829/a691DCFE4B334a8/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/4F99D6164E51480/full.webp",
+"https://m.cbhomes.com/p/716/1764829/a2b99c42A2894ef/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/79dd26221f814F8/full.webp",
+"https://m.cbhomes.com/p/716/1764829/B891d2735a8f4c3/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/957d6E574d52487/full.webp",
+"https://m.cbhomes.com/p/716/1764829/023EEb8a6AC246a/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/F84562B88a2B489/full.webp",
+"https://m.cbhomes.com/p/716/1764829/41aa8aA0A71B465/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/d423932745bA47d/full.webp",
+"https://m.cbhomes.com/p/716/1764829/d500922d1066433/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/76155a2cf3A944d/full.webp",
+"https://m.cbhomes.com/p/716/1764829/8540e369172e4a2/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/502e768Ba3874d4/full.webp",
+"https://m.cbhomes.com/p/716/1764829/3fFa86985275472/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/b69527dD043A4dF/full.webp",
+"https://m.cbhomes.com/p/716/1764829/C99557985A5D4E9/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/b620817aDD834eB/full.webp",
+"https://m.cbhomes.com/p/716/1764829/E6238E2aaf47440/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/3f88A0264B5D492/full.webp",
+"https://m.cbhomes.com/p/716/1764829/d71129aC838540a/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/D50883a91C7240C/full.webp",
+"https://m.cbhomes.com/p/716/1764829/F8645f679494424/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/Dde9DFbE0c094F1/full.webp",
+"https://m.cbhomes.com/p/716/1764829/BcDe551f03624AA/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/E8dD2Fd233314Ef/full.webp",
+"https://m.cbhomes.com/p/716/1764829/89ABebdF102d43b/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/Fcb3e98cfe474b4/full.webp",
+"https://m.cbhomes.com/p/716/1764829/3238b10aEB244D6/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/cF48Ca5b6aA14e1/full.webp",
+"https://m.cbhomes.com/p/716/1764829/376d5Ee15e7747C/full.webp",
+"https://m1.cbhomes.com/p/716/1764829/Ab93C34cF3494a7/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-07-15",
+"event": "Listed",
+"price": 250000.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-12",
+"event": "Price Reduced",
+"price": 245000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-04",
+"event": "Price Reduced",
+"price": 235000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-28",
+"event": "Price Reduced",
+"price": 225000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-18",
+"event": "Price Reduced",
+"price": 220000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-04",
+"event": "Price Reduced",
+"price": 200000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Classic architectural charm meets seamless contemporary design at 573 Dawson Avenue. From the covered front porch and handsome glass entryway, step inside a light-filled main level featuring soaring ceilings, durable modern flooring, and an open layout designed for effortless entertaining. The dining area, accented by a bay window and statement lighting, flows directly into a curated kitchen complete with white Shaker cabinetry, Venetian Calcutta Quartz countertops, premium stainless appliances, and matte black fixtures. A refreshed, full main-floor bath adds rare convenience.  Upstairs, the second level hosts two bright, spacious bedrooms and a spa-inspired full bath with subway tile and designer hardware. The finished third level offers a private primary or guest retreat with deep closets, an ultra-convenient dedicated laundry space, and a flexible bonus room ideal for a home office, dressing room, or studio. Outside, relax or entertain on the covered rear patio overlooking the private yard. Fully renovated and completely turn-key-schedule your private tour today.",
+"broker_last_sale_date": "2020-12-04",
+"broker_last_sale_price": 195000.0,
 "ideal_box": false,
 "municipality": "Bellevue",
 "neighborhood": "BELLEVUE BOROUGH",
@@ -334040,92 +334132,7 @@
 ],
 "address": "573 Dawson Ave",
 "list_price": 200000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/573-dawson-ave/pid_72523819/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1764829",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-07-15",
-"broker_original_price": 250000.0,
-"broker_price_cuts": 5,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 32,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1764829/a691DCFE4B334a8/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/4F99D6164E51480/full.webp",
-"https://m.cbhomes.com/p/716/1764829/a2b99c42A2894ef/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/79dd26221f814F8/full.webp",
-"https://m.cbhomes.com/p/716/1764829/B891d2735a8f4c3/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/957d6E574d52487/full.webp",
-"https://m.cbhomes.com/p/716/1764829/023EEb8a6AC246a/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/F84562B88a2B489/full.webp",
-"https://m.cbhomes.com/p/716/1764829/41aa8aA0A71B465/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/d423932745bA47d/full.webp",
-"https://m.cbhomes.com/p/716/1764829/d500922d1066433/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/76155a2cf3A944d/full.webp",
-"https://m.cbhomes.com/p/716/1764829/8540e369172e4a2/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/502e768Ba3874d4/full.webp",
-"https://m.cbhomes.com/p/716/1764829/3fFa86985275472/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/b69527dD043A4dF/full.webp",
-"https://m.cbhomes.com/p/716/1764829/C99557985A5D4E9/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/b620817aDD834eB/full.webp",
-"https://m.cbhomes.com/p/716/1764829/E6238E2aaf47440/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/3f88A0264B5D492/full.webp",
-"https://m.cbhomes.com/p/716/1764829/d71129aC838540a/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/D50883a91C7240C/full.webp",
-"https://m.cbhomes.com/p/716/1764829/F8645f679494424/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/Dde9DFbE0c094F1/full.webp",
-"https://m.cbhomes.com/p/716/1764829/BcDe551f03624AA/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/E8dD2Fd233314Ef/full.webp",
-"https://m.cbhomes.com/p/716/1764829/89ABebdF102d43b/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/Fcb3e98cfe474b4/full.webp",
-"https://m.cbhomes.com/p/716/1764829/3238b10aEB244D6/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/cF48Ca5b6aA14e1/full.webp",
-"https://m.cbhomes.com/p/716/1764829/376d5Ee15e7747C/full.webp",
-"https://m1.cbhomes.com/p/716/1764829/Ab93C34cF3494a7/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-07-15",
-"event": "Listed",
-"price": 250000.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-12",
-"event": "Price Reduced",
-"price": 245000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-04",
-"event": "Price Reduced",
-"price": 235000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-28",
-"event": "Price Reduced",
-"price": 225000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-18",
-"event": "Price Reduced",
-"price": 220000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-04",
-"event": "Price Reduced",
-"price": 200000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Classic architectural charm meets seamless contemporary design at 573 Dawson Avenue. From the covered front porch and handsome glass entryway, step inside a light-filled main level featuring soaring ceilings, durable modern flooring, and an open layout designed for effortless entertaining. The dining area, accented by a bay window and statement lighting, flows directly into a curated kitchen complete with white Shaker cabinetry, Venetian Calcutta Quartz countertops, premium stainless appliances, and matte black fixtures. A refreshed, full main-floor bath adds rare convenience.  Upstairs, the second level hosts two bright, spacious bedrooms and a spa-inspired full bath with subway tile and designer hardware. The finished third level offers a private primary or guest retreat with deep closets, an ultra-convenient dedicated laundry space, and a flexible bonus room ideal for a home office, dressing room, or studio. Outside, relax or entertain on the covered rear patio overlooking the private yard. Fully renovated and completely turn-key-schedule your private tour today.",
-"broker_last_sale_date": "2020-12-04",
-"broker_last_sale_price": 195000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11499807",
@@ -334153,6 +334160,88 @@
 "dom_floor": 150,
 "dom_floor_date": "2026-12-07",
 "parid": "0460N00146000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/2807-fayette-st/pid_72068221/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1759745",
+"broker_status": "Active",
+"broker_list_date": "2026-06-18",
+"broker_original_price": 84900.0,
+"broker_price_cuts": 4,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 37,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1759745/1573f04Da8Df44f/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/9C2a69e52CcB41D/full.webp",
+"https://m.cbhomes.com/p/716/1759745/04a9251E86884a0/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/BF405e1828f24F4/full.webp",
+"https://m.cbhomes.com/p/716/1759745/e360f9DA9a2842d/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/7DDE164E57d84d7/full.webp",
+"https://m.cbhomes.com/p/716/1759745/deB71844542249D/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/F70e7Ef8fA21462/full.webp",
+"https://m.cbhomes.com/p/716/1759745/15B62fccA2414B0/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/6B92476D3861401/full.webp",
+"https://m.cbhomes.com/p/716/1759745/1191c001D0264D3/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/c7FD21d6825d42b/full.webp",
+"https://m.cbhomes.com/p/716/1759745/FdCe3581E5dA419/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/56BB13aDdF294fe/full.webp",
+"https://m.cbhomes.com/p/716/1759745/fBF8628feac74df/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/84abA2e20De14d9/full.webp",
+"https://m.cbhomes.com/p/716/1759745/2DdD4E43cdE940a/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/67635528032c4BA/full.webp",
+"https://m.cbhomes.com/p/716/1759745/0c35E7c06925401/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/0d83A3073895484/full.webp",
+"https://m.cbhomes.com/p/716/1759745/624B88f4d372407/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/072E15Ae3873480/full.webp",
+"https://m.cbhomes.com/p/716/1759745/Ec588e8590734C6/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/3Bbd68ce1892411/full.webp",
+"https://m.cbhomes.com/p/716/1759745/640a1257B010431/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/8Dd4F222740140E/full.webp",
+"https://m.cbhomes.com/p/716/1759745/f9E789aD9b174D9/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/7932b63fC58d4D7/full.webp",
+"https://m.cbhomes.com/p/716/1759745/6a155b10eF6545d/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/E0133A8702534Da/full.webp",
+"https://m.cbhomes.com/p/716/1759745/75C6bb951a504bA/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/43Dc554683864F0/full.webp",
+"https://m.cbhomes.com/p/716/1759745/eAa1835726514c0/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/39646Ed3D52849c/full.webp",
+"https://m.cbhomes.com/p/716/1759745/96c88C9F6316474/full.webp",
+"https://m1.cbhomes.com/p/716/1759745/82b980D3839e49c/full.webp",
+"https://m.cbhomes.com/p/716/1759745/54e186166ED248D/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-06-18",
+"event": "Listed",
+"price": 84900.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-16",
+"event": "Price Reduced",
+"price": 79900.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-05",
+"event": "Price Reduced",
+"price": 69900.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-14",
+"event": "Price Reduced",
+"price": 63900.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-27",
+"event": "Price Reduced",
+"price": 59900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to this inviting McKeesport home located in the heart of southeastern Allegheny County. This property offers 2 bedrooms and 1 full bath,  a convenient location close to local shops, schools, parks, and major commuter routes, providing easy access to surrounding communities and downtown Pittsburgh. Inside, you'll find a functional layout with comfortable living spaces ready for your personal touch. Enjoy the charm of an established neighborhood with everyday conveniences nearby and strong potential for future value.",
 "ideal_box": true,
 "municipality": "8th Ward  - McKEESPORT",
 "neighborhood": "CITY OF MCKEESPORT",
@@ -334265,89 +334354,7 @@
 ],
 "address": "2807 Fayette St",
 "list_price": 59900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/2807-fayette-st/pid_72068221/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1759745",
-"broker_status": "Active",
-"broker_list_date": "2026-06-18",
-"broker_original_price": 84900.0,
-"broker_price_cuts": 4,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 37,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1759745/1573f04Da8Df44f/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/9C2a69e52CcB41D/full.webp",
-"https://m.cbhomes.com/p/716/1759745/04a9251E86884a0/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/BF405e1828f24F4/full.webp",
-"https://m.cbhomes.com/p/716/1759745/e360f9DA9a2842d/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/7DDE164E57d84d7/full.webp",
-"https://m.cbhomes.com/p/716/1759745/deB71844542249D/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/F70e7Ef8fA21462/full.webp",
-"https://m.cbhomes.com/p/716/1759745/15B62fccA2414B0/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/6B92476D3861401/full.webp",
-"https://m.cbhomes.com/p/716/1759745/1191c001D0264D3/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/c7FD21d6825d42b/full.webp",
-"https://m.cbhomes.com/p/716/1759745/FdCe3581E5dA419/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/56BB13aDdF294fe/full.webp",
-"https://m.cbhomes.com/p/716/1759745/fBF8628feac74df/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/84abA2e20De14d9/full.webp",
-"https://m.cbhomes.com/p/716/1759745/2DdD4E43cdE940a/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/67635528032c4BA/full.webp",
-"https://m.cbhomes.com/p/716/1759745/0c35E7c06925401/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/0d83A3073895484/full.webp",
-"https://m.cbhomes.com/p/716/1759745/624B88f4d372407/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/072E15Ae3873480/full.webp",
-"https://m.cbhomes.com/p/716/1759745/Ec588e8590734C6/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/3Bbd68ce1892411/full.webp",
-"https://m.cbhomes.com/p/716/1759745/640a1257B010431/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/8Dd4F222740140E/full.webp",
-"https://m.cbhomes.com/p/716/1759745/f9E789aD9b174D9/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/7932b63fC58d4D7/full.webp",
-"https://m.cbhomes.com/p/716/1759745/6a155b10eF6545d/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/E0133A8702534Da/full.webp",
-"https://m.cbhomes.com/p/716/1759745/75C6bb951a504bA/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/43Dc554683864F0/full.webp",
-"https://m.cbhomes.com/p/716/1759745/eAa1835726514c0/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/39646Ed3D52849c/full.webp",
-"https://m.cbhomes.com/p/716/1759745/96c88C9F6316474/full.webp",
-"https://m1.cbhomes.com/p/716/1759745/82b980D3839e49c/full.webp",
-"https://m.cbhomes.com/p/716/1759745/54e186166ED248D/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-06-18",
-"event": "Listed",
-"price": 84900.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-16",
-"event": "Price Reduced",
-"price": 79900.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-05",
-"event": "Price Reduced",
-"price": 69900.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-14",
-"event": "Price Reduced",
-"price": 63900.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-27",
-"event": "Price Reduced",
-"price": 59900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to this inviting McKeesport home located in the heart of southeastern Allegheny County. This property offers 2 bedrooms and 1 full bath,  a convenient location close to local shops, schools, parks, and major commuter routes, providing easy access to surrounding communities and downtown Pittsburgh. Inside, you'll find a functional layout with comfortable living spaces ready for your personal touch. Enjoy the charm of an established neighborhood with everyday conveniences nearby and strong potential for future value."
+"price_drop_total": 0
 },
 {
 "zpid": "11361682",
@@ -334375,6 +334382,105 @@
 "dom_floor": 150,
 "dom_floor_date": "2026-12-07",
 "parid": "0195M00022000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/scott-township-allegheny-county/348-vanadium-rd/pid_72435972/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1764190",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-07-10",
+"broker_original_price": 249900.0,
+"broker_price_cuts": 6,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 43,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1764190/c99A3BcBca794c1/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/ad174d697C834BF/full.webp",
+"https://m.cbhomes.com/p/716/1764190/20CF4f6046d1441/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/422F26af5fDc4EB/full.webp",
+"https://m.cbhomes.com/p/716/1764190/E7E03EfE878c451/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/4D201309B5b6431/full.webp",
+"https://m.cbhomes.com/p/716/1764190/757EF5fA33BE471/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/4A7f12AF615f43f/full.webp",
+"https://m.cbhomes.com/p/716/1764190/F920F43230d1467/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/57064aC8E9c547A/full.webp",
+"https://m.cbhomes.com/p/716/1764190/886740693399428/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/9BE46A7888b246F/full.webp",
+"https://m.cbhomes.com/p/716/1764190/844c8322f8594F7/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/97CE5744E8E241d/full.webp",
+"https://m.cbhomes.com/p/716/1764190/A8375AD3f749492/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/17Ae03Fda2354A9/full.webp",
+"https://m.cbhomes.com/p/716/1764190/B7dd4855B092447/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/376471Bf10F0471/full.webp",
+"https://m.cbhomes.com/p/716/1764190/EbBE4D0a21b84B9/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/87557013541240b/full.webp",
+"https://m.cbhomes.com/p/716/1764190/4b4b2617Cc7f41e/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/08f683D3B275461/full.webp",
+"https://m.cbhomes.com/p/716/1764190/d22cd1Fb51A8487/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/BB16474a2062453/full.webp",
+"https://m.cbhomes.com/p/716/1764190/7A43c9A0cdf64Fd/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/E1EDFf1ad9404FF/full.webp",
+"https://m.cbhomes.com/p/716/1764190/D24DA445e2044E1/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/3E288705fA72490/full.webp",
+"https://m.cbhomes.com/p/716/1764190/673F994476b34ec/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/7218B83986dB40F/full.webp",
+"https://m.cbhomes.com/p/716/1764190/19c586660A1d4B4/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/CcC5E799118647f/full.webp",
+"https://m.cbhomes.com/p/716/1764190/73027B408c5346a/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/cA54Dd521c0B46E/full.webp",
+"https://m.cbhomes.com/p/716/1764190/e97cF31A159443c/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/eFFfb9b9B1B14Fc/full.webp",
+"https://m.cbhomes.com/p/716/1764190/4f1918028CEe460/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/50968636c1124D8/full.webp",
+"https://m.cbhomes.com/p/716/1764190/32505CeeD0C146B/full.webp",
+"https://m1.cbhomes.com/p/716/1764190/9618661BA88E483/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-07-10",
+"event": "Listed",
+"price": 249900.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-15",
+"event": "Price Reduced",
+"price": 234900.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-19",
+"event": "Price Reduced",
+"price": 229900.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-01",
+"event": "Price Reduced",
+"price": 229899.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-13",
+"event": "Price Reduced",
+"price": 224900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-04",
+"event": "Price Reduced",
+"price": 219900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-04",
+"event": "Price Reduced",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 348 Vanadium Road! This move in ready Cape Cod has a convenient master on the main floor as well as a full bath. The open living/dining room concept makes entertaining a breeze. Updated kitchen with granite counters, stainless & black appliances.  Upstairs you will find 2 bedrooms and large hall closet. Each bedroom has access panels to additional storage. The large full basement was used as a playroom and has a full bath with walk in shower. Laundry Area has a retro repurposed stainless work/folding area with sink. Additional storage under basement steps. The integral garage also has a wall of shelving. This lovely cape has hardwood flooring throughout. Seller widened driveway to create additional parking pad and retaining wall 2017. New roof 2017, hot water tank 2019,1st floor windows replaced 2019.  Amazing park-like tabletop backyard. The yard has a patio area great for relaxing. Plenty of room for gardening or play. The storage shed is convenient storage for yard equipment, gardening tools, and outdoor sports equipment. Chartiers Valley school district. Close to shopping, 79, and commuter friendly as it is on the bus line. Come see all this home has to offer!",
+"broker_last_sale_date": "2018-03-05",
+"broker_last_sale_price": 120000.0,
 "ideal_box": true,
 "municipality": "Scott",
 "neighborhood": "SCOTT TOWNSHIP",
@@ -334527,106 +334633,7 @@
 ],
 "address": "348 Vanadium Rd",
 "list_price": 199900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/scott-township-allegheny-county/348-vanadium-rd/pid_72435972/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1764190",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-07-10",
-"broker_original_price": 249900.0,
-"broker_price_cuts": 6,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 43,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1764190/c99A3BcBca794c1/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/ad174d697C834BF/full.webp",
-"https://m.cbhomes.com/p/716/1764190/20CF4f6046d1441/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/422F26af5fDc4EB/full.webp",
-"https://m.cbhomes.com/p/716/1764190/E7E03EfE878c451/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/4D201309B5b6431/full.webp",
-"https://m.cbhomes.com/p/716/1764190/757EF5fA33BE471/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/4A7f12AF615f43f/full.webp",
-"https://m.cbhomes.com/p/716/1764190/F920F43230d1467/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/57064aC8E9c547A/full.webp",
-"https://m.cbhomes.com/p/716/1764190/886740693399428/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/9BE46A7888b246F/full.webp",
-"https://m.cbhomes.com/p/716/1764190/844c8322f8594F7/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/97CE5744E8E241d/full.webp",
-"https://m.cbhomes.com/p/716/1764190/A8375AD3f749492/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/17Ae03Fda2354A9/full.webp",
-"https://m.cbhomes.com/p/716/1764190/B7dd4855B092447/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/376471Bf10F0471/full.webp",
-"https://m.cbhomes.com/p/716/1764190/EbBE4D0a21b84B9/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/87557013541240b/full.webp",
-"https://m.cbhomes.com/p/716/1764190/4b4b2617Cc7f41e/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/08f683D3B275461/full.webp",
-"https://m.cbhomes.com/p/716/1764190/d22cd1Fb51A8487/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/BB16474a2062453/full.webp",
-"https://m.cbhomes.com/p/716/1764190/7A43c9A0cdf64Fd/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/E1EDFf1ad9404FF/full.webp",
-"https://m.cbhomes.com/p/716/1764190/D24DA445e2044E1/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/3E288705fA72490/full.webp",
-"https://m.cbhomes.com/p/716/1764190/673F994476b34ec/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/7218B83986dB40F/full.webp",
-"https://m.cbhomes.com/p/716/1764190/19c586660A1d4B4/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/CcC5E799118647f/full.webp",
-"https://m.cbhomes.com/p/716/1764190/73027B408c5346a/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/cA54Dd521c0B46E/full.webp",
-"https://m.cbhomes.com/p/716/1764190/e97cF31A159443c/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/eFFfb9b9B1B14Fc/full.webp",
-"https://m.cbhomes.com/p/716/1764190/4f1918028CEe460/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/50968636c1124D8/full.webp",
-"https://m.cbhomes.com/p/716/1764190/32505CeeD0C146B/full.webp",
-"https://m1.cbhomes.com/p/716/1764190/9618661BA88E483/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-07-10",
-"event": "Listed",
-"price": 249900.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-15",
-"event": "Price Reduced",
-"price": 234900.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-19",
-"event": "Price Reduced",
-"price": 229900.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-01",
-"event": "Price Reduced",
-"price": 229899.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-13",
-"event": "Price Reduced",
-"price": 224900.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-04",
-"event": "Price Reduced",
-"price": 219900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-04",
-"event": "Price Reduced",
-"price": 199900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 348 Vanadium Road! This move in ready Cape Cod has a convenient master on the main floor as well as a full bath. The open living/dining room concept makes entertaining a breeze. Updated kitchen with granite counters, stainless & black appliances.  Upstairs you will find 2 bedrooms and large hall closet. Each bedroom has access panels to additional storage. The large full basement was used as a playroom and has a full bath with walk in shower. Laundry Area has a retro repurposed stainless work/folding area with sink. Additional storage under basement steps. The integral garage also has a wall of shelving. This lovely cape has hardwood flooring throughout. Seller widened driveway to create additional parking pad and retaining wall 2017. New roof 2017, hot water tank 2019,1st floor windows replaced 2019.  Amazing park-like tabletop backyard. The yard has a patio area great for relaxing. Plenty of room for gardening or play. The storage shed is convenient storage for yard equipment, gardening tools, and outdoor sports equipment. Chartiers Valley school district. Close to shopping, 79, and commuter friendly as it is on the bus line. Come see all this home has to offer!",
-"broker_last_sale_date": "2018-03-05",
-"broker_last_sale_price": 120000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11511479",
@@ -334654,6 +334661,61 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-07",
 "parid": "0047M00012000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1700-haug-st/pid_70520115/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1747094",
+"broker_status": "Active",
+"broker_list_date": "2026-04-07",
+"broker_original_price": 100000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 32,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1747094/065E750806f7434/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/9fC8cd4F5D534a0/full.webp",
+"https://m.cbhomes.com/p/716/1747094/86D20B9b669041e/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/5341B86B1B57421/full.webp",
+"https://m.cbhomes.com/p/716/1747094/9Dc61C0fd2F5421/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/22e80b902796471/full.webp",
+"https://m.cbhomes.com/p/716/1747094/E2F5EADFc65F4E2/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/2E62d6fce3264a3/full.webp",
+"https://m.cbhomes.com/p/716/1747094/C7236239fBC8438/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/287E518860D145D/full.webp",
+"https://m.cbhomes.com/p/716/1747094/262A2fDFfF814d6/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/B01Ddb70FDB6405/full.webp",
+"https://m.cbhomes.com/p/716/1747094/054030706F3d437/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/294Eaf5294F0437/full.webp",
+"https://m.cbhomes.com/p/716/1747094/18BDB590db3c4Ec/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/cda7371EFd64419/full.webp",
+"https://m.cbhomes.com/p/716/1747094/b88eeE5124a246c/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/94f1CED14D684a4/full.webp",
+"https://m.cbhomes.com/p/716/1747094/Ad33073A220E45F/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/1863719404d5469/full.webp",
+"https://m.cbhomes.com/p/716/1747094/92cE8772fEc1466/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/0f2a4F0481e6477/full.webp",
+"https://m.cbhomes.com/p/716/1747094/Aa770e1129ba460/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/767DDD528ef7416/full.webp",
+"https://m.cbhomes.com/p/716/1747094/4C548eEe6C9c494/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/3a19297EeDbf4bF/full.webp",
+"https://m.cbhomes.com/p/716/1747094/000B2B9C37404a7/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/A516cC6558d741E/full.webp",
+"https://m.cbhomes.com/p/716/1747094/41Adf11fAB7a41b/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/8b7a7221c01a4e7/full.webp",
+"https://m.cbhomes.com/p/716/1747094/24C5812822f14F0/full.webp",
+"https://m1.cbhomes.com/p/716/1747094/b6683eBc15D3443/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-04-07",
+"event": "Listed",
+"price": 100000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Spacious two-story Colonial tucked away on a private lot in a peaceful residential neighborhood. The main level features a bright and inviting living room and dining room with updated flooring, a generously sized kitchen, and a full bath-perfect for everyday living and entertaining. Upstairs, you'll find three comfortable bedrooms (one is captive), an additional living area, a full bath, and a convenient laundry space, offering a flexible layout ideal for a variety of living arrangements. Previously used as a multifamily property, this home presents excellent potential for live-in or investment opportunities. Step outside to enjoy multiple decks and patio areas, providing abundant space for relaxing or hosting gatherings. The tiered landscaping creates a unique setting for gardening enthusiasts and outdoor enjoyment. Ideally located just minutes from PNC Park, North Side, and Downtown Pittsburgh, with easy access to shopping, dining, and entertainment.",
+"broker_last_sale_date": "2014-08-07",
+"broker_last_sale_price": 34900.0,
 "ideal_box": false,
 "municipality": "26th Ward - PITTSBURGH",
 "neighborhood": "WARD 26 - NORTHVIEW HEIGHTS",
@@ -334776,62 +334838,7 @@
 ],
 "address": "1700 Haug St",
 "list_price": 100000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1700-haug-st/pid_70520115/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1747094",
-"broker_status": "Active",
-"broker_list_date": "2026-04-07",
-"broker_original_price": 100000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 32,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1747094/065E750806f7434/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/9fC8cd4F5D534a0/full.webp",
-"https://m.cbhomes.com/p/716/1747094/86D20B9b669041e/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/5341B86B1B57421/full.webp",
-"https://m.cbhomes.com/p/716/1747094/9Dc61C0fd2F5421/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/22e80b902796471/full.webp",
-"https://m.cbhomes.com/p/716/1747094/E2F5EADFc65F4E2/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/2E62d6fce3264a3/full.webp",
-"https://m.cbhomes.com/p/716/1747094/C7236239fBC8438/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/287E518860D145D/full.webp",
-"https://m.cbhomes.com/p/716/1747094/262A2fDFfF814d6/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/B01Ddb70FDB6405/full.webp",
-"https://m.cbhomes.com/p/716/1747094/054030706F3d437/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/294Eaf5294F0437/full.webp",
-"https://m.cbhomes.com/p/716/1747094/18BDB590db3c4Ec/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/cda7371EFd64419/full.webp",
-"https://m.cbhomes.com/p/716/1747094/b88eeE5124a246c/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/94f1CED14D684a4/full.webp",
-"https://m.cbhomes.com/p/716/1747094/Ad33073A220E45F/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/1863719404d5469/full.webp",
-"https://m.cbhomes.com/p/716/1747094/92cE8772fEc1466/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/0f2a4F0481e6477/full.webp",
-"https://m.cbhomes.com/p/716/1747094/Aa770e1129ba460/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/767DDD528ef7416/full.webp",
-"https://m.cbhomes.com/p/716/1747094/4C548eEe6C9c494/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/3a19297EeDbf4bF/full.webp",
-"https://m.cbhomes.com/p/716/1747094/000B2B9C37404a7/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/A516cC6558d741E/full.webp",
-"https://m.cbhomes.com/p/716/1747094/41Adf11fAB7a41b/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/8b7a7221c01a4e7/full.webp",
-"https://m.cbhomes.com/p/716/1747094/24C5812822f14F0/full.webp",
-"https://m1.cbhomes.com/p/716/1747094/b6683eBc15D3443/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-04-07",
-"event": "Listed",
-"price": 100000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Spacious two-story Colonial tucked away on a private lot in a peaceful residential neighborhood. The main level features a bright and inviting living room and dining room with updated flooring, a generously sized kitchen, and a full bath-perfect for everyday living and entertaining. Upstairs, you'll find three comfortable bedrooms (one is captive), an additional living area, a full bath, and a convenient laundry space, offering a flexible layout ideal for a variety of living arrangements. Previously used as a multifamily property, this home presents excellent potential for live-in or investment opportunities. Step outside to enjoy multiple decks and patio areas, providing abundant space for relaxing or hosting gatherings. The tiered landscaping creates a unique setting for gardening enthusiasts and outdoor enjoyment. Ideally located just minutes from PNC Park, North Side, and Downtown Pittsburgh, with easy access to shopping, dining, and entertainment.",
-"broker_last_sale_date": "2014-08-07",
-"broker_last_sale_price": 34900.0
+"price_drop_total": 0
 },
 {
 "zpid": "11478883",
@@ -334859,6 +334866,67 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-07",
 "parid": "0419R00107000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1089-main-st/pid_70356419/",
+"broker_checked": "2026-12-07",
+"broker_mls": "1745454",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-03-27",
+"broker_original_price": 190000.0,
+"broker_price_cuts": 4,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 14,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1745454/eB2a68D4F9Ff480/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/c7b63F4693074d8/full.webp",
+"https://m.cbhomes.com/p/716/1745454/6E2168C4A8Bd439/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/cDFe31c3A4B94Fe/full.webp",
+"https://m.cbhomes.com/p/716/1745454/c399F4B76D76478/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/F9318Cc498C448E/full.webp",
+"https://m.cbhomes.com/p/716/1745454/8cDfA4761caa44B/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/Ab57E6b2b5B34A2/full.webp",
+"https://m.cbhomes.com/p/716/1745454/a53927A0eF6540c/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/974fB7062502439/full.webp",
+"https://m.cbhomes.com/p/716/1745454/14a558114817466/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/7F9881fCa0Dd49A/full.webp",
+"https://m.cbhomes.com/p/716/1745454/Fc015c8E10fc407/full.webp",
+"https://m1.cbhomes.com/p/716/1745454/3E97ADC561fE416/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-03-27",
+"event": "Listed",
+"price": 190000.0,
+"source": "MLS"
+},
+{
+"date": "2026-05-14",
+"event": "Price Reduced",
+"price": 185000.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-06",
+"event": "Price Reduced",
+"price": 182500.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-30",
+"event": "Price Reduced",
+"price": 177000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-03",
+"event": "Price Reduced",
+"price": 175000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This charming Main Street home is quite a value in a great area. The inviting living room greets you as you walk through the door & the high ceilings make the space feel very grand. The newly remodeled kitchen, with granite countertops & updated appliances, is waiting for you to bake or prepare a gourmet meal. The long, oversized breakfast bar can easily accommodate 5 stools. From your open concept kitchen, you will have a large room that you can flex as a dining area or living/lounge/entertainment space. The kitchen also has access to your backyard, which has a new privacy fence, room for entertaining & is ready for summer barbeques. There is new hardwood flooring throughout the 1st floor, new windows, new roof & new attic insulation which should help keep this home at a comfortable temperature all year long. The basement has possibilities for a variety of uses, whether for gaming, a workout area, home office or simply for storage, extra space is always useful. Situated in the very walkable community of Coraopolis, you will be steps away from many restaurants, salons, music stores, coffee shops, antique stores, ice cream parlor, diners, auto part stores & so much more. This area also holds different community events that all ages can enjoy throughout the year. Convenient to the Airport, major highways & downtown, you shouldn't need to travel far to find exactly what you're looking for.",
+"broker_last_sale_date": "2022-12-13",
+"broker_last_sale_price": 143500.0,
 "ideal_box": false,
 "municipality": "Coraopolis",
 "neighborhood": "81702",
@@ -335031,68 +335099,7 @@
 ],
 "address": "1089 Main St",
 "list_price": 175000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1089-main-st/pid_70356419/",
-"broker_checked": "2026-12-07",
-"broker_mls": "1745454",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-03-27",
-"broker_original_price": 190000.0,
-"broker_price_cuts": 4,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 14,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1745454/eB2a68D4F9Ff480/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/c7b63F4693074d8/full.webp",
-"https://m.cbhomes.com/p/716/1745454/6E2168C4A8Bd439/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/cDFe31c3A4B94Fe/full.webp",
-"https://m.cbhomes.com/p/716/1745454/c399F4B76D76478/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/F9318Cc498C448E/full.webp",
-"https://m.cbhomes.com/p/716/1745454/8cDfA4761caa44B/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/Ab57E6b2b5B34A2/full.webp",
-"https://m.cbhomes.com/p/716/1745454/a53927A0eF6540c/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/974fB7062502439/full.webp",
-"https://m.cbhomes.com/p/716/1745454/14a558114817466/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/7F9881fCa0Dd49A/full.webp",
-"https://m.cbhomes.com/p/716/1745454/Fc015c8E10fc407/full.webp",
-"https://m1.cbhomes.com/p/716/1745454/3E97ADC561fE416/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-03-27",
-"event": "Listed",
-"price": 190000.0,
-"source": "MLS"
-},
-{
-"date": "2026-05-14",
-"event": "Price Reduced",
-"price": 185000.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-06",
-"event": "Price Reduced",
-"price": 182500.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-30",
-"event": "Price Reduced",
-"price": 177000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-03",
-"event": "Price Reduced",
-"price": 175000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This charming Main Street home is quite a value in a great area. The inviting living room greets you as you walk through the door & the high ceilings make the space feel very grand. The newly remodeled kitchen, with granite countertops & updated appliances, is waiting for you to bake or prepare a gourmet meal. The long, oversized breakfast bar can easily accommodate 5 stools. From your open concept kitchen, you will have a large room that you can flex as a dining area or living/lounge/entertainment space. The kitchen also has access to your backyard, which has a new privacy fence, room for entertaining & is ready for summer barbeques. There is new hardwood flooring throughout the 1st floor, new windows, new roof & new attic insulation which should help keep this home at a comfortable temperature all year long. The basement has possibilities for a variety of uses, whether for gaming, a workout area, home office or simply for storage, extra space is always useful. Situated in the very walkable community of Coraopolis, you will be steps away from many restaurants, salons, music stores, coffee shops, antique stores, ice cream parlor, diners, auto part stores & so much more. This area also holds different community events that all ages can enjoy throughout the year. Convenient to the Airport, major highways & downtown, you shouldn't need to travel far to find exactly what you're looking for.",
-"broker_last_sale_date": "2022-12-13",
-"broker_last_sale_price": 143500.0
+"price_drop_total": 0
 }
 ]
 }
