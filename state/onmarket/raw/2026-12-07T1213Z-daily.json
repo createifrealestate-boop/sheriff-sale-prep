@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-07T12:13:39+00:00",
+"since": "2026-12-07T12:13:36Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"12 Ohio Ave, Glassport, PA 15045": {
+"rent": 1663,
+"comp_rent": null,
+"date": "2026-12-07",
+"note": null
+},
+"1599 Fallowfield Ave, Pittsburgh, PA 15216": {
+"rent": 1564,
+"comp_rent": null,
+"date": "2026-12-07",
+"note": null
+}
+}
+}
