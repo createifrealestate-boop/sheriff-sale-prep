@@ -1,0 +1,58 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-08T12:02:51+00:00",
+"since": "2026-12-08T12:02:43Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"573 Dawson Ave, Pittsburgh, PA 15202": {
+"rent": 1888,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"5142 Natrona Way, Pittsburgh, PA 15201": {
+"rent": 1482,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"1806 Ley St, Pittsburgh, PA 15212": {
+"rent": 1686,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"2807 Fayette St, McKeesport, PA 15132": {
+"rent": null,
+"comp_rent": 1300,
+"date": "2026-12-08",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"348 Vanadium Rd, Pittsburgh, PA 15243": {
+"rent": 2342,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"113 Montclair Ave, Pittsburgh, PA 15229": {
+"rent": 1416,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"813 Alberta Dr, West Mifflin, PA 15122": {
+"rent": 1434,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+},
+"152 W Marigold St, Homestead, PA 15120": {
+"rent": 1345,
+"comp_rent": null,
+"date": "2026-12-08",
+"note": null
+}
+}
+}
