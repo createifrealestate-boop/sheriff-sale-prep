@@ -65,7 +65,7 @@ def main():
                 elif b.get("type") == "tool_result" and b.get("tool_use_id"):
                     txt = text_of(b.get("content"))
                     # Large results are not inlined: the harness saves them to a file and leaves its path here.
-                    sm = re.search(r"Output has been saved to (\S+?\.(?:txt|json))", txt)
+                    sm = re.search(r"(?:Output has been saved to|[Oo]utput saved to:)\s*(\S+?\.(?:txt|json))", txt)
                     if sm and os.path.isfile(sm.group(1)) and os.path.realpath(sm.group(1)).startswith(
                             os.path.realpath(os.path.expanduser("~/.claude"))):
                         txt = open(sm.group(1), encoding="utf-8", errors="replace").read()
