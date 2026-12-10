@@ -1,0 +1,58 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-10T12:14:08+00:00",
+"since": "2026-12-10T12:14:01Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"249 James St, North Versailles, PA 15137": {
+"rent": 1145,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"2255 Almont St, Pittsburgh, PA 15210": {
+"rent": 1541,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"1909 Chapman St, Pittsburgh, PA 15215": {
+"rent": 1700,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"510 Jones St, Verona, PA 15147": {
+"rent": 1808,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"112 Black Hills Rd, Pittsburgh, PA 15239": {
+"rent": 1764,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"215 Clifton Ave, Pittsburgh, PA 15215": {
+"rent": 2191,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+},
+"2137 Village Dr, Pittsburgh, PA 15221": {
+"rent": null,
+"comp_rent": 1600,
+"date": "2026-12-10",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"215 Melvin Dr, Pittsburgh, PA 15236": {
+"rent": 1579,
+"comp_rent": null,
+"date": "2026-12-10",
+"note": null
+}
+}
+}
