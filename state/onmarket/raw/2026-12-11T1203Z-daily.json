@@ -1,0 +1,46 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-11T12:03:38+00:00",
+"since": "2026-12-11T12:03:32Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"749 Shawnee St, Pittsburgh, PA 15219": {
+"rent": 2018,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+},
+"1138 Ravine St, Homestead, PA 15120": {
+"rent": 1233,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+},
+"612 Corbin St, West Mifflin, PA 15122": {
+"rent": 1439,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+},
+"2023 Kendon Dr E, Pittsburgh, PA 15221": {
+"rent": 1728,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+},
+"140 Owendale Ave, Pittsburgh, PA 15227": {
+"rent": 1504,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+},
+"11010 Azalea Dr, Pittsburgh, PA 15235": {
+"rent": 1543,
+"comp_rent": null,
+"date": "2026-12-11",
+"note": null
+}
+}
+}
