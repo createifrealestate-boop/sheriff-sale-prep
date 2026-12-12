@@ -3645,5 +3645,11 @@
 "comp_rent": null,
 "date": "2026-12-11",
 "note": null
+},
+"11440003": {
+"rent": null,
+"comp_rent": 1200,
+"date": "2026-12-12",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
 }
 }

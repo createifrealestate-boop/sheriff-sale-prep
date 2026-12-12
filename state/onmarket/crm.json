@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-12T11:51:01+00:00",
+"updated_at": "2026-12-12T12:02:25+00:00",
 "last_sweep": "2026-12-10",
 "county_data": "2026-12-07",
 "active": 1416,
 "gone": 245,
 "scored": 1210,
-"new_today": 6
+"new_today": 0
 },
 "listings": [
 {
@@ -845,7 +845,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "96 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -1035,7 +1035,7 @@
 },
 "motivation_reasons": [
 "165 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ],
 "address": "1111 Soles St",
 "list_price": 60000,
@@ -2688,7 +2688,7 @@
 },
 "motivation_reasons": [
 "141 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -5497,7 +5497,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, tlc"
+"Listing says: as-is, needs work, tlc, vacant"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -9655,7 +9655,7 @@
 "motivation_reasons": [
 "Down 8% from $65,000 in 1 cut",
 "1 cut in the last 45 days (latest 11 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 60000,
@@ -10102,7 +10102,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, contractor special, handyman special, tlc"
+"Listing says: contractor special, handyman special, as-is, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 59000,
@@ -18542,7 +18542,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: investor special, handyman special, as-is"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -27361,7 +27361,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 5 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -68171,7 +68171,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: vacant, tlc"
+"Listing says: tlc, vacant"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -70629,7 +70629,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -72853,7 +72853,7 @@
 "Down 20% from $49,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 31 days ago)",
 "62 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "912 Summit St",
 "list_price": 39000,
@@ -74733,7 +74733,7 @@
 },
 "motivation_reasons": [
 "64 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -76051,7 +76051,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ],
 "address": "1149 Stowe Ave",
 "list_price": 33000,
@@ -123462,7 +123462,7 @@
 "Down 10% from $129,900 in 1 cut",
 "1 cut in the last 45 days (latest 18 days ago)",
 "66 days on the market",
-"Listing says: as-is, handyman special, contractor special, fixer upper"
+"Listing says: contractor special, handyman special, as-is, fixer upper"
 ],
 "address": "1303 Pennsylvania Ave",
 "list_price": 117500,
@@ -174337,7 +174337,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 28 days ago)",
 "132 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: investor special, handyman special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -190102,7 +190102,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "129 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -203256,7 +203256,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 11 days ago)",
 "170 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "721 Monongahela Ave",
 "list_price": 30000,
@@ -268971,7 +268971,7 @@
 },
 "motivation_reasons": [
 "339 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1303 Olivant St",
 "list_price": 33500,
@@ -302133,7 +302133,7 @@
 "motivation_reasons": [
 "Down 11% from $69,900 in 1 cut",
 "1 cut in the last 45 days (latest 14 days ago)",
-"Listing says: as-is, handyman special, tlc"
+"Listing says: handyman special, as-is, tlc"
 ],
 "address": "237 Traymore Ave",
 "list_price": 62000,
@@ -302413,7 +302413,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 14 days ago)",
-"Listing says: contractor special, as-is, handyman special, fixer upper, tlc"
+"Listing says: as-is, contractor special, handyman special, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -303496,7 +303496,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ],
 "address": "2614 Merwyn Ave",
 "list_price": 50000,
@@ -340670,7 +340670,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, seller will not repair",
+"Listing says: investor special, as-is, seller will not repair",
 "Owner bought it in 2018 for $1,026 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -348111,6 +348111,42 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0176M00235000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/396-center-st/pid_75084977/",
+"broker_checked": "2026-12-12",
+"broker_mls": "1786209",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 100000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 15,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786209/d75b723c589B450/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/3B735118821244d/full.webp",
+"https://m.cbhomes.com/p/716/1786209/7b431a5B50a3467/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/1ad0d4a98e4f41e/full.webp",
+"https://m.cbhomes.com/p/716/1786209/93dA44b8B44A415/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/9E58F94c6D484ad/full.webp",
+"https://m.cbhomes.com/p/716/1786209/bC761349e5e34bA/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/A360B04c4d804ae/full.webp",
+"https://m.cbhomes.com/p/716/1786209/9De488ad828f4D2/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/8A60C2E73F1f4e2/full.webp",
+"https://m.cbhomes.com/p/716/1786209/46646008fFEe4db/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/8002B29c8127430/full.webp",
+"https://m.cbhomes.com/p/716/1786209/b1C4F001510f45d/full.webp",
+"https://m1.cbhomes.com/p/716/1786209/9fD75E68d83442f/full.webp",
+"https://m.cbhomes.com/p/716/1786209/482EE21D112a4Ae/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 100000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Looking for your next solid investment or an affordable home to call your own?  Look no further!  This adorable cape cod could be for you.  This brick home is just the right size and only a block from the East End busway park and ride.  Talk about convenience!  Enough yard to garden and relax in but not overwhelming to maintain.  Inside enjoy a spacious living area and kitchen, an updated full bath and two bedrooms all on the main floor.  The expansive 3rd bedroom is upstairs and could be also be used for an office, game room or den.  The full basement has high ceilings and could be finished to add more living space.  This property is being sold as is, but have peace of mind with a newer (2025) roof!  A little sweat equity could go a long way here. Check out some of the virtually decluttered photos to help you imagine yourself there!",
 "ideal_box": true,
 "municipality": "Wilkinsburg",
 "neighborhood": "WILKINSBURG BOROUGH",
@@ -348241,43 +348277,7 @@
 ],
 "address": "396 Center St",
 "list_price": 100000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/396-center-st/pid_75084977/",
-"broker_checked": "2026-12-12",
-"broker_mls": "1786209",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 100000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 15,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786209/d75b723c589B450/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/3B735118821244d/full.webp",
-"https://m.cbhomes.com/p/716/1786209/7b431a5B50a3467/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/1ad0d4a98e4f41e/full.webp",
-"https://m.cbhomes.com/p/716/1786209/93dA44b8B44A415/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/9E58F94c6D484ad/full.webp",
-"https://m.cbhomes.com/p/716/1786209/bC761349e5e34bA/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/A360B04c4d804ae/full.webp",
-"https://m.cbhomes.com/p/716/1786209/9De488ad828f4D2/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/8A60C2E73F1f4e2/full.webp",
-"https://m.cbhomes.com/p/716/1786209/46646008fFEe4db/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/8002B29c8127430/full.webp",
-"https://m.cbhomes.com/p/716/1786209/b1C4F001510f45d/full.webp",
-"https://m1.cbhomes.com/p/716/1786209/9fD75E68d83442f/full.webp",
-"https://m.cbhomes.com/p/716/1786209/482EE21D112a4Ae/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 100000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Looking for your next solid investment or an affordable home to call your own?  Look no further!  This adorable cape cod could be for you.  This brick home is just the right size and only a block from the East End busway park and ride.  Talk about convenience!  Enough yard to garden and relax in but not overwhelming to maintain.  Inside enjoy a spacious living area and kitchen, an updated full bath and two bedrooms all on the main floor.  The expansive 3rd bedroom is upstairs and could be also be used for an office, game room or den.  The full basement has high ceilings and could be finished to add more living space.  This property is being sold as is, but have peace of mind with a newer (2025) roof!  A little sweat equity could go a long way here. Check out some of the virtually decluttered photos to help you imagine yourself there!"
+"price_drop_total": 0
 },
 {
 "zpid": "11440003",
@@ -348308,6 +348308,48 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0034D00016000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/915-eldora-pl/pid_75080567/",
+"broker_checked": "2026-12-12",
+"broker_mls": "1786089",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 65000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 19,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786089/6D1bA901b6774D6/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/AF5d33032CC34dD/full.webp",
+"https://m.cbhomes.com/p/716/1786089/54D0386454e3405/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/67A9AB794425478/full.webp",
+"https://m.cbhomes.com/p/716/1786089/E5038939236948F/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/58e59A64B0334a9/full.webp",
+"https://m.cbhomes.com/p/716/1786089/C0a13009fb1a48e/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/3B384cC1645D477/full.webp",
+"https://m.cbhomes.com/p/716/1786089/c10f85A3CA9A480/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/e8a889c0C5BC48D/full.webp",
+"https://m.cbhomes.com/p/716/1786089/91d64710AB954dc/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/92864dcf52314E0/full.webp",
+"https://m.cbhomes.com/p/716/1786089/9A9b77B953734f0/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/0A242DE0a2984D5/full.webp",
+"https://m.cbhomes.com/p/716/1786089/6cc4D12E360F4Af/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/E53dC1c9AFE144c/full.webp",
+"https://m.cbhomes.com/p/716/1786089/7C32dB8B8edd4C2/full.webp",
+"https://m1.cbhomes.com/p/716/1786089/268F4ecFBFDd472/full.webp",
+"https://m.cbhomes.com/p/716/1786089/b4B5d147240343e/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 65000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Value-add rehab opportunity at 915 Eldora Pl in Pittsburgh (15210) featuring 2 bedrooms, 1 bath, and 1,570 sq ft of living space ready for a full-scale renovation. With solid square footage and a functional layout, this property offers strong upside for investors or hands-on buyers looking to create a rental in a high-demand pocket. Buyer assumes all closing costs and both sides of the transfer tax.",
+"broker_last_sale_date": "2007-02-17",
+"broker_last_sale_price": 4000.0,
 "ideal_box": false,
 "municipality": "18th Ward - PITTSBURGH",
 "neighborhood": "11804",
@@ -348321,10 +348363,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: Beltzhoover",
 "sqft_used": 1570,
+"rent_comp": 1200,
 "hud_rent": 1430,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15210, 2BR $1,430. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1430,
+"rent_source": "Zillow nearby rentals (no Rent Zestimate)",
+"rent_est": 1200,
 "county_arv": 141500.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 4,
@@ -348403,28 +348446,28 @@
 "mao_flip_60k": -31511,
 "property_tax": 645,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $24,300 assessed",
-"brrrr_cash_left": 61802,
-"brrrr_score": 18,
-"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
-"refi_cash_flow": 209,
-"refi_dscr": 1.8,
+"brrrr_cash_left": 78663,
+"brrrr_score": 0,
+"refi_terms": "65% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 201,
+"refi_dscr": 1.88,
 "refi_ok": true,
-"mao_brrrr_0k": 2163,
-"mao_brrrr_15k": 15836,
-"mao_brrrr_30k": 29510,
+"mao_brrrr_0k": -13207,
+"mao_brrrr_15k": 466,
+"mao_brrrr_30k": 14140,
 "offer_price": 58500.0,
-"priority_score": 18,
+"priority_score": 10,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 8.1,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $130,200 (county sales x 92% (medium confidence); $209,767 by size-adjusted price, $73,164 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 97%). Offer $58,500 (90% of $65,000 list); rehab $70,600 (Medium, $45/sqft: county condition fair; listing says \"renovated\"; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $1,462 (buyer's half of 5.0%). At the offer: flip profit $-38,742 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $209/mo, $61,802 left (BRRRR score 18). MAO flip $-4,164 / $-17,838 / $-31,511; MAO BRRRR $2,163 / $15,836 / $29,510. Points: BRRRR 8/45, flip 0/35, confidence 10/20. Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $130,200 (county sales x 92% (medium confidence); $209,767 by size-adjusted price, $73,164 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 97%). Offer $58,500 (90% of $65,000 list); rehab $70,600 (Medium, $45/sqft: county condition fair; listing says \"renovated\"; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $1,462 (buyer's half of 5.0%). At the offer: flip profit $-38,742 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $78,663 left (BRRRR score 0). MAO flip $-4,164 / $-17,838 / $-31,511; MAO BRRRR $-13,207 / $466 / $14,140. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,200/mo: Zillow nearby rentals (no Rent Zestimate).",
 "motivation_score": 17,
 "motivation_points": {
 "owner": 12,
@@ -348436,49 +348479,7 @@
 ],
 "address": "915 Eldora Pl",
 "list_price": 65000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/915-eldora-pl/pid_75080567/",
-"broker_checked": "2026-12-12",
-"broker_mls": "1786089",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 65000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 19,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786089/6D1bA901b6774D6/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/AF5d33032CC34dD/full.webp",
-"https://m.cbhomes.com/p/716/1786089/54D0386454e3405/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/67A9AB794425478/full.webp",
-"https://m.cbhomes.com/p/716/1786089/E5038939236948F/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/58e59A64B0334a9/full.webp",
-"https://m.cbhomes.com/p/716/1786089/C0a13009fb1a48e/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/3B384cC1645D477/full.webp",
-"https://m.cbhomes.com/p/716/1786089/c10f85A3CA9A480/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/e8a889c0C5BC48D/full.webp",
-"https://m.cbhomes.com/p/716/1786089/91d64710AB954dc/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/92864dcf52314E0/full.webp",
-"https://m.cbhomes.com/p/716/1786089/9A9b77B953734f0/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/0A242DE0a2984D5/full.webp",
-"https://m.cbhomes.com/p/716/1786089/6cc4D12E360F4Af/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/E53dC1c9AFE144c/full.webp",
-"https://m.cbhomes.com/p/716/1786089/7C32dB8B8edd4C2/full.webp",
-"https://m1.cbhomes.com/p/716/1786089/268F4ecFBFDd472/full.webp",
-"https://m.cbhomes.com/p/716/1786089/b4B5d147240343e/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 65000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Value-add rehab opportunity at 915 Eldora Pl in Pittsburgh (15210) featuring 2 bedrooms, 1 bath, and 1,570 sq ft of living space ready for a full-scale renovation. With solid square footage and a functional layout, this property offers strong upside for investors or hands-on buyers looking to create a rental in a high-demand pocket. Buyer assumes all closing costs and both sides of the transfer tax.",
-"broker_last_sale_date": "2007-02-17",
-"broker_last_sale_price": 4000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11582782",
@@ -348505,46 +348506,6 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0067P00112000000",
-"ideal_box": false,
-"municipality": "28th Ward - PITTSBURGH",
-"neighborhood": "12803",
-"units": 4,
-"year_built": 1910.0,
-"county_sqft": 3416.0,
-"county_beds": 7.0,
-"condition": "POOR",
-"assessed_value": 46600.0,
-"last_sale_price": 52000.0,
-"homestead": false,
-"area_name": "Pittsburgh: East Carnegie",
-"sqft_used": 3416.0,
-"hud_rent": 5320,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15106, 2BR $1,330 x 4 units (6 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 5320,
-"county_arv_note": "too few comparable sales nearby",
-"danger_points": -15,
-"danger_reasons": [
-"county rates it poor (-15)"
-],
-"area_flip_rate": 0.0247,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
-"needs_arv": true,
-"property_tax": 1238,
-"property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $46,600 assessed",
-"motivation_score": 4,
-"motivation_points": {
-"words": 4
-},
-"motivation_reasons": [
-"Listing says: vacant"
-],
-"address": "712 Idlewood Ave",
-"list_price": 175000,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/712-idlewood-ave/pid_75077694/",
 "broker_checked": "2026-12-12",
 "broker_mls": "1785953",
@@ -348591,7 +348552,47 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Excellent value-add investment opportunity in the heart of  East Carnegie, conveniently located just 10 minutes from Downtown Pittsburgh! This multifamily building features five existing units, with current permitted occupancy for four units. Three units are currently occupied, providing immediate rental income while improvements are made to the remainder of the property. The vacant units and portions of the exterior are in need of renovation, making this an ideal opportunity for an investor, contractor, or handyman looking to build equity and increase future rental income. Conveniently located near major highways, public transportation, shopping, restaurants, and all that Carnegie has to offer. With existing rental income and significant upside potential, this property presents a great opportunity to add value to your investment portfolio."
+"broker_remarks": "Excellent value-add investment opportunity in the heart of  East Carnegie, conveniently located just 10 minutes from Downtown Pittsburgh! This multifamily building features five existing units, with current permitted occupancy for four units. Three units are currently occupied, providing immediate rental income while improvements are made to the remainder of the property. The vacant units and portions of the exterior are in need of renovation, making this an ideal opportunity for an investor, contractor, or handyman looking to build equity and increase future rental income. Conveniently located near major highways, public transportation, shopping, restaurants, and all that Carnegie has to offer. With existing rental income and significant upside potential, this property presents a great opportunity to add value to your investment portfolio.",
+"ideal_box": false,
+"municipality": "28th Ward - PITTSBURGH",
+"neighborhood": "12803",
+"units": 4,
+"year_built": 1910.0,
+"county_sqft": 3416.0,
+"county_beds": 7.0,
+"condition": "POOR",
+"assessed_value": 46600.0,
+"last_sale_price": 52000.0,
+"homestead": false,
+"area_name": "Pittsburgh: East Carnegie",
+"sqft_used": 3416.0,
+"hud_rent": 5320,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15106, 2BR $1,330 x 4 units (6 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 5320,
+"county_arv_note": "too few comparable sales nearby",
+"danger_points": -15,
+"danger_reasons": [
+"county rates it poor (-15)"
+],
+"area_flip_rate": 0.0247,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
+"needs_arv": true,
+"property_tax": 1238,
+"property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $46,600 assessed",
+"motivation_score": 4,
+"motivation_points": {
+"words": 4
+},
+"motivation_reasons": [
+"Listing says: vacant"
+],
+"address": "712 Idlewood Ave",
+"list_price": 175000,
+"price_drop_total": 0
 },
 {
 "zpid": "11372400",
@@ -348619,6 +348620,65 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0221D00310000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/9-reese-ave/pid_75084972/",
+"broker_checked": "2026-12-12",
+"broker_mls": "1785793",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 129999.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 36,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1785793/e0e0138655f74D5/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/F077Df5481334A0/full.webp",
+"https://m.cbhomes.com/p/716/1785793/015B03c9aa3B4A4/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/c5e8CeA5e70f4ff/full.webp",
+"https://m.cbhomes.com/p/716/1785793/23F77F772eb24ab/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/350c1c5f6c114Fe/full.webp",
+"https://m.cbhomes.com/p/716/1785793/7385F9aE4a6047b/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/5ea0A31C755a4ba/full.webp",
+"https://m.cbhomes.com/p/716/1785793/A10C2e41c83c426/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/39D843eF4f654D1/full.webp",
+"https://m.cbhomes.com/p/716/1785793/31E470f6cE95454/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/530a4Ac045B846A/full.webp",
+"https://m.cbhomes.com/p/716/1785793/8fEFf1f9e942439/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/5F1e03707F5d44e/full.webp",
+"https://m.cbhomes.com/p/716/1785793/474D22683885435/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/B9840209b5de4fA/full.webp",
+"https://m.cbhomes.com/p/716/1785793/5Db9dC4DcBc444b/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/d0CA64c921904C0/full.webp",
+"https://m.cbhomes.com/p/716/1785793/aC41D8de4df04e3/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/85Bf007B3AA1446/full.webp",
+"https://m.cbhomes.com/p/716/1785793/BE9f9B92D2AD412/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/50B6Aa525684439/full.webp",
+"https://m.cbhomes.com/p/716/1785793/4923E1601a3A4F5/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/583Db3341d964F1/full.webp",
+"https://m.cbhomes.com/p/716/1785793/3e008A448a0f407/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/45B4eb048F9e4C3/full.webp",
+"https://m.cbhomes.com/p/716/1785793/E6e27021a30A4D1/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/4556dE4C28114A4/full.webp",
+"https://m.cbhomes.com/p/716/1785793/b8F60a167D3a41D/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/8b6867f1D8764f8/full.webp",
+"https://m.cbhomes.com/p/716/1785793/7F0f2BCdBde24dc/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/6bB0Cf43299d431/full.webp",
+"https://m.cbhomes.com/p/716/1785793/065CA3668CEE495/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/1888Dc16F49840D/full.webp",
+"https://m.cbhomes.com/p/716/1785793/Ce1C7bD43bA74C8/full.webp",
+"https://m1.cbhomes.com/p/716/1785793/4B5E10DB9b404A0/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 129999.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Check out this gem located in the Shaler area of Pittsburgh!. This unique home offers 4 Bedrooms and 2 full baths. Prime Location just off route 8 and minutes from downtown Pittsburgh and the north shore! If your looking for a great DIY or investment opportunity for a good cosmetic flip or buy and hold, this is a great home for you!",
+"broker_last_sale_date": "2006-07-17",
+"broker_last_sale_price": 98000.0,
 "ideal_box": false,
 "municipality": "Shaler",
 "neighborhood": "81201",
@@ -348679,66 +348739,7 @@
 ],
 "address": "9 Reese Ave",
 "list_price": 129999,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/9-reese-ave/pid_75084972/",
-"broker_checked": "2026-12-12",
-"broker_mls": "1785793",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 129999.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 36,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1785793/e0e0138655f74D5/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/F077Df5481334A0/full.webp",
-"https://m.cbhomes.com/p/716/1785793/015B03c9aa3B4A4/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/c5e8CeA5e70f4ff/full.webp",
-"https://m.cbhomes.com/p/716/1785793/23F77F772eb24ab/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/350c1c5f6c114Fe/full.webp",
-"https://m.cbhomes.com/p/716/1785793/7385F9aE4a6047b/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/5ea0A31C755a4ba/full.webp",
-"https://m.cbhomes.com/p/716/1785793/A10C2e41c83c426/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/39D843eF4f654D1/full.webp",
-"https://m.cbhomes.com/p/716/1785793/31E470f6cE95454/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/530a4Ac045B846A/full.webp",
-"https://m.cbhomes.com/p/716/1785793/8fEFf1f9e942439/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/5F1e03707F5d44e/full.webp",
-"https://m.cbhomes.com/p/716/1785793/474D22683885435/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/B9840209b5de4fA/full.webp",
-"https://m.cbhomes.com/p/716/1785793/5Db9dC4DcBc444b/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/d0CA64c921904C0/full.webp",
-"https://m.cbhomes.com/p/716/1785793/aC41D8de4df04e3/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/85Bf007B3AA1446/full.webp",
-"https://m.cbhomes.com/p/716/1785793/BE9f9B92D2AD412/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/50B6Aa525684439/full.webp",
-"https://m.cbhomes.com/p/716/1785793/4923E1601a3A4F5/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/583Db3341d964F1/full.webp",
-"https://m.cbhomes.com/p/716/1785793/3e008A448a0f407/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/45B4eb048F9e4C3/full.webp",
-"https://m.cbhomes.com/p/716/1785793/E6e27021a30A4D1/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/4556dE4C28114A4/full.webp",
-"https://m.cbhomes.com/p/716/1785793/b8F60a167D3a41D/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/8b6867f1D8764f8/full.webp",
-"https://m.cbhomes.com/p/716/1785793/7F0f2BCdBde24dc/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/6bB0Cf43299d431/full.webp",
-"https://m.cbhomes.com/p/716/1785793/065CA3668CEE495/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/1888Dc16F49840D/full.webp",
-"https://m.cbhomes.com/p/716/1785793/Ce1C7bD43bA74C8/full.webp",
-"https://m1.cbhomes.com/p/716/1785793/4B5E10DB9b404A0/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 129999.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Check out this gem located in the Shaler area of Pittsburgh!. This unique home offers 4 Bedrooms and 2 full baths. Prime Location just off route 8 and minutes from downtown Pittsburgh and the north shore! If your looking for a great DIY or investment opportunity for a good cosmetic flip or buy and hold, this is a great home for you!",
-"broker_last_sale_date": "2006-07-17",
-"broker_last_sale_price": 98000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11427752",
@@ -348769,6 +348770,61 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0311M00124000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/421-glencoe-dr/pid_75075093/",
+"broker_checked": "2026-12-12",
+"broker_mls": "1785904",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 159900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 32,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1785904/8233980C1ddf4a4/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/555178866aa1491/full.webp",
+"https://m.cbhomes.com/p/716/1785904/440b355A4b144C0/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/Df301476096F45e/full.webp",
+"https://m.cbhomes.com/p/716/1785904/03048604cc6647b/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/A2912835fDc048b/full.webp",
+"https://m.cbhomes.com/p/716/1785904/7Bf31261E8B248B/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/13b1fE4AF99241F/full.webp",
+"https://m.cbhomes.com/p/716/1785904/2Da110D4D43b49c/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/5A4F4CeD32Bc4bf/full.webp",
+"https://m.cbhomes.com/p/716/1785904/4213eC1e725E425/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/F12b5D4d0F0e4C5/full.webp",
+"https://m.cbhomes.com/p/716/1785904/279be64e7527430/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/E9a2c316706344c/full.webp",
+"https://m.cbhomes.com/p/716/1785904/84F6Cc8aaED5439/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/Ed33a4FE3198401/full.webp",
+"https://m.cbhomes.com/p/716/1785904/D9905f9eEE39404/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/0cdd21E07410449/full.webp",
+"https://m.cbhomes.com/p/716/1785904/Ec2140A07a8A478/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/e708a421D0F94fA/full.webp",
+"https://m.cbhomes.com/p/716/1785904/833DF28d1B144b1/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/D7a9814bD6d040c/full.webp",
+"https://m.cbhomes.com/p/716/1785904/DeefB41d7eE742F/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/48181B74A4464Ee/full.webp",
+"https://m.cbhomes.com/p/716/1785904/8298424E0D814C8/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/b23a7c3FCCAE455/full.webp",
+"https://m.cbhomes.com/p/716/1785904/e8019A9C234C446/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/8027c8ad4D364E3/full.webp",
+"https://m.cbhomes.com/p/716/1785904/53B8B429EBa8489/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/6005e5009d9041e/full.webp",
+"https://m.cbhomes.com/p/716/1785904/6C63e07d130c4D7/full.webp",
+"https://m1.cbhomes.com/p/716/1785904/ae77B3f686A446A/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 159900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Adorable, Move In Ready, and Waiting to Welcome You Home! This charming level entry ranch offers comfortable living, a welcoming feel, and the perfect combination of convenience and extra living space. A covered front porch sets the tone as you step inside this tastefully appointed home. The bright and inviting living room flows seamlessly into the dining area and kitchen, creating an open layout that's perfect for everyday living, entertaining, or gathering with family and friends. The primary bedroom features TWO closets, offering plenty of storage, while the second bedroom showcases a beautiful wood accent wall that creates a warm and relaxing atmosphere. Need more room to spread out? Head downstairs to the spacious lower-level game room! Whether you're cheering on your favorite team on game day, creating a playroom, setting up a craft room or home gym, or simply looking for a quiet place to unwind, this space offers endless possibilities. The lower level also includes a convenient laundry and storage area, along with walkout access to the rear yard. And don't overlook the oversized one-car integral garage! There's plenty of room for your vehicle PLUS additional storage. If you're looking for easy one-level living with bonus space to entertain, relax, and enjoy, this adorable ranch checks all the boxes. Come see it and imagine calling it HOME!",
+"broker_last_sale_date": "2017-12-01",
+"broker_last_sale_price": 68000.0,
 "ideal_box": true,
 "municipality": "West Mifflin",
 "neighborhood": "WEST MIFFLIN BOROUGH",
@@ -348888,62 +348944,7 @@
 "motivation_reasons": [],
 "address": "421 Glencoe Dr",
 "list_price": 159900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/421-glencoe-dr/pid_75075093/",
-"broker_checked": "2026-12-12",
-"broker_mls": "1785904",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 159900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 32,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1785904/8233980C1ddf4a4/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/555178866aa1491/full.webp",
-"https://m.cbhomes.com/p/716/1785904/440b355A4b144C0/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/Df301476096F45e/full.webp",
-"https://m.cbhomes.com/p/716/1785904/03048604cc6647b/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/A2912835fDc048b/full.webp",
-"https://m.cbhomes.com/p/716/1785904/7Bf31261E8B248B/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/13b1fE4AF99241F/full.webp",
-"https://m.cbhomes.com/p/716/1785904/2Da110D4D43b49c/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/5A4F4CeD32Bc4bf/full.webp",
-"https://m.cbhomes.com/p/716/1785904/4213eC1e725E425/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/F12b5D4d0F0e4C5/full.webp",
-"https://m.cbhomes.com/p/716/1785904/279be64e7527430/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/E9a2c316706344c/full.webp",
-"https://m.cbhomes.com/p/716/1785904/84F6Cc8aaED5439/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/Ed33a4FE3198401/full.webp",
-"https://m.cbhomes.com/p/716/1785904/D9905f9eEE39404/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/0cdd21E07410449/full.webp",
-"https://m.cbhomes.com/p/716/1785904/Ec2140A07a8A478/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/e708a421D0F94fA/full.webp",
-"https://m.cbhomes.com/p/716/1785904/833DF28d1B144b1/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/D7a9814bD6d040c/full.webp",
-"https://m.cbhomes.com/p/716/1785904/DeefB41d7eE742F/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/48181B74A4464Ee/full.webp",
-"https://m.cbhomes.com/p/716/1785904/8298424E0D814C8/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/b23a7c3FCCAE455/full.webp",
-"https://m.cbhomes.com/p/716/1785904/e8019A9C234C446/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/8027c8ad4D364E3/full.webp",
-"https://m.cbhomes.com/p/716/1785904/53B8B429EBa8489/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/6005e5009d9041e/full.webp",
-"https://m.cbhomes.com/p/716/1785904/6C63e07d130c4D7/full.webp",
-"https://m1.cbhomes.com/p/716/1785904/ae77B3f686A446A/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 159900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Adorable, Move In Ready, and Waiting to Welcome You Home! This charming level entry ranch offers comfortable living, a welcoming feel, and the perfect combination of convenience and extra living space. A covered front porch sets the tone as you step inside this tastefully appointed home. The bright and inviting living room flows seamlessly into the dining area and kitchen, creating an open layout that's perfect for everyday living, entertaining, or gathering with family and friends. The primary bedroom features TWO closets, offering plenty of storage, while the second bedroom showcases a beautiful wood accent wall that creates a warm and relaxing atmosphere. Need more room to spread out? Head downstairs to the spacious lower-level game room! Whether you're cheering on your favorite team on game day, creating a playroom, setting up a craft room or home gym, or simply looking for a quiet place to unwind, this space offers endless possibilities. The lower level also includes a convenient laundry and storage area, along with walkout access to the rear yard. And don't overlook the oversized one-car integral garage! There's plenty of room for your vehicle PLUS additional storage. If you're looking for easy one-level living with bonus space to entertain, relax, and enjoy, this adorable ranch checks all the boxes. Come see it and imagine calling it HOME!",
-"broker_last_sale_date": "2017-12-01",
-"broker_last_sale_price": 68000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11297065",
@@ -348974,6 +348975,61 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-12",
 "parid": "0133S00252000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/820-brierly-ln/pid_75087202/",
+"broker_checked": "2026-12-12",
+"broker_mls": "1786044",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 169000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 32,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786044/4666D3792EA74fd/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/2810Ec41De6D452/full.webp",
+"https://m.cbhomes.com/p/716/1786044/41eB57Db616d41f/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/5Ec8CadacCED424/full.webp",
+"https://m.cbhomes.com/p/716/1786044/12CBB963a606493/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/4c7848A45691483/full.webp",
+"https://m.cbhomes.com/p/716/1786044/4234a63545cf430/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/670BbD45A337416/full.webp",
+"https://m.cbhomes.com/p/716/1786044/9412002323cB439/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/5aE219e74f40443/full.webp",
+"https://m.cbhomes.com/p/716/1786044/9cC7EDCaC1d34C8/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/a48ea979Ad75470/full.webp",
+"https://m.cbhomes.com/p/716/1786044/4cF59d1EC85A4F7/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/250B92674BD7442/full.webp",
+"https://m.cbhomes.com/p/716/1786044/b48d78351e2A4ef/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/F903655720724E4/full.webp",
+"https://m.cbhomes.com/p/716/1786044/87C4440c57bF4e4/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/E4EBB160d67647f/full.webp",
+"https://m.cbhomes.com/p/716/1786044/378F7Cf3a5614F3/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/c73137aFE5EF4f5/full.webp",
+"https://m.cbhomes.com/p/716/1786044/9Ff76415131e421/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/8FAcF549f755462/full.webp",
+"https://m.cbhomes.com/p/716/1786044/E1e7505B4DDc47A/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/d2e4adfB020E461/full.webp",
+"https://m.cbhomes.com/p/716/1786044/C19C196acCC3418/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/80AEC5Db58D545F/full.webp",
+"https://m.cbhomes.com/p/716/1786044/CF8Ec86f7A164De/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/a80c7370a1044C3/full.webp",
+"https://m.cbhomes.com/p/716/1786044/38c9145E770B497/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/7ae49427d092437/full.webp",
+"https://m.cbhomes.com/p/716/1786044/4DE54C70F6FF4eA/full.webp",
+"https://m1.cbhomes.com/p/716/1786044/189BCC796350493/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 169000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Conveniently located near the West Mifflin school and The Waterfront in Homestead, this spacious brick two-story home offers plenty of room and endless possibilities! The main level features hardwood floors in the living and dining rooms, an expanded kitchen with ample cabinetry and counter space, open to a large family room with a wood-burning fireplace and access to the rear deck. Upstairs, you'll find two generously sized bedrooms and a full bath. The finished lower level offers additional living space, a half bath, storage, and an integral two-car garage. Enjoy outdoor living with covered front and side porches, a rear deck, and an in-ground swimming pool perfect for summer entertaining. Make this home your own with a little TLC!",
+"broker_last_sale_date": "2024-03-02",
+"broker_last_sale_price": 165000.0,
 "ideal_box": false,
 "municipality": "West Mifflin",
 "neighborhood": "WEST MIFFLIN BOROUGH",
@@ -349116,62 +349172,7 @@
 ],
 "address": "820 Brierly Ln",
 "list_price": 169000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/820-brierly-ln/pid_75087202/",
-"broker_checked": "2026-12-12",
-"broker_mls": "1786044",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 169000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 32,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786044/4666D3792EA74fd/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/2810Ec41De6D452/full.webp",
-"https://m.cbhomes.com/p/716/1786044/41eB57Db616d41f/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/5Ec8CadacCED424/full.webp",
-"https://m.cbhomes.com/p/716/1786044/12CBB963a606493/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/4c7848A45691483/full.webp",
-"https://m.cbhomes.com/p/716/1786044/4234a63545cf430/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/670BbD45A337416/full.webp",
-"https://m.cbhomes.com/p/716/1786044/9412002323cB439/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/5aE219e74f40443/full.webp",
-"https://m.cbhomes.com/p/716/1786044/9cC7EDCaC1d34C8/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/a48ea979Ad75470/full.webp",
-"https://m.cbhomes.com/p/716/1786044/4cF59d1EC85A4F7/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/250B92674BD7442/full.webp",
-"https://m.cbhomes.com/p/716/1786044/b48d78351e2A4ef/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/F903655720724E4/full.webp",
-"https://m.cbhomes.com/p/716/1786044/87C4440c57bF4e4/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/E4EBB160d67647f/full.webp",
-"https://m.cbhomes.com/p/716/1786044/378F7Cf3a5614F3/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/c73137aFE5EF4f5/full.webp",
-"https://m.cbhomes.com/p/716/1786044/9Ff76415131e421/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/8FAcF549f755462/full.webp",
-"https://m.cbhomes.com/p/716/1786044/E1e7505B4DDc47A/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/d2e4adfB020E461/full.webp",
-"https://m.cbhomes.com/p/716/1786044/C19C196acCC3418/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/80AEC5Db58D545F/full.webp",
-"https://m.cbhomes.com/p/716/1786044/CF8Ec86f7A164De/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/a80c7370a1044C3/full.webp",
-"https://m.cbhomes.com/p/716/1786044/38c9145E770B497/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/7ae49427d092437/full.webp",
-"https://m.cbhomes.com/p/716/1786044/4DE54C70F6FF4eA/full.webp",
-"https://m1.cbhomes.com/p/716/1786044/189BCC796350493/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 169000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Conveniently located near the West Mifflin school and The Waterfront in Homestead, this spacious brick two-story home offers plenty of room and endless possibilities! The main level features hardwood floors in the living and dining rooms, an expanded kitchen with ample cabinetry and counter space, open to a large family room with a wood-burning fireplace and access to the rear deck. Upstairs, you'll find two generously sized bedrooms and a full bath. The finished lower level offers additional living space, a half bath, storage, and an integral two-car garage. Enjoy outdoor living with covered front and side porches, a rear deck, and an in-ground swimming pool perfect for summer entertaining. Make this home your own with a little TLC!",
-"broker_last_sale_date": "2024-03-02",
-"broker_last_sale_price": 165000.0
+"price_drop_total": 0
 }
 ]
 }
