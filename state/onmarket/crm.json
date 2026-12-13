@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-13T11:51:02+00:00",
+"updated_at": "2026-12-13T12:02:51+00:00",
 "last_sweep": "2026-12-10",
 "county_data": "2026-12-07",
 "active": 1423,
 "gone": 245,
 "scored": 1216,
-"new_today": 7
+"new_today": 0
 },
 "listings": [
 {
@@ -5497,7 +5497,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -10102,7 +10102,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: handyman special, as-is, contractor special, tlc"
+"Listing says: contractor special, handyman special, as-is, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 59000,
@@ -18542,7 +18542,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: investor special, as-is, handyman special"
+"Listing says: investor special, handyman special, as-is"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -27361,7 +27361,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 6 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -68171,7 +68171,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -70849,7 +70849,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: investor special, contractor special"
+"Listing says: contractor special, investor special"
 ],
 "address": "1740 Wesley St",
 "list_price": 4500,
@@ -123494,7 +123494,7 @@
 "Down 10% from $129,900 in 1 cut",
 "1 cut in the last 45 days (latest 19 days ago)",
 "67 days on the market",
-"Listing says: handyman special, as-is, contractor special, fixer upper"
+"Listing says: contractor special, handyman special, as-is, fixer upper"
 ],
 "address": "1303 Pennsylvania Ave",
 "list_price": 117500,
@@ -174382,7 +174382,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 29 days ago)",
 "133 days on the market",
-"Listing says: investor special, as-is, handyman special",
+"Listing says: investor special, handyman special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -302162,7 +302162,7 @@
 "motivation_reasons": [
 "Down 11% from $69,900 in 1 cut",
 "1 cut in the last 45 days (latest 15 days ago)",
-"Listing says: as-is, handyman special, tlc"
+"Listing says: handyman special, as-is, tlc"
 ],
 "address": "237 Traymore Ave",
 "list_price": 62000,
@@ -302442,7 +302442,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 15 days ago)",
-"Listing says: handyman special, as-is, contractor special, fixer upper, tlc"
+"Listing says: as-is, handyman special, contractor special, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -349225,6 +349225,43 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0045N00326000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2428-california-ave/pid_75091417/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786245",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 25000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786245/6F84a93cA19c43D/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/334e4Ad7DaF346b/full.webp",
+"https://m.cbhomes.com/p/716/1786245/401a1e222E274A3/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/2Cd60c5B4ae340d/full.webp",
+"https://m.cbhomes.com/p/716/1786245/540A4cc4Ec99402/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/afb2Db7a7B674e7/full.webp",
+"https://m.cbhomes.com/p/716/1786245/0132C70Ee2c3448/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/f75616bac3c94b7/full.webp",
+"https://m.cbhomes.com/p/716/1786245/46fd2Cb410f143e/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/20FB9e813bCf4eC/full.webp",
+"https://m.cbhomes.com/p/716/1786245/62bC056D24AA4bC/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/3382a12Bd617467/full.webp",
+"https://m.cbhomes.com/p/716/1786245/6A8855173b20401/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/D9b75935394B4F8/full.webp",
+"https://m.cbhomes.com/p/716/1786245/5eA136d1CB48410/full.webp",
+"https://m1.cbhomes.com/p/716/1786245/530D74c2BFCA428/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 25000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Looking for your next renovation project? Welcome to 2428 California Avenue, located in Pittsburgh's Marshall-Shadeland neighborhood. Bring your contractor, creativity and vision to unlock this property's potential. Whether you are looking to create your own home or expand your investment portfolio, this is an opportunity to build equity while contributing to the continued revitalization of the community. Conveniently located near Downtown Pittsburgh, the North Shore, shopping, public transportation  This property is being marketed through the Pittsburgh Land Bank and is being sold strictly AS-IS. Buyers must demonstrate the financial ability to purchase and complete the require rehabilitation All offers are subject to board approval",
 "ideal_box": false,
 "municipality": "27th Ward - PITTSBURGH",
 "neighborhood": "WARD 27 - MARSHALL - SHADELAND",
@@ -349238,10 +349275,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: Marshall-Shadeland",
 "sqft_used": 1462,
+"rent_zestimate": 1822,
 "hud_rent": 1970,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15212, 3BR $1,970. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1970,
+"rent_source": "Rent Zestimate",
+"rent_est": 1822,
 "county_arv": 191700.0,
 "county_arv_conf": "high",
 "county_arv_comps": 7,
@@ -349350,28 +349388,28 @@
 "mao_flip_60k": -51843,
 "property_tax": 1360,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $51,200 assessed",
-"brrrr_cash_left": 55223,
-"brrrr_score": 26,
-"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
-"refi_cash_flow": 242,
-"refi_dscr": 1.73,
+"brrrr_cash_left": 59536,
+"brrrr_score": 21,
+"refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
+"refi_cash_flow": 214,
+"refi_dscr": 1.72,
 "refi_ok": true,
-"mao_brrrr_0k": -27840,
-"mao_brrrr_15k": -14166,
-"mao_brrrr_30k": -492,
+"mao_brrrr_0k": -31772,
+"mao_brrrr_15k": -18098,
+"mao_brrrr_30k": -4424,
 "offer_price": 22500.0,
 "priority_score": 0,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 11.7,
+"brrrr": 9.4,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": -30
 },
-"score_notes": "ARV $191,700 (county sales (high confidence); $209,658 by size-adjusted price, $173,678 by price/assessed (7 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $22,500 (90% of $25,000 list); rehab $138,900 (Gut, $95/sqft: county condition fair; listing says \"as-is\"; listed at 13% of the ARV; built 1925) + $13,890 contingency; closing $2,500 + transfer tax $562 (buyer's half of 5.0%). At the offer: flip profit $-21,554 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $242/mo, $55,223 left (BRRRR score 26). MAO flip $-24,496 / $-38,170 / $-51,843; MAO BRRRR $-27,840 / $-14,166 / $-492. Points: BRRRR 12/45, flip 0/35, confidence 15/20, danger -10: price under 25% of the ARV (-10). Rent used $1,970/mo: HUD Small Area FMR (no Zillow rent). Risky listing -20: listed under $40k (-20).",
+"score_notes": "ARV $191,700 (county sales (high confidence); $209,658 by size-adjusted price, $173,678 by price/assessed (7 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $22,500 (90% of $25,000 list); rehab $138,900 (Gut, $95/sqft: county condition fair; listing says \"as-is\"; listed at 13% of the ARV; built 1925) + $13,890 contingency; closing $2,500 + transfer tax $562 (buyer's half of 5.0%). At the offer: flip profit $-21,554 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $214/mo, $59,536 left (BRRRR score 21). MAO flip $-24,496 / $-38,170 / $-51,843; MAO BRRRR $-31,772 / $-18,098 / $-4,424. Points: BRRRR 9/45, flip 0/35, confidence 15/20, danger -10: price under 25% of the ARV (-10). Rent used $1,822/mo: Rent Zestimate. Risky listing -20: listed under $40k (-20).",
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -349381,44 +349419,7 @@
 ],
 "address": "2428 California Ave",
 "list_price": 25000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2428-california-ave/pid_75091417/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786245",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 25000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 16,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786245/6F84a93cA19c43D/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/334e4Ad7DaF346b/full.webp",
-"https://m.cbhomes.com/p/716/1786245/401a1e222E274A3/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/2Cd60c5B4ae340d/full.webp",
-"https://m.cbhomes.com/p/716/1786245/540A4cc4Ec99402/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/afb2Db7a7B674e7/full.webp",
-"https://m.cbhomes.com/p/716/1786245/0132C70Ee2c3448/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/f75616bac3c94b7/full.webp",
-"https://m.cbhomes.com/p/716/1786245/46fd2Cb410f143e/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/20FB9e813bCf4eC/full.webp",
-"https://m.cbhomes.com/p/716/1786245/62bC056D24AA4bC/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/3382a12Bd617467/full.webp",
-"https://m.cbhomes.com/p/716/1786245/6A8855173b20401/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/D9b75935394B4F8/full.webp",
-"https://m.cbhomes.com/p/716/1786245/5eA136d1CB48410/full.webp",
-"https://m1.cbhomes.com/p/716/1786245/530D74c2BFCA428/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 25000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Looking for your next renovation project? Welcome to 2428 California Avenue, located in Pittsburgh's Marshall-Shadeland neighborhood. Bring your contractor, creativity and vision to unlock this property's potential. Whether you are looking to create your own home or expand your investment portfolio, this is an opportunity to build equity while contributing to the continued revitalization of the community. Conveniently located near Downtown Pittsburgh, the North Shore, shopping, public transportation  This property is being marketed through the Pittsburgh Land Bank and is being sold strictly AS-IS. Buyers must demonstrate the financial ability to purchase and complete the require rehabilitation All offers are subject to board approval"
+"price_drop_total": 0
 },
 {
 "zpid": "11542555",
@@ -349450,6 +349451,37 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0556B00191000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/liberty-boro/814-vine-st/pid_75091416/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786244",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 25000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 8,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786244/5642985bbfCa432/full.webp",
+"https://m1.cbhomes.com/p/716/1786244/1CeD35213C8a4B2/full.webp",
+"https://m.cbhomes.com/p/716/1786244/aA93574A9f6E465/full.webp",
+"https://m1.cbhomes.com/p/716/1786244/a69a1368e6a1434/full.webp",
+"https://m.cbhomes.com/p/716/1786244/A68e4f7A8A53454/full.webp",
+"https://m1.cbhomes.com/p/716/1786244/A522596f7a2D4A6/full.webp",
+"https://m.cbhomes.com/p/716/1786244/FdfD0E855C544Da/full.webp",
+"https://m1.cbhomes.com/p/716/1786244/097c6c514773471/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 25000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "INVESTORS! Bring your vision and creativity to this 2 bedroom 1 bath ranch home situated on a nicely sized lot in Liberty Borough. Featuring a brand new metal roof, slab foundation, one level living and off street parking. The home has been cleaned out, surrounding brush removed and partially gutted, making it ready for renovations to begin. While the property requires a significant amount of repairs, it also offers plenty of potential for someone ready to put in the work. Conveniently situated on a side street, just a short walk or drive to Liberty Way, offering easy access to local shops, businesses, and everyday amenities.",
+"broker_last_sale_date": "2026-06-16",
+"broker_last_sale_price": 5000.0,
 "ideal_box": true,
 "municipality": "Liberty",
 "neighborhood": "LIBERTY BOROUGH",
@@ -349463,10 +349495,11 @@
 "homestead": false,
 "area_name": "Liberty",
 "sqft_used": 850,
+"rent_zestimate": 1177,
 "hud_rent": 1190,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15133, 2BR $1,190. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1190,
+"rent_source": "Rent Zestimate",
+"rent_est": 1177,
 "county_arv": 112900.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 2,
@@ -349532,8 +349565,8 @@
 "brrrr_cash_left": 42085,
 "brrrr_score": 44,
 "refi_terms": "60% LTV, 5yr interest-only, 4 pts @ 6.2%",
-"refi_cash_flow": 210,
-"refi_dscr": 1.91,
+"refi_cash_flow": 202,
+"refi_dscr": 1.89,
 "refi_ok": true,
 "mao_brrrr_0k": -16395,
 "mao_brrrr_15k": -2532,
@@ -349550,7 +349583,7 @@
 "days_on_market": 0,
 "danger": -40
 },
-"score_notes": "ARV $103,900 (county sales x 92% (medium confidence); $150,009 by size-adjusted price, $75,734 by price/assessed (2 flip resales within 2 mi, 24 months, median 1.5 mi away); medium confidence: only 2 flips, the two methods differ by 66%). Offer $22,500 (90% of $25,000 list); rehab $55,200 (Heavy, $65/sqft: county condition fair; listed at 22% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $225 (buyer's half of 2.0%). At the offer: flip profit $-5,951 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $210/mo, $42,085 left (BRRRR score 44). MAO flip $-10,726 / $-24,590 / $-38,453; MAO BRRRR $-16,395 / $-2,532 / $11,331. Points: BRRRR 20/45, flip 0/35, confidence 10/20, danger -20: price under 25% of the ARV (-10); similar buys here rarely got flipped (0 of 41) (-10). Rent used $1,190/mo: HUD Small Area FMR (no Zillow rent). Risky listing -20: listed under $40k (-20).",
+"score_notes": "ARV $103,900 (county sales x 92% (medium confidence); $150,009 by size-adjusted price, $75,734 by price/assessed (2 flip resales within 2 mi, 24 months, median 1.5 mi away); medium confidence: only 2 flips, the two methods differ by 66%). Offer $22,500 (90% of $25,000 list); rehab $55,200 (Heavy, $65/sqft: county condition fair; listed at 22% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $225 (buyer's half of 2.0%). At the offer: flip profit $-5,951 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $202/mo, $42,085 left (BRRRR score 44). MAO flip $-10,726 / $-24,590 / $-38,453; MAO BRRRR $-16,395 / $-2,532 / $11,331. Points: BRRRR 20/45, flip 0/35, confidence 10/20, danger -20: price under 25% of the ARV (-10); similar buys here rarely got flipped (0 of 41) (-10). Rent used $1,177/mo: Rent Zestimate. Risky listing -20: listed under $40k (-20).",
 "motivation_score": 17,
 "motivation_points": {
 "words": 5,
@@ -349564,38 +349597,7 @@
 ],
 "address": "814 Vine St",
 "list_price": 25000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/liberty-boro/814-vine-st/pid_75091416/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786244",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 25000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 8,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786244/5642985bbfCa432/full.webp",
-"https://m1.cbhomes.com/p/716/1786244/1CeD35213C8a4B2/full.webp",
-"https://m.cbhomes.com/p/716/1786244/aA93574A9f6E465/full.webp",
-"https://m1.cbhomes.com/p/716/1786244/a69a1368e6a1434/full.webp",
-"https://m.cbhomes.com/p/716/1786244/A68e4f7A8A53454/full.webp",
-"https://m1.cbhomes.com/p/716/1786244/A522596f7a2D4A6/full.webp",
-"https://m.cbhomes.com/p/716/1786244/FdfD0E855C544Da/full.webp",
-"https://m1.cbhomes.com/p/716/1786244/097c6c514773471/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 25000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "INVESTORS! Bring your vision and creativity to this 2 bedroom 1 bath ranch home situated on a nicely sized lot in Liberty Borough. Featuring a brand new metal roof, slab foundation, one level living and off street parking. The home has been cleaned out, surrounding brush removed and partially gutted, making it ready for renovations to begin. While the property requires a significant amount of repairs, it also offers plenty of potential for someone ready to put in the work. Conveniently situated on a side street, just a short walk or drive to Liberty Way, offering easy access to local shops, businesses, and everyday amenities.",
-"broker_last_sale_date": "2026-06-16",
-"broker_last_sale_price": 5000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11511875",
@@ -349626,6 +349628,37 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0047S00305000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1620-hatteras/pid_75091237/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786243",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 20000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 8,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786243/a7B4a1c0adcE428/full.webp",
+"https://m1.cbhomes.com/p/716/1786243/7f3e53ba9aDA4E9/full.webp",
+"https://m.cbhomes.com/p/716/1786243/104f116f389b42F/full.webp",
+"https://m1.cbhomes.com/p/716/1786243/A98d2E1d18974f1/full.webp",
+"https://m.cbhomes.com/p/716/1786243/B31e6A9035924E4/full.webp",
+"https://m1.cbhomes.com/p/716/1786243/240e30fa1B66437/full.webp",
+"https://m.cbhomes.com/p/716/1786243/2420dC8AF1c0480/full.webp",
+"https://m1.cbhomes.com/p/716/1786243/463eCc3d3ED9413/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 20000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Opportunity awaits at 1620 Hatteras Street, located in Pittsburgh's historic Troy Hill neighborhood! This Pittsburgh Land Bank property offers an excellent opportunity to bring your vision to life while contributing to the continued revitalization of the community. Bring your contractor, creativity, and design ideas to transform this property into a place to call home. Conveniently located just minutes from Downtown Pittsburgh, the Strip District, the North Shore, local restaurants, shopping, parks, and public transportation. The property is being sold AS-IS. All offers are subject to Pittsburgh Land Bank requirements and applicable board approvals. Buyers are responsible for verifying property information, rehabilitation requirements, and permitted uses. Don't miss this opportunity to invest in Pittsburgh's growing Northside community!  I",
+"broker_last_sale_date": "2003-01-07",
+"broker_last_sale_price": 19800.0,
 "ideal_box": false,
 "municipality": "24th Ward - PITTSBURGH",
 "neighborhood": "WARD 24 - SPRING HILL-CITY VIEW",
@@ -349779,38 +349812,7 @@
 ],
 "address": "1620 Hatteras St",
 "list_price": 20000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1620-hatteras/pid_75091237/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786243",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 20000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 8,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786243/a7B4a1c0adcE428/full.webp",
-"https://m1.cbhomes.com/p/716/1786243/7f3e53ba9aDA4E9/full.webp",
-"https://m.cbhomes.com/p/716/1786243/104f116f389b42F/full.webp",
-"https://m1.cbhomes.com/p/716/1786243/A98d2E1d18974f1/full.webp",
-"https://m.cbhomes.com/p/716/1786243/B31e6A9035924E4/full.webp",
-"https://m1.cbhomes.com/p/716/1786243/240e30fa1B66437/full.webp",
-"https://m.cbhomes.com/p/716/1786243/2420dC8AF1c0480/full.webp",
-"https://m1.cbhomes.com/p/716/1786243/463eCc3d3ED9413/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 20000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Opportunity awaits at 1620 Hatteras Street, located in Pittsburgh's historic Troy Hill neighborhood! This Pittsburgh Land Bank property offers an excellent opportunity to bring your vision to life while contributing to the continued revitalization of the community. Bring your contractor, creativity, and design ideas to transform this property into a place to call home. Conveniently located just minutes from Downtown Pittsburgh, the Strip District, the North Shore, local restaurants, shopping, parks, and public transportation. The property is being sold AS-IS. All offers are subject to Pittsburgh Land Bank requirements and applicable board approvals. Buyers are responsible for verifying property information, rehabilitation requirements, and permitted uses. Don't miss this opportunity to invest in Pittsburgh's growing Northside community!  I",
-"broker_last_sale_date": "2003-01-07",
-"broker_last_sale_price": 19800.0
+"price_drop_total": 0
 },
 {
 "zpid": "11342527",
@@ -349835,6 +349837,42 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0176H00064000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/602-mulberry-st/pid_71693528/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1757720",
+"broker_status": "Active",
+"broker_list_date": "2026-06-02",
+"broker_original_price": 1110.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1757720/2864552A33a64b5/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/5566a690c0C6404/full.webp",
+"https://m.cbhomes.com/p/716/1757720/c6436e2d65a143B/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/3C8d25f79C724eE/full.webp",
+"https://m.cbhomes.com/p/716/1757720/b107470cfEEA49B/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/556D628bFB1F47f/full.webp",
+"https://m.cbhomes.com/p/716/1757720/11a8FA274fCF43b/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/f99C703bfbEB455/full.webp",
+"https://m.cbhomes.com/p/716/1757720/4e601b4A7F5d431/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/AF4cdE1f78bB4d0/full.webp",
+"https://m.cbhomes.com/p/716/1757720/FAC2086dde474C9/full.webp",
+"https://m1.cbhomes.com/p/716/1757720/9e00504674a6444/full.webp",
+"https://m.cbhomes.com/p/716/1757720/bb0BB76639f54a1/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-06-02",
+"event": "Listed",
+"price": 1110.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "A cozy space on the 3rd floor of 3-Story home w/Victorian charm.1 bedroom, updated bathrm w/soaking tub & access to shared vibrant backyard/common area w/2 other units. Kitchen has a refrigerator, gas stove. Charming windows throughout unit. Encompassing walk-able neighborhoods of Wilkinsburg & Regent Sq, 15221 zip offers renters unique charm & vibrant communities. Walking distance to Wood St local proprietors including artisan bakery & Lovett Sundries, minutes from Trenton & Union St, Regent Sq, main st brimming w/local eateries & boutiques bringing energy to the area. Your very own community garden 1 block away! Parks speckled throughout the community w/Frick Park boasting 12 trails offering outdoor activities & reprieve from summer heat...largest Municipal Park in Pittsburgh w/nearby environmental & historical center, museum & food co-op, access to public transportation & rail.",
+"broker_last_sale_date": "2005-01-20",
+"broker_last_sale_price": 66000.0,
 "ideal_box": false,
 "municipality": "Wilkinsburg",
 "neighborhood": "WILKINSBURG BOROUGH",
@@ -349879,43 +349917,7 @@
 ],
 "address": "602 Mulberry St",
 "list_price": 1110,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/602-mulberry-st/pid_71693528/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1757720",
-"broker_status": "Active",
-"broker_list_date": "2026-06-02",
-"broker_original_price": 1110.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1757720/2864552A33a64b5/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/5566a690c0C6404/full.webp",
-"https://m.cbhomes.com/p/716/1757720/c6436e2d65a143B/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/3C8d25f79C724eE/full.webp",
-"https://m.cbhomes.com/p/716/1757720/b107470cfEEA49B/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/556D628bFB1F47f/full.webp",
-"https://m.cbhomes.com/p/716/1757720/11a8FA274fCF43b/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/f99C703bfbEB455/full.webp",
-"https://m.cbhomes.com/p/716/1757720/4e601b4A7F5d431/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/AF4cdE1f78bB4d0/full.webp",
-"https://m.cbhomes.com/p/716/1757720/FAC2086dde474C9/full.webp",
-"https://m1.cbhomes.com/p/716/1757720/9e00504674a6444/full.webp",
-"https://m.cbhomes.com/p/716/1757720/bb0BB76639f54a1/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-06-02",
-"event": "Listed",
-"price": 1110.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "A cozy space on the 3rd floor of 3-Story home w/Victorian charm.1 bedroom, updated bathrm w/soaking tub & access to shared vibrant backyard/common area w/2 other units. Kitchen has a refrigerator, gas stove. Charming windows throughout unit. Encompassing walk-able neighborhoods of Wilkinsburg & Regent Sq, 15221 zip offers renters unique charm & vibrant communities. Walking distance to Wood St local proprietors including artisan bakery & Lovett Sundries, minutes from Trenton & Union St, Regent Sq, main st brimming w/local eateries & boutiques bringing energy to the area. Your very own community garden 1 block away! Parks speckled throughout the community w/Frick Park boasting 12 trails offering outdoor activities & reprieve from summer heat...largest Municipal Park in Pittsburgh w/nearby environmental & historical center, museum & food co-op, access to public transportation & rail.",
-"broker_last_sale_date": "2005-01-20",
-"broker_last_sale_price": 66000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11627390",
@@ -349946,6 +349948,55 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0856C00194000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/monroeville/4536-old-william-penn-hwy/pid_75089929/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786230",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 169900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 28,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786230/2536DFe464E3460/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/81935b7e51174D2/full.webp",
+"https://m.cbhomes.com/p/716/1786230/E7E16eBAf4b34f6/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/8E8bDC5C1b7d4d3/full.webp",
+"https://m.cbhomes.com/p/716/1786230/12D45ab9BEe8411/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/d55B457436C345c/full.webp",
+"https://m.cbhomes.com/p/716/1786230/FF64948f3BAd453/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/43936891D6d349e/full.webp",
+"https://m.cbhomes.com/p/716/1786230/D7E049c81c0d430/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/982098Df6B4E45F/full.webp",
+"https://m.cbhomes.com/p/716/1786230/8D518F1EC79149C/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/e79cDd1F08104b5/full.webp",
+"https://m.cbhomes.com/p/716/1786230/29996Ee378dc4bc/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/9c29e811BDED4d2/full.webp",
+"https://m.cbhomes.com/p/716/1786230/8B5Ab4c716454B7/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/f4693b6d9597491/full.webp",
+"https://m.cbhomes.com/p/716/1786230/A0Fdb55c299242f/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/aB4AeBc95d244e9/full.webp",
+"https://m.cbhomes.com/p/716/1786230/4301d0e72B67477/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/f23bC6c6818B405/full.webp",
+"https://m.cbhomes.com/p/716/1786230/CB97466055Fa493/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/c9b0e78F91354B5/full.webp",
+"https://m.cbhomes.com/p/716/1786230/603fc23BA4464Ff/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/b966d18769144ea/full.webp",
+"https://m.cbhomes.com/p/716/1786230/606EE1a75e9c449/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/d012e54ACFe14FD/full.webp",
+"https://m.cbhomes.com/p/716/1786230/30fcf09062cA465/full.webp",
+"https://m1.cbhomes.com/p/716/1786230/dff287714F8f466/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 169900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Home Offers Size and Location, Close To The Heart Of Monroeville, Hospitals,  Shopping, Rt.  22 and Pa. Turn Pike. Concrete Driveway That Will Provide Lots Of Off Street Parking. 4 Bedroom 2 Full Baths 2 Fireplaces and 22 X 13 Living Room With Gas Fire Place and Door That Opens To A 20 X 10 Closed in Porch, 15 X 11 Eik, 13X11 Formal Dining Room, Staircase Will Lead The Way To 4 Bedrooms 13 X 11 Main,10X9, 11X9, 13X10,  Full Bath. Need More Living Space? Be Sure To Check Out The 22 X 12 Game Room With Wood Burning Fire Place and 22 X 13 Laundry Room . Home Will Need Tlc But Offers Endless Possibilities.",
 "ideal_box": false,
 "municipality": "Monroeville",
 "neighborhood": "MONROEVILLE BOROUGH",
@@ -350092,56 +350143,7 @@
 ],
 "address": "4536 Old William Penn Hwy",
 "list_price": 169900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/monroeville/4536-old-william-penn-hwy/pid_75089929/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786230",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 169900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 28,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786230/2536DFe464E3460/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/81935b7e51174D2/full.webp",
-"https://m.cbhomes.com/p/716/1786230/E7E16eBAf4b34f6/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/8E8bDC5C1b7d4d3/full.webp",
-"https://m.cbhomes.com/p/716/1786230/12D45ab9BEe8411/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/d55B457436C345c/full.webp",
-"https://m.cbhomes.com/p/716/1786230/FF64948f3BAd453/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/43936891D6d349e/full.webp",
-"https://m.cbhomes.com/p/716/1786230/D7E049c81c0d430/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/982098Df6B4E45F/full.webp",
-"https://m.cbhomes.com/p/716/1786230/8D518F1EC79149C/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/e79cDd1F08104b5/full.webp",
-"https://m.cbhomes.com/p/716/1786230/29996Ee378dc4bc/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/9c29e811BDED4d2/full.webp",
-"https://m.cbhomes.com/p/716/1786230/8B5Ab4c716454B7/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/f4693b6d9597491/full.webp",
-"https://m.cbhomes.com/p/716/1786230/A0Fdb55c299242f/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/aB4AeBc95d244e9/full.webp",
-"https://m.cbhomes.com/p/716/1786230/4301d0e72B67477/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/f23bC6c6818B405/full.webp",
-"https://m.cbhomes.com/p/716/1786230/CB97466055Fa493/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/c9b0e78F91354B5/full.webp",
-"https://m.cbhomes.com/p/716/1786230/603fc23BA4464Ff/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/b966d18769144ea/full.webp",
-"https://m.cbhomes.com/p/716/1786230/606EE1a75e9c449/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/d012e54ACFe14FD/full.webp",
-"https://m.cbhomes.com/p/716/1786230/30fcf09062cA465/full.webp",
-"https://m1.cbhomes.com/p/716/1786230/dff287714F8f466/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 169900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Home Offers Size and Location, Close To The Heart Of Monroeville, Hospitals,  Shopping, Rt.  22 and Pa. Turn Pike. Concrete Driveway That Will Provide Lots Of Off Street Parking. 4 Bedroom 2 Full Baths 2 Fireplaces and 22 X 13 Living Room With Gas Fire Place and Door That Opens To A 20 X 10 Closed in Porch, 15 X 11 Eik, 13X11 Formal Dining Room, Staircase Will Lead The Way To 4 Bedrooms 13 X 11 Main,10X9, 11X9, 13X10,  Full Bath. Need More Living Space? Be Sure To Check Out The 22 X 12 Game Room With Wood Burning Fire Place and 22 X 13 Laundry Room . Home Will Need Tlc But Offers Endless Possibilities."
+"price_drop_total": 0
 },
 {
 "zpid": "11533528",
@@ -350169,6 +350171,69 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0539L00113000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/741-macbeth-dr/pid_75090833/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786149",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 185000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 47,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786149/5EC7d1aBD1164e8/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/e862bBA48c81482/full.webp",
+"https://m.cbhomes.com/p/716/1786149/6F0696EA80f34b7/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/2464c8bb608B4b9/full.webp",
+"https://m.cbhomes.com/p/716/1786149/B506E62A244646B/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/3178E2BBc2174F6/full.webp",
+"https://m.cbhomes.com/p/716/1786149/57b9d143698A406/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/506e87c074A0404/full.webp",
+"https://m.cbhomes.com/p/716/1786149/2F6bED65Bc9f4C7/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/c3CF9EF6F0A8464/full.webp",
+"https://m.cbhomes.com/p/716/1786149/dFD934f2505C4Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/0f2f29424ae547B/full.webp",
+"https://m.cbhomes.com/p/716/1786149/83656046faC94C6/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/82505a1cBDAA440/full.webp",
+"https://m.cbhomes.com/p/716/1786149/6483d2A863d141b/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/ab2bdaDB7b0745D/full.webp",
+"https://m.cbhomes.com/p/716/1786149/4268b1804c394C5/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/9142Cf705BFd4f9/full.webp",
+"https://m.cbhomes.com/p/716/1786149/C139Da213b2B473/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/a8b6c6f6bd184D9/full.webp",
+"https://m.cbhomes.com/p/716/1786149/64BcF57662094B3/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/E83999505607437/full.webp",
+"https://m.cbhomes.com/p/716/1786149/b8fcC9bF017948c/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/D68B16c786a340B/full.webp",
+"https://m.cbhomes.com/p/716/1786149/2aCF4b5e835A420/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/80d5fcd34E1340a/full.webp",
+"https://m.cbhomes.com/p/716/1786149/43Df82e8CC6C41E/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/30b344f2EdC14D9/full.webp",
+"https://m.cbhomes.com/p/716/1786149/089418C912214c9/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/02922F457B4A407/full.webp",
+"https://m.cbhomes.com/p/716/1786149/f6Fdd5e98A67409/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/E3BE2245b3C4414/full.webp",
+"https://m.cbhomes.com/p/716/1786149/135D176f309d465/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/40fBA4B9b5F5424/full.webp",
+"https://m.cbhomes.com/p/716/1786149/7451747aF47F451/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/532f5837b3a0486/full.webp",
+"https://m.cbhomes.com/p/716/1786149/Ebc11134A386435/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/3eAa1A7ae9A1468/full.webp",
+"https://m.cbhomes.com/p/716/1786149/9B72A1031F07483/full.webp",
+"https://m1.cbhomes.com/p/716/1786149/1157fB639dCd4B0/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 185000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home to 741 Macbeth Drive, a charming three bedroom, two bath brick ranch on a quiet street in the Jefferson Highlands neighborhood of Penn Hills. Set on a 0.28 acre lot with a big backyard that steps down in two levels toward the wooded hillside, this one level home offers a covered front porch, newer windows throughout, a newer architectural shingle roof in great shape, stone retaining walls, and a long concrete driveway with plenty of parking.  Step inside to a tile entryway and a big bright living room filled with natural light that flows into the dining room. The eat in kitchen offers a dishwasher, refrigerator, and electric stove, cabinets in nice shape, and a pantry. All three bedrooms have been freshly painted with decent closet space, including a primary bedroom with his and her closets, and the first floor full bath sits alongside a hallway linen closet and coat closet. Gas forced air heat with central air conditioning, a gas hot water tank, blown in attic insulation, and a new 150 amp electric panel keep the home comfortable and efficient.  Downstairs you will find all new flooring in a large finished living area with a wood burning fireplace, French doors that walk out to the rear patio and backyard, a second full bath with a stand up shower, new vanity, and new toilet, plus a laundry area with washer and dryer. Waterproofing work has already been done in the lower level, and the one car integral garage adds even more storage and parking.  Located in the Penn Hills School District with Penn Hills Elementary about a half mile away and the high school about a mile away, you are minutes to the Parkway East, the PA Turnpike, Rodi Road shopping and dining, and Monroeville, while coming home to a quiet neighborhood street. This is a wonderful opportunity to make a classic ranch your own.",
+"broker_last_sale_date": "2026-10-21",
+"broker_last_sale_price": 113000.0,
 "ideal_box": true,
 "municipality": "Penn Hills",
 "neighborhood": "PENN HILLS TOWNSHIP",
@@ -350182,10 +350247,11 @@
 "homestead": true,
 "area_name": "Penn Hills",
 "sqft_used": 1229,
+"rent_zestimate": 1681,
 "hud_rent": 1810,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15235, 3BR $1,810. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1810,
+"rent_source": "Rent Zestimate",
+"rent_est": 1681,
 "county_arv": 222500.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -350317,8 +350383,8 @@
 "property_tax_note": "Penn Hills Township, 45.97 mills (2026) on $80,100 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 112,
-"refi_terms": "no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only)",
+"refi_cash_flow": 25,
+"refi_terms": "no refi reaches $200/mo (best $25/mo at 60% 5yr interest-only)",
 "offer_price": 166500.0,
 "priority_score": 35,
 "dom_bonus": 0,
@@ -350331,76 +350397,13 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $222,500 (county sales (high confidence); $202,099 by size-adjusted price, $242,803 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $166,500 (90% of $185,000 list); rehab $30,700 (Cosmetic, $25/sqft: county condition average; listed at 83% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $2,498 (buyer's half of 3.0%). At the offer: flip profit $-29,392 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,862 / $98,063 / $84,263; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (16 similar flips nearby). Rent used $1,810/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $222,500 (county sales (high confidence); $202,099 by size-adjusted price, $242,803 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $166,500 (90% of $185,000 list); rehab $30,700 (Cosmetic, $25/sqft: county condition average; listed at 83% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $2,498 (buyer's half of 3.0%). At the offer: flip profit $-29,392 (flip score 0); BRRRR: no refi reaches $200/mo (best $25/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,862 / $98,063 / $84,263; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (16 similar flips nearby). Rent used $1,681/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
 "address": "741 Macbeth Dr",
 "list_price": 185000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/741-macbeth-dr/pid_75090833/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786149",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 185000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 47,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786149/5EC7d1aBD1164e8/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/e862bBA48c81482/full.webp",
-"https://m.cbhomes.com/p/716/1786149/6F0696EA80f34b7/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/2464c8bb608B4b9/full.webp",
-"https://m.cbhomes.com/p/716/1786149/B506E62A244646B/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/3178E2BBc2174F6/full.webp",
-"https://m.cbhomes.com/p/716/1786149/57b9d143698A406/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/506e87c074A0404/full.webp",
-"https://m.cbhomes.com/p/716/1786149/2F6bED65Bc9f4C7/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/c3CF9EF6F0A8464/full.webp",
-"https://m.cbhomes.com/p/716/1786149/dFD934f2505C4Bc/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/0f2f29424ae547B/full.webp",
-"https://m.cbhomes.com/p/716/1786149/83656046faC94C6/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/82505a1cBDAA440/full.webp",
-"https://m.cbhomes.com/p/716/1786149/6483d2A863d141b/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/ab2bdaDB7b0745D/full.webp",
-"https://m.cbhomes.com/p/716/1786149/4268b1804c394C5/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/9142Cf705BFd4f9/full.webp",
-"https://m.cbhomes.com/p/716/1786149/C139Da213b2B473/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/a8b6c6f6bd184D9/full.webp",
-"https://m.cbhomes.com/p/716/1786149/64BcF57662094B3/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/E83999505607437/full.webp",
-"https://m.cbhomes.com/p/716/1786149/b8fcC9bF017948c/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/D68B16c786a340B/full.webp",
-"https://m.cbhomes.com/p/716/1786149/2aCF4b5e835A420/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/80d5fcd34E1340a/full.webp",
-"https://m.cbhomes.com/p/716/1786149/43Df82e8CC6C41E/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/30b344f2EdC14D9/full.webp",
-"https://m.cbhomes.com/p/716/1786149/089418C912214c9/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/02922F457B4A407/full.webp",
-"https://m.cbhomes.com/p/716/1786149/f6Fdd5e98A67409/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/E3BE2245b3C4414/full.webp",
-"https://m.cbhomes.com/p/716/1786149/135D176f309d465/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/40fBA4B9b5F5424/full.webp",
-"https://m.cbhomes.com/p/716/1786149/7451747aF47F451/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/532f5837b3a0486/full.webp",
-"https://m.cbhomes.com/p/716/1786149/Ebc11134A386435/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/3eAa1A7ae9A1468/full.webp",
-"https://m.cbhomes.com/p/716/1786149/9B72A1031F07483/full.webp",
-"https://m1.cbhomes.com/p/716/1786149/1157fB639dCd4B0/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 185000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home to 741 Macbeth Drive, a charming three bedroom, two bath brick ranch on a quiet street in the Jefferson Highlands neighborhood of Penn Hills. Set on a 0.28 acre lot with a big backyard that steps down in two levels toward the wooded hillside, this one level home offers a covered front porch, newer windows throughout, a newer architectural shingle roof in great shape, stone retaining walls, and a long concrete driveway with plenty of parking.  Step inside to a tile entryway and a big bright living room filled with natural light that flows into the dining room. The eat in kitchen offers a dishwasher, refrigerator, and electric stove, cabinets in nice shape, and a pantry. All three bedrooms have been freshly painted with decent closet space, including a primary bedroom with his and her closets, and the first floor full bath sits alongside a hallway linen closet and coat closet. Gas forced air heat with central air conditioning, a gas hot water tank, blown in attic insulation, and a new 150 amp electric panel keep the home comfortable and efficient.  Downstairs you will find all new flooring in a large finished living area with a wood burning fireplace, French doors that walk out to the rear patio and backyard, a second full bath with a stand up shower, new vanity, and new toilet, plus a laundry area with washer and dryer. Waterproofing work has already been done in the lower level, and the one car integral garage adds even more storage and parking.  Located in the Penn Hills School District with Penn Hills Elementary about a half mile away and the high school about a mile away, you are minutes to the Parkway East, the PA Turnpike, Rodi Road shopping and dining, and Monroeville, while coming home to a quiet neighborhood street. This is a wonderful opportunity to make a classic ranch your own.",
-"broker_last_sale_date": "2026-10-21",
-"broker_last_sale_price": 113000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11541382",
@@ -350428,6 +350431,29 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-13",
 "parid": "0551K00303000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/white-oak/128-oliver-dr/pid_75093497/",
+"broker_checked": "2026-12-13",
+"broker_mls": "1786265",
+"broker_status": "Active",
+"broker_list_date": "2026-12-12",
+"broker_original_price": 200000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 1,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786265/Dd0996C187a840D/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-12",
+"event": "Listed",
+"price": 200000.0,
+"source": "MLS"
+}
+],
+"broker_last_sale_date": "2018-03-27",
+"broker_last_sale_price": 82000.0,
 "ideal_box": false,
 "municipality": "White Oak",
 "neighborhood": "WHITE OAK BOROUGH",
@@ -350579,30 +350605,7 @@
 "motivation_reasons": [],
 "address": "128 Oliver Dr",
 "list_price": 200000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/white-oak/128-oliver-dr/pid_75093497/",
-"broker_checked": "2026-12-13",
-"broker_mls": "1786265",
-"broker_status": "Active",
-"broker_list_date": "2026-12-12",
-"broker_original_price": 200000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 1,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786265/Dd0996C187a840D/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-12",
-"event": "Listed",
-"price": 200000.0,
-"source": "MLS"
-}
-],
-"broker_last_sale_date": "2018-03-27",
-"broker_last_sale_price": 82000.0
+"price_drop_total": 0
 }
 ]
 }
