@@ -1,16 +1,16 @@
 {
- "date": "2026-12-12",
- "listings_tracked": 13002,
+ "date": "2026-12-13",
+ "listings_tracked": 13013,
  "active": 5362,
- "active_pending": 1329,
- "active_with_cuts": 2697,
+ "active_pending": 1338,
+ "active_with_cuts": 2696,
  "active_read": 5362,
  "back_on_market_seen": 52,
- "off_market": 261,
- "sold_tracked": 7379,
- "sold_with_history": 7363,
+ "off_market": 270,
+ "sold_tracked": 7381,
+ "sold_with_history": 7365,
  "sold_all": {
-  "n": 7361,
+  "n": 7363,
   "median_sale_to_ask": 0.991,
   "share_at_least_100pct": 0.473,
   "share_at_least_95pct": 0.774,
@@ -47,16 +47,16 @@
    "share_at_least_80pct": 0.962
   },
   "$200-350k": {
-   "n": 2600,
+   "n": 2601,
    "median_sale_to_ask": 1.0,
-   "share_at_least_100pct": 0.515,
-   "share_at_least_95pct": 0.838,
+   "share_at_least_100pct": 0.516,
+   "share_at_least_95pct": 0.839,
    "share_at_least_90pct": 0.949,
    "share_at_least_85pct": 0.98,
    "share_at_least_80pct": 0.993
   },
   "$350k+": {
-   "n": 2647,
+   "n": 2648,
    "median_sale_to_ask": 0.994,
    "share_at_least_100pct": 0.481,
    "share_at_least_95pct": 0.853,
@@ -76,7 +76,7 @@
    "share_at_least_80pct": 0.978
   },
   "30-90 days": {
-   "n": 5233,
+   "n": 5235,
    "median_sale_to_ask": 1.0,
    "share_at_least_100pct": 0.533,
    "share_at_least_95pct": 0.827,
@@ -105,11 +105,11 @@
  },
  "sold_by_cuts": {
   "no cuts": {
-   "n": 5200,
+   "n": 5202,
    "median_sale_to_ask": 1.0,
    "share_at_least_100pct": 0.562,
    "share_at_least_95pct": 0.825,
-   "share_at_least_90pct": 0.922,
+   "share_at_least_90pct": 0.923,
    "share_at_least_85pct": 0.957,
    "share_at_least_80pct": 0.974
   },

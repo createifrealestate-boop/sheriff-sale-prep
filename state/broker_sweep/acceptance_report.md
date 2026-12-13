@@ -1,11 +1,11 @@
-# Acceptance model (first version) — 2026-12-12
+# Acceptance model (first version) — 2026-12-13
 
-7,361 Allegheny County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
+7,363 Allegheny County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
 
 ## All sales
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
-| all sales | 7361 | 99% | 96%–100% | 3% | 6% | 11% | 23% |
+| all sales | 7363 | 99% | 96%–100% | 3% | 6% | 11% | 23% |
 
 ## By asking price
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
@@ -13,8 +13,8 @@
 | under $50k | 164 | 88% | 78%–100% | 31% | 40% | 54% | 65% |
 | $50-100k | 395 | 92% | 82%–100% | 21% | 31% | 44% | 62% |
 | $100-200k | 1555 | 98% | 93%–100% | 4% | 8% | 15% | 33% |
-| $200-350k | 2600 | 100% | 96%–101% | 1% | 2% | 5% | 17% |
-| $350k+ | 2647 | 99% | 97%–101% | 1% | 2% | 6% | 15% |
+| $200-350k | 2601 | 100% | 96%–101% | 1% | 2% | 5% | 17% |
+| $350k+ | 2648 | 99% | 97%–101% | 1% | 2% | 6% | 15% |
 
 ## By days listed before the deal
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
@@ -32,11 +32,11 @@
 | $100-200k / 90-180 days | 208 | 96% | 91%–100% | 7% | 12% | 22% | 44% |
 | $100-200k / 180+ days | 90 | 93% | 88%–97% | 3% | 13% | 30% | 59% |
 | $200-350k / under 30 days | 1391 | 100% | 98%–103% | 1% | 1% | 3% | 10% |
-| $200-350k / 30-90 days | 929 | 98% | 96%–100% | 1% | 2% | 6% | 21% |
+| $200-350k / 30-90 days | 930 | 98% | 96%–100% | 1% | 2% | 6% | 21% |
 | $200-350k / 90-180 days | 219 | 96% | 93%–100% | 2% | 8% | 17% | 35% |
 | $200-350k / 180+ days | 61 | 96% | 93%–100% | 3% | 5% | 12% | 38% |
 | $350k+ / under 30 days | 1347 | 100% | 98%–102% | 0% | 1% | 2% | 9% |
-| $350k+ / 30-90 days | 979 | 98% | 96%–100% | 1% | 2% | 6% | 18% |
+| $350k+ / 30-90 days | 980 | 98% | 96%–100% | 1% | 2% | 6% | 18% |
 | $350k+ / 90-180 days | 254 | 97% | 94%–100% | 5% | 7% | 16% | 31% |
 | $350k+ / 180+ days | 67 | 96% | 92%–99% | 4% | 12% | 19% | 37% |
 
@@ -48,11 +48,11 @@
 | $200-350k / 90-180 days / no cuts | 52 | 95% | 89%–100% | 6% | 12% | 29% | 54% |
 | $200-350k / 90-180 days / 1 cut | 64 | 98% | 92%–100% | 0% | 9% | 16% | 33% |
 | $100-200k / 30-90 days / 2+ cuts | 91 | 97% | 92%–100% | 7% | 14% | 18% | 40% |
-| $200-350k / 30-90 days / no cuts | 495 | 100% | 96%–101% | 1% | 2% | 6% | 17% |
+| $200-350k / 30-90 days / no cuts | 496 | 100% | 96%–101% | 1% | 2% | 5% | 17% |
 | $200-350k / 30-90 days / 1 cut | 270 | 98% | 95%–100% | 0% | 2% | 7% | 24% |
 | $100-200k / 30-90 days / no cuts | 338 | 99% | 94%–100% | 3% | 6% | 12% | 31% |
 | $350k+ / 30-90 days / 1 cut | 236 | 98% | 95%–99% | 0% | 1% | 8% | 22% |
-| $350k+ / 30-90 days / no cuts | 620 | 99% | 97%–100% | 1% | 2% | 6% | 16% |
+| $350k+ / 30-90 days / no cuts | 621 | 99% | 97%–100% | 1% | 2% | 6% | 16% |
 | $100-200k / 30-90 days / 1 cut | 160 | 96% | 92%–100% | 5% | 9% | 18% | 38% |
 | $350k+ / under 30 days / no cuts | 1267 | 100% | 98%–102% | 0% | 1% | 2% | 8% |
 | $100-200k / under 30 days / no cuts | 627 | 100% | 96%–103% | 3% | 6% | 10% | 23% |
@@ -79,21 +79,21 @@
 | under $50k / 30-90 days / no cuts | 35 | 90% | 78%–100% | 31% | 40% | 49% | 66% |
 | $50-100k / 180+ days / 2+ cuts | 30 | 90% | 81%–96% | 23% | 33% | 50% | 63% |
 
-## On-Market listings where sellers have taken the deepest discounts (1416 active listings scored)
+## On-Market listings where sellers have taken the deepest discounts (1423 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
-| 303 Attica St, 15220 | $40,000 | 92 | 1 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
-| 921 S Side Ave, 15212 | $5,000 | 94 | 0 | 87% | $3,590–$5,000 | under $50k / 90-180 days (38) |
-| 312 Johnston Ave, 15207 | $49,900 | 101 | 0 | 87% | $35,828–$49,900 | under $50k / 90-180 days (38) |
-| 932 Excelsior St, 15210 | $39,900 | 106 | 4 | 87% | $28,648–$39,900 | under $50k / 90-180 days (38) |
-| 1307 Labelle Ave, 15221 | $17,000 | 92 | None | 87% | $12,206–$17,000 | under $50k / 90-180 days (38) |
-| 360 Mitchell Ave, 15025 | $19,900 | 100 | 2 | 87% | $14,288–$19,900 | under $50k / 90-180 days (38) |
-| 559 Negley Ave, 15145 | $17,000 | 92 | None | 87% | $12,206–$17,000 | under $50k / 90-180 days (38) |
-| 619 E 3rd Ave, 15084 | $49,900 | 103 | 2 | 87% | $35,828–$49,900 | under $50k / 90-180 days (38) |
-| 1521 Brinton Ave, 15104 | $40,000 | 107 | 1 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
-| 417 Card Ave, 15148 | $40,000 | 102 | 0 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
-| 134 Rinne St, 15210 | $21,000 | 132 | 1 | 87% | $15,078–$21,000 | under $50k / 90-180 days (38) |
-| 401 Wabana St, 15214 | $34,900 | 115 | 5 | 87% | $25,058–$34,900 | under $50k / 90-180 days (38) |
-| 805 Oak St, 15110 | $16,900 | 123 | 2 | 87% | $12,134–$16,900 | under $50k / 90-180 days (38) |
-| 57 Lower Rd, 15215 | $22,900 | 151 | 7 | 87% | $16,442–$22,900 | under $50k / 90-180 days (38) |
-| 721 Monongahela Ave, 15045 | $30,000 | 170 | 3 | 87% | $21,540–$30,000 | under $50k / 90-180 days (38) |
+| 303 Attica St, 15220 | $40,000 | 93 | 1 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
+| 921 S Side Ave, 15212 | $5,000 | 95 | 0 | 87% | $3,590–$5,000 | under $50k / 90-180 days (38) |
+| 312 Johnston Ave, 15207 | $49,900 | 102 | 0 | 87% | $35,828–$49,900 | under $50k / 90-180 days (38) |
+| 932 Excelsior St, 15210 | $39,900 | 107 | 4 | 87% | $28,648–$39,900 | under $50k / 90-180 days (38) |
+| 1307 Labelle Ave, 15221 | $17,000 | 93 | None | 87% | $12,206–$17,000 | under $50k / 90-180 days (38) |
+| 360 Mitchell Ave, 15025 | $19,900 | 101 | 2 | 87% | $14,288–$19,900 | under $50k / 90-180 days (38) |
+| 559 Negley Ave, 15145 | $17,000 | 93 | None | 87% | $12,206–$17,000 | under $50k / 90-180 days (38) |
+| 619 E 3rd Ave, 15084 | $49,900 | 104 | 2 | 87% | $35,828–$49,900 | under $50k / 90-180 days (38) |
+| 1521 Brinton Ave, 15104 | $40,000 | 108 | 1 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
+| 417 Card Ave, 15148 | $40,000 | 103 | 0 | 87% | $28,720–$40,000 | under $50k / 90-180 days (38) |
+| 319 Strickler St, 15204 | $25,000 | 90 | 2 | 87% | $17,950–$25,000 | under $50k / 90-180 days (38) |
+| 134 Rinne St, 15210 | $21,000 | 133 | 1 | 87% | $15,078–$21,000 | under $50k / 90-180 days (38) |
+| 401 Wabana St, 15214 | $34,900 | 116 | 5 | 87% | $25,058–$34,900 | under $50k / 90-180 days (38) |
+| 805 Oak St, 15110 | $16,900 | 124 | 2 | 87% | $12,134–$16,900 | under $50k / 90-180 days (38) |
+| 57 Lower Rd, 15215 | $22,900 | 152 | 7 | 87% | $16,442–$22,900 | under $50k / 90-180 days (38) |
