@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-13T12:02:24+00:00",
+"since": "2026-12-13T12:02:19Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"814 Vine St, McKeesport, PA 15133": {
+"rent": 1177,
+"comp_rent": null,
+"date": "2026-12-13",
+"note": null
+},
+"2428 California Ave, Pittsburgh, PA 15212": {
+"rent": 1822,
+"comp_rent": null,
+"date": "2026-12-13",
+"note": null
+},
+"741 Macbeth Dr, Pittsburgh, PA 15235": {
+"rent": 1681,
+"comp_rent": null,
+"date": "2026-12-13",
+"note": null
+}
+}
+}
