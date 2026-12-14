@@ -1,6 +1,6 @@
 {
 "10th Ward -  McKEESPORT": {
-"n": 20,
+"n": 21,
 "flipped": 0,
 "rate": 0.0
 },
@@ -20,9 +20,9 @@
 "rate": 0.0
 },
 "12th Ward  - McKEESPORT": {
-"n": 16,
+"n": 17,
 "flipped": 3,
-"rate": 0.1875
+"rate": 0.1765
 },
 "12th Ward - PITTSBURGH": {
 "n": 71,
@@ -30,9 +30,9 @@
 "rate": 0.0
 },
 "13th Ward - PITTSBURGH": {
-"n": 63,
+"n": 65,
 "flipped": 1,
-"rate": 0.0159
+"rate": 0.0154
 },
 "14th Ward - PITTSBURGH": {
 "n": 20,
@@ -40,14 +40,14 @@
 "rate": 0.15
 },
 "15th Ward - PITTSBURGH": {
-"n": 90,
+"n": 91,
 "flipped": 5,
-"rate": 0.0556
+"rate": 0.0549
 },
 "16th Ward - PITTSBURGH": {
-"n": 78,
+"n": 81,
 "flipped": 1,
-"rate": 0.0128
+"rate": 0.0123
 },
 "17th Ward - PITTSBURGH": {
 "n": 44,
@@ -55,17 +55,17 @@
 "rate": 0.0
 },
 "18th Ward - PITTSBURGH": {
-"n": 92,
-"flipped": 2,
-"rate": 0.0217
+"n": 93,
+"flipped": 3,
+"rate": 0.0323
 },
 "19th Ward - PITTSBURGH": {
-"n": 256,
+"n": 257,
 "flipped": 14,
-"rate": 0.0547
+"rate": 0.0545
 },
 "1st Ward  - DUQUESNE": {
-"n": 18,
+"n": 19,
 "flipped": 0,
 "rate": 0.0
 },
@@ -100,9 +100,9 @@
 "rate": 0.0476
 },
 "24th Ward - PITTSBURGH": {
-"n": 46,
+"n": 47,
 "flipped": 1,
-"rate": 0.0217
+"rate": 0.0213
 },
 "25th Ward - PITTSBURGH": {
 "n": 20,
@@ -125,9 +125,9 @@
 "rate": 0.0247
 },
 "29th Ward - PITTSBURGH": {
-"n": 199,
+"n": 200,
 "flipped": 8,
-"rate": 0.0402
+"rate": 0.04
 },
 "2nd Ward  - DUQUESNE": {
 "n": 28,
@@ -180,7 +180,7 @@
 "rate": 0.0333
 },
 "6th Ward  - McKEESPORT": {
-"n": 10,
+"n": 11,
 "flipped": 0,
 "rate": 0.0
 },
@@ -190,7 +190,7 @@
 "rate": 0.0435
 },
 "7th Ward  - McKEESPORT": {
-"n": 67,
+"n": 69,
 "flipped": 0,
 "rate": 0.0
 },
@@ -225,9 +225,9 @@
 "rate": 0.0
 },
 "Avalon": {
-"n": 28,
+"n": 29,
 "flipped": 1,
-"rate": 0.0357
+"rate": 0.0345
 },
 "Baldwin Boro": {
 "n": 85,
@@ -235,7 +235,7 @@
 "rate": 0.0824
 },
 "Baldwin Twp": {
-"n": 14,
+"n": 15,
 "flipped": 0,
 "rate": 0.0
 },
@@ -265,7 +265,7 @@
 "rate": 0.0
 },
 "Brackenridge": {
-"n": 57,
+"n": 58,
 "flipped": 0,
 "rate": 0.0
 },
@@ -300,9 +300,9 @@
 "rate": 0.15
 },
 "Chalfant": {
-"n": 12,
-"flipped": 0,
-"rate": 0.0
+"n": 14,
+"flipped": 1,
+"rate": 0.0714
 },
 "Cheswick": {
 "n": 13,
@@ -415,9 +415,9 @@
 "rate": 0.0
 },
 "Glassport": {
-"n": 106,
+"n": 107,
 "flipped": 1,
-"rate": 0.0094
+"rate": 0.0093
 },
 "Glenfield": {
 "n": 2,
@@ -435,7 +435,7 @@
 "rate": 0.0
 },
 "Harmar": {
-"n": 13,
+"n": 14,
 "flipped": 0,
 "rate": 0.0
 },
@@ -490,7 +490,7 @@
 "rate": 0.2222
 },
 "Leetsdale": {
-"n": 23,
+"n": 25,
 "flipped": 0,
 "rate": 0.0
 },
@@ -525,14 +525,14 @@
 "rate": 0.0
 },
 "Millvale": {
-"n": 50,
+"n": 54,
 "flipped": 0,
 "rate": 0.0
 },
 "Monroeville": {
-"n": 102,
+"n": 103,
 "flipped": 7,
-"rate": 0.0686
+"rate": 0.068
 },
 "Moon": {
 "n": 32,
@@ -540,9 +540,9 @@
 "rate": 0.0625
 },
 "Mt. Oliver": {
-"n": 74,
+"n": 75,
 "flipped": 4,
-"rate": 0.0541
+"rate": 0.0533
 },
 "Mt.Lebanon": {
 "n": 15,
@@ -550,12 +550,12 @@
 "rate": 0.1333
 },
 "Munhall": {
-"n": 154,
+"n": 155,
 "flipped": 5,
-"rate": 0.0325
+"rate": 0.0323
 },
 "Neville": {
-"n": 17,
+"n": 18,
 "flipped": 0,
 "rate": 0.0
 },
@@ -570,9 +570,9 @@
 "rate": 0.0
 },
 "North Versailles": {
-"n": 153,
+"n": 156,
 "flipped": 7,
-"rate": 0.0458
+"rate": 0.0449
 },
 "O''Hara": {
 "n": 13,
@@ -595,9 +595,9 @@
 "rate": 0.0
 },
 "Penn Hills": {
-"n": 523,
+"n": 526,
 "flipped": 33,
-"rate": 0.0631
+"rate": 0.0627
 },
 "Pine": {
 "n": 2,
@@ -620,9 +620,9 @@
 "rate": 0.1489
 },
 "Port Vue": {
-"n": 101,
+"n": 102,
 "flipped": 1,
-"rate": 0.0099
+"rate": 0.0098
 },
 "Rankin": {
 "n": 19,
@@ -655,7 +655,7 @@
 "rate": 0.5
 },
 "Scott": {
-"n": 50,
+"n": 51,
 "flipped": 0,
 "rate": 0.0
 },
@@ -685,9 +685,9 @@
 "rate": 0.0
 },
 "South Park": {
-"n": 39,
+"n": 40,
 "flipped": 5,
-"rate": 0.1282
+"rate": 0.125
 },
 "South Versailles": {
 "n": 6,
@@ -695,7 +695,7 @@
 "rate": 0.0
 },
 "Springdale Boro": {
-"n": 41,
+"n": 42,
 "flipped": 0,
 "rate": 0.0
 },
@@ -760,9 +760,9 @@
 "rate": 0.0
 },
 "West Mifflin": {
-"n": 220,
+"n": 223,
 "flipped": 11,
-"rate": 0.05
+"rate": 0.0493
 },
 "West View": {
 "n": 23,
@@ -785,9 +785,9 @@
 "rate": 0.0303
 },
 "Wilkins": {
-"n": 72,
+"n": 73,
 "flipped": 4,
-"rate": 0.0556
+"rate": 0.0548
 },
 "Wilkinsburg": {
 "n": 128,
