@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-14T11:52:17+00:00",
+"updated_at": "2026-12-14T12:16:13+00:00",
 "last_sweep": "2026-12-14",
 "county_data": "2026-12-14",
 "active": 1379,
 "gone": 299,
 "scored": 1179,
-"new_today": 10
+"new_today": 0
 },
 "listings": [
 {
@@ -18710,7 +18710,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: investor special, as-is, handyman special"
+"Listing says: handyman special, as-is, investor special"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -22469,10 +22469,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: Knoxville",
 "sqft_used": 1144,
+"rent_zestimate": 1551,
 "hud_rent": 1820,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15210, 3BR $1,820. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1820,
+"rent_source": "Rent Zestimate",
+"rent_est": 1551,
 "county_arv": 136000.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 4,
@@ -22557,8 +22558,8 @@
 "brrrr_cash_left": 53720,
 "brrrr_score": 28,
 "refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
-"refi_cash_flow": 413,
-"refi_dscr": 2.11,
+"refi_cash_flow": 232,
+"refi_dscr": 1.82,
 "refi_ok": true,
 "mao_brrrr_0k": 40130,
 "mao_brrrr_15k": 53803,
@@ -22575,7 +22576,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $125,100 (county sales x 92% (medium confidence); $189,212 by size-adjusted price, $82,751 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 78%). Offer $89,100 (90% of $99,000 list); rehab $28,600 (Cosmetic, $25/sqft: county condition fair; listing says \"move-in ready\"; listing says \"renovated\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $2,228 (buyer's half of 5.0%). At the offer: flip profit $-31,541 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $413/mo, $53,720 left (BRRRR score 28). MAO flip $33,001 / $19,327 / $5,654; MAO BRRRR $40,130 / $53,803 / $67,477. Points: BRRRR 13/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 64) (-10). Rent used $1,820/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $125,100 (county sales x 92% (medium confidence); $189,212 by size-adjusted price, $82,751 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 78%). Offer $89,100 (90% of $99,000 list); rehab $28,600 (Cosmetic, $25/sqft: county condition fair; listing says \"move-in ready\"; listing says \"renovated\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $2,228 (buyer's half of 5.0%). At the offer: flip profit $-31,541 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $232/mo, $53,720 left (BRRRR score 28). MAO flip $33,001 / $19,327 / $5,654; MAO BRRRR $40,130 / $53,803 / $67,477. Points: BRRRR 13/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 64) (-10). Rent used $1,551/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
@@ -27072,6 +27073,7 @@
 "source": "MLS"
 }
 ],
+"broker_remarks": "Full of charm and character, this stone home is nestled along a beautiful brick street in Carrick and offers a wonderful opportunity for its next owner. The property has unlimited potential and is ready for TLC and Updating! Several important improvements have already been completed, including a newer roof, double-pane windows, a hot water tank replaced in 2024, and a boiler replaced in 2019. Outside, enjoy a rear deck overlooking a beautiful view, a fenced backyard, and the convenience of an integral garage. A great opportunity for someone looking to bring their own vision and personal touches to a home with plenty of character.",
 "back_on_market": "2026-12-14",
 "ideal_box": false,
 "municipality": "29th Ward - PITTSBURGH",
@@ -27229,8 +27231,7 @@
 ],
 "address": "125 Hornaday Rd",
 "list_price": 130000,
-"price_drop_total": 0,
-"broker_remarks": "Full of charm and character, this stone home is nestled along a beautiful brick street in Carrick and offers a wonderful opportunity for its next owner. The property has unlimited potential and is ready for TLC and Updating! Several important improvements have already been completed, including a newer roof, double-pane windows, a hot water tank replaced in 2024, and a boiler replaced in 2019. Outside, enjoy a rear deck overlooking a beautiful view, a fenced backyard, and the convenience of an integral garage. A great opportunity for someone looking to bring their own vision and personal touches to a home with plenty of character."
+"price_drop_total": 0
 },
 {
 "zpid": "466206083",
@@ -27606,7 +27607,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 7 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -46229,6 +46230,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "There's plenty to appreciate about this charming Baldwin bungalow! The beautifully remodeled kitchen is a standout, featuring quartz countertops, shaker-style cabinetry, stainless steel appliances, a center island, and pantry. Throughout the home, you'll find newer flooring, fresh paint, updated lighting, newer windows, exterior doors, and HVAC. A refreshed bathroom and spacious primary bedroom add to the appeal, while the second bedroom offers a great option for a home office or workout space. Decorative wood slats along the staircase and an accent beam bring a little extra character to the interior. Step outside from the kitchen to a covered patio, a lovely spot to enjoy your morning coffee or unwind at the end of the day. The backyard offers possibilities for gardening and outdoor enjoyment, and off-street parking is an added bonus. All of this in a convenient Baldwin location near parks, recreation, shopping, and with easy access to Downtown Pittsburgh!",
 "broker_last_sale_date": "2024-04-17",
 "broker_last_sale_price": 175000.0,
@@ -46363,8 +46365,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "2961 Ruthwood Ave",
 "list_price": 155000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11415446",
@@ -55744,6 +55745,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Comfort meets convenience at this lovely four bedroom home right in the city! This four bedroom home in Garfield, very close to downtown Pittsburgh, is beautifully remodeled from top to bottom. This home sits on a double lot and is light, bright and tastefully updated. The main level features durable wood plank flooring, neutral paint colors and lots of natural light. Entering the home, you will be impressed by the large living room with luxury plank flooring that flows nicely into the dining area and kitchen. The stylish kitchen features white cabinetry, new appliances and neutral paint colors, and a new half bathroom on the main level adds convenience.  Upstairs the full bathroom has been stylishly updated with a new vanity, tub and light fixtures. A sizeable master bedroom and three additional bedrooms offer ample living space, and all have new luxury plank flooring and neutral paint colors. The lower level is also finished and could be used for a family room, office, and an additional kitchen there means it could also work for even multi-generational living. There is also another remodeled half bath on the lower level. Just off the lower level is s a new deck and this city home sits on a nice double lot. The extra lot could easily be made into a parking pad or even a garage. It is very close to Children's Hospital, and an easy commute to downtown.",
 "broker_last_sale_date": "2026-06-29",
 "broker_last_sale_price": 2000.0,
@@ -55919,8 +55921,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "5221 Schenley Ave",
 "list_price": 199999,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11457002",
@@ -65672,6 +65673,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 107 Burdine Avenue in Brentwood! This beautifully updated 3-bedroom, 1-full-bath home (and a Pittsburgh potty)  offers a welcoming feel with an open floor plan designed for comfortable everyday living and easy entertaining. Enjoy the perfect blend of modern updates and a charming functional space, both inside and out. The level backyard provides plenty of room for outdoor gatherings, gardening, or simply relaxing. A detached one-car garage, along with additional off-street parking, adds convenience and flexibility. Conveniently located near shopping, restaurants, and everyday amenities, this home offers both comfort and accessibility. Whether you're a first-time homebuyer, downsizing, or looking for a move-in-ready home, this Brentwood gem is ready for you to make it your own!",
 "broker_last_sale_date": "2008-04-21",
 "broker_last_sale_price": 63000.0,
@@ -65825,8 +65827,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "107 Burdine Ave",
 "list_price": 200000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11564915",
@@ -68550,7 +68551,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -71246,7 +71247,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: contractor special, investor special"
+"Listing says: investor special, contractor special"
 ],
 "address": "1740 Wesley St",
 "list_price": 4500,
@@ -99983,6 +99984,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Great opportunity awaits with this three-bedroom brick Colonial in Beechview! A covered front porch welcomes you into a spacious entryway leading to the formal living room, featuring a decorative fireplace, and an adjacent formal dining room with its own fireplace. The equipped kitchen offers ample cabinetry and ceramic tile flooring. The second floor features three bedrooms and a full bathroom. The lower level provides abundant storage, mechanical areas, and convenient walk-out access to the rear of the property. Enjoy outdoor living from the large rear deck overlooking a partially fenced backyard. Ideally located with easy access to Broadway, Banksville, Downtown Pittsburgh, and surrounding neighborhoods. This property needs work and is being offered as an excellent opportunity for renovation, investment, or creating a home tailored to your vision.",
 "broker_last_sale_date": "2007-11-15",
 "broker_last_sale_price": 30500.0,
@@ -100129,8 +100131,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1620 Belasco Ave",
 "list_price": 114900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11482965",
@@ -112774,6 +112775,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 2906 John St minutes from Steel Valley Schools! This charming 3-bedroom, 2-full-bath home offers 1,590 sq ft of living space filled with beautiful Craftsman details, hardwood floors, stained glass accents & timeless character! Situated along a quiet neighborhood street, the inviting covered front porch is the perfect spot for morning coffee, relaxing evenings, or enjoying the neighborhood setting. Step inside to a spacious living room featuring a cozy gas fireplace, beautiful built-in shelving & decorative stained glass that showcases the home's original craftsmanship. Large picture windows bring in plenty of natural light throughout the living & dining rooms, with nearly all windows featuring double-pane glass, including several recently replaced. The generously sized dining room offers plenty of space for gatherings and flows into the kitchen, featuring ample cabinetry & room for a cozy eat-in nook. A convenient first-floor addition includes a full bathroom with a walk-in shower, adding flexibility for guests & everyday living. Upstairs, you'll find 3 nicely sized bedrooms, all with closet space, including one currently used as a secondary living area or den. The updated full bathroom features newer luxury vinyl flooring & vanity. A walk-up third floor provides additional possibilities for a hobby area, playroom, or storage. The large unfinished basement offers excellent storage, workshop space & room for projects. Major mechanical updates include a furnace & hot water heater both approximately 2 years old, plus sewer cleaning completed last year. Outside, enjoy a manageable grassy backyard, perfect for pets, gardening or outdoor activities, along with 2 off-street parking spaces! Conveniently located near The Waterfront's shopping, restaurants & entertainment, with easy access to Homestead, Squirrel Hill & Downtown Pittsburgh. A wonderful combination of classic craftsmanship, modern mechanical updates & versatile living space!",
 "ideal_box": false,
 "municipality": "Munhall",
@@ -112925,8 +112927,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "2906 John St",
 "list_price": 135000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11535709",
@@ -123879,6 +123880,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Handyman Special. Being sold 'As Is'.",
 "ideal_box": true,
 "municipality": "21st Ward - PITTSBURGH",
@@ -124019,8 +124021,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1303 Pennsylvania Ave",
 "list_price": 117500,
-"price_drop_total": 12400,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 12400
 },
 {
 "zpid": "11272182",
@@ -129078,6 +129079,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Looking for a little more space without stretching the budget? 2816 Veteran Street offers plenty of room to spread out, both inside and out. The main level features comfortable living and dining spaces along with a spacious kitchen, while the upper levels provide flexible bedroom space for family, guests, a home office, or whatever life calls for. Out back, a deck overlooks the fenced yard with plenty of room for pets, gardening, entertaining, or simply enjoying some outdoor space. A full basement provides additional storage along with an updated electrical panel. Conveniently located with easy access to the North Side and Downtown Pittsburgh, this one offers plenty of possibilities at an approachable price point.",
 "broker_last_sale_date": "2015-05-07",
 "broker_last_sale_price": 7000.0,
@@ -129227,8 +129229,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "2816 Veteran St",
 "list_price": 139000,
-"price_drop_total": 3000,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 3000
 },
 {
 "zpid": "11307338",
@@ -137865,6 +137866,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Meander Up The Walk-Way To Your New Home Where You Can Relax On Your Covered Front Porch While Enjoying The Breeze and The Changing Colors Of Fall.  This Charming Brick Ranch That Sits At The End Of A No-Outlet Street, Gives Off Cozy, Welcoming Vibes. The Interior Has Been Freshly Painted, and The Updated Kitchen Offers Newer Stainless Appliances, A Plethora Of Cabinets, and Direct Access To The Ginormous First Floor Light-Filled Family Room - No Shortage Of Space in Here For Your Furnishings - There's Also Access To The Yard and Side Deck. The Main Level Also Has A Living Room, Two Bedrooms, and An Updated Bathroom. The Lower Level Offers A Finished Gameroom, Spacious Laundry Room, and A Full Bath. Let's Round This Out With A One-Car Garage and Additional Parking in The Double Driveway, and A Manageable Yard With Mature Landscaping - All Of This Plus A One-Year Hsa Home Warranty! So Convenient To All You Need For Everyday Living!  This Home Is Just Waiting For You To Make It Yours!",
 "broker_last_sale_date": "2020-10-08",
 "broker_last_sale_price": 60000.0,
@@ -137994,8 +137996,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "3437 Brinway Dr",
 "list_price": 167900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11386466",
@@ -138844,6 +138845,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 145 Old Lebanon Church Road! This true diamond in the rough, eagerly awaiting its new owner, offers limitless potential. A ranch style home on a huge corner lot, this home offers the convenience of one-level-living, with the added bonus of a large, grassy yard; perfect for kids, pets. Spacious land also offers a shed, as well as a covered back patio, ideal for playing & relaxing. Very well maintained driveway leads to a coveted 2-car garage. Inside, you'll find an ideal layout with many unique & interesting features which, with a vision, will provide endless opportunities for a special renovation. An original door greets you into the front entry, with ample closet space, leading to a charming living room with soaring exposed-beam vaulted ceiling, & tons of sunlight streaming in through gracious windows. An open floor plan allows access from both sides of the first floor to the sizable dining room & eat-in kitchen with breakfast bar. This setup is perfect for chatting with guests; no need to take down walls for entertaining purposes! Cute built-ins lend charm & character. A new kitchen is needed, but the space & design are already there. Dedicated laundry/mud room with direct access to backyard. A full bath can house both a tub & separate shower once reconfigured. The previously finished basement works perfectly for a second kitchen and/or wet bar, with plumbing already in place. A very large additional room could serve as a lower level bedroom, office, den, playroom, etc. Best of all, there Is a second full bath on the lower level, allowing you to create a private in-law suite! Other key components include a sprawling front porch & ornate railings. The location of this home simply cannot be beat, with highly rated area schools, & mere minutes to main thoroughfare Rt. 51. Moments from shops, restaurants, coffeehouses, library, & Pleasant Hills Arboretum, with hiking trails & nature. This home is an excellent choice for investors or owner-occupants alike! Please contact us for a private tour.",
 "ideal_box": false,
 "municipality": "Pleasant Hills",
@@ -138961,8 +138963,7 @@
 ],
 "address": "145 Old Lebanon Church Rd",
 "list_price": 169000,
-"price_drop_total": 5900,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 5900
 },
 {
 "zpid": "11480163",
@@ -169501,6 +169502,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to this recently renovated 3-bedroom home in Pittsburgh's desirable Mt. Washington neighborhood! Just minutes from Downtown, this home offers city convenience, neighborhood charm, and beautiful views. Enjoy the fenced-in yard, perfect for relaxing or entertaining. Inside, the updated kitchen features an island and open shelving, while the newer bathroom adds to the home's modern feel. Major improvements include a newer roof, newer HVAC system including duct work. Conveniently located just a short walk from Grandview Park and close to the \"T\"\u009d. With recent updates and a fantastic location, this home is a great opportunity to enjoy all that Pittsburgh has to offer.",
 "broker_last_sale_date": "2019-05-01",
 "broker_last_sale_price": 50388.0,
@@ -169669,8 +169671,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "407 Ruxton St",
 "list_price": 195000,
-"price_drop_total": 2000,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 2000
 },
 {
 "zpid": "11635703",
@@ -172569,6 +172570,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Move-in ready and thoughtfully updated throughout, 751 Freeport Road is a true turn-key opportunity. Many of the big-ticket items have already been taken care of: a new furnace, A/C, and windows (2023), all with warranties that transfer to the new owner. The main roof was replaced in 2016, and both the front and back porches have been remodeled, enclosed, and given brand-new roofs of their own in 2023, adding versatile space to enjoy year-round. Step outside to the back patio, a great spot for grilling, entertaining, or just relaxing after a long day. New flooring runs throughout the home, and a huge finished attic offers real flexibility, easily set up as one or two additional bedrooms, a home office, or a guest retreat. Notably low property taxes add even more value. Outside, updated exterior finishes and new downspouts complete the list of recent improvements. With the hard work already done, all that's left is to move in and make it yours.",
 "ideal_box": false,
 "municipality": "East Deer",
@@ -172709,8 +172711,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "751 Freeport Rd",
 "list_price": 172500,
-"price_drop_total": 3000,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 3000
 },
 {
 "zpid": "11534796",
@@ -174964,7 +174965,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 30 days ago)",
 "134 days on the market",
-"Listing says: investor special, as-is, handyman special",
+"Listing says: handyman special, as-is, investor special",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -191547,10 +191548,11 @@
 "homestead": false,
 "area_name": "East McKeesport",
 "sqft_used": 909,
+"rent_zestimate": 1299,
 "hud_rent": 1010,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15035, 2BR $1,010. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1010,
+"rent_source": "Rent Zestimate",
+"rent_est": 1299,
 "county_arv": 128400.0,
 "county_arv_conf": "high",
 "county_arv_comps": 9,
@@ -191680,8 +191682,8 @@
 "property_tax_note": "East McKeesport Borough, 48.28 mills (2026) on $44,100 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -12,
-"refi_terms": "no refi reaches $200/mo (best $-12/mo at 60% 5yr interest-only)",
+"refi_cash_flow": 182,
+"refi_terms": "no refi reaches $200/mo (best $182/mo at 60% 5yr interest-only)",
 "offer_price": 103400.0,
 "priority_score": 21,
 "dom_bonus": 6,
@@ -191694,7 +191696,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $128,400 (county sales (high confidence); $141,872 by size-adjusted price, $114,890 by price/assessed (9 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $103,400 (90% of $114,900 list); rehab $22,700 (Cosmetic, $25/sqft: county condition average; listing says \"new roof\"; listing says \"renovated\"; listed at 89% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $1,034 (buyer's half of 2.0%). At the offer: flip profit $-36,335 (flip score 0); BRRRR: no refi reaches $200/mo (best $-12/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $42,092 / $28,229 / $14,366; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 137+ days on market +6. Rent used $1,010/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $128,400 (county sales (high confidence); $141,872 by size-adjusted price, $114,890 by price/assessed (9 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $103,400 (90% of $114,900 list); rehab $22,700 (Cosmetic, $25/sqft: county condition average; listing says \"new roof\"; listing says \"renovated\"; listed at 89% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $1,034 (buyer's half of 2.0%). At the offer: flip profit $-36,335 (flip score 0); BRRRR: no refi reaches $200/mo (best $182/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $42,092 / $28,229 / $14,366; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 137+ days on market +6. Rent used $1,299/mo: Rent Zestimate.",
 "motivation_score": 28,
 "motivation_points": {
 "cuts": 3,
@@ -218455,6 +218457,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This is a hidden Gem located in Penn Hills but on the border line of the City of Pittsburgh recessed color lights in Living room, Hardwood floors though out beautiful Gas Fireplace, New Kitchen & Bath .Huge finished Game room 38x25 with dual Fish tanks 10 ft Bar Plus a bonus kitchen 10x12 rear Driveway so you have easy unload excess from the grocery store too you Kitchen , Super large sunroom 39x11 off the kitchen for cook outs and entertainment, new roof and siding this is a must see Home",
 "broker_last_sale_date": "2022-06-13",
 "broker_last_sale_price": 55519.0,
@@ -218597,8 +218600,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "206 Columbia Ave",
 "list_price": 179000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11566388",
@@ -223310,6 +223312,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome home to this charming 2-bedroom, 1-bath farmhouse-inspired residence that perfectly blends character with modern updates. From the moment you arrive, you'll appreciate the spacious lot, new roof, fresh exterior paint, and inviting covered front porch.  Step inside to discover 9-foot ceilings and a beautiful wooden staircase. The spacious living room offers the perfect setting for entertaining guests or relaxing with family. The updated kitchen features brand-new appliances, elegant quartz countertops, and new luxury vinyl plank flooring. Upstairs, you'll find two generously sized bedrooms with ample closet space and a full bathroom. Additional features include a one-car integral garage and a deck. A convenient location within the Baldwin-Whitehall School District. This is a home you won't want to miss!",
 "broker_last_sale_date": "2025-11-11",
 "broker_last_sale_price": 98429.0,
@@ -223492,8 +223495,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "6 Gensler Rd",
 "list_price": 174900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11308270",
@@ -230285,6 +230287,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Located in the heart of Brookline, this classic brick home offers the character, craftsmanship, and enduring quality that have made Pittsburgh homes so beloved for generations. Steps from Brookline Boulevard, you'll enjoy easy access to neighborhood restaurants, local shops, community events, and everything that gives this area its strong sense of community.  Plus, you're around the corner from Brookline Memorial Park which has something for everyone.  Enjoy your privacy fenced front porch and deck tucked behind mature landscaping which creates a comfortable retreat to start your day, unwind in the evening, or enjoy the changing seasons from the comfort of home. Inside, the generously sized living room provides an inviting gathering space with original hardwood floors beneath the existing carpet.  The main level features two bedrooms with the original hardwood floors exposed and a full bath, providing convenient one-floor living. Toward the rear of the home, a bright three-season room offers additional flexible space that could serve as a dining area, reading nook, home office, or indoor garden space.  The lower level expands the home's possibilities with a finished basement that includes a second kitchen area-a feature often treasured in Pittsburgh homes for entertaining, holiday cooking, and accommodating guests. Whether you envision a recreation room, hobby space, guest quarters, or additional living area, the foundation is already in place.  The laundry room has a classic Pittsburgh shower and is equipped with shelving and a washer.  Parking is another valuable bonus, with a 22X11 integral garage. Combining a prime location, classic charm, and opportunities to make it your own, this well-maintained Brookline home is ready for its next chapter.",
 "ideal_box": true,
 "municipality": "19th Ward - PITTSBURGH",
@@ -230408,8 +230411,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1208 Merrick Ave",
 "list_price": 160000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11308008",
@@ -240649,6 +240651,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Solid, brick ranch featuring 3 bedrooms, 1 bathroom and 1,614 square feet. The property has a main level bedroom and bathroom and off-street parking and is being sold as-is.",
 "broker_last_sale_date": "2018-06-19",
 "broker_last_sale_price": 9500.0,
@@ -240832,8 +240835,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "2851 Mount Troy Rd",
 "list_price": 42000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11575482",
@@ -248793,6 +248795,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Great investment opportunity in Coraopolis! This well-maintained 2-bedroom home is tenant-occupied with a one-year lease in place, allowing an investor to step in with immediate cash flow. The home features hardwood flooring throughout and an updated kitchen with granite countertops, offering a durable and attractive interior. Operating costs are kept low, as the tenant is responsible for gas, electric, and yard maintenance. The property is currently occupied by a long-term, reliable tenant, making this a truly turnkey investment. Whether you're looking to expand your rental portfolio or secure a low-maintenance rental, 821 George St delivers reliable income from day one.",
 "broker_last_sale_date": "2020-11-04",
 "broker_last_sale_price": 97000.0,
@@ -248967,8 +248970,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "821 George St",
 "list_price": 130000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11293574",
@@ -250903,6 +250905,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Great opportunity to join a wonderful community!  This home sits on a quiet street in South Park. It features 2 large bedrooms and 2 full baths. Enjoy a spacious living area and flexible dining room space. Upstairs holds the two spacious bedrooms.  The lower level can be used as a game room or updated to a guest suite.  The separate laundry room and walk-out mudroom complete the lower level.  Nice sized backyard for kids or pets to run around.  Close to several amenities including parks, restaurants and Trolley to downtown Pittsburgh for city commuters!  So much potential to make this your personal one-of-a-kind home!",
 "broker_last_sale_date": "2015-05-29",
 "broker_last_sale_price": 74900.0,
@@ -250931,8 +250934,7 @@
 "gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "3819 Grant St #A",
 "list_price": 105000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11537596",
@@ -253250,6 +253252,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Spacious and full of updates, this 4-bedroom, 1.5-bath brick home offers comfort, functionality, and great outdoor living! Inside, you'll find newer vinyl plank flooring that adds a modern touch throughout the home. Major improvements include solar panels for added energy efficiency, French drains, newer roof, and two sump pumps for extra peace of mind. Step outside to enjoy the outdoor entertaining area-perfect for gatherings, cookouts, or relaxing evenings. A detached garage provides additional storage and parking space. The basement family room contains a kitchenette for extra living space flexibility.Solid construction, thoughtful updates, and plenty of room make this home one you don't want to miss!",
 "broker_last_sale_date": "2016-09-20",
 "broker_last_sale_price": 83500.0,
@@ -253379,8 +253382,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1616 Fawcett Ave",
 "list_price": 185000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11575586",
@@ -260279,6 +260281,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to a fantastic opportunity in the heart of Mt. Washington! This spacious 3-bedroom, 2-full-bath single-family home sits on a corner lot along one of the neighborhood's main corridors, offering convenient access to public transportation and everything the area has to offer. The home is ready for its next owner to bring their vision and some TLC, but there is plenty to work with. Inside, you'll find generously sized rooms, original character, a large kitchen with ample cabinetry, and plenty of space to reimagine the layout and finishes. Outside, the property offers a surprisingly nice amount of yard space, two decks for outdoor living, and the added convenience of off-street parking. Whether you're an investor looking for your next renovation project, someone searching for a property to update and hold as a rental, or an owner-occupant willing to tackle some cosmetic improvements and make the home your own, this property offers multiple possibilities.  Bring your ideas and take advantage of a property with great bones, plenty of space, and multiple paths for its next chapter!",
 "ideal_box": false,
 "municipality": "19th Ward - PITTSBURGH",
@@ -260425,8 +260428,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "814 Southern Ave",
 "list_price": 140000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11539176",
@@ -270552,6 +270554,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Opportunity awaits at 1934 Laketon Road in Wilkinsburg. This three-bedroom, one-and-a-half-bath home offers generous square footage and a welcoming front porch, providing a solid foundation for a full renovation. The property requires extensive repairs and updates throughout, making it best suited for investors or buyers prepared to take on a complete project. With vision and effort, this home presents the potential to be transformed into a finished residence or resale opportunity",
 "ideal_box": false,
 "municipality": "Wilkinsburg",
@@ -270714,8 +270717,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1934 Laketon Rd",
 "list_price": 20000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11292385",
@@ -270791,6 +270793,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This 3 bedroom, 1 bath, 1,397 square foot home is being sold as-is along with the adjacent vacant lot. The property features a covered front porch and back patio and will require full renovation.",
 "broker_last_sale_date": "2024-06-05",
 "broker_last_sale_price": 51653.0,
@@ -270939,8 +270942,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "219 W 9th Ave",
 "list_price": 40000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "460670222",
@@ -271377,6 +271379,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Take advantage of this great opportunity in Wilkinsburg. This cozy two-bedroom, one-bath home, offering a surprisingly private setting while still being close to everything. The upper-level layout gives the home a tucked-away feel as you reach the main living area. The property does need a full renovation, making it ideal for anyone looking for a project or wanting to create a personalized living space. With the right vision, this home has the potential to become a truly charming.",
 "ideal_box": true,
 "municipality": "Wilkinsburg",
@@ -271428,8 +271431,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "1940 Laketon Rd",
 "list_price": 25700,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11417439",
@@ -271737,6 +271739,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Make this solid 3 bedroom, 2 bath, 1,808 square foot home your own.  The property features a finished third floor, main level bathroom, detached garage and is located in the Gateway School District. The property requires full renovation to pass an occupancy inspection. Being sold as-is.",
 "broker_last_sale_date": "1997-07-23",
 "broker_last_sale_price": 51500.0,
@@ -271881,8 +271884,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "419 Robinson St",
 "list_price": 22000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11599213",
@@ -278376,6 +278378,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Investor special! Duplex featuring two 2-bedroom, 1-bath units in Pitcairn. One unit is currently occupied and producing income, while the second unit is vacant, offering a clear value-add opportunity. The occupied unit has been updated in recent years, providing stable rental income from day one.  Ideal for investors, house hackers, or buyers looking to add a cash-flowing multifamily property to their portfolio. Renovate the vacant unit to increase rents and overall return. Located in an established residential area with strong rental demand and convenient access to surrounding communities.  Excellent opportunity for buy-and-hold or owner-occupant strategy.",
 "ideal_box": false,
 "hud_rent": 2140,
@@ -278401,8 +278404,7 @@
 "gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "517 5th St",
 "list_price": 89900,
-"price_drop_total": 5100,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 5100
 },
 {
 "zpid": "11503505",
@@ -290993,6 +290995,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Investor Opportunity in Pittsburgh! Welcome to 133-135 Bausman Street, a centrally located 3-unit building with an additional studio space  just steps from the bus line and only 10 minutes to Downtown Pittsburgh. This property offers three tenant-occupied units that provide immediate income, while the vacant studio presents excellent value-add potential, studio has been rented out previously for $650. The building could benefit from updates, making it ideal for investors looking to improve units, increase rents, and build equity. With its prime city location, strong rental demand, and easy access to transit and major amenities, this multi-unit is perfectly positioned for long-term growth and a smart addition to any investment portfolio. Also as this is being sold as is where as ,Due diligence is for informational purposes only.",
 "broker_last_sale_date": "2022-04-14",
 "broker_last_sale_price": 125900.0,
@@ -291042,8 +291045,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "133-135 Bausman St",
 "list_price": 160000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "444079600",
@@ -302800,6 +302802,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Calling all Investors and do it yourselfers looking in the Beechview/Brookline area! This Handyman special is in need of some TLC and a good clean out. This home boasts a newer furnace, AC unit, and off-street parking. This house will make a great addition to a portfolio with minor cosmetic updates, or a profitable flip with cosmetic changes. This is an As-Is Sale, buyer is responsible for their own due diligence.",
 "ideal_box": false,
 "municipality": "19th Ward - PITTSBURGH",
@@ -302934,8 +302937,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-14)",
 "address": "237 Traymore Ave",
 "list_price": 62000,
-"price_drop_total": 7900,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 7900
 },
 {
 "zpid": "11533376",
@@ -303211,7 +303213,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 16 days ago)",
-"Listing says: contractor special, handyman special, as-is, fixer upper, tlc"
+"Listing says: as-is, handyman special, contractor special, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -325015,10 +325017,11 @@
 "homestead": true,
 "area_name": "Pittsburgh: Esplen",
 "sqft_used": 1723,
+"rent_zestimate": 1654,
 "hud_rent": 1860,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15204, 3BR $1,860. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1860,
+"rent_source": "Rent Zestimate",
+"rent_est": 1654,
 "county_arv": 229600.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -325091,15 +325094,10 @@
 "mao_flip_60k": 77112,
 "property_tax": 1947,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $73,300 assessed",
-"brrrr_cash_left": 102074,
 "brrrr_score": 0,
-"refi_terms": "65% LTV, 5yr interest-only, 5 pts @ 6.0%",
-"refi_cash_flow": 212,
-"refi_dscr": 1.71,
-"refi_ok": true,
-"mao_brrrr_0k": 68052,
-"mao_brrrr_15k": 81725,
-"mao_brrrr_30k": 95399,
+"refi_ok": false,
+"refi_cash_flow": 131,
+"refi_terms": "no refi reaches $200/mo (best $131/mo at 60% 5yr interest-only)",
 "offer_price": 161100.0,
 "priority_score": 15,
 "dom_bonus": 0,
@@ -325112,7 +325110,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $229,600 (county sales (high confidence); $250,846 by size-adjusted price, $208,264 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.3 mi away); high confidence). Offer $161,100 (90% of $179,000 list); rehab $43,100 (Cosmetic, $25/sqft: county condition average; listing says \"move-in ready\"; listing says \"new roof\"; listing says \"renovated\"; listed at 78% of the ARV; built 1925) + $10,000 contingency; closing $2,500 + transfer tax $4,028 (buyer's half of 5.0%). At the offer: flip profit $-32,135 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $212/mo, $102,074 left (BRRRR score 0). MAO flip $104,459 / $90,786 / $77,112; MAO BRRRR $68,052 / $81,725 / $95,399. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,860/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $229,600 (county sales (high confidence); $250,846 by size-adjusted price, $208,264 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.3 mi away); high confidence). Offer $161,100 (90% of $179,000 list); rehab $43,100 (Cosmetic, $25/sqft: county condition average; listing says \"move-in ready\"; listing says \"new roof\"; listing says \"renovated\"; listed at 78% of the ARV; built 1925) + $10,000 contingency; closing $2,500 + transfer tax $4,028 (buyer's half of 5.0%). At the offer: flip profit $-32,135 (flip score 0); BRRRR: no refi reaches $200/mo (best $131/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $104,459 / $90,786 / $77,112; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,654/mo: Rent Zestimate.",
 "motivation_score": 26,
 "motivation_points": {
 "cuts": 6,
@@ -351634,6 +351632,28 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-14",
 "parid": "0037B00302000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pittsburgh/211-parkedge-rd/pid_75096316/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1786292",
+"broker_status": "Active",
+"broker_list_date": "2026-12-13",
+"broker_original_price": 149900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 1,
+"broker_photo_urls": [
+"https://s.cbhomes.com/p/i/photo/listing/not-available/1.svg"
+],
+"broker_history": [
+{
+"date": "2026-12-13",
+"event": "Listed",
+"price": 149900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Potential galore!  Opportunity to rehabilitate this home with a large park-like yard in a convenient location to make it your home or for investment.  Spacious first floor family room with cathedral ceiling and lots of big bright windows. Game room on lower level with fireplace.",
 "ideal_box": false,
 "municipality": "Greentree",
 "neighborhood": "83102",
@@ -351647,10 +351667,11 @@
 "homestead": true,
 "area_name": "Greentree",
 "sqft_used": 1972,
+"rent_zestimate": 2021,
 "hud_rent": 2000,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15220, 3BR $2,000. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2000,
+"rent_source": "Rent Zestimate",
+"rent_est": 2021,
 "county_arv": 325200.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -351731,8 +351752,8 @@
 "property_tax_note": "Green Tree Borough, 33.75 mills (2026) on $135,000 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -63,
-"refi_terms": "no refi reaches $200/mo (best $-63/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -50,
+"refi_terms": "no refi reaches $200/mo (best $-50/mo at 60% 5yr interest-only)",
 "offer_price": 134900.0,
 "priority_score": 19,
 "dom_bonus": 0,
@@ -351745,35 +351766,13 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $299,200 (county sales x 92% (medium confidence); $374,941 by size-adjusted price, $275,441 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 31%). Offer $134,900 (90% of $149,900 list); rehab $88,700 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,686 (buyer's half of 2.5%). At the offer: flip profit $11,685 (flip score 25); BRRRR: no refi reaches $200/mo (best $-63/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $118,012 / $104,181 / $90,349; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 9/35, confidence 10/20. Rent used $2,000/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $299,200 (county sales x 92% (medium confidence); $374,941 by size-adjusted price, $275,441 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 31%). Offer $134,900 (90% of $149,900 list); rehab $88,700 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,686 (buyer's half of 2.5%). At the offer: flip profit $11,685 (flip score 25); BRRRR: no refi reaches $200/mo (best $-50/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $118,012 / $104,181 / $90,349; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 9/35, confidence 10/20. Rent used $2,021/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
 "address": "211 Parkedge Rd",
 "list_price": 149900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pittsburgh/211-parkedge-rd/pid_75096316/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1786292",
-"broker_status": "Active",
-"broker_list_date": "2026-12-13",
-"broker_original_price": 149900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 1,
-"broker_photo_urls": [
-"https://s.cbhomes.com/p/i/photo/listing/not-available/1.svg"
-],
-"broker_history": [
-{
-"date": "2026-12-13",
-"event": "Listed",
-"price": 149900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Potential galore!  Opportunity to rehabilitate this home with a large park-like yard in a convenient location to make it your home or for investment.  Spacious first floor family room with cathedral ceiling and lots of big bright windows. Game room on lower level with fireplace."
+"price_drop_total": 0
 },
 {
 "zpid": "11575046",
@@ -351801,6 +351800,61 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-14",
 "parid": "0652F00325000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/602-chicagoian-ave/pid_75094191/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1786175",
+"broker_status": "Active",
+"broker_list_date": "2026-12-13",
+"broker_original_price": 190000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 34,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786175/8f8A9e5E0A28478/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/5B9E6Ba7781745a/full.webp",
+"https://m.cbhomes.com/p/716/1786175/5eBf22d76b9d4B3/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/2007c1492C704B1/full.webp",
+"https://m.cbhomes.com/p/716/1786175/819fd6Af6C65437/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/2d3a7d770c90497/full.webp",
+"https://m.cbhomes.com/p/716/1786175/D37bde94855a4C1/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/5FaE448cB7f34e8/full.webp",
+"https://m.cbhomes.com/p/716/1786175/cC75e675c30541F/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/f57D53AfD51D4Ba/full.webp",
+"https://m.cbhomes.com/p/716/1786175/cB61A3C350B6490/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/da5Dd9215a964EA/full.webp",
+"https://m.cbhomes.com/p/716/1786175/8ac825AC989A4f8/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/36Ef748dba26437/full.webp",
+"https://m.cbhomes.com/p/716/1786175/a589CaFcE7704b1/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/79DaDC5F437d4CC/full.webp",
+"https://m.cbhomes.com/p/716/1786175/3A148B941c8E465/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/8B670eAf8766439/full.webp",
+"https://m.cbhomes.com/p/716/1786175/f73c13F068164f8/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/BE9b00E3E3d84ce/full.webp",
+"https://m.cbhomes.com/p/716/1786175/99f91702E57f471/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/2e172458B31D441/full.webp",
+"https://m.cbhomes.com/p/716/1786175/4Fb76277213f4D3/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/D95a99a51182420/full.webp",
+"https://m.cbhomes.com/p/716/1786175/5f094A06c782427/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/0EcC751aD4Dc4C4/full.webp",
+"https://m.cbhomes.com/p/716/1786175/E35CA3D515f2430/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/c06F725E4a63415/full.webp",
+"https://m.cbhomes.com/p/716/1786175/C59b30e27b7442c/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/e3e2A4295E3544A/full.webp",
+"https://m.cbhomes.com/p/716/1786175/EA1D7E9C848749d/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/070364f865704da/full.webp",
+"https://m.cbhomes.com/p/716/1786175/4ce583567c1e4DF/full.webp",
+"https://m1.cbhomes.com/p/716/1786175/F446d5D6b8B0447/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-13",
+"event": "Listed",
+"price": 190000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "A yard that feels tucked away, a main-level primary bedroom, and plenty of parking make this three-bedroom, two-bath brick home in Elizabeth Township worth a look. Set on approximately 0.4 acre, there's room to plant a garden, add a fire pit, or pull up a chair and enjoy the privacy. A detached garage and ample off-street parking give you space for everyday vehicles and guests.  Inside, freshly cleaned carpets and recently painted areas give the home a fresh feel. The bonus room in the full basement gives you extra space for a hobby room, workout area, or home office. Updates include a new furnace installed in November 2026, windows with a transferable lifetime warranty, and a roof replaced around 2015. The home also has central air.  Enjoy easy access to Route 48, shopping, dining, bike trails, and the Youghiogheny River. Schedule a showing and come see how private it feels in person!",
 "ideal_box": false,
 "municipality": "Elizabeth Twp",
 "neighborhood": "ELIZABETH TOWNSHIP",
@@ -351945,62 +351999,7 @@
 "motivation_reasons": [],
 "address": "602 Chicagoian Ave",
 "list_price": 190000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/602-chicagoian-ave/pid_75094191/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1786175",
-"broker_status": "Active",
-"broker_list_date": "2026-12-13",
-"broker_original_price": 190000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 34,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786175/8f8A9e5E0A28478/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/5B9E6Ba7781745a/full.webp",
-"https://m.cbhomes.com/p/716/1786175/5eBf22d76b9d4B3/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/2007c1492C704B1/full.webp",
-"https://m.cbhomes.com/p/716/1786175/819fd6Af6C65437/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/2d3a7d770c90497/full.webp",
-"https://m.cbhomes.com/p/716/1786175/D37bde94855a4C1/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/5FaE448cB7f34e8/full.webp",
-"https://m.cbhomes.com/p/716/1786175/cC75e675c30541F/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/f57D53AfD51D4Ba/full.webp",
-"https://m.cbhomes.com/p/716/1786175/cB61A3C350B6490/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/da5Dd9215a964EA/full.webp",
-"https://m.cbhomes.com/p/716/1786175/8ac825AC989A4f8/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/36Ef748dba26437/full.webp",
-"https://m.cbhomes.com/p/716/1786175/a589CaFcE7704b1/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/79DaDC5F437d4CC/full.webp",
-"https://m.cbhomes.com/p/716/1786175/3A148B941c8E465/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/8B670eAf8766439/full.webp",
-"https://m.cbhomes.com/p/716/1786175/f73c13F068164f8/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/BE9b00E3E3d84ce/full.webp",
-"https://m.cbhomes.com/p/716/1786175/99f91702E57f471/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/2e172458B31D441/full.webp",
-"https://m.cbhomes.com/p/716/1786175/4Fb76277213f4D3/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/D95a99a51182420/full.webp",
-"https://m.cbhomes.com/p/716/1786175/5f094A06c782427/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/0EcC751aD4Dc4C4/full.webp",
-"https://m.cbhomes.com/p/716/1786175/E35CA3D515f2430/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/c06F725E4a63415/full.webp",
-"https://m.cbhomes.com/p/716/1786175/C59b30e27b7442c/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/e3e2A4295E3544A/full.webp",
-"https://m.cbhomes.com/p/716/1786175/EA1D7E9C848749d/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/070364f865704da/full.webp",
-"https://m.cbhomes.com/p/716/1786175/4ce583567c1e4DF/full.webp",
-"https://m1.cbhomes.com/p/716/1786175/F446d5D6b8B0447/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-13",
-"event": "Listed",
-"price": 190000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "A yard that feels tucked away, a main-level primary bedroom, and plenty of parking make this three-bedroom, two-bath brick home in Elizabeth Township worth a look. Set on approximately 0.4 acre, there's room to plant a garden, add a fire pit, or pull up a chair and enjoy the privacy. A detached garage and ample off-street parking give you space for everyday vehicles and guests.  Inside, freshly cleaned carpets and recently painted areas give the home a fresh feel. The bonus room in the full basement gives you extra space for a hobby room, workout area, or home office. Updates include a new furnace installed in November 2026, windows with a transferable lifetime warranty, and a roof replaced around 2015. The home also has central air.  Enjoy easy access to Route 48, shopping, dining, bike trails, and the Youghiogheny River. Schedule a showing and come see how private it feels in person!"
+"price_drop_total": 0
 },
 {
 "zpid": "11400005",
@@ -352028,6 +352027,69 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-14",
 "parid": "0255N00339000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/bridgeville/218-hickman-st/pid_75095048/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1786269",
+"broker_status": "Active",
+"broker_list_date": "2026-12-13",
+"broker_original_price": 176000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 47,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786269/d7933F25294B40C/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/076D4e2e55384F9/full.webp",
+"https://m.cbhomes.com/p/716/1786269/22A94A477e47433/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/267C7E40345846E/full.webp",
+"https://m.cbhomes.com/p/716/1786269/3D24dB6f8064497/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/6b91165c4a5746A/full.webp",
+"https://m.cbhomes.com/p/716/1786269/6D45bC7B053A408/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/d2dA3fB1f5a84e5/full.webp",
+"https://m.cbhomes.com/p/716/1786269/67155894D6674D6/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/957C2a779fc24D1/full.webp",
+"https://m.cbhomes.com/p/716/1786269/922CB36FD9374eD/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/C1F4a68fb5654BF/full.webp",
+"https://m.cbhomes.com/p/716/1786269/032C3B50162c4e5/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/12aA0150092549e/full.webp",
+"https://m.cbhomes.com/p/716/1786269/19dc7dDC3710489/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/6584A5Ea846A44D/full.webp",
+"https://m.cbhomes.com/p/716/1786269/2E228fC7a7e649f/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/f1c5F63A4CA34aA/full.webp",
+"https://m.cbhomes.com/p/716/1786269/F74e6c1cAE1A4EA/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/0E0Dd6CD12b4407/full.webp",
+"https://m.cbhomes.com/p/716/1786269/0045313e9EaF4Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/579450D7E7974fB/full.webp",
+"https://m.cbhomes.com/p/716/1786269/B6F5ED2D02ac43c/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/5d5cb44A997B475/full.webp",
+"https://m.cbhomes.com/p/716/1786269/13126A316796487/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/d0f0eCCB45AF46f/full.webp",
+"https://m.cbhomes.com/p/716/1786269/F1674c087679476/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/dB7AbF468aaB485/full.webp",
+"https://m.cbhomes.com/p/716/1786269/A4E6cc63Cbf2402/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/9c71f143dc9640D/full.webp",
+"https://m.cbhomes.com/p/716/1786269/b22f1cFFD9e5439/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/5C29E7723220400/full.webp",
+"https://m.cbhomes.com/p/716/1786269/59668E72840340d/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/9797bc6440F042a/full.webp",
+"https://m.cbhomes.com/p/716/1786269/D5d934BcB4384E7/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/97Bbfc43c7A24A8/full.webp",
+"https://m.cbhomes.com/p/716/1786269/C007D65ffdEc4a8/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/b3f11347Bc9C4Bd/full.webp",
+"https://m.cbhomes.com/p/716/1786269/4b645E6810c2403/full.webp",
+"https://m1.cbhomes.com/p/716/1786269/251878223aD040B/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-13",
+"event": "Listed",
+"price": 176000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to this beautifully remodeled 2-bedroom, 1-bath brick ranch in the heart of Bridgeville! This move-in-ready home blends modern finishes with timeless charm. Step inside to find warm-toned plank flooring, a fresh neutral color palette, and abundant natural light throughout. The updated kitchen features crisp white shaker-style cabinetry, sleek black hardware, stainless steel appliances, and recessed lighting. The beautifully renovated bathroom showcases a marble-inspired tile surround and contemporary fixtures. The finished lower level offers two versatile bonus rooms, perfect for a home office, family room, playroom, or additional flex space. Outside, enjoy a spacious backyard ideal for entertaining, gardening, or relaxing, along with a detached garage featuring a covered patio area. Conveniently located just a few blocks from Bridgeville's vibrant business district, offering local shops, restaurants, and entertainment, with easy access to I-79 for a convenient commute. Simply unpack and make it your own!",
+"broker_last_sale_date": "2026-07-01",
+"broker_last_sale_price": 55000.0,
 "ideal_box": true,
 "municipality": "Bridgeville",
 "neighborhood": "BRIDGEVILLE BOROUGH",
@@ -352166,70 +352228,7 @@
 ],
 "address": "218 Hickman St",
 "list_price": 176000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/bridgeville/218-hickman-st/pid_75095048/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1786269",
-"broker_status": "Active",
-"broker_list_date": "2026-12-13",
-"broker_original_price": 176000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 47,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786269/d7933F25294B40C/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/076D4e2e55384F9/full.webp",
-"https://m.cbhomes.com/p/716/1786269/22A94A477e47433/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/267C7E40345846E/full.webp",
-"https://m.cbhomes.com/p/716/1786269/3D24dB6f8064497/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/6b91165c4a5746A/full.webp",
-"https://m.cbhomes.com/p/716/1786269/6D45bC7B053A408/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/d2dA3fB1f5a84e5/full.webp",
-"https://m.cbhomes.com/p/716/1786269/67155894D6674D6/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/957C2a779fc24D1/full.webp",
-"https://m.cbhomes.com/p/716/1786269/922CB36FD9374eD/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/C1F4a68fb5654BF/full.webp",
-"https://m.cbhomes.com/p/716/1786269/032C3B50162c4e5/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/12aA0150092549e/full.webp",
-"https://m.cbhomes.com/p/716/1786269/19dc7dDC3710489/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/6584A5Ea846A44D/full.webp",
-"https://m.cbhomes.com/p/716/1786269/2E228fC7a7e649f/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/f1c5F63A4CA34aA/full.webp",
-"https://m.cbhomes.com/p/716/1786269/F74e6c1cAE1A4EA/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/0E0Dd6CD12b4407/full.webp",
-"https://m.cbhomes.com/p/716/1786269/0045313e9EaF4Bc/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/579450D7E7974fB/full.webp",
-"https://m.cbhomes.com/p/716/1786269/B6F5ED2D02ac43c/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/5d5cb44A997B475/full.webp",
-"https://m.cbhomes.com/p/716/1786269/13126A316796487/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/d0f0eCCB45AF46f/full.webp",
-"https://m.cbhomes.com/p/716/1786269/F1674c087679476/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/dB7AbF468aaB485/full.webp",
-"https://m.cbhomes.com/p/716/1786269/A4E6cc63Cbf2402/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/9c71f143dc9640D/full.webp",
-"https://m.cbhomes.com/p/716/1786269/b22f1cFFD9e5439/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/5C29E7723220400/full.webp",
-"https://m.cbhomes.com/p/716/1786269/59668E72840340d/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/9797bc6440F042a/full.webp",
-"https://m.cbhomes.com/p/716/1786269/D5d934BcB4384E7/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/97Bbfc43c7A24A8/full.webp",
-"https://m.cbhomes.com/p/716/1786269/C007D65ffdEc4a8/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/b3f11347Bc9C4Bd/full.webp",
-"https://m.cbhomes.com/p/716/1786269/4b645E6810c2403/full.webp",
-"https://m1.cbhomes.com/p/716/1786269/251878223aD040B/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-13",
-"event": "Listed",
-"price": 176000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to this beautifully remodeled 2-bedroom, 1-bath brick ranch in the heart of Bridgeville! This move-in-ready home blends modern finishes with timeless charm. Step inside to find warm-toned plank flooring, a fresh neutral color palette, and abundant natural light throughout. The updated kitchen features crisp white shaker-style cabinetry, sleek black hardware, stainless steel appliances, and recessed lighting. The beautifully renovated bathroom showcases a marble-inspired tile surround and contemporary fixtures. The finished lower level offers two versatile bonus rooms, perfect for a home office, family room, playroom, or additional flex space. Outside, enjoy a spacious backyard ideal for entertaining, gardening, or relaxing, along with a detached garage featuring a covered patio area. Conveniently located just a few blocks from Bridgeville's vibrant business district, offering local shops, restaurants, and entertainment, with easy access to I-79 for a convenient commute. Simply unpack and make it your own!",
-"broker_last_sale_date": "2026-07-01",
-"broker_last_sale_price": 55000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11455145",
@@ -352257,6 +352256,56 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-14",
 "parid": "0372L00134000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/wilkins-township/585-lucia-dr/pid_74196365/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1778545",
+"broker_status": "Active",
+"broker_list_date": "2026-10-09",
+"broker_original_price": 149900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1778545/3197BD37243446e/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/1F4f6a85fe734ef/full.webp",
+"https://m.cbhomes.com/p/716/1778545/D19d3229fF6F4A1/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/970d31CDD22148A/full.webp",
+"https://m.cbhomes.com/p/716/1778545/089af5e573DD40e/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/6D104E5b2a22432/full.webp",
+"https://m.cbhomes.com/p/716/1778545/c19392d2EB5f4D9/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/F51eBC50337D444/full.webp",
+"https://m.cbhomes.com/p/716/1778545/8fb0E52dC19C409/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/75d9aFa84de046F/full.webp",
+"https://m.cbhomes.com/p/716/1778545/2c724B043d074c9/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/b2A409bfc0ee4F5/full.webp",
+"https://m.cbhomes.com/p/716/1778545/51394d5D36C4439/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/0bcC33a4C22B4F3/full.webp",
+"https://m.cbhomes.com/p/716/1778545/FFB3195687F0430/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/400E90454C84468/full.webp",
+"https://m.cbhomes.com/p/716/1778545/2dd5A9f7d6874fd/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/3Cc4A657Db58413/full.webp",
+"https://m.cbhomes.com/p/716/1778545/04807dcD04a84e1/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/eB273dAE27c64E9/full.webp",
+"https://m.cbhomes.com/p/716/1778545/DA913BFE43624eD/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/1C4a500B0F8F441/full.webp",
+"https://m.cbhomes.com/p/716/1778545/138E54e5e4a74a4/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/29470658CfA047e/full.webp",
+"https://m.cbhomes.com/p/716/1778545/4ce522464bDE4D1/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/2E2670E93Ec248D/full.webp",
+"https://m.cbhomes.com/p/716/1778545/5Cb4c941466D4F0/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/FD29409192e7483/full.webp",
+"https://m.cbhomes.com/p/716/1778545/c58261fDDBeC485/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-09",
+"event": "Listed",
+"price": 149900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 585 Lucia Dr, a beautifully remodeled brick townhome in Wilkins Township offering the perfect blend of comfort, convenience, and low-maintenance living. This 3-bedroom, 1.5-bath home features a private driveway and integral garage, along with a fully updated kitchen complete with quartz countertops, stainless steel appliances, and modern finishes. New vinyl flooring flows throughout the home, while the spacious living room features recessed lighting and a sliding glass door that opens directly to your private patio area, perfect for relaxing or entertaining. Major mechanical upgrades include a brand-new furnace and central air conditioning system, providing added peace of mind for years to come. With its updated interior, functional layout, and easy townhome-style living just minutes from Pittsburgh, this move-in-ready home offers convenience without sacrificing comfort.",
 "ideal_box": true,
 "municipality": "Wilkins",
 "neighborhood": "WILKINS TOWNSHIP",
@@ -352270,10 +352319,11 @@
 "homestead": false,
 "area_name": "Wilkins",
 "sqft_used": 1240,
+"rent_zestimate": 1700,
 "hud_rent": 1910,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15221, 3BR $1,910. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1910,
+"rent_source": "Rent Zestimate",
+"rent_est": 1700,
 "county_arv": 193300.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 5,
@@ -352360,28 +352410,28 @@
 "mao_flip_60k": 47172,
 "property_tax": 3213,
 "property_tax_note": "Wilkins Township, 43.18 mills (2026) on $74,400 assessed",
-"brrrr_cash_left": 72860,
-"brrrr_score": 3,
-"refi_terms": "75% LTV, 5yr interest-only, 5 pts @ 6.0%",
-"refi_cash_flow": 218,
-"refi_dscr": 1.71,
+"brrrr_cash_left": 97396,
+"brrrr_score": 0,
+"refi_terms": "60% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 212,
+"refi_dscr": 1.74,
 "refi_ok": true,
-"mao_brrrr_0k": 67562,
-"mao_brrrr_15k": 81425,
-"mao_brrrr_30k": 95288,
+"mao_brrrr_0k": 44885,
+"mao_brrrr_15k": 58748,
+"mao_brrrr_30k": 72611,
 "offer_price": 134900.0,
-"priority_score": 11,
+"priority_score": 10,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 1.4,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $177,800 (county sales x 92% (medium confidence); $238,026 by size-adjusted price, $148,479 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 46%). Offer $134,900 (90% of $149,900 list); rehab $31,000 (Cosmetic, $25/sqft: county condition average; listed at 78% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,349 (buyer's half of 2.0%). At the offer: flip profit $-34,922 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 5 pts @ 6.0%, $218/mo, $72,860 left (BRRRR score 3). MAO flip $74,898 / $61,035 / $47,172; MAO BRRRR $67,562 / $81,425 / $95,288. Points: BRRRR 1/45, flip 0/35, confidence 10/20. Rent used $1,910/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $177,800 (county sales x 92% (medium confidence); $238,026 by size-adjusted price, $148,479 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 46%). Offer $134,900 (90% of $149,900 list); rehab $31,000 (Cosmetic, $25/sqft: county condition average; listed at 78% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,349 (buyer's half of 2.0%). At the offer: flip profit $-34,922 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $212/mo, $97,396 left (BRRRR score 0). MAO flip $74,898 / $61,035 / $47,172; MAO BRRRR $44,885 / $58,748 / $72,611. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,700/mo: Rent Zestimate.",
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
@@ -352391,57 +352441,7 @@
 ],
 "address": "585 Lucia Dr",
 "list_price": 149900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/wilkins-township/585-lucia-dr/pid_74196365/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1778545",
-"broker_status": "Active",
-"broker_list_date": "2026-10-09",
-"broker_original_price": 149900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1778545/3197BD37243446e/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/1F4f6a85fe734ef/full.webp",
-"https://m.cbhomes.com/p/716/1778545/D19d3229fF6F4A1/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/970d31CDD22148A/full.webp",
-"https://m.cbhomes.com/p/716/1778545/089af5e573DD40e/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/6D104E5b2a22432/full.webp",
-"https://m.cbhomes.com/p/716/1778545/c19392d2EB5f4D9/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/F51eBC50337D444/full.webp",
-"https://m.cbhomes.com/p/716/1778545/8fb0E52dC19C409/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/75d9aFa84de046F/full.webp",
-"https://m.cbhomes.com/p/716/1778545/2c724B043d074c9/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/b2A409bfc0ee4F5/full.webp",
-"https://m.cbhomes.com/p/716/1778545/51394d5D36C4439/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/0bcC33a4C22B4F3/full.webp",
-"https://m.cbhomes.com/p/716/1778545/FFB3195687F0430/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/400E90454C84468/full.webp",
-"https://m.cbhomes.com/p/716/1778545/2dd5A9f7d6874fd/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/3Cc4A657Db58413/full.webp",
-"https://m.cbhomes.com/p/716/1778545/04807dcD04a84e1/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/eB273dAE27c64E9/full.webp",
-"https://m.cbhomes.com/p/716/1778545/DA913BFE43624eD/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/1C4a500B0F8F441/full.webp",
-"https://m.cbhomes.com/p/716/1778545/138E54e5e4a74a4/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/29470658CfA047e/full.webp",
-"https://m.cbhomes.com/p/716/1778545/4ce522464bDE4D1/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/2E2670E93Ec248D/full.webp",
-"https://m.cbhomes.com/p/716/1778545/5Cb4c941466D4F0/full.webp",
-"https://m1.cbhomes.com/p/716/1778545/FD29409192e7483/full.webp",
-"https://m.cbhomes.com/p/716/1778545/c58261fDDBeC485/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-09",
-"event": "Listed",
-"price": 149900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 585 Lucia Dr, a beautifully remodeled brick townhome in Wilkins Township offering the perfect blend of comfort, convenience, and low-maintenance living. This 3-bedroom, 1.5-bath home features a private driveway and integral garage, along with a fully updated kitchen complete with quartz countertops, stainless steel appliances, and modern finishes. New vinyl flooring flows throughout the home, while the spacious living room features recessed lighting and a sliding glass door that opens directly to your private patio area, perfect for relaxing or entertaining. Major mechanical upgrades include a brand-new furnace and central air conditioning system, providing added peace of mind for years to come. With its updated interior, functional layout, and easy townhome-style living just minutes from Pittsburgh, this move-in-ready home offers convenience without sacrificing comfort."
+"price_drop_total": 0
 },
 {
 "zpid": "11304347",
@@ -352469,6 +352469,43 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-14",
 "parid": "0137E00332000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/117-bellanca-ave/pid_74453691/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1780903",
+"broker_status": "Active",
+"broker_list_date": "2026-10-26",
+"broker_original_price": 160000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1780903/8857D4ff82e04b7/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/85AF4b3CdF3C490/full.webp",
+"https://m.cbhomes.com/p/716/1780903/751820eD905b408/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/2455c1c44210400/full.webp",
+"https://m.cbhomes.com/p/716/1780903/4a4eD91644844be/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/FeFf0Aeb250A452/full.webp",
+"https://m.cbhomes.com/p/716/1780903/3aD990101b5644E/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/c6d09FB44902432/full.webp",
+"https://m.cbhomes.com/p/716/1780903/3EaD9c34eCF7430/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/cB7C261a495748f/full.webp",
+"https://m.cbhomes.com/p/716/1780903/59846dF6B474467/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/73A8d716e7194E2/full.webp",
+"https://m.cbhomes.com/p/716/1780903/B4Afd33DD8B3409/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/95612aB6d96f4a7/full.webp",
+"https://m.cbhomes.com/p/716/1780903/4F02Fc2204a749f/full.webp",
+"https://m1.cbhomes.com/p/716/1780903/C47cB4757251430/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-26",
+"event": "Listed",
+"price": 160000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to this inviting 2-bedroom, 1.5-bathroom brick Colonial home, combining classic architectural style with modern updates and comfortable living spaces throughout. As you step inside, rich hardwood flooring flows through the spacious living room and formal dining room. The living room features a warm fireplace, creating a cozy anchor for the home and a perfect spot for relaxing or entertaining guests. Off the newly renovated kitchen, a sun-filled sunroom offers a versatile space for morning coffee, reading, or quiet relaxation. Upstairs, you will find two spacious bedrooms with a ceramic tiled bath. Outside, step out onto the deck overlooking a beautifully maintained, fully fenced-in backyard. The private outdoor haven comes complete with a tranquil decorative pond, offering a peaceful backdrop for outdoor dining and gatherings. Throughout the residence, generous closet space and abundant storage options ensure practical, uncluttered living.",
 "ideal_box": true,
 "municipality": "Brentwood",
 "neighborhood": "BRENTWOOD BOROUGH",
@@ -352482,10 +352519,11 @@
 "homestead": true,
 "area_name": "Brentwood",
 "sqft_used": 1198,
+"rent_zestimate": 1317,
 "hud_rent": 1160,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15227, 2BR $1,160. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1160,
+"rent_source": "Rent Zestimate",
+"rent_est": 1317,
 "county_arv": 236000.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 5,
@@ -352614,8 +352652,8 @@
 "property_tax_note": "Brentwood Borough, 56.63 mills (2026) on $81,800 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -386,
-"refi_terms": "no refi reaches $200/mo (best $-386/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -280,
+"refi_terms": "no refi reaches $200/mo (best $-280/mo at 60% 5yr interest-only)",
 "offer_price": 144000.0,
 "priority_score": 30,
 "dom_bonus": 0,
@@ -352628,50 +352666,13 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $217,100 (county sales x 92% (medium confidence); $180,334 by size-adjusted price, $291,702 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 47%). Offer $144,000 (90% of $160,000 list); rehab $53,900 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,440 (buyer's half of 2.0%). At the offer: flip profit $-34,130 (flip score 0); BRRRR: no refi reaches $200/mo (best $-386/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $84,730 / $70,867 / $57,004; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,160/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $217,100 (county sales x 92% (medium confidence); $180,334 by size-adjusted price, $291,702 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 47%). Offer $144,000 (90% of $160,000 list); rehab $53,900 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,440 (buyer's half of 2.0%). At the offer: flip profit $-34,130 (flip score 0); BRRRR: no refi reaches $200/mo (best $-280/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $84,730 / $70,867 / $57,004; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,317/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
 "address": "117 Bellanca Ave",
 "list_price": 160000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/117-bellanca-ave/pid_74453691/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1780903",
-"broker_status": "Active",
-"broker_list_date": "2026-10-26",
-"broker_original_price": 160000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 16,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1780903/8857D4ff82e04b7/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/85AF4b3CdF3C490/full.webp",
-"https://m.cbhomes.com/p/716/1780903/751820eD905b408/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/2455c1c44210400/full.webp",
-"https://m.cbhomes.com/p/716/1780903/4a4eD91644844be/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/FeFf0Aeb250A452/full.webp",
-"https://m.cbhomes.com/p/716/1780903/3aD990101b5644E/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/c6d09FB44902432/full.webp",
-"https://m.cbhomes.com/p/716/1780903/3EaD9c34eCF7430/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/cB7C261a495748f/full.webp",
-"https://m.cbhomes.com/p/716/1780903/59846dF6B474467/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/73A8d716e7194E2/full.webp",
-"https://m.cbhomes.com/p/716/1780903/B4Afd33DD8B3409/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/95612aB6d96f4a7/full.webp",
-"https://m.cbhomes.com/p/716/1780903/4F02Fc2204a749f/full.webp",
-"https://m1.cbhomes.com/p/716/1780903/C47cB4757251430/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-26",
-"event": "Listed",
-"price": 160000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to this inviting 2-bedroom, 1.5-bathroom brick Colonial home, combining classic architectural style with modern updates and comfortable living spaces throughout. As you step inside, rich hardwood flooring flows through the spacious living room and formal dining room. The living room features a warm fireplace, creating a cozy anchor for the home and a perfect spot for relaxing or entertaining guests. Off the newly renovated kitchen, a sun-filled sunroom offers a versatile space for morning coffee, reading, or quiet relaxation. Upstairs, you will find two spacious bedrooms with a ceramic tiled bath. Outside, step out onto the deck overlooking a beautifully maintained, fully fenced-in backyard. The private outdoor haven comes complete with a tranquil decorative pond, offering a peaceful backdrop for outdoor dining and gatherings. Throughout the residence, generous closet space and abundant storage options ensure practical, uncluttered living."
+"price_drop_total": 0
 },
 {
 "zpid": "11440417",
@@ -352699,6 +352700,87 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-14",
 "parid": "0034M00044000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/229-fordyce-st/pid_74319742/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1777866",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-10-16",
+"broker_original_price": 234900.0,
+"broker_price_cuts": 3,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 40,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1777866/f030CCB15c994C3/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/9221046713864D1/full.webp",
+"https://m.cbhomes.com/p/716/1777866/5A2260144E34472/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/4451fB1b8e274D2/full.webp",
+"https://m.cbhomes.com/p/716/1777866/2F57800eec7B4C2/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/A19d4b2Ece904E0/full.webp",
+"https://m.cbhomes.com/p/716/1777866/386B7CDd299f43F/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/d2fC84D00F7441A/full.webp",
+"https://m.cbhomes.com/p/716/1777866/3213c510e3904f5/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/5A4F244A0920436/full.webp",
+"https://m.cbhomes.com/p/716/1777866/2A60F530C925426/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/cC8FfdA087AF4EB/full.webp",
+"https://m.cbhomes.com/p/716/1777866/8acEbd11585442F/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/37D8A6E51B2148d/full.webp",
+"https://m.cbhomes.com/p/716/1777866/06fFA1390541481/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/c28F164b63A2470/full.webp",
+"https://m.cbhomes.com/p/716/1777866/033eB0623055494/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/D890C994036f47A/full.webp",
+"https://m.cbhomes.com/p/716/1777866/bc9F665f15D2490/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/FF23375BAa37433/full.webp",
+"https://m.cbhomes.com/p/716/1777866/75BD768375d0451/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/3c86d0DB9671432/full.webp",
+"https://m.cbhomes.com/p/716/1777866/b39569D85FC842b/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/e4e49e68a2E647C/full.webp",
+"https://m.cbhomes.com/p/716/1777866/f067C552BA324b7/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/8d457A2f6eb24C9/full.webp",
+"https://m.cbhomes.com/p/716/1777866/4B4423EF5eFB4F0/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/50D45A5aD628411/full.webp",
+"https://m.cbhomes.com/p/716/1777866/80990791113f4df/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/6852aeE0dB5d46A/full.webp",
+"https://m.cbhomes.com/p/716/1777866/4400b12Bd2A94f7/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/b63FafC5360746d/full.webp",
+"https://m.cbhomes.com/p/716/1777866/6019f8757b264D7/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/04A3F2F144aB420/full.webp",
+"https://m.cbhomes.com/p/716/1777866/8986F40EB45E470/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/f923b0De8528406/full.webp",
+"https://m.cbhomes.com/p/716/1777866/8144B22c42c7488/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/2892ae63f5a9465/full.webp",
+"https://m.cbhomes.com/p/716/1777866/587DED59daB2494/full.webp",
+"https://m1.cbhomes.com/p/716/1777866/2d0aC3e0e4B14FF/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-16",
+"event": "Listed",
+"price": 234900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-19",
+"event": "Price Reduced",
+"price": 219900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-04",
+"event": "Price Reduced",
+"price": 204900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-11",
+"event": "Price Reduced",
+"price": 197900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Classic Pittsburgh traditional home offering great charm and incredible equity potential in Allegheny County's Bon Air neighborhood! Featuring 3 bedrooms, 1 full bathroom, and approximately 1,397 sq. ft. of interior living space.   The main level includes a welcoming front living room highlighted by a classic decorative fireplace feature, an eat-in kitchen area, and comfortable room layouts. A full unfinished basement provides abundant lower-level utility storage, laundry area, and workshop space. Located in the Pittsburgh Public School District with public utilities (water, gas, sewer). Prime city location situated minutes from Downtown Pittsburgh, South Side, public transit lines, and major regional corridors.",
+"broker_last_sale_date": "2024-08-22",
+"broker_last_sale_price": 313500.0,
 "ideal_box": false,
 "municipality": "18th Ward - PITTSBURGH",
 "neighborhood": "11801",
@@ -352838,88 +352920,7 @@
 ],
 "address": "229 Fordyce St",
 "list_price": 197900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/229-fordyce-st/pid_74319742/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1777866",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-10-16",
-"broker_original_price": 234900.0,
-"broker_price_cuts": 3,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 40,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1777866/f030CCB15c994C3/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/9221046713864D1/full.webp",
-"https://m.cbhomes.com/p/716/1777866/5A2260144E34472/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/4451fB1b8e274D2/full.webp",
-"https://m.cbhomes.com/p/716/1777866/2F57800eec7B4C2/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/A19d4b2Ece904E0/full.webp",
-"https://m.cbhomes.com/p/716/1777866/386B7CDd299f43F/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/d2fC84D00F7441A/full.webp",
-"https://m.cbhomes.com/p/716/1777866/3213c510e3904f5/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/5A4F244A0920436/full.webp",
-"https://m.cbhomes.com/p/716/1777866/2A60F530C925426/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/cC8FfdA087AF4EB/full.webp",
-"https://m.cbhomes.com/p/716/1777866/8acEbd11585442F/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/37D8A6E51B2148d/full.webp",
-"https://m.cbhomes.com/p/716/1777866/06fFA1390541481/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/c28F164b63A2470/full.webp",
-"https://m.cbhomes.com/p/716/1777866/033eB0623055494/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/D890C994036f47A/full.webp",
-"https://m.cbhomes.com/p/716/1777866/bc9F665f15D2490/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/FF23375BAa37433/full.webp",
-"https://m.cbhomes.com/p/716/1777866/75BD768375d0451/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/3c86d0DB9671432/full.webp",
-"https://m.cbhomes.com/p/716/1777866/b39569D85FC842b/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/e4e49e68a2E647C/full.webp",
-"https://m.cbhomes.com/p/716/1777866/f067C552BA324b7/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/8d457A2f6eb24C9/full.webp",
-"https://m.cbhomes.com/p/716/1777866/4B4423EF5eFB4F0/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/50D45A5aD628411/full.webp",
-"https://m.cbhomes.com/p/716/1777866/80990791113f4df/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/6852aeE0dB5d46A/full.webp",
-"https://m.cbhomes.com/p/716/1777866/4400b12Bd2A94f7/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/b63FafC5360746d/full.webp",
-"https://m.cbhomes.com/p/716/1777866/6019f8757b264D7/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/04A3F2F144aB420/full.webp",
-"https://m.cbhomes.com/p/716/1777866/8986F40EB45E470/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/f923b0De8528406/full.webp",
-"https://m.cbhomes.com/p/716/1777866/8144B22c42c7488/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/2892ae63f5a9465/full.webp",
-"https://m.cbhomes.com/p/716/1777866/587DED59daB2494/full.webp",
-"https://m1.cbhomes.com/p/716/1777866/2d0aC3e0e4B14FF/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-16",
-"event": "Listed",
-"price": 234900.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-19",
-"event": "Price Reduced",
-"price": 219900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-04",
-"event": "Price Reduced",
-"price": 204900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-11",
-"event": "Price Reduced",
-"price": 197900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Classic Pittsburgh traditional home offering great charm and incredible equity potential in Allegheny County's Bon Air neighborhood! Featuring 3 bedrooms, 1 full bathroom, and approximately 1,397 sq. ft. of interior living space.   The main level includes a welcoming front living room highlighted by a classic decorative fireplace feature, an eat-in kitchen area, and comfortable room layouts. A full unfinished basement provides abundant lower-level utility storage, laundry area, and workshop space. Located in the Pittsburgh Public School District with public utilities (water, gas, sewer). Prime city location situated minutes from Downtown Pittsburgh, South Side, public transit lines, and major regional corridors.",
-"broker_last_sale_date": "2024-08-22",
-"broker_last_sale_price": 313500.0
+"price_drop_total": 0
 },
 {
 "zpid": "304889676",
@@ -352946,56 +352947,6 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-14",
 "parid": "0238M00115000000",
-"ideal_box": false,
-"municipality": "West Mifflin",
-"neighborhood": "WEST MIFFLIN BOROUGH",
-"units": 1,
-"year_built": 1920.0,
-"county_sqft": 2558.0,
-"county_beds": 5.0,
-"condition": "VERY POOR",
-"assessed_value": 58500.0,
-"last_sale_price": 45000.0,
-"homestead": false,
-"area_name": "West Mifflin",
-"sqft_used": 2558.0,
-"hud_rent": 2145,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15122, 6BR $2,145. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2145,
-"county_arv_note": "too few comparable sales nearby",
-"danger_points": -25,
-"danger_reasons": [
-"county rates it very poor (-25)"
-],
-"area_flip_rate": 0.0493,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
-"needs_arv": true,
-"property_tax": 2725,
-"property_tax_note": "West Mifflin Borough, 46.57 mills (2026) on $58,500 assessed",
-"motivation_score": 42,
-"motivation_points": {
-"cuts": 11,
-"pace": 10,
-"days": 5,
-"words": 4,
-"owner": 7,
-"absentee": 5
-},
-"motivation_reasons": [
-"Down 19% from $245,700 in 2 cuts",
-"2 cuts in the last 45 days (latest 3 days ago)",
-"62 days on the market",
-"Listing says: vacant",
-"Owner bought it in 2023 for $45,000 (lots of equity)",
-"Not owner-occupied (no homestead)"
-],
-"address": "4424 Kennywood Blvd",
-"list_price": 199900,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/4424-kennywood/pid_74253042/",
 "broker_checked": "2026-12-14",
 "broker_mls": "1779146",
@@ -353059,7 +353010,57 @@
 ],
 "broker_remarks": "Well-Maintained Duplex in West Mifflin Near Kennywood! Excellent investment opportunity featuring two units, both with modern kitchens, brand-new appliances, and updated bathrooms. Recent improvements include new flooring, mostly new windows, a new water heater, and a new gutter system. Each unit has separate utilities. Both units are currently vacant.  Proven rent till 10/26 Conveniently located near the iconic Kennywood Amusement Park, with easy access to local amenities and major roadways. A great opportunity for investors looking to add an income-producing property to their portfolio!",
 "broker_last_sale_date": "2023-08-25",
-"broker_last_sale_price": 45000.0
+"broker_last_sale_price": 45000.0,
+"ideal_box": false,
+"municipality": "West Mifflin",
+"neighborhood": "WEST MIFFLIN BOROUGH",
+"units": 1,
+"year_built": 1920.0,
+"county_sqft": 2558.0,
+"county_beds": 5.0,
+"condition": "VERY POOR",
+"assessed_value": 58500.0,
+"last_sale_price": 45000.0,
+"homestead": false,
+"area_name": "West Mifflin",
+"sqft_used": 2558.0,
+"hud_rent": 2145,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15122, 6BR $2,145. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 2145,
+"county_arv_note": "too few comparable sales nearby",
+"danger_points": -25,
+"danger_reasons": [
+"county rates it very poor (-25)"
+],
+"area_flip_rate": 0.0493,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
+"needs_arv": true,
+"property_tax": 2725,
+"property_tax_note": "West Mifflin Borough, 46.57 mills (2026) on $58,500 assessed",
+"motivation_score": 42,
+"motivation_points": {
+"cuts": 11,
+"pace": 10,
+"days": 5,
+"words": 4,
+"owner": 7,
+"absentee": 5
+},
+"motivation_reasons": [
+"Down 19% from $245,700 in 2 cuts",
+"2 cuts in the last 45 days (latest 3 days ago)",
+"62 days on the market",
+"Listing says: vacant",
+"Owner bought it in 2023 for $45,000 (lots of equity)",
+"Not owner-occupied (no homestead)"
+],
+"address": "4424 Kennywood Blvd",
+"list_price": 199900,
+"price_drop_total": 0
 },
 {
 "zpid": "11417548",
@@ -353087,6 +353088,46 @@
 "dom_floor": 120,
 "dom_floor_date": "2026-12-14",
 "parid": "0297F00002000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2035-chalfant-st/pid_73050636/",
+"broker_checked": "2026-12-14",
+"broker_mls": "1769554",
+"broker_status": "Active",
+"broker_list_date": "2026-08-13",
+"broker_original_price": 90000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 11,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1769554/4CBA57fde20A4eC/full.webp",
+"https://m1.cbhomes.com/p/716/1769554/72eba0cD5f5245d/full.webp",
+"https://m.cbhomes.com/p/716/1769554/8344E703AEED4E8/full.webp",
+"https://m1.cbhomes.com/p/716/1769554/b1b866c1e6f548e/full.webp",
+"https://m.cbhomes.com/p/716/1769554/3EA0F2363Ac3459/full.webp",
+"https://m1.cbhomes.com/p/716/1769554/783c8bBE9140472/full.webp",
+"https://m.cbhomes.com/p/716/1769554/1966E1fA97c5467/full.webp",
+"https://m1.cbhomes.com/p/716/1769554/5CB9153802a14a0/full.webp",
+"https://m.cbhomes.com/p/716/1769554/Be938B4670774A9/full.webp",
+"https://m1.cbhomes.com/p/716/1769554/f34ede3EB6014AF/full.webp",
+"https://m.cbhomes.com/p/716/1769554/A70d77Fb625D4B0/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-08-13",
+"event": "Listed",
+"price": 90000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-11",
+"event": "Price Reduced",
+"price": 84500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Completely remodeled and move-in-ready. This charming 2 bedrrom, 1 bath home offers exceptiona value. Just minutes from Blackridge neighborhood. The mail level features new luxury vinyl plank flooring, while the staircase and bedrooms are finished with rich, plush carpeting. The updated kitchen includes island, new energy efficient appliances and the fully renovated bathroom offers modern finishes throughout. Recent improvements include new furnace, new hot water heater, upgraded electrical service with new panel and breakers. New roof  just completed.. The low maintenance front yard is beautifully landscaped with fresh mulch and solar pathway lighting.",
+"broker_last_sale_date": "2023-07-12",
+"broker_last_sale_price": 24000.0,
 "ideal_box": false,
 "municipality": "Wilkinsburg",
 "neighborhood": "WILKINSBURG BOROUGH",
@@ -353245,47 +353286,7 @@
 ],
 "address": "2035 Chalfant St",
 "list_price": 84500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2035-chalfant-st/pid_73050636/",
-"broker_checked": "2026-12-14",
-"broker_mls": "1769554",
-"broker_status": "Active",
-"broker_list_date": "2026-08-13",
-"broker_original_price": 90000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 11,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1769554/4CBA57fde20A4eC/full.webp",
-"https://m1.cbhomes.com/p/716/1769554/72eba0cD5f5245d/full.webp",
-"https://m.cbhomes.com/p/716/1769554/8344E703AEED4E8/full.webp",
-"https://m1.cbhomes.com/p/716/1769554/b1b866c1e6f548e/full.webp",
-"https://m.cbhomes.com/p/716/1769554/3EA0F2363Ac3459/full.webp",
-"https://m1.cbhomes.com/p/716/1769554/783c8bBE9140472/full.webp",
-"https://m.cbhomes.com/p/716/1769554/1966E1fA97c5467/full.webp",
-"https://m1.cbhomes.com/p/716/1769554/5CB9153802a14a0/full.webp",
-"https://m.cbhomes.com/p/716/1769554/Be938B4670774A9/full.webp",
-"https://m1.cbhomes.com/p/716/1769554/f34ede3EB6014AF/full.webp",
-"https://m.cbhomes.com/p/716/1769554/A70d77Fb625D4B0/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-08-13",
-"event": "Listed",
-"price": 90000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-11",
-"event": "Price Reduced",
-"price": 84500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Completely remodeled and move-in-ready. This charming 2 bedrrom, 1 bath home offers exceptiona value. Just minutes from Blackridge neighborhood. The mail level features new luxury vinyl plank flooring, while the staircase and bedrooms are finished with rich, plush carpeting. The updated kitchen includes island, new energy efficient appliances and the fully renovated bathroom offers modern finishes throughout. Recent improvements include new furnace, new hot water heater, upgraded electrical service with new panel and breakers. New roof  just completed.. The low maintenance front yard is beautifully landscaped with fresh mulch and solar pathway lighting.",
-"broker_last_sale_date": "2023-07-12",
-"broker_last_sale_price": 24000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11573840",
@@ -353312,134 +353313,6 @@
 "dom_floor": 120,
 "dom_floor_date": "2026-12-14",
 "parid": "0064E00089000000",
-"ideal_box": false,
-"municipality": "Scott",
-"neighborhood": "SCOTT TOWNSHIP",
-"units": 1,
-"year_built": 1950.0,
-"county_sqft": 1663.0,
-"county_beds": 3.0,
-"condition": "AVERAGE",
-"assessed_value": 128000.0,
-"last_sale_price": 0.0,
-"homestead": true,
-"area_name": "Scott",
-"sqft_used": 1663.0,
-"hud_rent": 2000,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15220, 3BR $2,000. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2000,
-"county_arv": 308700.0,
-"county_arv_conf": "high",
-"county_arv_comps": 3,
-"county_arv_flips": 3,
-"county_arv_method": "flips",
-"county_arv_radius_mi": 2.0,
-"county_arv_parts": [
-335720.76552967937,
-281600.0
-],
-"county_arv_note": "$335,721 by size-adjusted price, $281,600 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence",
-"county_arv_top": [
-{
-"addr": "590 HOPE ST",
-"date": "2025-06-06",
-"price": 275000.0,
-"sqft": 1270.0,
-"beds": 3.0,
-"flip": true,
-"miles": 0.95
-},
-{
-"addr": "1325 CARDINAL DR",
-"date": "2026-08-13",
-"price": 410000.0,
-"sqft": 1560.0,
-"beds": 4.0,
-"flip": true,
-"miles": 1.69
-},
-{
-"addr": "1566 COLLIER AVE",
-"date": "2025-05-29",
-"price": 227500.0,
-"sqft": 1280.0,
-"beds": 2.0,
-"flip": true,
-"miles": 1.81
-}
-],
-"county_arv_check": false,
-"danger_points": -10,
-"danger_reasons": [
-"similar buys here rarely got flipped (0 of 51) (-10)"
-],
-"area_flip_rate": 0.0,
-"flips_nearby": [
-{
-"addr": "590 HOPE ST",
-"buy": 150000.0,
-"buy_date": "2024-06-21",
-"sale": 275000.0,
-"sale_date": "2025-06-06",
-"days": 350,
-"beds": 3.0,
-"sqft": 1270.0
-}
-],
-"flips_nearby_count": 1,
-"flips_work": false,
-"arv": 308700.0,
-"arv_source": "county sales (high confidence)",
-"needs_arv": false,
-"rehab_level": "Medium",
-"rehab_level_why": [
-"county condition average"
-],
-"rehab_est": 74800.0,
-"rehab_rate": 45,
-"contingency": 10000,
-"transfer_rate": 0.02,
-"transfer_tax": 1798,
-"flip_profit": -12998,
-"flip_score": 0,
-"buy_closing": 2500,
-"mao_flip_30k": 140061,
-"mao_flip_45k": 126198,
-"mao_flip_60k": 112335,
-"property_tax": 4428,
-"property_tax_note": "Scott Township, 34.59 mills (2026) on $128,000 assessed",
-"brrrr_score": 0,
-"refi_ok": false,
-"refi_cash_flow": -81,
-"refi_terms": "no refi reaches $200/mo (best $-81/mo at 60% 5yr interest-only)",
-"offer_price": 179800.0,
-"priority_score": 11,
-"dom_bonus": 6,
-"flip_area_bonus": 0,
-"score_points": {
-"brrrr": 0.0,
-"flip": 0.0,
-"confidence": 15,
-"flips_work": 0,
-"days_on_market": 6,
-"danger": -10
-},
-"score_notes": "ARV $308,700 (county sales (high confidence); $335,721 by size-adjusted price, $281,600 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $179,800 (90% of $199,800 list); rehab $74,800 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,798 (buyer's half of 2.0%). At the offer: flip profit $-12,998 (flip score 0); BRRRR: no refi reaches $200/mo (best $-81/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $140,061 / $126,198 / $112,335; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 120+ days on market +6, danger -10: similar buys here rarely got flipped (0 of 51) (-10). Rent used $2,000/mo: HUD Small Area FMR (no Zillow rent).",
-"motivation_score": 49,
-"motivation_points": {
-"cuts": 29,
-"pace": 10,
-"days": 10
-},
-"motivation_reasons": [
-"Down 31% from $289,000 in 9 cuts",
-"4 cuts in the last 45 days (latest 3 days ago)",
-"131 days on the market"
-],
-"address": "11 Green Oak Ln",
-"list_price": 199800,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/pa/scott-township-allegheny-county/11-green-oak/pid_72888538/",
 "broker_checked": "2026-12-14",
 "broker_mls": "1768195",
@@ -353537,7 +353410,141 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Spacious brick home with Huge great room addition and large rear garage addition in prime Scott Township location. Convenient commute to downtown Pittsburgh and airport. Large park-like backyard is great for entertaining and gardening. Huge first floor great room addition in rear open to kitchen features stone fireplace, vaulted ceilings and sliding glass door to deck. Flexible room on first floor makes a great 3rd bedroom, home office, play room, or craft room. Light and bright sunroom is great for plant lovers and readers. Finished lower level with full bathroom makes an ideal man cave, game room, home gym or guest suite. Large primary bedroom was formerly 2 smaller bedrooms opened up into one large bedroom with bonus reading nook or office and additional closet. Oversized dining room is great for holiday gatherings. Other features include central air conditioning and first floor powder room. Wide flat driveway fits multiple cars side-by-side. Bonus rear garage. Storage galore. Home warranty included. Must see!"
+"broker_remarks": "Spacious brick home with Huge great room addition and large rear garage addition in prime Scott Township location. Convenient commute to downtown Pittsburgh and airport. Large park-like backyard is great for entertaining and gardening. Huge first floor great room addition in rear open to kitchen features stone fireplace, vaulted ceilings and sliding glass door to deck. Flexible room on first floor makes a great 3rd bedroom, home office, play room, or craft room. Light and bright sunroom is great for plant lovers and readers. Finished lower level with full bathroom makes an ideal man cave, game room, home gym or guest suite. Large primary bedroom was formerly 2 smaller bedrooms opened up into one large bedroom with bonus reading nook or office and additional closet. Oversized dining room is great for holiday gatherings. Other features include central air conditioning and first floor powder room. Wide flat driveway fits multiple cars side-by-side. Bonus rear garage. Storage galore. Home warranty included. Must see!",
+"ideal_box": false,
+"municipality": "Scott",
+"neighborhood": "SCOTT TOWNSHIP",
+"units": 1,
+"year_built": 1950.0,
+"county_sqft": 1663.0,
+"county_beds": 3.0,
+"condition": "AVERAGE",
+"assessed_value": 128000.0,
+"last_sale_price": 0.0,
+"homestead": true,
+"area_name": "Scott",
+"sqft_used": 1663.0,
+"rent_zestimate": 2527,
+"hud_rent": 2000,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15220, 3BR $2,000. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "Rent Zestimate",
+"rent_est": 2527,
+"county_arv": 308700.0,
+"county_arv_conf": "high",
+"county_arv_comps": 3,
+"county_arv_flips": 3,
+"county_arv_method": "flips",
+"county_arv_radius_mi": 2.0,
+"county_arv_parts": [
+335720.76552967937,
+281600.0
+],
+"county_arv_note": "$335,721 by size-adjusted price, $281,600 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence",
+"county_arv_top": [
+{
+"addr": "590 HOPE ST",
+"date": "2025-06-06",
+"price": 275000.0,
+"sqft": 1270.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.95
+},
+{
+"addr": "1325 CARDINAL DR",
+"date": "2026-08-13",
+"price": 410000.0,
+"sqft": 1560.0,
+"beds": 4.0,
+"flip": true,
+"miles": 1.69
+},
+{
+"addr": "1566 COLLIER AVE",
+"date": "2025-05-29",
+"price": 227500.0,
+"sqft": 1280.0,
+"beds": 2.0,
+"flip": true,
+"miles": 1.81
+}
+],
+"county_arv_check": false,
+"danger_points": -10,
+"danger_reasons": [
+"similar buys here rarely got flipped (0 of 51) (-10)"
+],
+"area_flip_rate": 0.0,
+"flips_nearby": [
+{
+"addr": "590 HOPE ST",
+"buy": 150000.0,
+"buy_date": "2024-06-21",
+"sale": 275000.0,
+"sale_date": "2025-06-06",
+"days": 350,
+"beds": 3.0,
+"sqft": 1270.0
+}
+],
+"flips_nearby_count": 1,
+"flips_work": false,
+"arv": 308700.0,
+"arv_source": "county sales (high confidence)",
+"needs_arv": false,
+"rehab_level": "Medium",
+"rehab_level_why": [
+"county condition average"
+],
+"rehab_est": 74800.0,
+"rehab_rate": 45,
+"contingency": 10000,
+"transfer_rate": 0.02,
+"transfer_tax": 1798,
+"flip_profit": -12998,
+"flip_score": 0,
+"buy_closing": 2500,
+"mao_flip_30k": 140061,
+"mao_flip_45k": 126198,
+"mao_flip_60k": 112335,
+"property_tax": 4428,
+"property_tax_note": "Scott Township, 34.59 mills (2026) on $128,000 assessed",
+"brrrr_cash_left": 117321,
+"brrrr_score": 0,
+"refi_terms": "60% LTV, 5yr interest-only, 3 pts @ 6.4%",
+"refi_cash_flow": 209,
+"refi_dscr": 1.62,
+"refi_ok": true,
+"mao_brrrr_0k": 71370,
+"mao_brrrr_15k": 85234,
+"mao_brrrr_30k": 99097,
+"offer_price": 179800.0,
+"priority_score": 11,
+"dom_bonus": 6,
+"flip_area_bonus": 0,
+"score_points": {
+"brrrr": 0.0,
+"flip": 0.0,
+"confidence": 15,
+"flips_work": 0,
+"days_on_market": 6,
+"danger": -10
+},
+"score_notes": "ARV $308,700 (county sales (high confidence); $335,721 by size-adjusted price, $281,600 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.7 mi away); high confidence). Offer $179,800 (90% of $199,800 list); rehab $74,800 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,798 (buyer's half of 2.0%). At the offer: flip profit $-12,998 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 3 pts @ 6.4%, $209/mo, $117,321 left (BRRRR score 0). MAO flip $140,061 / $126,198 / $112,335; MAO BRRRR $71,370 / $85,234 / $99,097. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 120+ days on market +6, danger -10: similar buys here rarely got flipped (0 of 51) (-10). Rent used $2,527/mo: Rent Zestimate.",
+"motivation_score": 49,
+"motivation_points": {
+"cuts": 29,
+"pace": 10,
+"days": 10
+},
+"motivation_reasons": [
+"Down 31% from $289,000 in 9 cuts",
+"4 cuts in the last 45 days (latest 3 days ago)",
+"131 days on the market"
+],
+"address": "11 Green Oak Ln",
+"list_price": 199800,
+"price_drop_total": 0
 },
 {
 "zpid": "11381322",
@@ -353564,50 +353571,6 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-14",
 "parid": "0233N00070000000",
-"ideal_box": false,
-"municipality": "Wilkinsburg",
-"neighborhood": "WILKINSBURG BOROUGH",
-"units": 3,
-"year_built": 1880.0,
-"county_sqft": 2471.0,
-"county_beds": 6.0,
-"condition": "AVERAGE",
-"assessed_value": 69000.0,
-"last_sale_price": 135000.0,
-"homestead": false,
-"area_name": "Wilkinsburg",
-"sqft_used": 2471.0,
-"hud_rent": 4500,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15221, 2BR $1,500 x 3 units (5 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 4500,
-"county_arv_note": "too few comparable sales nearby",
-"danger_points": -10,
-"danger_reasons": [
-"similar buys here rarely got flipped (0 of 128) (-10)"
-],
-"area_flip_rate": 0.0,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
-"needs_arv": true,
-"property_tax": 3404,
-"property_tax_note": "Wilkinsburg Borough, 49.33 mills (2026) on $69,000 assessed",
-"motivation_score": 45,
-"motivation_points": {
-"cuts": 25,
-"pace": 5,
-"days": 15
-},
-"motivation_reasons": [
-"Down 39% from $165,000 in 3 cuts",
-"1 cut in the last 45 days (latest 3 days ago)",
-"229 days on the market"
-],
-"address": "431 Ella St",
-"list_price": 100000,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/431-ella-st/pid_70954263/",
 "broker_checked": "2026-12-14",
 "broker_mls": "1750995",
@@ -353657,7 +353620,51 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Turnkey investment opportunity in Wilkinsburg! This fully leased all brick 3-unit property is cash flowing from day one. The building features two spacious 2-bedroom/1-bath units and one 1-bedroom/1-bath unit - all currently occupied. With updates throughout, rents have significant upside potential in this growing market. Enjoy a well-maintained common outdoor area, perfect for tenants. Ideally located near the Western Pennsylvania School for the Deaf, offering easy access to major routes, public transit, and local amenities. A solid addition to any portfolio - don't miss this one!"
+"broker_remarks": "Turnkey investment opportunity in Wilkinsburg! This fully leased all brick 3-unit property is cash flowing from day one. The building features two spacious 2-bedroom/1-bath units and one 1-bedroom/1-bath unit - all currently occupied. With updates throughout, rents have significant upside potential in this growing market. Enjoy a well-maintained common outdoor area, perfect for tenants. Ideally located near the Western Pennsylvania School for the Deaf, offering easy access to major routes, public transit, and local amenities. A solid addition to any portfolio - don't miss this one!",
+"ideal_box": false,
+"municipality": "Wilkinsburg",
+"neighborhood": "WILKINSBURG BOROUGH",
+"units": 3,
+"year_built": 1880.0,
+"county_sqft": 2471.0,
+"county_beds": 6.0,
+"condition": "AVERAGE",
+"assessed_value": 69000.0,
+"last_sale_price": 135000.0,
+"homestead": false,
+"area_name": "Wilkinsburg",
+"sqft_used": 2471.0,
+"hud_rent": 4500,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15221, 2BR $1,500 x 3 units (5 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 4500,
+"county_arv_note": "too few comparable sales nearby",
+"danger_points": -10,
+"danger_reasons": [
+"similar buys here rarely got flipped (0 of 128) (-10)"
+],
+"area_flip_rate": 0.0,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
+"needs_arv": true,
+"property_tax": 3404,
+"property_tax_note": "Wilkinsburg Borough, 49.33 mills (2026) on $69,000 assessed",
+"motivation_score": 45,
+"motivation_points": {
+"cuts": 25,
+"pace": 5,
+"days": 15
+},
+"motivation_reasons": [
+"Down 39% from $165,000 in 3 cuts",
+"1 cut in the last 45 days (latest 3 days ago)",
+"229 days on the market"
+],
+"address": "431 Ella St",
+"list_price": 100000,
+"price_drop_total": 0
 }
 ]
 }
