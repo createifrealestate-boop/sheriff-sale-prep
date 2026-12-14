@@ -1,0 +1,52 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-14T12:15:49+00:00",
+"since": "2026-12-14T12:15:41Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"211 Parkedge Rd, Pittsburgh, PA 15220": {
+"rent": 2021,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"11 Green Oak Ln, Pittsburgh, PA 15220": {
+"rent": 2527,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"430 Orchard Pl, Pittsburgh, PA 15210": {
+"rent": 1551,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"3328 Oregon St, Pittsburgh, PA 15204": {
+"rent": 1654,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"117 Bellanca Ave, Pittsburgh, PA 15227": {
+"rent": 1317,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"585 Lucia Dr, Pittsburgh, PA 15221": {
+"rent": 1700,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+},
+"360 Edna St, East Mc Keesport, PA 15035": {
+"rent": 1299,
+"comp_rent": null,
+"date": "2026-12-14",
+"note": null
+}
+}
+}
