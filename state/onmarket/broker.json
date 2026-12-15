@@ -3624,13 +3624,13 @@
 "zillow_price": 135000
 },
 "11270281": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 59900
 },
 "11270418": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 189000
@@ -4412,7 +4412,7 @@
 "zillow_price": 195000
 },
 "11275143": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 75000
@@ -6100,7 +6100,7 @@
 "zillow_price": 195000
 },
 "11286145": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 135000
@@ -6955,10 +6955,45 @@
 "zillow_price": 140000
 },
 "11291493": {
-"checked": "2026-12-01",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 149999
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-01",
+"description": "Investor-friendly opportunity in the heart of Pittsburgh's South Side! Whether you're looking to expand your rental portfolio, renovate, or build equity, this property offers plenty of potential. Conveniently located near East Carson Street, enjoy easy access to local restaurants, shopping, entertainment, universities, and downtown Pittsburgh. Bring your vision and capitalize on the possibilities this property has to offer in one of Pittsburgh's most vibrant neighborhoods!",
+"history": [
+{
+"date": "2026-12-01",
+"event": "Listed",
+"price": 139000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-01",
+"list_price": 139000,
+"mls": "1785170",
+"original_price": 139000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1785170/f269Cb3FE4Bc4e4/full.webp",
+"https://m1.cbhomes.com/p/716/1785170/159A95414Eb544d/full.webp",
+"https://m.cbhomes.com/p/716/1785170/aE59E9ae61ae463/full.webp",
+"https://m1.cbhomes.com/p/716/1785170/8673e14A0869441/full.webp",
+"https://m.cbhomes.com/p/716/1785170/66EbA70913114f7/full.webp",
+"https://m1.cbhomes.com/p/716/1785170/2Ff69769E68d4F0/full.webp",
+"https://m.cbhomes.com/p/716/1785170/98b2a305A4D5418/full.webp",
+"https://m1.cbhomes.com/p/716/1785170/8Bc6Fd5706B7472/full.webp",
+"https://m.cbhomes.com/p/716/1785170/92A154622b83454/full.webp"
+],
+"photos": 9,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2301-larkins-wy-way/pid_74951960/",
+"zillow_price": 139000
 },
 "11291513": {
 "checked": "2026-12-02",
@@ -7017,7 +7052,7 @@
 "zillow_price": 160000
 },
 "11291764": {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -11837,10 +11872,62 @@
 "zillow_price": 115000
 },
 "11304481": {
-"checked": "2026-12-01",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 90000
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-03",
+"description": "Welcome to 2928 \u00bd Elroy Avenue! This 3-bedroom, 1-bath home offers a functional layout with plenty of space and potential to make it your own. The main level features a spacious living room, an open kitchen and dining area, and durable flooring throughout the main living spaces. Upstairs, you'll find three bedrooms and a full bath. Now vacant and ready for its next chapter, this home is a great opportunity for buyers looking to add their own personal touches. Conveniently located in Brentwood with easy access to shopping, dining, and major roadways. Don't miss the opportunity to see all this home has to offer!",
+"history": [
+{
+"date": "2006-06-12",
+"event": "Sold",
+"price": 45000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-03",
+"event": "Listed",
+"price": 85000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2006-06-12",
+"last_sale_price": 45000.0,
+"list_date": "2026-12-03",
+"list_price": 85000,
+"mls": "1785391",
+"original_price": 85000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1785391/75D9133Deb684C0/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/AbA1D8bC20d4454/full.webp",
+"https://m.cbhomes.com/p/716/1785391/c5aB40dA1216416/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/418Dbf83baB7437/full.webp",
+"https://m.cbhomes.com/p/716/1785391/f304E6A44e5D462/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/190866d7B3674CA/full.webp",
+"https://m.cbhomes.com/p/716/1785391/1a4b15C53EE0413/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/9a1C8939484f4c7/full.webp",
+"https://m.cbhomes.com/p/716/1785391/8D82Eed39dC743c/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/3693cA5E6a37429/full.webp",
+"https://m.cbhomes.com/p/716/1785391/3a9Aa002F18B4eA/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/1865Ae0e0c5f499/full.webp",
+"https://m.cbhomes.com/p/716/1785391/d4a04F8751E94fd/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/b17d7477930D476/full.webp",
+"https://m.cbhomes.com/p/716/1785391/968E0054Eb284Ee/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/5c98a3196dCD4Ab/full.webp",
+"https://m.cbhomes.com/p/716/1785391/7Cd8D757112C498/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/4AfD0e16363844D/full.webp",
+"https://m.cbhomes.com/p/716/1785391/99F926Cc7D31449/full.webp",
+"https://m1.cbhomes.com/p/716/1785391/F1566bD214D9489/full.webp"
+],
+"photos": 20,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2928-1-2-elroy-ave/pid_74979923/",
+"zillow_price": 85000
 },
 "11304525": {
 "checked": "2026-12-14",
@@ -13868,7 +13955,7 @@
 "zillow_price": 149999
 },
 "11308046": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 135900
@@ -14966,7 +15053,7 @@
 "zillow_price": 109000
 },
 "11314624": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 179000
@@ -15703,7 +15790,7 @@
 "zillow_price": 149900
 },
 "11315931": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 140000
@@ -15782,10 +15869,10 @@
 "zillow_price": 89000
 },
 "11316178": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 125000
+"zillow_price": 99000
 },
 "11316383": {
 "checked": "2026-12-02",
@@ -16348,7 +16435,7 @@
 "zillow_price": 68000
 },
 "11317031": {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -17826,10 +17913,62 @@
 "zillow_price": 140000
 },
 "11324666": {
-"checked": "2026-12-01",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 69000
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-01",
+"description": "This is perfect for an Investor or Owner Occupant. 2 Bedroom 2 Bath home in the process of renovation. Many projects already completed. 2020 Roof.  Huge kitchen! Minutes to downtown Pittsburgh.",
+"history": [
+{
+"date": "2010-03-03",
+"event": "Sold",
+"price": 27000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-01",
+"event": "Listed",
+"price": 79000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2010-03-03",
+"last_sale_price": 27000.0,
+"list_date": "2026-12-01",
+"list_price": 79000,
+"mls": "1785172",
+"original_price": 79000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1785172/0A98bF096741463/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/F1550a4216F34e0/full.webp",
+"https://m.cbhomes.com/p/716/1785172/87E21B20cebc42C/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/EE48361D4D434E4/full.webp",
+"https://m.cbhomes.com/p/716/1785172/6B213f8170734Dd/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/95Db4357c64346f/full.webp",
+"https://m.cbhomes.com/p/716/1785172/811026B114604a0/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/72BEfD149fE54eD/full.webp",
+"https://m.cbhomes.com/p/716/1785172/F2cD2E5293c64e6/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/B08B129cD87F4B3/full.webp",
+"https://m.cbhomes.com/p/716/1785172/F4489A77E946463/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/35669b2D9ABA4F8/full.webp",
+"https://m.cbhomes.com/p/716/1785172/D2Aa591a41E342A/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/aA685f630fD04A3/full.webp",
+"https://m.cbhomes.com/p/716/1785172/2Fc38D7914eA4CF/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/23d2d1bF313f491/full.webp",
+"https://m.cbhomes.com/p/716/1785172/CDd41B07d9Fb45C/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/5E51405775794e0/full.webp",
+"https://m.cbhomes.com/p/716/1785172/54f7fc61379E438/full.webp",
+"https://m1.cbhomes.com/p/716/1785172/3E901a0b2BAd4F0/full.webp"
+],
+"photos": 20,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/beechview/93-dawn-ave/pid_74955495/",
+"zillow_price": 79000
 },
 "11325216": {
 "checked": "2026-12-02",
@@ -21405,7 +21544,7 @@
 "zillow_price": 75000
 },
 "11345715": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 139900
@@ -23164,6 +23303,57 @@
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/5150-lougean-ave/pid_73335729/",
 "zillow_price": 184900
 },
+"11352421": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "PRIVATE SETTING ON OVER 1.5 ACRES! Super convenient location. 2 story farm style house plus bonus out building (30x40). (out building needs roof) So much potential! Do not enter property without an appointment.",
+"history": [
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 99900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-14",
+"list_price": 99900,
+"mls": "1786185",
+"original_price": 99900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786185/8Cd5a60824924bA/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/48d10004542B467/full.webp",
+"https://m.cbhomes.com/p/716/1786185/439938355420492/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/03Ef84c7B59e462/full.webp",
+"https://m.cbhomes.com/p/716/1786185/7a91508162fF49d/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/C511CcbEe69D4A5/full.webp",
+"https://m.cbhomes.com/p/716/1786185/128d4eb43bf5473/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/1155683Ce407415/full.webp",
+"https://m.cbhomes.com/p/716/1786185/8df825C47f054EC/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/E52DDe26B558474/full.webp",
+"https://m.cbhomes.com/p/716/1786185/b51d7c67c2DB47B/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/e487e9A789F0420/full.webp",
+"https://m.cbhomes.com/p/716/1786185/30Cd123BFEAA49b/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/59944277FE5a492/full.webp",
+"https://m.cbhomes.com/p/716/1786185/0c4fF74A45BB411/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/2Bf7E5D02798473/full.webp",
+"https://m.cbhomes.com/p/716/1786185/301e1a4BFd0f4AA/full.webp",
+"https://m1.cbhomes.com/p/716/1786185/f3Dd9c6e9527420/full.webp",
+"https://m.cbhomes.com/p/716/1786185/039210979E03475/full.webp"
+],
+"photos": 19,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/875-mifflin-rd/pid_75108031/",
+"zillow_price": 99900
+},
 "11352828": {
 "checked": "2026-12-02",
 "detail": {
@@ -23301,7 +23491,7 @@
 "zillow_price": 176000
 },
 "11352970": {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -25021,6 +25211,12 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1237-ledgedale-st/pid_72999248/",
 "zillow_price": 162500
+},
+"11362689": {
+"checked": "2026-12-15",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 59900
 },
 "11362771": {
 "checked": "2026-12-02",
@@ -28876,7 +29072,7 @@
 "zillow_price": 25000
 },
 "11378902": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 80000
@@ -29139,10 +29335,10 @@
 "zillow_price": 25000
 },
 "11379285": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 17000
+"zillow_price": 19000
 },
 "11379308": {
 "checked": "2026-12-02",
@@ -32104,7 +32300,7 @@
 "zillow_price": 149000
 },
 "11384571": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 150000
@@ -33702,7 +33898,7 @@
 "zillow_price": 169900
 },
 "11388819": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 199000
@@ -36341,10 +36537,10 @@
 "zillow_price": 195000
 },
 "11404923": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 70000
+"zillow_price": 60000
 },
 "11404941": {
 "checked": "2026-12-02",
@@ -40859,8 +41055,14 @@
 "url": "https://www.coldwellbankerhomes.com/pa/west-mifflin/1713-ohio-ave/pid_74710516/",
 "zillow_price": 109900
 },
+"11424611": {
+"checked": "2026-12-15",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 29999
+},
 "11424911": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 120000
@@ -41558,10 +41760,10 @@
 "zillow_price": 96500
 },
 "11426578": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 139400
+"zillow_price": 129400
 },
 "11426924": {
 "checked": "2026-12-10",
@@ -41632,7 +41834,7 @@
 "zillow_price": 114900
 },
 "11427108": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 135900
@@ -50870,7 +51072,7 @@
 "zillow_price": 25000
 },
 "11458262": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 75000
@@ -51421,7 +51623,7 @@
 "zillow_price": 140000
 },
 "11459488": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 19900
@@ -59666,6 +59868,78 @@
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2735-zephyr-ave/pid_71451692/",
 "zillow_price": 75000
 },
+"11485634": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "This adorable brick Cape Cod in Ross Twp has more space than you might expect! With 3 bedrooms, 2 bathrooms, and a full-width dormer across the back of the house, there's plenty of room to spread out and make yourself at home.  The main level features a comfortable living room, a cozy eat-in kitchen, a bedroom, a bathroom, and a great multipurpose room that could be your dining room, home office, den, or favorite little hangout spot. Sliding glass doors lead right out to what might just become your favorite part of the house!  Let's talk about that HUGE 26X10 deck! Half is covered with skylights, and the other half is open for soaking up the sunshine. Whether you're sipping your morning coffee, grilling dinner, entertaining friends, or simply enjoying the peaceful wooded backdrop, this outdoor space is hard to beat! Upstairs, you'll find two generously sized bedrooms with plenty of closet space, including an extra-wide closet in one bedroom and charming built-in drawers in the other-a great space-saving feature! A second bathroom with brand new toilet, vanity, medicine cabinet, and overhead light completes the upper level. Hardwood flooring throughout the home adds timeless character, while central air and a fantastic attic fan help keep things comfortable during those hot summer months.  Head downstairs to find a game room with built-in storage that's perfect for extra pantry items, along with a spacious utility and laundry room. The extra-deep-one car integral garage has plenty of additional room for tools, a workbench, lawn equipment, and all those extras that never seem to have a home.  Situated on a .24 acre lot, the property offers a partially level yard, a large driveway pad, additional off-street parking out front, and a beautiful wooded backdrop. Full of charm, flexible living spaces, and so much potential to make it your own-this is one of those homes that offers a little more than meets the eye!",
+"history": [
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-14",
+"list_price": 199900,
+"mls": "1786392",
+"original_price": 199900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786392/e4aD3bCde92449E/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/18DBeD3Aa126472/full.webp",
+"https://m.cbhomes.com/p/716/1786392/d55231CfB28a4Ab/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/3Bb6eeb3D8334E1/full.webp",
+"https://m.cbhomes.com/p/716/1786392/58aFbd05efae4Ed/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/eF0906d2Cd7845f/full.webp",
+"https://m.cbhomes.com/p/716/1786392/B21176C7522B4b6/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/7EeE3fD8bacc4c7/full.webp",
+"https://m.cbhomes.com/p/716/1786392/094fDac0E29b4BD/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/28B29fd4ef7E457/full.webp",
+"https://m.cbhomes.com/p/716/1786392/922f0d7e3D384C6/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/A304867Fb4F842B/full.webp",
+"https://m.cbhomes.com/p/716/1786392/d3c76322907C45f/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/Da6923183FDD40b/full.webp",
+"https://m.cbhomes.com/p/716/1786392/c0C9Accb210C4b6/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/B585D2d95400429/full.webp",
+"https://m.cbhomes.com/p/716/1786392/86DbD9e93713473/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/5F035f452a2A4C6/full.webp",
+"https://m.cbhomes.com/p/716/1786392/4F8c4F1489A14e5/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/437dA39b0533457/full.webp",
+"https://m.cbhomes.com/p/716/1786392/6435118eDC21442/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/a44e548c32284e5/full.webp",
+"https://m.cbhomes.com/p/716/1786392/AC841faFf67c461/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/909214390Dd442b/full.webp",
+"https://m.cbhomes.com/p/716/1786392/8b9d72e98641424/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/a11264655fec4C2/full.webp",
+"https://m.cbhomes.com/p/716/1786392/5C1e3Ea8562a41d/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/dA21B5e05aB8414/full.webp",
+"https://m.cbhomes.com/p/716/1786392/f0Aec47789bf43A/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/Da7a44047Ec24cC/full.webp",
+"https://m.cbhomes.com/p/716/1786392/6626d6d0864B478/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/4aa6dc05f1444f6/full.webp",
+"https://m.cbhomes.com/p/716/1786392/Fb57b73A9FfD40a/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/CE4dfC88876149d/full.webp",
+"https://m.cbhomes.com/p/716/1786392/EB096cf7d3e2448/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/cDA78FCE0bCD472/full.webp",
+"https://m.cbhomes.com/p/716/1786392/65F435DFe2B1452/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/b8a51f957Ebf435/full.webp",
+"https://m.cbhomes.com/p/716/1786392/83ed44e247D8458/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/6E673c6Eea5D421/full.webp"
+],
+"photos": 43,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pittsburgh/114-sunset-dr/pid_75108903/",
+"zillow_price": 199900
+},
 "11487784": {
 "checked": "2026-12-02",
 "detail": {
@@ -61528,7 +61802,7 @@
 "zillow_price": 195000
 },
 "11492744": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 165000
@@ -62319,7 +62593,7 @@
 "zillow_price": 105000
 },
 "11494962": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 35000
@@ -62455,7 +62729,7 @@
 "zillow_price": 105000
 },
 "11495341": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 17000
@@ -67353,10 +67627,10 @@
 "zillow_price": 170000
 },
 "11503667": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 165000
+"zillow_price": 159900
 },
 "11503789": {
 "checked": "2026-12-07",
@@ -71219,7 +71493,7 @@
 "zillow_price": 160000
 },
 "11516406": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 150000
@@ -74336,7 +74610,7 @@
 "zillow_price": 40000
 },
 "11537177": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 55000
@@ -74411,7 +74685,7 @@
 "zillow_price": 109900
 },
 "11537294": {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -77647,6 +77921,123 @@
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/4229-haldane-st/pid_71128916/",
 "zillow_price": 175000
 },
+"11544881": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "Welcome to 4304 Bristol Street! Nestled in Pittsburgh's sought-after Greenfield neighborhood, this spacious two-bedroom, one-bath rowhome offers strong upside and an ideal footprint for investors or owner-occupants looking to customize. The main level features a generous layout connecting the living and dining areas alongside the kitchen and a full-size bathroom for everyday convenience. Upstairs, two well-proportioned bedrooms create a comfortable separation between living and sleeping spaces. Ideally positioned for easy commuting and city living, this property puts you minutes from the Parkway, Downtown Pittsburgh, Schenley Park, Squirrel Hill, and major universities and hospitals. It can also be purchased alongside the neighboring updated home at 4302 Bristol Street for a combined investment opportunity.",
+"history": [
+{
+"date": "2024-11-19",
+"event": "Sold",
+"price": 220000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 135000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2024-11-19",
+"last_sale_price": 220000.0,
+"list_date": "2026-12-14",
+"list_price": 135000,
+"mls": "1786337",
+"original_price": 135000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786337/a145b2B7735C4E3/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/64DfcDD7aFC9477/full.webp",
+"https://m.cbhomes.com/p/716/1786337/Aa72edDA034d497/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/6787BfC4146943b/full.webp",
+"https://m.cbhomes.com/p/716/1786337/227288764795499/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/232b2107Ec41420/full.webp",
+"https://m.cbhomes.com/p/716/1786337/FEd4cc11D9Fa485/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/6472Af18F8b0458/full.webp",
+"https://m.cbhomes.com/p/716/1786337/d1FdDBCd7BB84FC/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/2E93E52e0921423/full.webp",
+"https://m.cbhomes.com/p/716/1786337/9d1c8AE415D9496/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/D711694D11aB4B2/full.webp",
+"https://m.cbhomes.com/p/716/1786337/840a6460293D45a/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/37CE662dD9eE409/full.webp",
+"https://m.cbhomes.com/p/716/1786337/3EA254CE1B69410/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/F0098af13eaE434/full.webp",
+"https://m.cbhomes.com/p/716/1786337/4e7Ee9Dc24C6443/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/15EA8188327B451/full.webp",
+"https://m.cbhomes.com/p/716/1786337/f0051BA56843444/full.webp",
+"https://m1.cbhomes.com/p/716/1786337/71E03e6849d14e7/full.webp",
+"https://m.cbhomes.com/p/716/1786337/1C7107681728489/full.webp"
+],
+"photos": 21,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/glenfield/4304-bristol-st/pid_75100847/",
+"zillow_price": 135000
+},
+"11544883": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "Welcome to 4302 Bristol Street! Nestled in Pittsburgh's sought-after Greenfield neighborhood, this spacious two-bedroom, one-bath home features sleek updates from top to bottom. The open-concept main level seamlessly connects the living and dining areas, highlighted by brand-new laminate flooring throughout and a completely updated kitchen. A full-size bathroom adds everyday convenience to the main floor, while the upper level offers two generously sized bedrooms that create a comfortable, well-balanced separation between living and sleeping spaces. Ideally positioned for easy commuting and city living, this move-in-ready home puts you minutes from the Parkway, Downtown Pittsburgh, Schenley Park, Squirrel Hill, and major universities and hospitals. It can also be purchased alongside the neighboring home at 4304 Bristol Street for a combined investment opportunity.",
+"history": [
+{
+"date": "2024-11-19",
+"event": "Sold",
+"price": 220000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 195000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2024-11-19",
+"last_sale_price": 220000.0,
+"list_date": "2026-12-14",
+"list_price": 195000,
+"mls": "1786308",
+"original_price": 195000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1786308/49F5A164865847D/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/6438971818B7497/full.webp",
+"https://m.cbhomes.com/p/716/1786308/C4F21022D1334eB/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/Fdd338d37791410/full.webp",
+"https://m.cbhomes.com/p/716/1786308/8C9a5EE239d7498/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/E5fd099eEa734c9/full.webp",
+"https://m.cbhomes.com/p/716/1786308/9939237fd9764c7/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/4882E8a4B6ac4fA/full.webp",
+"https://m.cbhomes.com/p/716/1786308/A5827Ac129c248b/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/2C54d606eeF64a0/full.webp",
+"https://m.cbhomes.com/p/716/1786308/4f76B9618bF24A4/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/0920c438979E410/full.webp",
+"https://m.cbhomes.com/p/716/1786308/7043B38FbB8E495/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/3220E6173C3d4B5/full.webp",
+"https://m.cbhomes.com/p/716/1786308/1CaE4caC6356407/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/75062559503D498/full.webp",
+"https://m.cbhomes.com/p/716/1786308/81178Db2D557444/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/Aed5A150EBC0486/full.webp",
+"https://m.cbhomes.com/p/716/1786308/FeCD9858931f46b/full.webp",
+"https://m1.cbhomes.com/p/716/1786308/8c1F5F0f05Ba499/full.webp"
+],
+"photos": 20,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/glenfield/4302-bristol-st/pid_75100651/",
+"zillow_price": 195000
+},
 "11544898": {
 "checked": "2026-12-01",
 "note": "not found on Coldwell Banker",
@@ -78498,6 +78889,116 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/5038-lytle-st/pid_72961257/",
 "zillow_price": 130000
+},
+"11550358": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "Invest in the future of Pittsburgh's Hazelwood neighborhood! With significant redevelopment underway and more investment planned for the surrounding area, this is an opportunity to establish a foothold in a neighborhood undergoing transformation. This tenant-occupied, 3-bedroom, 1-bath home is being sold as-is and packaged with the neighboring property at 318 Path Way, offering the opportunity to acquire two side-by-side rental properties. The home features a traditional two-story layout with a covered front porch, living room, separate dining room, kitchen and three upstairs bedrooms. The property needs updating, but offers an existing tenancy and value-add potential for an investor with a longer-term vision. Build your rental portfolio while positioning yourself to potentially benefit from Hazelwood's continued revitalization.",
+"history": [
+{
+"date": "1998-07-23",
+"event": "Sold",
+"price": 10000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 49000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "1998-07-23",
+"last_sale_price": 10000.0,
+"list_date": "2026-12-14",
+"list_price": 49000,
+"mls": "1786351",
+"original_price": 49000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786351/09E827F88f6D4F2/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/6506dbE7822541d/full.webp",
+"https://m.cbhomes.com/p/716/1786351/38749fd93eC145e/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/7b9a26ac3E8844D/full.webp",
+"https://m.cbhomes.com/p/716/1786351/8a045EC2003f428/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/F284540d1dD943a/full.webp",
+"https://m.cbhomes.com/p/716/1786351/378eD399fA3c48a/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/b05Aa1e92eD848f/full.webp",
+"https://m.cbhomes.com/p/716/1786351/A1788931eD7C495/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/D63ef1cF198b4Ed/full.webp",
+"https://m.cbhomes.com/p/716/1786351/E0E2c6aA57D4482/full.webp",
+"https://m1.cbhomes.com/p/716/1786351/3AfaE249DbeF471/full.webp",
+"https://m.cbhomes.com/p/716/1786351/Ca2a8ab530E74Bc/full.webp"
+],
+"photos": 13,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/316-path-way/pid_75106095/",
+"zillow_price": 49000
+},
+"11550359": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "Expand your investment portfolio in Pittsburgh's evolving Hazelwood neighborhood! With significant redevelopment underway and plans for continued investment in the surrounding area, this property offers rental potential with an eye toward long-term growth. Cleaned up and rent-ready, this two-story home features 2 bedrooms and 1.5 bathrooms with a main-floor powder room. The property is being packaged with the neighboring tenant-occupied home at 316 Path Way, creating a unique opportunity to acquire two side-by-side investment properties. One is ready for a new tenant, and the other is offering an existing tenancy and value-add potential. Start or expand your portfolio.",
+"history": [
+{
+"date": "1998-08-20",
+"event": "Sold",
+"price": 10000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 69000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "1998-08-20",
+"last_sale_price": 10000.0,
+"list_date": "2026-12-14",
+"list_price": 69000,
+"mls": "1786355",
+"original_price": 69000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786355/2a3A1788258e43b/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/440c951F683E40a/full.webp",
+"https://m.cbhomes.com/p/716/1786355/24Fa609E3FeD40A/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/3B11B54D24c9476/full.webp",
+"https://m.cbhomes.com/p/716/1786355/448dCEe09F1b45b/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/9295989b16Ab418/full.webp",
+"https://m.cbhomes.com/p/716/1786355/3B928F0d5c484dA/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/42f0643ACf17423/full.webp",
+"https://m.cbhomes.com/p/716/1786355/c67Bce4D9C414c3/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/8bf840a9CEE34E7/full.webp",
+"https://m.cbhomes.com/p/716/1786355/F677887fE6C74ae/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/1c2A6ad9E578473/full.webp",
+"https://m.cbhomes.com/p/716/1786355/daBDC2b0d014448/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/96a176b98A7e4a9/full.webp",
+"https://m.cbhomes.com/p/716/1786355/43B71eaa4f9A44C/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/6e237BcE68b6493/full.webp",
+"https://m.cbhomes.com/p/716/1786355/7CAcd5b7d3Ed431/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/A8CCcda596c7424/full.webp",
+"https://m.cbhomes.com/p/716/1786355/94B92A7302884C4/full.webp",
+"https://m1.cbhomes.com/p/716/1786355/9186b8Ff7823483/full.webp",
+"https://m.cbhomes.com/p/716/1786355/A3Ba2586AC264EC/full.webp"
+],
+"photos": 21,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/318-path-way/pid_75106096/",
+"zillow_price": 69000
 },
 "11550715": {
 "checked": "2026-12-02",
@@ -79993,7 +80494,7 @@
 "zillow_price": 109900
 },
 "11557256": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 90000
@@ -81280,7 +81781,7 @@
 "zillow_price": 129900
 },
 "11565396": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 190000
@@ -82665,9 +83166,63 @@
 "zillow_price": 49000
 },
 "11569673": {
-"checked": "2026-12-01",
-"note": "not found on Coldwell Banker",
-"url": null,
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-01",
+"description": "Welcome to this charming 3-bedroom brick ranch situated on nearly a quarter of an acre in the established Garden City neighborhood! The bright and inviting living and dining room combination offers a comfortable, flowing layout with neutral colors throughout. The kitchen features white cabinetry, granite countertops, a decorative backsplash and stainless steel appliances. Three generously sized bedrooms and a full bath with a walk-in shower complete the main level. The lower level offers additional living space with a spacious game room/family room featuring luxury vinyl plank flooring. Step outside to enjoy the expansive backyard featuring a concrete patio, decorative pond and water feature, and a wooded backdrop. There's plenty of outdoor space for entertaining, gardening or simply relaxing. A one-car integral garage and private driveway provide convenient parking. Ideally located near shopping, dining and everyday amenities, with easy access to the PA Turnpike, Parkway East and downtown Pittsburgh. Enjoy the convenience of suburban living with everything you need just minutes away!",
+"history": [
+{
+"date": "2026-12-01",
+"event": "Listed",
+"price": 194900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-01",
+"list_price": 194900,
+"mls": "1784945",
+"original_price": 194900.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1784945/8a647A3f3Dec44e/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/1e4a2B8772864Ec/full.webp",
+"https://m.cbhomes.com/p/716/1784945/3410125Ffb77497/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/E9A8fdA4cA3e4f4/full.webp",
+"https://m.cbhomes.com/p/716/1784945/0591bF738083400/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/D2ef1AD5ad9A428/full.webp",
+"https://m.cbhomes.com/p/716/1784945/30d61A712B5e4de/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/ff064879C650428/full.webp",
+"https://m.cbhomes.com/p/716/1784945/C4DD099027e24C1/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/f78e2bd820a8407/full.webp",
+"https://m.cbhomes.com/p/716/1784945/9b143a0adDdd435/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/bB07F204347742b/full.webp",
+"https://m.cbhomes.com/p/716/1784945/EDee7513A445401/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/Fe35d7f8a6bf4C7/full.webp",
+"https://m.cbhomes.com/p/716/1784945/f59E3870Ad464F6/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/C62d97d9928F4c5/full.webp",
+"https://m.cbhomes.com/p/716/1784945/5D8C26fa300d425/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/6eC0124C5Bc645f/full.webp",
+"https://m.cbhomes.com/p/716/1784945/1e7D978eB46240D/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/67Ff19baE43948c/full.webp",
+"https://m.cbhomes.com/p/716/1784945/0AB24a007E65466/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/D17eeE2e9bCB475/full.webp",
+"https://m.cbhomes.com/p/716/1784945/A0018b9CaaB64A2/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/46d040186F984EC/full.webp",
+"https://m.cbhomes.com/p/716/1784945/7c237Bd3B9bA407/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/a09da9f2634c4a8/full.webp",
+"https://m.cbhomes.com/p/716/1784945/bC1d28df620b400/full.webp",
+"https://m1.cbhomes.com/p/716/1784945/2708b997116C4d2/full.webp"
+],
+"photos": 28,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/monroeville/652-garden-city-dr/pid_74939618/",
 "zillow_price": 194900
 },
 "11570998": {
@@ -85585,6 +86140,48 @@
 "url": "https://www.coldwellbankerhomes.com/pa/leetsdale/30-1st-st/pid_70630973/",
 "zillow_price": 179900
 },
+"11587686": {
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-14",
+"description": "Investment opportunity in Sheraden! This spacious 3-bedroom, 1-full-bath single-family home offers 1,844 sq. ft. of living space and strong immediate cash flow, currently tenant-occupied at $1,200/month. Featuring classic 3-or-more-story frame construction, the interior boasts a practical mix of laminate and wall-to-wall carpeting, along with the added convenience of an upper-level full bath.Key mechanicals and features include forced-air gas heat, window A/C units, public water and sewer, and a full basement with walk-out access for extra storage or utility space. All major appliances-including the refrigerator, washer, and dryer-are included in the sale. On-street parking is readily available right out front. Conveniently located in the Pittsburgh School District with easy access to Route 51, West Carson Street, Downtown Pittsburgh, and local transit routes. Seller is willing to consider concessions. Whether you are looking to expand your rental portfolio or secure a high-yield asset at an accessible price point, 3235 Faronia St is a solid addition. Schedule your showing today",
+"history": [
+{
+"date": "2011-03-07",
+"event": "Sold",
+"price": 44000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 90000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2011-03-07",
+"last_sale_price": 44000.0,
+"list_date": "2026-12-14",
+"list_price": 90000,
+"mls": "1786334",
+"original_price": 90000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1786334/95333C4aFA9F4D3/full.webp",
+"https://m1.cbhomes.com/p/716/1786334/8dc733baEdAF4ec/full.webp",
+"https://m.cbhomes.com/p/716/1786334/31dF67DE447A482/full.webp",
+"https://m1.cbhomes.com/p/716/1786334/908d48993b7841c/full.webp"
+],
+"photos": 4,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3235-faronia-st/pid_75100655/",
+"zillow_price": 90000
+},
 "11588516": {
 "checked": "2026-12-01",
 "checked_gone": "2026-12-01",
@@ -86018,7 +86615,7 @@
 "zillow_price": 130000
 },
 "11594147": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 104000
@@ -88161,10 +88758,10 @@
 "zillow_price": 145000
 },
 "11598429": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 38000
+"zillow_price": 33000
 },
 "11598462": {
 "checked": "2026-12-02",
@@ -90095,7 +90692,7 @@
 "zillow_price": 159900
 },
 "11602016": {
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-05",
@@ -91554,7 +92151,7 @@
 "zillow_price": 129900
 },
 "11603327": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 149900
@@ -91649,7 +92246,7 @@
 "zillow_price": 169800
 },
 "11603920": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 99997
@@ -92852,6 +93449,12 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/east-pittsburgh/1028-grand-ave/pid_74198296/",
 "zillow_price": 50000
+},
+"11606095": {
+"checked": "2026-12-15",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 49900
 },
 "11606131": {
 "checked": "2026-12-02",
@@ -96626,7 +97229,7 @@
 "zillow_price": 190000
 },
 "11636887": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 189900
@@ -101210,7 +101813,7 @@
 "zillow_price": 125000
 },
 "2055116953": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 125000
@@ -101296,7 +101899,7 @@
 "zillow_price": 89900
 },
 "2058571577": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 112500
@@ -101679,13 +102282,13 @@
 "zillow_price": 139900
 },
 "2070097404": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 129900
 },
 "2071230020": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 199500
@@ -101787,31 +102390,31 @@
 "zillow_price": 85900
 },
 "2076154575": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 72500
 },
 "2076156694": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 12500
 },
 "2077964859": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 189000
 },
 "2078608567": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 174900
+"zillow_price": 159900
 },
 "2078623824": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 129900
@@ -102267,7 +102870,7 @@
 "zillow_price": 75000
 },
 "246265348": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 28000
@@ -102590,7 +103193,7 @@
 "zillow_price": 24999
 },
 "345078596": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 199900
@@ -103444,7 +104047,7 @@
 "zillow_price": 19900
 },
 "459300379": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 10000
@@ -103621,7 +104224,7 @@
 "zillow_price": 112000
 },
 "460061633": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 14900
@@ -103867,13 +104470,13 @@
 "zillow_price": 100000
 },
 "461743151": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 195000
 },
 "462895733": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 74900
@@ -104149,7 +104752,7 @@
 "zillow_price": 170000
 },
 "463705259": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 45000
@@ -104727,7 +105330,7 @@
 "zillow_price": 69900
 },
 "465295863": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 140000
@@ -104988,7 +105591,7 @@
 "zillow_price": 150000
 },
 "466073380": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 110000
@@ -105431,7 +106034,7 @@
 "zillow_price": 180000
 },
 "466599494": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 49000
@@ -106093,7 +106696,7 @@
 "zillow_price": 150000
 },
 "59842778": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 85000
@@ -106727,10 +107330,10 @@
 "zillow_price": 87500
 },
 "59855308": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 184990
+"zillow_price": 183999
 },
 "59855603": {
 "checked": "2026-12-03",
@@ -106936,7 +107539,7 @@
 "zillow_price": 135000
 },
 "67337636": {
-"checked": "2026-12-01",
+"checked": "2026-12-15",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 97500
@@ -107050,10 +107653,59 @@
 "zillow_price": 89000
 },
 "87801900": {
-"checked": "2026-12-01",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 79900
+"checked": "2026-12-15",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-11-18",
+"description": "Attention investors, flippers, and buyers ready to take on a project! This three-bedroom, two-full-bath ranch sits on a relatively level lot of just over half an acre in the Greenock section of Elizabeth Township. Front and rear porches offer space to enjoy the outdoors. Bring your renovation ideas to this fixer-upper, located just minutes from Youghiogheny Country Club, the Boston recreation area, and the Great Allegheny Passage trail.",
+"history": [
+{
+"date": "2012-06-07",
+"event": "Sold",
+"price": 73000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-11-18",
+"event": "Listed",
+"price": 79900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-27",
+"event": "Price Reduced",
+"price": 77400.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-14",
+"event": "Price Reduced",
+"price": 72900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2012-06-07",
+"last_sale_price": 73000.0,
+"list_date": "2026-11-18",
+"list_price": 72900,
+"mls": "1783924",
+"original_price": 79900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1783924/B84dF4fb3d7C448/full.webp",
+"https://m1.cbhomes.com/p/716/1783924/dfdDa3507a4C4E8/full.webp",
+"https://m.cbhomes.com/p/716/1783924/44DB152991A6407/full.webp",
+"https://m1.cbhomes.com/p/716/1783924/e692722086E8429/full.webp",
+"https://m.cbhomes.com/p/716/1783924/07c2C29a242a47A/full.webp"
+],
+"photos": 5,
+"price_cuts": 2,
+"prior_listings": 0,
+"status": "Price Reduced",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pittsburgh/1123-greenock-buena-vista-rd/pid_74814859/",
+"zillow_price": 77400
 },
 "87988281": {
 "checked": "2026-12-02",
