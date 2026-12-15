@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-15T12:06:51+00:00",
+"since": "2026-12-15T12:06:40Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"114 Sunset Dr, McKnight, PA 15237": {
+"rent": 1903,
+"comp_rent": null,
+"date": "2026-12-15",
+"note": null
+},
+"875 Mifflin Rd, Pittsburgh, PA 15207": {
+"rent": 1330,
+"comp_rent": null,
+"date": "2026-12-15",
+"note": null
+}
+}
+}
