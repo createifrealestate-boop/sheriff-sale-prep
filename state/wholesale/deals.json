@@ -4,9 +4,10 @@
 "2026-12-16T1315.json",
 "2026-12-16T1440.json",
 "2026-12-16T1612.json",
-"2026-12-16T1737.json"
+"2026-12-16T1737.json",
+"2026-12-16T1911.json"
 ],
-"updated_at": "2026-12-16T17:38:31+00:00",
+"updated_at": "2026-12-16T19:12:18+00:00",
 "county_data": "2026-12-14"
 },
 "deals": {
@@ -2477,6 +2478,49 @@
 "video_urls": [
 "https://go.buyboxhq.com/B5tPeYj"
 ],
+"photo_urls": [],
+"last_news": "2026-12-16"
+},
+"ws:buybox-hq:15133:3:1947": {
+"key": "ws:buybox-hq:15133:3:1947",
+"first_seen": "2026-12-16",
+"sources": [
+{
+"wholesaler": "BuyBox HQ",
+"sender": "sales@buyboxhq.com",
+"date": "2026-12-16",
+"subject": "Now Live: 1940's Port-Vue Cash-Flowing Rental \u00b7 $59,900",
+"message_id": "1a28024ab0125809",
+"status": "available",
+"price": 59900.0,
+"price_type": "starting",
+"buy_now_price": 69900.0,
+"arv": 120000.0,
+"rehab": null,
+"rent": null,
+"deadline": "2026-12-21T14:00:00-05:00",
+"assignment_fee": null,
+"deal_url": "https://us.list-manage.com/CH5UEJM7PZU?e=0cd717478c&c2id=8b107c15331618b355bb595f17eda663",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Port Vue",
+"state": "PA",
+"zip": "15133",
+"beds": 3,
+"baths": 1,
+"sqft": 1050,
+"year_built": 1947,
+"units": 1,
+"occupancy": "tenant occupied (already rented)",
+"description": "Brick 3-bedroom rental in Port Vue that is already rented, with an interior french drain and sump pump; across from a park.",
+"deal_name": "1940's Port-Vue Cash-Flowing Rental",
+"package": false,
+"condition_words": [
+"interior french drain & sump pump"
+],
+"video_urls": [],
 "photo_urls": [],
 "last_news": "2026-12-16"
 }
