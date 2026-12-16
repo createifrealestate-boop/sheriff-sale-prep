@@ -1,0 +1,31 @@
+{"read_at": "2026-12-16T16:12:00Z", "since": "2026-12-16T14:40:00Z", "emails": [
+  {"message_id": "1a27f956edef3324", "thread_id": "1a27f956edef3324", "date": "2026-12-16T16:00:28Z",
+   "sender": "christopher.wood@newwestern.com", "wholesaler": "New Western",
+   "subject": "New Beaver Property Available - Call For More Information", "kind": "deal",
+   "deals": [
+    {"deal_name": "New Beaver Property", "address": null, "city": "Beaver", "state": "PA", "zip": "15009",
+     "county": "Beaver", "asking_price": 195000, "price_type": "asking", "buy_now_price": null,
+     "beds": 4, "baths": 1.5, "sqft": null, "year_built": 1916, "units": 1,
+     "wholesaler_arv": null, "wholesaler_rehab": null, "wholesaler_rent": null, "assignment_fee": null,
+     "deadline": null, "access": null, "occupancy": null, "package": false, "status": "available",
+     "deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein", "comps_url": null,
+     "video_urls": [], "photo_urls": [], "condition_words": [],
+     "description": "Digest listing: Beaver, PA 15009, $195,000, 4 bd/1.1 ba, built 1916."},
+    {"deal_name": "Manchester Rental", "address": null, "city": "Pittsburgh", "state": "PA", "zip": "15233",
+     "county": null, "asking_price": 175000, "price_type": "asking", "buy_now_price": null,
+     "beds": 2, "baths": 1.5, "sqft": null, "year_built": 1892, "units": 1,
+     "wholesaler_arv": null, "wholesaler_rehab": null, "wholesaler_rent": null, "assignment_fee": null,
+     "deadline": null, "access": null, "occupancy": null, "package": false, "status": "available",
+     "deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein", "comps_url": null,
+     "video_urls": [], "photo_urls": [], "condition_words": [],
+     "description": "Digest listing: Manchester, Pittsburgh PA 15233, $175,000, 2 bd/1.1 ba, built 1892."},
+    {"deal_name": "New Cheswick Property", "address": null, "city": "Cheswick", "state": "PA", "zip": "15024",
+     "county": null, "asking_price": 92500, "price_type": "asking", "buy_now_price": null,
+     "beds": 4, "baths": 1, "sqft": null, "year_built": 1930, "units": 1,
+     "wholesaler_arv": null, "wholesaler_rehab": null, "wholesaler_rent": null, "assignment_fee": null,
+     "deadline": null, "access": null, "occupancy": null, "package": false, "status": "available",
+     "deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein", "comps_url": null,
+     "video_urls": [], "photo_urls": [], "condition_words": [],
+     "description": "Digest listing: Cheswick, PA 15024, $92,500, 4 bd/1 ba, built 1930."}
+   ]}
+]}
