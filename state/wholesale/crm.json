@@ -2930,6 +2930,61 @@
 "broker_remarks": "Cute little Cape Cod in need of a cosmetic refresh, with front and side covered porches, integral garage and a clean interior. BuyBox likes it most as an easy rental turn or light flip.",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:buybox-hq:15133:3:1947",
+"source": "wholesale",
+"status": "active",
+"address": "1940's Port-Vue Cash-Flowing Rental",
+"city": "Port Vue",
+"zip": "15133",
+"beds": 3.0,
+"baths": 1.0,
+"sqft": 1050.0,
+"year_built": 1947.0,
+"units": 1.0,
+"list_price": 59900.0,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-16",
+"ws_wholesaler": "BuyBox HQ",
+"ws_wholesalers": [
+"BuyBox HQ"
+],
+"ws_deal_name": "1940's Port-Vue Cash-Flowing Rental",
+"ws_price_type": "starting",
+"ws_buy_now_price": 69900.0,
+"ws_arv": 120000.0,
+"ws_deadline": "2026-12-21T14:00:00-05:00",
+"ws_deal_url": "https://us.list-manage.com/CH5UEJM7PZU?e=0cd717478c&c2id=8b107c15331618b355bb595f17eda663",
+"ws_occupancy": "tenant occupied (already rented)",
+"ws_description": "Brick 3-bedroom rental in Port Vue that is already rented, with an interior french drain and sump pump; across from a park.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-16",
+"ws_sources": [
+{
+"wholesaler": "BuyBox HQ",
+"date": "2026-12-16",
+"status": "available",
+"price": 59900.0,
+"price_type": "starting",
+"arv": 120000.0,
+"subject": "Now Live: 1940's Port-Vue Cash-Flowing Rental \u00b7 $59,900",
+"deal_url": "https://us.list-manage.com/CH5UEJM7PZU?e=0cd717478c&c2id=8b107c15331618b355bb595f17eda663"
+}
+],
+"ws_condition_words": [
+"interior french drain & sump pump"
+],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Brick 3-bedroom rental in Port Vue that is already rented, with an interior french drain and sump pump; across from a park.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
 }
 ]
 }
