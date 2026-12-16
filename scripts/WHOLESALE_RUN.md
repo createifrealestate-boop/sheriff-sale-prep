@@ -1,4 +1,7 @@
-# Wholesale run (the daily Claude scheduled task follows this)
+# Wholesale run (the Claude scheduled task "Wholesale inbox read" follows this)
+
+Schedule (user, 2026-12-16; wholesale deals go fast): every 1.5 hours 8:07am-5:07pm ET, every 3 hours the rest of the day
+(two scheduled tasks share these steps). Runs are short when there is no new mail: still write the empty file.
 
 Reads new wholesale deals from the **createifdeals@gmail.com** inbox and commits the facts to the repo. Claude only
 reads (the Gmail connector is only reachable from a Claude session); GitHub Actions (`.github/workflows/wholesale.yml`,
@@ -41,6 +44,7 @@ One file per run: `state/wholesale/inbox/<UTC date>T<HHMM>.json` (use the Write 
      "occupancy": "vacant / tenant $725 / seller occupied / null", "package": false,
      "status": "available | coming_soon | showing | price_reduced | under_contract | sold",
      "deal_url": "the email's own deal link", "comps_url": null, "video_urls": [], "photo_urls": [],
+     "condition_words": ["full rehab", "new roof 2021"],
      "description": "one or two sentences from the email"}]}]}
 ```
 Rules:
@@ -52,6 +56,11 @@ Rules:
 - A two-house package → `package: true` and one entry per house if the email gives each house's facts, else one entry.
 - "SOLD", "under contract", "pending" notices → the same deal facts with that `status` (`kind: update`).
 - Price improvements → the new price, `status: price_reduced`.
+- `condition_words`: the email's own words about the house's condition, copied as written, short phrases
+  ("full rehab", "needs everything", "light cosmetic", "move-in ready", "new roof", "new furnace 2022", "fire damage",
+  "foundation issues", "turnkey", "rent ready"). Leave out sales talk that says nothing about the house ("great deal",
+  "won't last", "as-is", "cash only"). None given → `[]`. Code turns these into the rehab level
+  (`reference/rehab_levels.json` wholesale_words); never pick a level or estimate yourself.
 - `photo_urls`: image links of the house itself in the email (not logos or app badges); skip if none.
 - Emails over ~1 MB (Kingdom Homes inline photos): read the text only.
 

@@ -14,36 +14,68 @@ Signals (settings and points in reference/rehab_levels.json), added to a 0-3 sca
 level(signals) -> (name, rate, reasons)
 """
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 C = json.load(open(ROOT / "reference" / "rehab_levels.json"))
 RATES = json.load(open(ROOT / "reference" / "deal_model.json"))["rehab"]["levels"]
 NAMES = ["Cosmetic", "Medium", "Heavy", "Gut"]
+WORDS = {**C["words"], **C.get("wholesale_words", {})}
 
 
-def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sale_date=None, last_sale_price=None, today=None):
+def _norm(t):
+    t = re.sub(r"[\u2010-\u2015]", "-", str(t or "").lower())
+    t = re.sub(r"\bmove[\s-]*in[\s-]*ready\b", "move-in ready", t)
+    t = re.sub(r"\bas[\s-]+is\b", "as-is", t)
+    t = re.sub(r"\bfixer[\s-]*upper\b", "fixer upper", t)
+    return re.sub(r"\s+", " ", t)
+
+
+def wholesale_words(phrases):
+    """The condition phrases a wholesaler's email uses (verbatim) -> the rehab words they amount to.
+    Longest phrase first, and a matched stretch of text is used once ("needs new roof" is not also "new roof")."""
+    keys = sorted(C.get("wholesale_words", {}), key=len, reverse=True)
+    ignore = {_norm(x) for x in C.get("wholesale_ignore", [])}
+    found = []
+    for ph in phrases or []:
+        t = _norm(ph)
+        for k in keys:
+            if k in ignore:
+                continue
+            pat = r"(?<![a-z])" + re.escape(k) + r"(?![a-z])"
+            if re.search(pat, t):
+                found.append(k)
+                t = re.sub(pat, " | ", t)
+    return sorted(set(found))
+
+
+def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sale_date=None, last_sale_price=None, today=None,
+          price_signal=True):
+    """price_signal=False (wholesale deals whose email describes the condition): skip the price-vs-ARV points, since a
+    wholesale price is set by the wholesaler's margin, not the house (user, 2026-12-16)."""
     why = []
     cond = (cond or "").strip().upper()
     s = C["condition"].get(cond, C["condition_unknown"])
     why.append(f"county condition {cond.lower()}" if cond else "no county condition rating")
     up = down = 0.0
-    words = [w.lower() for w in words or [] if w.lower() in C["words"]]
-    heavy = [w for w in words if C["words"][w] > 0]
-    cheap = bool(price and arv and price / arv < C["light_words_ignored_below"])
+    words = [w.lower() for w in words or [] if w.lower() in WORDS]
+    heavy = [w for w in words if WORDS[w] > 0]
+    cheap = bool(price_signal and price and arv and price / arv < C["light_words_ignored_below"])
     # Zillow's word search is loose ("renovated" also catches "could be renovated"): a heavy word, or a price far
     # under the ARV, overrules the light words.
-    if heavy or cheap:
+    # Words copied from a wholesaler's email (price_signal=False) are what the email says, so they all count.
+    if (heavy and price_signal) or cheap:
         words = heavy
     for w in words:
-        p = C["words"][w]
+        p = WORDS[w]
         if p > 0:
             up += p
         else:
             down += p
         why.append(f"listing says \"{w}\"")
     s += min(up, C["words_max_up"]) + max(down, -C["words_max_down"])
-    if price and arv:
+    if price_signal and price and arv:
         r = price / arv
         for lo, hi, p in C["price_vs_arv"]:
             if lo <= r < hi:
