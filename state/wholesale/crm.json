@@ -2985,6 +2985,55 @@
 "broker_remarks": "Brick 3-bedroom rental in Port Vue that is already rented, with an interior french drain and sump pump; across from a park.",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:investorlift:15110:3:x",
+"source": "wholesale",
+"status": "active",
+"address": "Duquesne 3 bed",
+"city": "Duquesne",
+"zip": "15110",
+"beds": 3.0,
+"baths": 2.0,
+"sqft": 1688.0,
+"list_price": 55000.0,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-16",
+"ws_wholesaler": "InvestorLift",
+"ws_wholesalers": [
+"InvestorLift"
+],
+"ws_deal_name": "Duquesne 3 bed",
+"ws_price_type": "asking",
+"ws_arv": 145000.0,
+"ws_deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8VWkrS3IJ7FwFIn9TBx5u4gfaTD_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSR-2BGE5At0zqytCc8z9DzpzM7OLFOxyRnqMHsoHifQYGf2QebKycf0pMpgxVG4Y0yW5viOyAK-2B51CtSg43-2BgQiG0NKkXIh8pnv7BCuVVPsqSGux-2FwcUuWZKcCNXKMFqYYc77A4EMpVEbkBdqu3ybQhllARd1KYfdAr5NTd9fjrl3Un0Mq-2BeKXfza7nFJnTzDbrO9e9Rc2l9e45XY-2FIluLk2nS2U4PES-2F-2FtxS2fR2DzTu9EVKfjGPtq6Coxl-2BHDyX1t8-3D",
+"ws_description": "Daily digest entry: $55,000 (ARV $145,000), Allegheny County, Duquesne PA 15110, 3 beds, 2 baths, 1,688 sqft.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-16",
+"ws_county": "Allegheny",
+"ws_sources": [
+{
+"wholesaler": "InvestorLift",
+"date": "2026-12-16",
+"status": "available",
+"price": 55000.0,
+"price_type": "asking",
+"arv": 145000.0,
+"subject": "Investorlift DAILY Deals Digest",
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8VWkrS3IJ7FwFIn9TBx5u4gfaTD_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSR-2BGE5At0zqytCc8z9DzpzM7OLFOxyRnqMHsoHifQYGf2QebKycf0pMpgxVG4Y0yW5viOyAK-2B51CtSg43-2BgQiG0NKkXIh8pnv7BCuVVPsqSGux-2FwcUuWZKcCNXKMFqYYc77A4EMpVEbkBdqu3ybQhllARd1KYfdAr5NTd9fjrl3Un0Mq-2BeKXfza7nFJnTzDbrO9e9Rc2l9e45XY-2FIluLk2nS2U4PES-2F-2FtxS2fR2DzTu9EVKfjGPtq6Coxl-2BHDyX1t8-3D"
+}
+],
+"ws_condition_words": [],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Daily digest entry: $55,000 (ARV $145,000), Allegheny County, Duquesne PA 15110, 3 beds, 2 baths, 1,688 sqft.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
 }
 ]
 }
