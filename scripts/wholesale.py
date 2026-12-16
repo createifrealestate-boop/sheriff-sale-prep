@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from onmarket_update import score_listing, risky_penalty, CFG  # noqa: E402
 from county import County, split_line1  # noqa: E402
+from rehab_level import wholesale_words  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ST = ROOT / "state" / "wholesale"
@@ -35,7 +36,7 @@ ALERT_PCT = W.get("alert_max_offer_pct_of_asking", 0.9)
 FIX_URL = os.environ.get("CRM_WS_FIX_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/wholesaleAddressFixes"
 GONE_STATUSES = {"under_contract", "sold"}
 FACTS = ["address", "city", "state", "zip", "county", "beds", "baths", "sqft", "year_built", "units", "occupancy", "access",
-         "description", "deal_name", "package"]
+         "description", "deal_name", "package", "condition_words"]
 
 
 def load(p, default):
@@ -195,12 +196,15 @@ def main():
                "ws_stale": stale, "ws_last_news": r["last_news"], "ws_county": r.get("county"),
                "ws_sources": [{k2: s.get(k2) for k2 in ("wholesaler", "date", "status", "price", "price_type", "arv", "subject", "deal_url")}
                               for s in r["sources"]][-30:],
+               "ws_condition_words": r.get("condition_words") or [],
+               "ws_rehab_per_sqft": round(cur["ws_rehab"] / num(r.get("sqft"))) if cur["ws_rehab"] and num(r.get("sqft")) else None,
                "ws_video_urls": r.get("video_urls") or [],  # links only; no video files are stored
                "broker_photo_urls": r.get("photo_urls") or [], "broker_remarks": r.get("description")}
         scorable = cur["status"] == "active" and cur["price"] and not needs_addr and not out_county and not r.get("package")
         if scorable:
             lr = {"zpid": k, "line1": line1, "city": r.get("city"), "zip": zip5, "price": cur["price"], "beds": row["beds"],
-                  "sqft": row["sqft"], "listing_words": [], "parid": r.get("parid") if not fix else None}
+                  "sqft": row["sqft"], "listing_words": wholesale_words(r.get("condition_words")), "words_from_email": True,
+                  "parid": r.get("parid") if not fix else None}
             sc = score_listing(lr, C, {}, offer_pct=1.0)
             if lr.get("parid"):
                 r["parid"] = lr["parid"]

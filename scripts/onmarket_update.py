@@ -233,7 +233,8 @@ def score_listing(r, C, rents, offer_pct=None):
     offer = round(r["price"] * pct, -2)
     costs = market_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
-                                  p["last_sale"], p["last_price"], TODAY)
+                                  p["last_sale"], p["last_price"], TODAY,
+                                  price_signal=not (r.get("words_from_email") and r.get("listing_words")))
     out.update({"rehab_level": lvl, "rehab_level_why": lvl_why})
     uw = underwrite(offer, arv, sqft, rent, p["fmv"], None, tax, tax_note, costs=costs, level=lvl)
     W = DM["scores"]["total_weights"]
