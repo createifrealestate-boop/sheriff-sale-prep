@@ -1,12 +1,15 @@
 """Send state/onmarket/crm.json to the CRM's On-Market page (Base44 function ingestMarketListings).
 Only listings that changed since the last successful push are sent (state/onmarket/pushed.json keeps a hash per
 listing), in chunks of 120 a minute apart (Base44 allows 140 record updates a minute), plus the full list of listing ids so the CRM can retire ones that dropped off.
-Run by .github/workflows/onmarket.yml. Env: CRM_API_KEY. Usage: python3 scripts/push_onmarket.py [--all]"""
+Run by .github/workflows/onmarket.yml. Env: CRM_API_KEY. Usage: python3 scripts/push_onmarket.py [--all] [--scope wholesale]
+--scope wholesale: send state/wholesale/crm.json (MarketListing rows with source "wholesale"); keep_zpids then only
+retires wholesale rows, and an On-Market push only retires On-Market rows (ingestMarketListings scope)."""
 import hashlib, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ST = ROOT / "state" / "onmarket"
+SCOPE = sys.argv[sys.argv.index("--scope") + 1] if "--scope" in sys.argv else "onmarket"
+ST = ROOT / "state" / ("wholesale" if SCOPE == "wholesale" else "onmarket")
 URL = os.environ.get("CRM_ONMARKET_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/ingestMarketListings"
 key = os.environ.get("CRM_API_KEY", "").strip()
 if not key:
@@ -36,7 +39,10 @@ for i, ch in enumerate(chunks):
     last = i == len(chunks) - 1
     if i:
         time.sleep(62)
-    res = post({"run": payload["run"], "listings": ch, **({"keep_zpids": keep} if last else {})})
+    # wholesale: keep_zpids goes only to a CRM function that knows the scope (an older one would retire every
+    # On-Market listing not in the wholesale list), so it is sent in its own call after the version check below
+    send_keep = last and SCOPE != "wholesale"
+    res = post({"scope": SCOPE, "run": payload.get("run"), "listings": ch, **({"keep_zpids": keep} if send_keep else {})})
     if not res.get("ok"):
         sys.exit(f"CRM update failed: {res}")
     for k in tot:
@@ -44,4 +50,11 @@ for i, ch in enumerate(chunks):
     for p in ch:
         pushed[p["zpid"]] = h(p)
     json.dump({z: pushed[z] for z in keep if z in pushed}, open(ST / "pushed.json", "w"), indent=0)
-print("CRM On-Market update:", json.dumps({"sent": len(changed), **tot}))
+if SCOPE == "wholesale":
+    if "wholesale scope" not in str(res.get("v", "")):
+        sys.exit(f"CRM function is older than the wholesale scope (v={res.get('v')!r}); not sending keep_zpids")
+    res = post({"scope": SCOPE, "listings": [], "keep_zpids": keep})
+    if not res.get("ok"):
+        sys.exit(f"CRM update failed: {res}")
+    tot["retired"] += res.get("retired") or 0
+print(f"CRM {SCOPE} update:", json.dumps({"sent": len(changed), **tot}))

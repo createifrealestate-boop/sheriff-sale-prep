@@ -1,0 +1,72 @@
+name: Wholesale update
+# A Claude run (daily scheduled task, scripts/WHOLESALE_RUN.md) reads the createifdeals@gmail.com inbox and commits the
+# facts to state/wholesale/inbox/. This workflow scores them with the On-Market code (scripts/wholesale.py), sends them
+# to the CRM (MarketListing rows with source "wholesale", the Wholesale view of the On-Market page), emails an alert
+# for strong deals (our max offer >= 90% of asking) and commits the updated state.
+on:
+  push:
+    branches: [main]
+    paths: ["state/wholesale/inbox/**"]
+  workflow_dispatch:
+    inputs:
+      push_all:
+        description: "Resend every wholesale deal to the CRM"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: wholesale
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore county data
+        uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: county-none
+          restore-keys: county-
+      - name: Build county data if missing
+        run: |
+          if [ ! -f cache/county.pkl.gz ]; then python3 scripts/county.py build /tmp/county; else echo "county data $(cat cache/county.built 2>/dev/null)"; fi
+      - name: Score wholesale deals
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+        run: python3 scripts/wholesale.py
+      - name: Update CRM Wholesale view
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+          PUSH_ALL: ${{ inputs.push_all }}
+        run: |
+          if [ "$PUSH_ALL" = "true" ]; then python3 scripts/push_onmarket.py --scope wholesale --all; else python3 scripts/push_onmarket.py --scope wholesale; fi
+      - name: Send alert
+        if: always()
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          if [ -f state/wholesale/alert_email.json ] && { ! git ls-files --error-unmatch state/wholesale/alert_email.json >/dev/null 2>&1 || ! git diff --quiet HEAD -- state/wholesale/alert_email.json; }; then
+            python3 scripts/send_email.py state/wholesale/alert_email.json
+          else
+            echo "no new alert"
+          fi
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/wholesale
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Wholesale update $(date -u +%FT%H%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::error::could not push the wholesale state"; exit 1

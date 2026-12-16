@@ -180,7 +180,9 @@ def apply_raw(L, meta):
     return rents, events
 
 
-def score_listing(r, C, rents):
+def score_listing(r, C, rents, offer_pct=None):
+    """offer_pct: share of the price used as our offer (default: deal_model on_market offer_pct_of_list, 90%).
+    Wholesale deals (scripts/wholesale.py) are scored at the asking price (1.0)."""
     S, A = CFG["score"], CFG["arv"]
     out = {"ideal_box": bool(r.get("beds") in CFG["buy_box"]["ideal_beds"] and (r.get("sqft") or 9e9) <= CFG["buy_box"]["ideal_max_sqft"])}
     pid = r.get("parid") or C.match(r.get("line1"), r.get("zip"))
@@ -227,7 +229,8 @@ def score_listing(r, C, rents):
     arv = round(a["county_arv"] * fac, -2)
     out.update({"arv": arv, "arv_source": "county sales (high confidence)" if hi else f"county sales x {fac:.0%} ({conf} confidence)",
                 "needs_arv": not hi or bool(a.get("county_arv_check"))})
-    offer = round(r["price"] * DM["on_market"]["offer_pct_of_list"], -2)
+    pct = offer_pct or DM["on_market"]["offer_pct_of_list"]
+    offer = round(r["price"] * pct, -2)
     costs = market_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
                                   p["last_sale"], p["last_price"], TODAY)
@@ -242,7 +245,7 @@ def score_listing(r, C, rents):
     fa_pts = S["flip_area_bonus"] if out["flips_work"] else 0
     pri = int(round(max(0, min(100, flip_pts + brrrr_pts + conf_pts + fa_pts + dom_pts + dpts))))
     fm = lambda k: "n/a" if uw.get(k) is None else f"${uw[k]:,.0f}"
-    notes = (f"ARV ${arv:,.0f} ({out['arv_source']}; {a['county_arv_note']}). Offer ${offer:,.0f} (90% of ${r['price']:,.0f} list); "
+    notes = (f"ARV ${arv:,.0f} ({out['arv_source']}; {a['county_arv_note']}). Offer ${offer:,.0f} ({pct:.0%} of ${r['price']:,.0f} {"asking" if offer_pct else "list"}); "
              f"rehab ${uw['rehab_est']:,.0f} ({lvl}, ${uw['rehab_rate']}/sqft: {'; '.join(lvl_why)}) + ${uw['contingency']:,.0f} contingency; closing ${costs['closing']:,} + transfer tax ${uw['transfer_tax']:,.0f} "
              f"(buyer's half of {(costs['tt_rate'] or DM['on_market']['transfer_rate_default']):.1%}). At the offer: flip profit ${uw['flip_profit']:,.0f} (flip score {uw['flip_score']}); "
              + (f"BRRRR {uw['refi_terms']}, ${uw['refi_cash_flow']:,.0f}/mo, ${uw['brrrr_cash_left']:,.0f} left (BRRRR score {uw['brrrr_score']})"
