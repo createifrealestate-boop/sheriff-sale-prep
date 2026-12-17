@@ -14,9 +14,10 @@
 "2026-12-17T1011.json",
 "2026-12-17T1311.json",
 "2026-12-17T1438.json",
-"2026-12-17T1611.json"
+"2026-12-17T1611.json",
+"2026-12-17T1738.json"
 ],
-"updated_at": "2026-12-17T16:12:17+00:00",
+"updated_at": "2026-12-17T17:38:47+00:00",
 "county_data": "2026-12-14"
 },
 "deals": {
@@ -874,6 +875,24 @@
 "assignment_fee": null,
 "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3DmGei_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JnTCtd3FMdwgjlrC2XJC5oiU7IE86GK0UnCLT0Ue-2BrbVKcVfJUZX74o0gftj0Jni8-2FMnYMqG5idC08rvkRJEI4cw-2BbtNBREqHZGHEX7hmnMvhuYe7tLbTaDiIxX25nTy7DzpFTRusC3w6r0CEZ9Lk44MV3VZdF-2FB-2BEmH9o8HMaE1WWi5etkYWC2ihamfbAyX6slb97hLeIQAspk3jbxT6NGnsB93Y-2B-2BVWG0ng-2F1DZv5umjJqueRP5SusytCJR3hHDSZj0e9W6fdVUw37mwUbRsOSOnEP383OUjGFRShWd4hPG9i5MfEPegmQnVJDbtq04qBfnI2o3UXW5cuAOU6uGExzAuab8p21yz4U-2Bl1ZaV1sxsxrGhJp01HDx9cw3LJ-2FuAQyR3Vt6sUzW8sgDW1yKVPDux7aam5WInvlJgw1W3CjZwnKP9qWNjRMmHaUxUfdpw-3D-3D",
 "comps_url": null
+},
+{
+"wholesaler": "New Western",
+"sender": "brody.bartenstein@newwestern.com",
+"date": "2026-12-17",
+"subject": "Price Improvement: 2 Property Irwin Package (15642)",
+"message_id": "1a284de0caacafb3",
+"status": "price_reduced",
+"price": 100000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3DMzVl_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JuKYCPq6i2ohDr2G9slkE9lkxHzduKRRmHR1aXZpqtmyPsVWd02kkHFo-2BfQVGhnc99BLl-2BO0LqZSrzrkRDyRU5u7F-2FN9YCC-2BM7Lxd3pN5eO5Luvqes8H8oh-2Ber5AvvGWmwqHJqFaL61-2F3ylHzStbO-2B0zp7kPSYuiQkddgj-2FBOxDpcjBFcue-2F1Wc2gqYL-2FiJpSfi7ipNDTGHcNi52NNRDyJzYm9weCmhBEG9iH79vM4PHWb3XBmTCS8SJVRB9Me-2B2COOmLkIXhNeI2mPyMY8jOJpeC39xX-2FHobNqfAzuVCxrnaLyELomF7oai2THuPxMqaxfcZ9vCMYYyAleV9DMqib0XAR7emUZsG3gILzAwSKNmGTL6uoDsR-2BNyrdhfEu0gQuGzOlYHufTdapuoagYUiMAsGCzCPoQsZ-2FR-2F4CdTZZCtW3kvFkTD-2B-2FJTNMUZn5xV8A-3D-3D",
+"comps_url": null
 }
 ],
 "status": "active",
@@ -884,15 +903,17 @@
 "beds": 8,
 "baths": 4,
 "year_built": 1910,
-"description": "Two-property package in Irwin: a 3-bed 2-bath single-family home with integral garage plus a duplex (3-bed 2-bath unit and 2-bed 1-bath unit) that needs a full rehab; combined 8 bed / 4 bath for $115,000.",
+"description": "Two-property package in Irwin: a 3-bed, 2-bath single-family home with an integral garage and a duplex (3-bed/2-bath unit and 2-bed/1-bath unit) that needs a full rehab. Cash price improved to $100,000.",
 "deal_name": "Irwin 2 Property Package",
 "package": true,
 "condition_words": [
-"duplex needs a full rehab"
+"duplex needs a full rehab",
+"value-add potential",
+"integral garage"
 ],
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-15"
+"last_news": "2026-12-17"
 },
 "ws:housecashin-real-estate-bees:15222:3:x": {
 "key": "ws:housecashin-real-estate-bees:15222:3:x",
