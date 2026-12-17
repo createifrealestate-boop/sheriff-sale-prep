@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-17T12:12:23+00:00",
+"since": "2026-12-17T12:12:18Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"130 Windsor Dr, Pittsburgh, PA 15235": {
+"rent": 1309,
+"comp_rent": null,
+"date": "2026-12-17",
+"note": null
+},
+"22 Park Ave, Mc Kees Rocks, PA 15136": {
+"rent": 1111,
+"comp_rent": null,
+"date": "2026-12-17",
+"note": null
+}
+}
+}
