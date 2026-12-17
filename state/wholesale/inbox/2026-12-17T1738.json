@@ -1,0 +1,52 @@
+{
+ "read_at": "2026-12-17T17:38:00Z",
+ "since": "2026-12-17T16:11:00Z",
+ "emails": [
+  {
+   "message_id": "1a284de0caacafb3",
+   "thread_id": "1a284de0caacafb3",
+   "date": "2026-12-17T16:37:51Z",
+   "sender": "brody.bartenstein@newwestern.com",
+   "wholesaler": "New Western",
+   "subject": "Price Improvement: 2 Property Irwin Package (15642)",
+   "kind": "update",
+   "deals": [
+    {
+     "deal_name": "Irwin 2 Property Package",
+     "address": null,
+     "city": "Irwin",
+     "state": "PA",
+     "zip": "15642",
+     "county": "Westmoreland",
+     "asking_price": 100000,
+     "price_type": "asking",
+     "buy_now_price": null,
+     "beds": 8,
+     "baths": 4,
+     "sqft": null,
+     "year_built": 1910,
+     "units": null,
+     "wholesaler_arv": null,
+     "wholesaler_rehab": null,
+     "wholesaler_rent": null,
+     "assignment_fee": null,
+     "deadline": null,
+     "access": null,
+     "occupancy": null,
+     "package": true,
+     "status": "price_reduced",
+     "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3DMzVl_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JuKYCPq6i2ohDr2G9slkE9lkxHzduKRRmHR1aXZpqtmyPsVWd02kkHFo-2BfQVGhnc99BLl-2BO0LqZSrzrkRDyRU5u7F-2FN9YCC-2BM7Lxd3pN5eO5Luvqes8H8oh-2Ber5AvvGWmwqHJqFaL61-2F3ylHzStbO-2B0zp7kPSYuiQkddgj-2FBOxDpcjBFcue-2F1Wc2gqYL-2FiJpSfi7ipNDTGHcNi52NNRDyJzYm9weCmhBEG9iH79vM4PHWb3XBmTCS8SJVRB9Me-2B2COOmLkIXhNeI2mPyMY8jOJpeC39xX-2FHobNqfAzuVCxrnaLyELomF7oai2THuPxMqaxfcZ9vCMYYyAleV9DMqib0XAR7emUZsG3gILzAwSKNmGTL6uoDsR-2BNyrdhfEu0gQuGzOlYHufTdapuoagYUiMAsGCzCPoQsZ-2FR-2F4CdTZZCtW3kvFkTD-2B-2FJTNMUZn5xV8A-3D-3D",
+     "comps_url": null,
+     "video_urls": [],
+     "photo_urls": [],
+     "condition_words": [
+      "duplex needs a full rehab",
+      "value-add potential",
+      "integral garage"
+     ],
+     "description": "Two-property package in Irwin: a 3-bed, 2-bath single-family home with an integral garage and a duplex (3-bed/2-bath unit and 2-bed/1-bath unit) that needs a full rehab. Cash price improved to $100,000."
+    }
+   ]
+  }
+ ]
+}
