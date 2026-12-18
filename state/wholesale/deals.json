@@ -23,9 +23,10 @@
 "2026-12-18T0411.json",
 "2026-12-18T0711.json",
 "2026-12-18T1011.json",
-"2026-12-18T1311.json"
+"2026-12-18T1311.json",
+"2026-12-18T1437.json"
 ],
-"updated_at": "2026-12-18T13:12:19+00:00",
+"updated_at": "2026-12-18T14:38:32+00:00",
 "county_data": "2026-12-14"
 },
 "deals": {
@@ -901,6 +902,24 @@
 "assignment_fee": null,
 "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3DMzVl_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JuKYCPq6i2ohDr2G9slkE9lkxHzduKRRmHR1aXZpqtmyPsVWd02kkHFo-2BfQVGhnc99BLl-2BO0LqZSrzrkRDyRU5u7F-2FN9YCC-2BM7Lxd3pN5eO5Luvqes8H8oh-2Ber5AvvGWmwqHJqFaL61-2F3ylHzStbO-2B0zp7kPSYuiQkddgj-2FBOxDpcjBFcue-2F1Wc2gqYL-2FiJpSfi7ipNDTGHcNi52NNRDyJzYm9weCmhBEG9iH79vM4PHWb3XBmTCS8SJVRB9Me-2B2COOmLkIXhNeI2mPyMY8jOJpeC39xX-2FHobNqfAzuVCxrnaLyELomF7oai2THuPxMqaxfcZ9vCMYYyAleV9DMqib0XAR7emUZsG3gILzAwSKNmGTL6uoDsR-2BNyrdhfEu0gQuGzOlYHufTdapuoagYUiMAsGCzCPoQsZ-2FR-2F4CdTZZCtW3kvFkTD-2B-2FJTNMUZn5xV8A-3D-3D",
 "comps_url": null
+},
+{
+"wholesaler": "New Western",
+"sender": "brody.bartenstein@newwestern.com",
+"date": "2026-12-18",
+"subject": "First Come First Served: 2 Property Irwin Package (15642)",
+"message_id": "1a2896aa3ebaab7e",
+"status": "available",
+"price": 100000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3D3C4K_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3Jgd9VQGuXnY7o704yQvbhtj4tq4K4WroH85gck4xmcOBPWMZsve82uKHXP-2F0R-2BLUHdJgKTwYdbNHAOx06BljO7-2F438RipEabCN7vl3zjCKeibSI4hPlBBboa3BAZtOXG4R3Lz7brlHAb3w2gv92pR-2BQWo4J0QAGloCvQknTv8XhafHgLCgwwdkayum8VLVwpAeuynCHhuz5hovdrCjT0EzgBTYE9zAgIHNlFLye-2FL3vNTf0bfdI5Vm7MQ4VlHzXZEkOLsvkMmEFZ3r2esKS7BrZ7w7CeB9yWAgrOls7V8PeVrRMX8X9lUCVf-2FBoLTHWohrDvZstp00-2B9d6-2Bcf1QajS9LhOq0DJihOor0kD9Tk0IYUxWhc3zeB4snw7RHEsd4B7fkZ0BLl3fqXGe8ckVbBwBZk5sD7wvdJEFacL2zugFFPxRHYe9O-2B7EkdyJsHYOz6w-3D-3D",
+"comps_url": null
 }
 ],
 "status": "active",
@@ -911,17 +930,15 @@
 "beds": 8,
 "baths": 4,
 "year_built": 1910,
-"description": "Two-property package in Irwin: a 3-bed, 2-bath single-family home with an integral garage and a duplex (3-bed/2-bath unit and 2-bed/1-bath unit) that needs a full rehab. Cash price improved to $100,000.",
-"deal_name": "Irwin 2 Property Package",
+"description": "Two-property package: a 3-bed, 2-bath single-family home with integral garage and a duplex (3-bed/2-bath unit + 2-bed/1-bath unit) that needs a full rehab. Cash price $100,000.",
+"deal_name": "2 Property Irwin Package",
 "package": true,
 "condition_words": [
-"duplex needs a full rehab",
-"value-add potential",
-"integral garage"
+"duplex needs a full rehab"
 ],
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-17"
+"last_news": "2026-12-18"
 },
 "ws:housecashin-real-estate-bees:15222:3:x": {
 "key": "ws:housecashin-real-estate-bees:15222:3:x",
@@ -2323,6 +2340,24 @@
 "assignment_fee": null,
 "deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein",
 "comps_url": null
+},
+{
+"wholesaler": "New Western",
+"sender": "brody.bartenstein@newwestern.com",
+"date": "2026-12-18",
+"subject": "First Come First Served - Beaver, PA, 15009",
+"message_id": "1a28967f46bdf200",
+"status": "available",
+"price": 195000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUFaG-2BE3R51m7KJXtyS0IfDOA-2BofXrBQcjMWYjDghzyeKQu8XxFHQMcIscXfu4Cz6CLnTP3bxdfAdtBNKB1ME6HfT2UBtrVCWbA2w4JBNNRm5J68YCsEHO7hvxjqZm9lPaDqMU2-2F6HsT7LE3F5PZRcNA-3D-3DqGmV_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JhQlilx1w-2FSXptnwCnHyFxDVqexFaHOiEiQcCCWcCpdp5A9aFWAkwoM34aSKbk-2B4sNE1eJeuWI43nI1wNWNlXU1VYMedN-2FeURX7rKb9SimdzOhUYviA0vCCGwN2bh-2BBn5DQNMS3-2FapbCERaf8t4LO-2FOrVRZ4HOh-2FuamC6RyDKZ-2BzJvY8vl-2F8CnuVVoxs3-2BB2BE6rw26DHoMYULTvPyDkPGxcKcePJtIBHvjYB4eiJHTRi5Ar-2FmikvKdu12-2Fx-2F3wala7I80am5oOFOSKews7T-2FYhACPu8DY3ZxqIwMXwHcS9bQ-2BVoGBXq0pGhSuHvVnv5s9uyxNOQw4EzmNDyPI1sQo5Jf7-2FEXQp1yH4nih6hjN2pRUrYJConedW6RIAf6S9UOIVVvPTW6Y-2BUGXTzQ-2FxsamfHiIFdrd0n-2BevKGHA6lnRLaVVMRC963HkVomwvunMKtw-3D-3D",
+"comps_url": null
 }
 ],
 "status": "active",
@@ -2334,12 +2369,12 @@
 "baths": 1.5,
 "year_built": 1916,
 "units": 1,
-"description": "Digest listing: Beaver, PA 15009, $195,000, 4 bd/1.1 ba, built 1916.",
-"deal_name": "New Beaver Property",
+"description": "Big 4 bed 1.5 bath house in the heart of Beaver, very spacious with a ton of potential; walkable town, close to 376. Cash price $195,000, off-street parking.",
+"deal_name": "Beaver Flip",
 "package": false,
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-16"
+"last_news": "2026-12-18"
 },
 "ws:buybox-hq:15005:4:1940": {
 "key": "ws:buybox-hq:15005:4:1940",
