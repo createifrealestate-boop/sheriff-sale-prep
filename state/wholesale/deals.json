@@ -25,9 +25,10 @@
 "2026-12-18T1011.json",
 "2026-12-18T1311.json",
 "2026-12-18T1437.json",
-"2026-12-18T1611.json"
+"2026-12-18T1611.json",
+"2026-12-18T1737.json"
 ],
-"updated_at": "2026-12-18T16:12:09+00:00",
+"updated_at": "2026-12-18T17:38:48+00:00",
 "county_data": "2026-12-14"
 },
 "deals": {
@@ -2635,6 +2636,52 @@
 "video_urls": [],
 "photo_urls": [],
 "last_news": "2026-12-16"
+},
+"ws:buybox-hq:15212:1:1920": {
+"key": "ws:buybox-hq:15212:1:1920",
+"first_seen": "2026-12-18",
+"sources": [
+{
+"wholesaler": "BuyBox HQ",
+"sender": "deals@deals.buyboxhq.com",
+"date": "2026-12-18",
+"subject": "Now Live: Near Rent Ready Rental - Troy Hill \u00b7 $59,900",
+"message_id": "1a289ffb245dc3c7",
+"status": "available",
+"price": 59900.0,
+"price_type": "starting",
+"buy_now_price": null,
+"arv": 145000.0,
+"rehab": null,
+"rent": null,
+"deadline": "2026-12-23T14:00:00-05:00",
+"assignment_fee": null,
+"deal_url": "https://go.buyboxhq.com/Keovyzs",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Troy Hill",
+"state": "PA",
+"zip": "15212",
+"beds": 1,
+"baths": 1,
+"sqft": 680,
+"year_built": 1920,
+"units": 1,
+"description": "Nice little home in Troy Hill in near rent-ready condition. Not much needed here to make this a quick turn rental or light flip.",
+"deal_name": "Near Rent Ready Rental - Troy Hill",
+"package": false,
+"condition_words": [
+"near rent-ready condition",
+"not much needed",
+"quick turn rental or light flip"
+],
+"video_urls": [
+"https://go.buyboxhq.com/Keovyzs"
+],
+"photo_urls": [],
+"last_news": "2026-12-18"
 }
 }
 }
