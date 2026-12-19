@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-19T12:04:54+00:00",
+"since": "2026-12-19T12:00:00Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"125 Country Ln, Pittsburgh, PA 15229": {
+"rent": 3379,
+"comp_rent": null,
+"date": "2026-12-19",
+"note": null
+},
+"3008 Belleville St, Pittsburgh, PA 15234": {
+"rent": 1579,
+"comp_rent": null,
+"date": "2026-12-19",
+"note": null
+},
+"149 Hamilton Dr, Pittsburgh, PA 15235": {
+"rent": 1508,
+"comp_rent": null,
+"date": "2026-12-19",
+"note": null
+}
+}
+}
