@@ -1,6 +1,6 @@
 {
 "run": {
-"updated_at": "2026-12-19T12:04:16+00:00",
+"updated_at": "2026-12-19T12:05:24+00:00",
 "last_sweep": "2026-12-17",
 "county_data": "2026-12-14",
 "active": 1394,
@@ -5636,7 +5636,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, tlc"
+"Listing says: as-is, needs work, tlc, vacant"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -20300,7 +20300,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, seller will not repair, vacant"
+"Listing says: as-is, needs work, vacant, seller will not repair"
 ],
 "address": "1602 Bevan Rd",
 "list_price": 109900,
@@ -68648,7 +68648,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: vacant, tlc"
+"Listing says: tlc, vacant"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -303744,7 +303744,7 @@
 "motivation_reasons": [
 "Down 8% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 21 days ago)",
-"Listing says: contractor special, handyman special, as-is, fixer upper, tlc"
+"Listing says: contractor special, as-is, handyman special, fixer upper, tlc"
 ],
 "address": "765 Jefferson Rd",
 "list_price": 54000,
@@ -362423,10 +362423,11 @@
 "homestead": true,
 "area_name": "Castle Shannon",
 "sqft_used": 1088,
+"rent_zestimate": 1579,
 "hud_rent": 1720,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15234, 3BR $1,720. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1720,
+"rent_source": "Rent Zestimate",
+"rent_est": 1579,
 "county_arv": 239700.0,
 "county_arv_conf": "high",
 "county_arv_comps": 5,
@@ -362578,8 +362579,8 @@
 "property_tax_note": "Castle Shannon Borough, 41.30 mills (2026) on $98,200 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -31,
-"refi_terms": "no refi reaches $200/mo (best $-31/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -125,
+"refi_terms": "no refi reaches $200/mo (best $-125/mo at 60% 5yr interest-only)",
 "offer_price": 76400.0,
 "priority_score": 70,
 "dom_bonus": 0,
@@ -362592,7 +362593,7 @@
 "days_on_market": 0,
 "danger": 5
 },
-"score_notes": "ARV $239,700 (county sales (high confidence); $231,698 by size-adjusted price, $247,702 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence; CHECK: ARV is 2.8x the list price). Offer $76,400 (90% of $84,900 list); rehab $70,700 (Heavy, $65/sqft: county condition average; listed at 35% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $764 (buyer's half of 2.0%). At the offer: flip profit $41,209 (flip score 85); BRRRR: no refi reaches $200/mo (best $-31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $86,760 / $72,896 / $59,033; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 30/35, confidence 15/20, flips work here +20 (7 similar flips nearby), danger +5: similar buys here often got flipped (6 of 40) (+5). Rent used $1,720/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $239,700 (county sales (high confidence); $231,698 by size-adjusted price, $247,702 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence; CHECK: ARV is 2.8x the list price). Offer $76,400 (90% of $84,900 list); rehab $70,700 (Heavy, $65/sqft: county condition average; listed at 35% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $764 (buyer's half of 2.0%). At the offer: flip profit $41,209 (flip score 85); BRRRR: no refi reaches $200/mo (best $-125/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $86,760 / $72,896 / $59,033; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 30/35, confidence 15/20, flips work here +20 (7 similar flips nearby), danger +5: similar buys here often got flipped (6 of 40) (+5). Rent used $1,579/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
@@ -363312,10 +363313,11 @@
 "homestead": true,
 "area_name": "Ross",
 "sqft_used": 2847,
+"rent_zestimate": 3379,
 "hud_rent": 2070,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15229, 4BR $2,070. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2070,
+"rent_source": "Rent Zestimate",
+"rent_est": 3379,
 "county_arv": 650300.0,
 "county_arv_conf": "low",
 "county_arv_comps": 8,
@@ -363435,8 +363437,8 @@
 "property_tax_note": "Ross Township, 31.65 mills (2026) on $275,000 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -1124,
-"refi_terms": "no refi reaches $200/mo (best $-1,124/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -247,
+"refi_terms": "no refi reaches $200/mo (best $-247/mo at 60% 5yr interest-only)",
 "offer_price": 121500.0,
 "priority_score": 16,
 "dom_bonus": 0,
@@ -363449,7 +363451,7 @@
 "days_on_market": 0,
 "danger": -25
 },
-"score_notes": "ARV $552,800 (county sales x 85% (low confidence); $644,107 by size-adjusted price, $656,548 by price/assessed (70% percentile of 8 similar sales within 1 mi, 18 months (no flips nearby), median 0.9 mi away); low confidence: no flips of a similar house within 2 miles; CHECK: ARV is 4.8x the list price). Offer $121,500 (90% of $135,000 list); rehab $212,800 (Heavy, $65/sqft: county condition average; listed at 21% of the ARV) + $21,280 contingency; closing $2,500 + transfer tax $1,215 (buyer's half of 2.0%). At the offer: flip profit $109,453 (flip score 100); BRRRR: no refi reaches $200/mo (best $-1,124/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $194,932 / $181,068 / $167,205; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 6/20, danger -5: price under 25% of the ARV (-10); similar buys here often got flipped (6 of 57) (+5). Rent used $2,070/mo: HUD Small Area FMR (no Zillow rent). Risky listing -20: taken back by the plaintiff at the 2026-06-01 Sheriff sale (-20).",
+"score_notes": "ARV $552,800 (county sales x 85% (low confidence); $644,107 by size-adjusted price, $656,548 by price/assessed (70% percentile of 8 similar sales within 1 mi, 18 months (no flips nearby), median 0.9 mi away); low confidence: no flips of a similar house within 2 miles; CHECK: ARV is 4.8x the list price). Offer $121,500 (90% of $135,000 list); rehab $212,800 (Heavy, $65/sqft: county condition average; listed at 21% of the ARV) + $21,280 contingency; closing $2,500 + transfer tax $1,215 (buyer's half of 2.0%). At the offer: flip profit $109,453 (flip score 100); BRRRR: no refi reaches $200/mo (best $-247/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $194,932 / $181,068 / $167,205; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 6/20, danger -5: price under 25% of the ARV (-10); similar buys here often got flipped (6 of 57) (+5). Rent used $3,379/mo: Rent Zestimate. Risky listing -20: taken back by the plaintiff at the 2026-06-01 Sheriff sale (-20).",
 "auction_date": "2026-06-01",
 "auction_outcome": "plaintiff",
 "auction_price": 75000.0,
