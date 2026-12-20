@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-20T12:02:03+00:00",
+"since": "2026-12-20T12:01:57Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"2135 Constitution Blvd, McKeesport, PA 15135": {
+"rent": 1691,
+"comp_rent": null,
+"date": "2026-12-20",
+"note": null
+},
+"204 Sunset Dr, Monroeville, PA 15146": {
+"rent": 1766,
+"comp_rent": null,
+"date": "2026-12-20",
+"note": null
+},
+"2850 Orlando Pl, Pittsburgh, PA 15235": {
+"rent": 1579,
+"comp_rent": null,
+"date": "2026-12-20",
+"note": null
+}
+}
+}
