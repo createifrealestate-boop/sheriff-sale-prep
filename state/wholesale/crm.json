@@ -720,7 +720,7 @@
 "county_arv_check": true,
 "danger_points": -10,
 "danger_reasons": [
-"similar buys here rarely got flipped (0 of 64) (-10)"
+"similar buys here rarely got flipped (0 of 65) (-10)"
 ],
 "area_flip_rate": 0.0,
 "flips_nearby": [],
@@ -768,7 +768,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $215/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 64) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $215/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
 "ws_max_offer": -6644,
 "ws_max_offer_pct": -0.111,
 "ws_strong": false
@@ -2096,7 +2096,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.0627,
+"area_flip_rate": 0.0623,
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
