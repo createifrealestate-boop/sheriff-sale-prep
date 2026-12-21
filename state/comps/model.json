@@ -3557,9 +3557,11 @@
  "condition": {
   "average": 0.867,
   "distressed": 0.424,
-  "high_end": 0.963,
+  "high_end": null,
+  "high_end_measured": null,
   "n_asis": 774,
-  "n_high_end": 575,
+  "n_high_end": 7,
+  "n_high_end_vs": 67,
   "n_needs_work": 102,
   "n_reno": 775,
   "needs_work": 0.845,
