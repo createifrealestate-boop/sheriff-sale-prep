@@ -60,9 +60,10 @@
 "2026-12-21T1437.json",
 "2026-12-21T1611.json",
 "2026-12-21T1738.json",
-"2026-12-21T1911.json"
+"2026-12-21T1911.json",
+"2026-12-21T2038.json"
 ],
-"updated_at": "2026-12-21T19:12:10+00:00",
+"updated_at": "2026-12-21T20:38:44+00:00",
 "county_data": "2026-12-21"
 },
 "deals": {
@@ -2775,6 +2776,51 @@
 ],
 "video_urls": [
 "https://go.buyboxhq.com/gO6XZgA"
+],
+"photo_urls": [],
+"last_news": "2026-12-21"
+},
+"ws:buybox:15065:3:1936": {
+"key": "ws:buybox:15065:3:1936",
+"first_seen": "2026-12-21",
+"sources": [
+{
+"wholesaler": "BuyBox",
+"sender": "sales@buyboxhq.com",
+"date": "2026-12-21",
+"subject": "Now Live: Stone-Front Cape Full Rehab Special - Natrona Heights \u00b7 $79,900",
+"message_id": "1a29a2dc14a19bb1",
+"status": "available",
+"price": 79900.0,
+"price_type": "starting",
+"buy_now_price": null,
+"arv": 200000.0,
+"rehab": null,
+"rent": null,
+"deadline": "2026-12-23T14:00:00-05:00",
+"assignment_fee": null,
+"deal_url": "https://us.list-manage.com/LvhUZBbLf6v?e=0cd717478c&c2id=8b107c15331618b355bb595f17eda663",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Natrona Heights",
+"state": "PA",
+"zip": "15065",
+"beds": 3,
+"baths": 1,
+"sqft": 1418,
+"year_built": 1936,
+"units": 1,
+"description": "Stone-front Cape in Natrona Heights in need of a full rehab, with off-street parking, a detached garage and original hardwoods; BuyBox likes it as a flip or rental. Email lists ARV $200,000 (range $170,000 - $200,000).",
+"deal_name": "Stone-Front Cape Full Rehab Special - Natrona Heights",
+"package": false,
+"condition_words": [
+"in need of a full rehab",
+"original hardwoods throughout"
+],
+"video_urls": [
+"https://us.list-manage.com/yoAWSaoek_5?e=0cd717478c&c2id=8b107c15331618b355bb595f17eda663"
 ],
 "photo_urls": [],
 "last_news": "2026-12-21"
