@@ -57,9 +57,10 @@
 "2026-12-21T0711.json",
 "2026-12-21T1011.json",
 "2026-12-21T1311.json",
-"2026-12-21T1437.json"
+"2026-12-21T1437.json",
+"2026-12-21T1611.json"
 ],
-"updated_at": "2026-12-21T14:38:38+00:00",
+"updated_at": "2026-12-21T16:12:14+00:00",
 "county_data": "2026-12-21"
 },
 "deals": {
@@ -1504,6 +1505,24 @@
 "assignment_fee": null,
 "deal_url": null,
 "comps_url": null
+},
+{
+"wholesaler": "Kingdom Homes",
+"sender": "properties@thekingdomhomes.com",
+"date": "2026-12-21",
+"subject": "\ud83d\udccb This Week\u2019s Off-Market Opportunities \u2014 PENNSYLVANIA",
+"message_id": "1a2994d33b440010",
+"status": "available",
+"price": 45000.0,
+"price_type": "starting",
+"buy_now_price": null,
+"arv": 195000.0,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://us14.campaign-archive.com/?e=d19e2f0a8a&u=fc1fdc3be01bd48e3b7d490ec&id=a93cacb98c",
+"comps_url": null
 }
 ],
 "status": "active",
@@ -1518,7 +1537,7 @@
 "units": 1,
 "occupancy": "vacant (vacant at close)",
 "access": "lockbox",
-"description": "Weekly recap of Kingdom Homes' only available Pennsylvania property: 7 bed, 3 bath, 2,517 sq ft at 1007 South Ave, starting price $45,000, ARV $195,000; available by assignment or double close.",
+"description": "Start-of-week recap of all available Pennsylvania properties: 1007 South Ave, Pittsburgh 15221, starting price $45,000, ARV $195,000, 7 beds / 3 baths / 2,517 sq ft. Available by contract assignment or double close.",
 "deal_name": "1007 South Ave",
 "package": false,
 "condition_words": [
@@ -1529,7 +1548,7 @@
 "photo_urls": [
 "https://drive.google.com/drive/folders/1OT5c2gdQL7rh84yVdezVLBO5LgfSRQ09?usp=drive_link"
 ],
-"last_news": "2026-12-14",
+"last_news": "2026-12-21",
 "county": "Allegheny",
 "parid": "0233E00031000000"
 },

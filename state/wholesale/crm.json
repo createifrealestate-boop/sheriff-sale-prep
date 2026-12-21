@@ -1468,7 +1468,7 @@
 "units": 3,
 "list_price": 45000.0,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-14",
+"last_seen": "2026-12-21",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-08",
 "ws_wholesaler": "Kingdom Homes",
@@ -1479,15 +1479,15 @@
 "ws_deal_name": "1007 South Ave",
 "ws_price_type": "starting",
 "ws_arv": 195000.0,
-"ws_deal_url": "https://mailchi.mp/thekingdomhomes.com/qe9phvtrcw",
+"ws_deal_url": "https://us14.campaign-archive.com/?e=d19e2f0a8a&u=fc1fdc3be01bd48e3b7d490ec&id=a93cacb98c",
 "ws_access": "lockbox",
 "ws_occupancy": "vacant (vacant at close)",
-"ws_description": "Weekly recap of Kingdom Homes' only available Pennsylvania property: 7 bed, 3 bath, 2,517 sq ft at 1007 South Ave, starting price $45,000, ARV $195,000; available by assignment or double close.",
+"ws_description": "Start-of-week recap of all available Pennsylvania properties: 1007 South Ave, Pittsburgh 15221, starting price $45,000, ARV $195,000, 7 beds / 3 baths / 2,517 sq ft. Available by contract assignment or double close.",
 "ws_package": false,
 "ws_needs_address": false,
 "ws_out_of_county": false,
 "ws_stale": false,
-"ws_last_news": "2026-12-14",
+"ws_last_news": "2026-12-21",
 "ws_county": "Allegheny",
 "ws_sources": [
 {
@@ -1529,6 +1529,16 @@
 "arv": 195000.0,
 "subject": "\ud83c\udfe1 Week-at-a-Glance \u2014 Off-Market Inventory in PENNSYLVANIA",
 "deal_url": null
+},
+{
+"wholesaler": "Kingdom Homes",
+"date": "2026-12-21",
+"status": "available",
+"price": 45000.0,
+"price_type": "starting",
+"arv": 195000.0,
+"subject": "\ud83d\udccb This Week\u2019s Off-Market Opportunities \u2014 PENNSYLVANIA",
+"deal_url": "https://us14.campaign-archive.com/?e=d19e2f0a8a&u=fc1fdc3be01bd48e3b7d490ec&id=a93cacb98c"
 }
 ],
 "ws_condition_words": [
@@ -1539,7 +1549,7 @@
 "broker_photo_urls": [
 "https://drive.google.com/drive/folders/1OT5c2gdQL7rh84yVdezVLBO5LgfSRQ09?usp=drive_link"
 ],
-"broker_remarks": "Weekly recap of Kingdom Homes' only available Pennsylvania property: 7 bed, 3 bath, 2,517 sq ft at 1007 South Ave, starting price $45,000, ARV $195,000; available by assignment or double close.",
+"broker_remarks": "Start-of-week recap of all available Pennsylvania properties: 1007 South Ave, Pittsburgh 15221, starting price $45,000, ARV $195,000, 7 beds / 3 baths / 2,517 sq ft. Available by contract assignment or double close.",
 "ideal_box": false,
 "parid": "0233E00031000000",
 "municipality": "Wilkinsburg",
