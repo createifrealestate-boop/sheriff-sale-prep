@@ -59,9 +59,10 @@
 "2026-12-21T1311.json",
 "2026-12-21T1437.json",
 "2026-12-21T1611.json",
-"2026-12-21T1738.json"
+"2026-12-21T1738.json",
+"2026-12-21T1911.json"
 ],
-"updated_at": "2026-12-21T17:38:31+00:00",
+"updated_at": "2026-12-21T19:12:10+00:00",
 "county_data": "2026-12-21"
 },
 "deals": {
@@ -2733,6 +2734,50 @@
 ],
 "photo_urls": [],
 "last_news": "2026-12-18"
+},
+"ws:buybox:15221:2:1930": {
+"key": "ws:buybox:15221:2:1930",
+"first_seen": "2026-12-21",
+"sources": [
+{
+"wholesaler": "BuyBox",
+"sender": "deals@deals.buyboxhq.com",
+"date": "2026-12-21",
+"subject": "Now Live: Cute Little Cape - Forest Hills \u00b7 $59,900",
+"message_id": "1a299d7f7bdbd3b2",
+"status": "available",
+"price": 59900.0,
+"price_type": "starting",
+"buy_now_price": 69900.0,
+"arv": 160000.0,
+"rehab": null,
+"rent": null,
+"deadline": "2026-12-28T14:00:00-05:00",
+"assignment_fee": null,
+"deal_url": "https://go.buyboxhq.com/gO6XZgA",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Forest Hills",
+"state": "PA",
+"zip": "15221",
+"beds": 2,
+"baths": 1,
+"sqft": 1052,
+"year_built": 1930,
+"units": 1,
+"description": "Cape Cod on a quiet dead-end road in Forest Hills with a 3-season room; BuyBox sees it as a light to moderate rehab that works as a flip or rental.",
+"deal_name": "Cute Little Cape - Forest Hills",
+"package": false,
+"condition_words": [
+"light to moderate rehab"
+],
+"video_urls": [
+"https://go.buyboxhq.com/gO6XZgA"
+],
+"photo_urls": [],
+"last_news": "2026-12-21"
 }
 }
 }

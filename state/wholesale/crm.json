@@ -3131,6 +3131,62 @@
 "broker_remarks": "Nice little home in Troy Hill in near rent-ready condition. Not much needed here to make this a quick turn rental or light flip.",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:buybox:15221:2:1930",
+"source": "wholesale",
+"status": "active",
+"address": "Cute Little Cape - Forest Hills",
+"city": "Forest Hills",
+"zip": "15221",
+"beds": 2.0,
+"baths": 1.0,
+"sqft": 1052.0,
+"year_built": 1930.0,
+"units": 1.0,
+"list_price": 59900.0,
+"first_seen": "2026-12-21",
+"last_seen": "2026-12-21",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-21",
+"ws_wholesaler": "BuyBox",
+"ws_wholesalers": [
+"BuyBox"
+],
+"ws_deal_name": "Cute Little Cape - Forest Hills",
+"ws_price_type": "starting",
+"ws_buy_now_price": 69900.0,
+"ws_arv": 160000.0,
+"ws_deadline": "2026-12-28T14:00:00-05:00",
+"ws_deal_url": "https://go.buyboxhq.com/gO6XZgA",
+"ws_description": "Cape Cod on a quiet dead-end road in Forest Hills with a 3-season room; BuyBox sees it as a light to moderate rehab that works as a flip or rental.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-21",
+"ws_sources": [
+{
+"wholesaler": "BuyBox",
+"date": "2026-12-21",
+"status": "available",
+"price": 59900.0,
+"price_type": "starting",
+"arv": 160000.0,
+"subject": "Now Live: Cute Little Cape - Forest Hills \u00b7 $59,900",
+"deal_url": "https://go.buyboxhq.com/gO6XZgA"
+}
+],
+"ws_condition_words": [
+"light to moderate rehab"
+],
+"ws_video_urls": [
+"https://go.buyboxhq.com/gO6XZgA"
+],
+"broker_photo_urls": [],
+"broker_remarks": "Cape Cod on a quiet dead-end road in Forest Hills with a 3-season room; BuyBox sees it as a light to moderate rehab that works as a flip or rental.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
 }
 ]
 }
