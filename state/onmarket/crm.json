@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-21T11:53:00+00:00",
+"updated_at": "2026-12-21T12:16:49+00:00",
 "last_sweep": "2026-12-21",
 "county_data": "2026-12-21",
 "active": 1367,
 "gone": 374,
 "scored": 1164,
-"new_today": 6
+"new_today": 0
 },
 "listings": [
 {
@@ -860,7 +860,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "105 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -1050,7 +1050,7 @@
 },
 "motivation_reasons": [
 "174 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ],
 "address": "1111 Soles St",
 "list_price": 60000,
@@ -2817,7 +2817,7 @@
 },
 "motivation_reasons": [
 "150 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -5659,7 +5659,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -7353,6 +7353,9 @@
 "source": "MLS"
 }
 ],
+"broker_remarks": "Calling all investors!!!  Two homes on one parcel!  These houses are listed as is.  The front house is in need of major repairs.   it has 3 bedrooms, 2 full bathrooms and a store front.   The rear house needs some repairs.  It has 2 bedrooms and one bathroom.  The buyer will need to get city occupancy and sewage inspections.",
+"broker_last_sale_date": "2023-02-10",
+"broker_last_sale_price": 156000.0,
 "back_on_market": "2026-12-21",
 "ideal_box": false,
 "sqft_used": 3096,
@@ -7377,10 +7380,7 @@
 ],
 "address": "324 W 7th Ave Lot 128",
 "list_price": 40000,
-"price_drop_total": 0,
-"broker_remarks": "Calling all investors!!!  Two homes on one parcel!  These houses are listed as is.  The front house is in need of major repairs.   it has 3 bedrooms, 2 full bathrooms and a store front.   The rear house needs some repairs.  It has 2 bedrooms and one bathroom.  The buyer will need to get city occupancy and sewage inspections.",
-"broker_last_sale_date": "2023-02-10",
-"broker_last_sale_price": 156000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11457341",
@@ -9876,7 +9876,7 @@
 "motivation_reasons": [
 "Down 15% from $65,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 9 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 55000,
@@ -19035,7 +19035,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: investor special, as-is, handyman special"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -20486,7 +20486,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, seller will not repair, vacant"
+"Listing says: as-is, needs work, vacant, seller will not repair"
 ],
 "address": "1602 Bevan Rd",
 "list_price": 109900,
@@ -31968,10 +31968,11 @@
 "homestead": false,
 "area_name": "McKeesport",
 "sqft_used": 1082,
+"rent_zestimate": 955,
 "hud_rent": 1380,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15132, 3BR $1,380. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1380,
+"rent_source": "Rent Zestimate",
+"rent_est": 955,
 "county_arv": 147900.0,
 "county_arv_conf": "high",
 "county_arv_comps": 7,
@@ -32080,8 +32081,8 @@
 "property_tax_note": "City of McKeesport, 2026 land/building rates, on $52,900 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 182,
-"refi_terms": "no refi reaches $200/mo (best $182/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -102,
+"refi_terms": "no refi reaches $200/mo (best $-102/mo at 60% 5yr interest-only)",
 "offer_price": 116900.0,
 "priority_score": 5,
 "dom_bonus": 0,
@@ -32094,7 +32095,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $147,900 (county sales (high confidence); $164,875 by size-adjusted price, $130,970 by price/assessed (7 flip resales within 1.5 mi, 24 months, median 1.1 mi away); high confidence). Offer $116,900 (90% of $129,900 list); rehab $27,000 (Cosmetic, $25/sqft: county condition average; listed at 88% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,754 (buyer's half of 3.0%). At the offer: flip profit $-38,620 (flip score 0); BRRRR: no refi reaches $200/mo (best $182/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $53,772 / $39,972 / $26,173; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, danger -10: similar buys here rarely got flipped (1 of 74) (-10). Rent used $1,380/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $147,900 (county sales (high confidence); $164,875 by size-adjusted price, $130,970 by price/assessed (7 flip resales within 1.5 mi, 24 months, median 1.1 mi away); high confidence). Offer $116,900 (90% of $129,900 list); rehab $27,000 (Cosmetic, $25/sqft: county condition average; listed at 88% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,754 (buyer's half of 3.0%). At the offer: flip profit $-38,620 (flip score 0); BRRRR: no refi reaches $200/mo (best $-102/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $53,772 / $39,972 / $26,173; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, danger -10: similar buys here rarely got flipped (1 of 74) (-10). Rent used $955/mo: Rent Zestimate.",
 "motivation_score": 16,
 "motivation_points": {
 "cuts": 6,
@@ -53884,10 +53885,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: South Side Slopes",
 "sqft_used": 1088,
+"rent_zestimate": 1471,
 "hud_rent": 1940,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15203, 2BR $1,940. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1940,
+"rent_source": "Rent Zestimate",
+"rent_est": 1471,
 "county_arv": 193400.0,
 "county_arv_conf": "high",
 "county_arv_comps": 7,
@@ -53994,28 +53996,23 @@
 "mao_flip_60k": 41604,
 "property_tax": 1686,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $63,500 assessed",
-"brrrr_cash_left": 71480,
-"brrrr_score": 5,
-"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
-"refi_cash_flow": 220,
-"refi_dscr": 1.7,
-"refi_ok": true,
-"mao_brrrr_0k": 65340,
-"mao_brrrr_15k": 79014,
-"mao_brrrr_30k": 92688,
+"brrrr_score": 0,
+"refi_ok": false,
+"refi_cash_flow": 172,
+"refi_terms": "no refi reaches $200/mo (best $172/mo at 60% 5yr interest-only)",
 "offer_price": 130500.0,
-"priority_score": 7,
+"priority_score": 5,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 2.2,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $193,400 (county sales (high confidence); $187,890 by size-adjusted price, $198,992 by price/assessed (7 flip resales within 1.5 mi, 24 months, median 1.4 mi away); high confidence). Offer $130,500 (90% of $145,000 list); rehab $49,000 (Medium, $45/sqft: county condition average; built 1880) + $10,000 contingency; closing $2,500 + transfer tax $3,262 (buyer's half of 5.0%). At the offer: flip profit $-37,518 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $220/mo, $71,480 left (BRRRR score 5). MAO flip $68,952 / $55,278 / $41,604; MAO BRRRR $65,340 / $79,014 / $92,688. Points: BRRRR 2/45, flip 0/35, confidence 15/20, danger -10: similar buys here rarely got flipped (0 of 44) (-10). Rent used $1,940/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $193,400 (county sales (high confidence); $187,890 by size-adjusted price, $198,992 by price/assessed (7 flip resales within 1.5 mi, 24 months, median 1.4 mi away); high confidence). Offer $130,500 (90% of $145,000 list); rehab $49,000 (Medium, $45/sqft: county condition average; built 1880) + $10,000 contingency; closing $2,500 + transfer tax $3,262 (buyer's half of 5.0%). At the offer: flip profit $-37,518 (flip score 0); BRRRR: no refi reaches $200/mo (best $172/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $68,952 / $55,278 / $41,604; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, danger -10: similar buys here rarely got flipped (0 of 44) (-10). Rent used $1,471/mo: Rent Zestimate.",
 "motivation_score": 14,
 "motivation_points": {
 "cuts": 9,
@@ -68981,7 +68978,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -71464,7 +71461,7 @@
 },
 "motivation_reasons": [
 "62 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -71684,7 +71681,7 @@
 },
 "motivation_reasons": [
 "66 days on the market",
-"Listing says: investor special, contractor special"
+"Listing says: contractor special, investor special"
 ],
 "address": "1740 Wesley St",
 "list_price": 4500,
@@ -73703,7 +73700,7 @@
 "Down 31% from $49,000 in 3 cuts",
 "2 cuts in the last 45 days (latest 10 days ago)",
 "71 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "912 Summit St",
 "list_price": 34000,
@@ -75593,7 +75590,7 @@
 },
 "motivation_reasons": [
 "73 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -76915,7 +76912,7 @@
 },
 "motivation_reasons": [
 "61 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ],
 "address": "1149 Stowe Ave",
 "list_price": 33000,
@@ -81732,6 +81729,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Bring your vision to 724 Catharine St. This 3-bedroom, 1-bathroom single-family home offers a great opportunity for an owner-occupant, investor, or buyer looking for a property with room to add value. The home features nice flooring throughout, a back yard, and convenient  on-street parking. With a little work and some updating, this property has plenty of potential to become a comfortable home or investment property. This property is being offered as As-Is and does not include appliances, providing the next owner with the opportunity to choose their own finishes, fixtures, and appliances. Located in Duquesne, PA the property is close to neighborhood schools, shopping, dining, public transportation, and major roads providing access to surrounding communities and the greater Pittsburgh area.",
 "broker_last_sale_date": "2023-08-25",
 "broker_last_sale_price": 18500.0,
@@ -81911,8 +81909,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "724 Catharine St",
 "list_price": 49000,
-"price_drop_total": 6000,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 6000
 },
 {
 "zpid": "11461962",
@@ -125127,10 +125124,11 @@
 "homestead": false,
 "area_name": "Scott",
 "sqft_used": 1061,
+"rent_zestimate": 1437,
 "hud_rent": 1330,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15106, 2BR $1,330. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1330,
+"rent_source": "Rent Zestimate",
+"rent_est": 1437,
 "county_arv": 174600.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 4,
@@ -125232,10 +125230,15 @@
 "mao_flip_60k": 16196,
 "property_tax": 1422,
 "property_tax_note": "Scott Township, 34.59 mills (2026) on $41,100 assessed",
+"brrrr_cash_left": 86416,
 "brrrr_score": 0,
-"refi_ok": false,
-"refi_cash_flow": 198,
-"refi_terms": "no refi reaches $200/mo (best $198/mo at 60% 5yr interest-only)",
+"refi_terms": "65% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 212,
+"refi_dscr": 1.81,
+"refi_ok": true,
+"mao_brrrr_0k": 27234,
+"mao_brrrr_15k": 41097,
+"mao_brrrr_30k": 54960,
 "offer_price": 107100.0,
 "priority_score": 20,
 "dom_bonus": 0,
@@ -125248,7 +125251,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $160,600 (county sales x 92% (medium confidence); $257,689 by size-adjusted price, $91,456 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 95%). Offer $107,100 (90% of $119,000 list); rehab $47,700 (Medium, $45/sqft: county condition fair; listing says \"move-in ready\"; built 1886) + $10,000 contingency; closing $2,500 + transfer tax $1,071 (buyer's half of 2.0%). At the offer: flip profit $-38,358 (flip score 0); BRRRR: no refi reaches $200/mo (best $198/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $43,922 / $30,059 / $16,196; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (2 similar flips nearby), danger -10: similar buys here rarely got flipped (0 of 51) (-10). Rent used $1,330/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $160,600 (county sales x 92% (medium confidence); $257,689 by size-adjusted price, $91,456 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 95%). Offer $107,100 (90% of $119,000 list); rehab $47,700 (Medium, $45/sqft: county condition fair; listing says \"move-in ready\"; built 1886) + $10,000 contingency; closing $2,500 + transfer tax $1,071 (buyer's half of 2.0%). At the offer: flip profit $-38,358 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $212/mo, $86,416 left (BRRRR score 0). MAO flip $43,922 / $30,059 / $16,196; MAO BRRRR $27,234 / $41,097 / $54,960. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (2 similar flips nearby), danger -10: similar buys here rarely got flipped (0 of 51) (-10). Rent used $1,437/mo: Rent Zestimate.",
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 14,
@@ -164452,6 +164455,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This solid brick home has been completely transformed from the studs up, offering the feel of new construction with the charm of a classic exterior. Every major system is brand new - HVAC, electrical, plumbing, framing - giving buyers peace of mind for years to come. The highlight is the stunning chef's kitchen featuring abundant cabinetry, premium finishes, and generous workspace designed for cooking, hosting, and everyday living. Move right in and enjoy the benefits of a home that lives like new.  Ideally located near local shopping, dining, and everyday amenities, this property is just minutes from the beautiful Waterfront shopping and entertainment district, as well as the iconic Kennywood Park - delivering exceptional convenience, lifestyle appeal, and access to some of the area's most beloved attractions.",
 "broker_last_sale_date": "2025-04-06",
 "broker_last_sale_price": 6000.0,
@@ -164592,8 +164596,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "141 3rd Ave",
 "list_price": 180000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11269398",
@@ -171172,6 +171175,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to this charming and move-in-ready 2-bedroom, 1-bath home nestled on a quiet street in Pittsburgh's 15207 neighborhood. This property offers a blend of comfort and convenience that make it an ideal choice for a first-time buyer, downsizer, or investor. Step inside to find brand-new flooring that brightens the entire home and creates a fresh, cohesive feel. The living and dining areas flow easily, offering a comfortable layout for everyday living. The kitchen provides plenty of cabinet space and natural light, with easy access to the backyard. Both bedrooms are well-sized, and the bathroom is clean and functional. Major upgrades give peace of mind, including a new roof, new A/C and new flooring, meaning the big-ticket items are already taken care of. Outside, the property offers a manageable yard perfect for gardening, pets, or relaxing outdoors. Located minutes from shopping, dining, public transportation, and major roadways, this home delivers convenience without sacrificing neighborhood charm. A solid, updated home at an affordable price-5512 Ollie St is ready for its next owner to enjoy.",
 "broker_last_sale_date": "2001-08-13",
 "broker_last_sale_price": 35000.0,
@@ -171330,8 +171334,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "5512 Ollie St",
 "list_price": 180000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11375569",
@@ -175674,7 +175677,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 37 days ago)",
 "141 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: investor special, as-is, handyman special",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -182764,6 +182767,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Imagine coming home to a space that simply makes sense. Thoughtful updates, a functional layout, and room to grow make 401 Lorenz Ave. a home you'll appreciate from day one! This solid brick home features 3 bedrooms, 2 full bathrooms, and bright, open living and dining spaces designed for both everyday living and entertaining. Natural light fills the home, while the flexible floor plan offers plenty of room to work from home, host family and friends, or simply spread out. Downstairs, the unfinished basement is a true blank canvas - ready to become a home gym, office, recreation room, workshop, or additional living space. Washer and dryer hookups are already in place, making future plans even easier. Outside, enjoy a fully fenced backyard, spacious patio, welcoming front porch, and desirable corner lot - creating the perfect setting for entertaining, pets, gardening, or relaxing evenings at home. Conveniently located in Elliott, you're just minutes from the West End Overlook, Downtown Pittsburgh, shopping, dining, and major roadways, giving you the perfect balance of neighborhood charm and city convenience. Whether you're searching for your next home or a smart long-term investment, 401 Lorenz Ave. delivers the space, flexibility, and value today's buyers are looking for!",
 "broker_last_sale_date": "2022-03-16",
 "broker_last_sale_price": 115000.0,
@@ -182917,8 +182921,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "401 Lorenz Ave",
 "list_price": 149900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11254928",
@@ -186237,6 +186240,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Come check out this move in ready 4 bedroom home in a great Collier Township location. Chartiers Valley School District. Good sized kitchen with quartz countertops and tile backsplash. Generous room sizes throughout. Balcony on the 2nd level makes for a great outdoor space. Full basement for extra storage and washer/dryer hookups. Parking is a breeze with dedicated off street parking in front of the home. Recently replaced metal roof. Fantastic convenience close to all amenities and highways.",
 "broker_last_sale_date": "2024-05-09",
 "broker_last_sale_price": 60000.0,
@@ -186367,8 +186371,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "330 Nesbitt St",
 "list_price": 163000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11554787",
@@ -191539,7 +191542,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "138 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -199263,6 +199266,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome home to this beautifully renovated 3-bedroom, 1-bathroom gem that's move-in ready! Nearly every inch of this home has been refreshed with fresh paint, new carpeting, and new laminate flooring, creating a bright and inviting space throughout. The completely remodeled kitchen is the heart of the home, featuring brand-new appliances, updated cabinetry, and modern finishes that make cooking and entertaining a pleasure. The bathroom has been thoughtfully redesigned and expanded to provide a more spacious and functional layout. Outside, you'll find a large, fully fenced backyard-perfect for pets, play, gardening, or entertaining. Additional recent updates include a new roof and a new garage door, offering peace of mind for years to come. This turnkey home combines modern updates with everyday comfort and is ready for its next owner. Don't miss the opportunity to make this beautifully renovated property your new home!",
 "ideal_box": true,
 "municipality": "28th Ward - PITTSBURGH",
@@ -199462,8 +199466,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "1468 Steuben St",
 "list_price": 185000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11373940",
@@ -204729,7 +204732,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 20 days ago)",
 "179 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "721 Monongahela Ave",
 "list_price": 30000,
@@ -224889,6 +224892,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to this inviting 4-bedroom home that blends comfort with everyday convenience. Ideally situated in a highly accessible location, this property provides quick connections to major routes and is just minutes from Pittsburgh-perfect for commuters or anyone wanting to stay close to the city. Step inside to a bright and welcoming living space. The main floor offers a well-planned layout, including a versatile bedroom ideal for guests or a home office. You'll also appreciate the convenience of a main-floor laundry room, eliminating the need to haul laundry between levels. Upstairs, three sun-filled bedrooms create a warm and relaxing retreat. Enjoy summer evenings on the charming front porch, or entertain and grill on the spacious side deck. Additional highlights include a roof that's approximately 5 years old and a hot water heater installed in 2025, providing added peace of mind.",
 "broker_last_sale_date": "2011-04-08",
 "broker_last_sale_price": 55000.0,
@@ -225038,8 +225042,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "1034 Elwell St",
 "list_price": 176000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11345809",
@@ -225619,6 +225622,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 109 Clairtonica Street! This charming 2-bedroom, 1-bath home offers the perfect blend of character, comfort, and modern updates. Step inside to find a bright and inviting living space filled with natural light, complemented by fresh finishes and a functional layout that makes everyday living easy. The updated kitchen features ample cabinetry, generous counter space, and room for dining, making it ideal for both daily use and entertaining. Upstairs, you'll find two spacious bedrooms and a well-appointed full bath. Throughout the home, you'll appreciate the clean, move-in-ready condition and thoughtful updates that allow you to settle in with ease. Outside, enjoy a private yard with plenty of space for relaxing, gardening, or entertaining guests. Conveniently located just minutes from downtown Pittsburgh, shopping, dining, parks, and major roadways, this home offers both accessibility and neighborhood charm. Whether you're a first-time homebuyer, downsizing, or looking for a great investment opportunity, 109 Clairtonica Street is one you won't want to miss!",
 "broker_last_sale_date": "2018-05-08",
 "broker_last_sale_price": 65000.0,
@@ -225805,8 +225809,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "109 Clairtonica St",
 "list_price": 149900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11266347",
@@ -246769,6 +246772,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "So much to appreciate in this beautifully refreshed all-brick raised ranch offering timeless charm with thoughtful modern updates. Step inside to discover refinished hardwood floors, fresh interior paint, and a warm, welcoming layout designed for comfortable everyday living. The spacious living room flows effortlessly into the oversized eat-in kitchen, featuring a new gas stove, updated tile backsplash, abundant cabinet and counter space, and plenty of room for casual dining or entertaining. New exterior lighting in the driveway, patio and sidewalks.  The main level offers three generously sized bedrooms with great natural light and comfortable closet space. Enjoy the durability and curb appeal of classic brick construction while benefiting from numerous interior improvements that make this home truly move-in ready. Conveniently located near shopping, dining, parks, and major commuting routes, this home combines comfort, functionality, and value in one attractive package.",
 "ideal_box": true,
 "municipality": "Penn Hills",
@@ -246959,8 +246963,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "6361 Leechburg Rd",
 "list_price": 200000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11457904",
@@ -270692,7 +270695,7 @@
 },
 "motivation_reasons": [
 "348 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1303 Olivant St",
 "list_price": 33500,
@@ -281956,6 +281959,9 @@
 "source": "MLS"
 }
 ],
+"broker_remarks": "Lots of space lots of potential! Schedule your appointment today! New Kitchen, Bathroom tub vanity toilet, all new flooring through out",
+"broker_last_sale_date": "1997-08-26",
+"broker_last_sale_price": 3000.0,
 "back_on_market": "2026-12-21",
 "ideal_box": false,
 "municipality": "13th Ward - PITTSBURGH",
@@ -282123,10 +282129,7 @@
 ],
 "address": "7128 Mount Vernon St",
 "list_price": 105900,
-"price_drop_total": 0,
-"broker_remarks": "Lots of space lots of potential! Schedule your appointment today! New Kitchen, Bathroom tub vanity toilet, all new flooring through out",
-"broker_last_sale_date": "1997-08-26",
-"broker_last_sale_price": 3000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11293973",
@@ -283050,6 +283053,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to 1110 Mifflin Rd. With a bit of TLC, this charming 2-bed, 1.5-bath ranch has great potential. Situated on two side-by-side lots, the property offers added space and privacy between neighbors. You'll enjoy an easy commute to downtown and convenient access to all its amenities.",
 "broker_last_sale_date": "2009-07-10",
 "broker_last_sale_price": 82500.0,
@@ -283187,8 +283191,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "1110 Mifflin Rd",
 "list_price": 124900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11416295",
@@ -305426,7 +305429,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ],
 "address": "2614 Merwyn Ave",
 "list_price": 50000,
@@ -307367,6 +307370,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Five bedrooms, classic brick charm and plenty of possibilities! Welcome to 1028 Upston Street in Port Vue. This two-story home offers 2 bathrooms, approximately 1,400 square feet of living space and a flexible layout that gives you room to make it your own. Enjoy casual meals in the eat-in kitchen, cozy evenings in the living room and relaxing mornings on the covered side porch. The backyard offers a natural wooded backdrop and space to create your own outdoor retreat. Bring your decorating ideas, add your personal style and discover all the possibilities this home has to offer!",
 "broker_last_sale_date": "2022-03-08",
 "broker_last_sale_price": 94900.0,
@@ -307483,8 +307487,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "1028 Upston St",
 "list_price": 140000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "60124687",
@@ -320476,10 +320479,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: Beechview",
 "sqft_used": 2078.0,
+"rent_zestimate": 1506,
 "hud_rent": 1950,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15216, 4BR $1,950. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1950,
+"rent_source": "Rent Zestimate",
+"rent_est": 1506,
 "county_arv": 329700.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -320550,8 +320554,8 @@
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $95,900 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 91,
-"refi_terms": "no refi reaches $200/mo (best $91/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -206,
+"refi_terms": "no refi reaches $200/mo (best $-206/mo at 60% 5yr interest-only)",
 "offer_price": 170900.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -320564,7 +320568,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $303,300 (county sales x 92% (medium confidence); $384,447 by size-adjusted price, $274,973 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.8 mi away); medium confidence: the two methods differ by 33%). Offer $170,900 (90% of $189,900 list); rehab $93,500 (Medium, $45/sqft: county condition average; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $4,272 (buyer's half of 5.0%). At the offer: flip profit $-30,987 (flip score 0); BRRRR: no refi reaches $200/mo (best $91/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $115,305 / $101,632 / $87,958; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,950/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $303,300 (county sales x 92% (medium confidence); $384,447 by size-adjusted price, $274,973 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.8 mi away); medium confidence: the two methods differ by 33%). Offer $170,900 (90% of $189,900 list); rehab $93,500 (Medium, $45/sqft: county condition average; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $4,272 (buyer's half of 5.0%). At the offer: flip profit $-30,987 (flip score 0); BRRRR: no refi reaches $200/mo (best $-206/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $115,305 / $101,632 / $87,958; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,506/mo: Rent Zestimate.",
 "motivation_score": 34,
 "motivation_points": {
 "cuts": 19,
@@ -333374,10 +333378,11 @@
 "homestead": true,
 "area_name": "Wilkinsburg",
 "sqft_used": 1092,
+"rent_zestimate": 1401,
 "hud_rent": 1910,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15221, 3BR $1,910. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1910,
+"rent_source": "Rent Zestimate",
+"rent_est": 1401,
 "county_arv": 169500.0,
 "county_arv_conf": "high",
 "county_arv_comps": 4,
@@ -333488,28 +333493,23 @@
 "mao_flip_60k": 342,
 "property_tax": 2733,
 "property_tax_note": "Wilkinsburg Borough, 49.33 mills (2026) on $55,400 assessed",
-"brrrr_cash_left": 61980,
-"brrrr_score": 17,
-"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
-"refi_cash_flow": 217,
-"refi_dscr": 1.71,
-"refi_ok": true,
-"mao_brrrr_0k": 28217,
-"mao_brrrr_15k": 42081,
-"mao_brrrr_30k": 55944,
+"brrrr_score": 0,
+"refi_ok": false,
+"refi_cash_flow": 110,
+"refi_terms": "no refi reaches $200/mo (best $110/mo at 60% 5yr interest-only)",
 "offer_price": 85500.0,
-"priority_score": 33,
+"priority_score": 25,
 "dom_bonus": 0,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 7.7,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 20,
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $169,500 (county sales (high confidence); $165,004 by size-adjusted price, $173,979 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $71,000 (Heavy, $65/sqft: county condition average; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $855 (buyer's half of 2.0%). At the offer: flip profit $-32,141 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $217/mo, $61,980 left (BRRRR score 17). MAO flip $28,068 / $14,205 / $342; MAO BRRRR $28,217 / $42,081 / $55,944. Points: BRRRR 8/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), danger -10: similar buys here rarely got flipped (0 of 128) (-10). Rent used $1,910/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $169,500 (county sales (high confidence); $165,004 by size-adjusted price, $173,979 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $71,000 (Heavy, $65/sqft: county condition average; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $855 (buyer's half of 2.0%). At the offer: flip profit $-32,141 (flip score 0); BRRRR: no refi reaches $200/mo (best $110/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,068 / $14,205 / $342; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), danger -10: similar buys here rarely got flipped (0 of 128) (-10). Rent used $1,401/mo: Rent Zestimate.",
 "motivation_score": 17,
 "motivation_points": {
 "cuts": 6,
@@ -343062,7 +343062,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, seller will not repair",
+"Listing says: investor special, as-is, seller will not repair",
 "Owner bought it in 2018 for $1,026 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -360882,6 +360882,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Fixer-Upper Home. Cash Offers Only. Level Lot with Covered Front and Rear Porch. Off-Street Parking. Sold AS-IS",
 "ideal_box": false,
 "municipality": "Stowe",
@@ -361005,8 +361006,7 @@
 "sold_check": "waiting for the county sale (checked to 2026-12-21)",
 "address": "1133 13th St",
 "list_price": 19900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "11308598",
@@ -366118,6 +366118,10 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-21",
 "parid": "0073M00166000000",
+"broker_checked": "2026-12-21",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "Stowe",
 "neighborhood": "94902",
@@ -366131,10 +366135,11 @@
 "homestead": false,
 "area_name": "Stowe",
 "sqft_used": 1099,
+"rent_zestimate": 1114,
 "hud_rent": 1420,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15136, 2BR $1,420. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1420,
+"rent_source": "Rent Zestimate",
+"rent_est": 1114,
 "county_arv": 99200.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -366218,38 +366223,34 @@
 "mao_flip_60k": -65104,
 "property_tax": 1141,
 "property_tax_note": "Stowe Township, 49.19 mills (2026) on $23,200 assessed",
-"brrrr_cash_left": 46267,
-"brrrr_score": 38,
-"refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
-"refi_cash_flow": 308,
-"refi_dscr": 2.07,
+"brrrr_cash_left": 49006,
+"brrrr_score": 35,
+"refi_terms": "75% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 205,
+"refi_dscr": 1.94,
 "refi_ok": true,
-"mao_brrrr_0k": -24761,
-"mao_brrrr_15k": -10898,
-"mao_brrrr_30k": 2966,
+"mao_brrrr_0k": -27292,
+"mao_brrrr_15k": -13429,
+"mao_brrrr_30k": 434,
 "offer_price": 18000.0,
 "priority_score": 0,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 17.1,
+"brrrr": 15.8,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": -40
 },
-"score_notes": "ARV $91,300 (county sales x 92% (medium confidence); $141,154 by size-adjusted price, $57,230 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.4 mi away); medium confidence: the two methods differ by 85%, under $100k, where it tends to read high). Offer $18,000 (90% of $19,999 list); rehab $71,400 (Heavy, $65/sqft: county condition average; listed at 20% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $180 (buyer's half of 2.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $308/mo, $46,267 left (BRRRR score 38). MAO flip $-37,377 / $-51,240 / $-65,104; MAO BRRRR $-24,761 / $-10,898 / $2,966. Points: BRRRR 17/45, flip 0/35, confidence 10/20, danger -20: price under 25% of the ARV (-10); similar buys here rarely got flipped (1 of 127) (-10). Rent used $1,420/mo: HUD Small Area FMR (no Zillow rent). Risky listing -20: listed under $40k (-20).",
+"score_notes": "ARV $91,300 (county sales x 92% (medium confidence); $141,154 by size-adjusted price, $57,230 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.4 mi away); medium confidence: the two methods differ by 85%, under $100k, where it tends to read high). Offer $18,000 (90% of $19,999 list); rehab $71,400 (Heavy, $65/sqft: county condition average; listed at 20% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $180 (buyer's half of 2.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 4 pts @ 6.2%, $205/mo, $49,006 left (BRRRR score 35). MAO flip $-37,377 / $-51,240 / $-65,104; MAO BRRRR $-27,292 / $-13,429 / $434. Points: BRRRR 16/45, flip 0/35, confidence 10/20, danger -20: price under 25% of the ARV (-10); similar buys here rarely got flipped (1 of 127) (-10). Rent used $1,114/mo: Rent Zestimate. Risky listing -20: listed under $40k (-20).",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
 "address": "72 Harlem Ave",
 "list_price": 19999,
-"price_drop_total": 0,
-"broker_checked": "2026-12-21",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "11466347",
@@ -366277,6 +366278,68 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-21",
 "parid": "0384L00058000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/glassport/404-n-monongahela-ave/pid_75164935/",
+"broker_checked": "2026-12-21",
+"broker_mls": "1786795",
+"broker_status": "Active",
+"broker_list_date": "2026-12-20",
+"broker_original_price": 149900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 39,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786795/D9f751b602ad42B/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/52102d36EC6F497/full.webp",
+"https://m.cbhomes.com/p/716/1786795/63DA6f805dbA43C/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/E944779ab6B943d/full.webp",
+"https://m.cbhomes.com/p/716/1786795/82ff5EB316a84cb/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/5EAd6455A13c465/full.webp",
+"https://m.cbhomes.com/p/716/1786795/F5270B8b9c17474/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/Fe82f93A4685495/full.webp",
+"https://m.cbhomes.com/p/716/1786795/6ba6E7DCb0d145c/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/0AEB2c239Dd244A/full.webp",
+"https://m.cbhomes.com/p/716/1786795/21dF52A82a8d44D/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/3d3259F9aAA4491/full.webp",
+"https://m.cbhomes.com/p/716/1786795/B9a33f27DB4E4b4/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/989a4E0144A94F6/full.webp",
+"https://m.cbhomes.com/p/716/1786795/9807a8EFD4f04bC/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/62CE91784F6a402/full.webp",
+"https://m.cbhomes.com/p/716/1786795/5ab8bAA165ed40d/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/943fe3853389490/full.webp",
+"https://m.cbhomes.com/p/716/1786795/F6110C16e77241b/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/204C883EE53b4aa/full.webp",
+"https://m.cbhomes.com/p/716/1786795/8eFCBAFf4F014C8/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/12473dD5d6994E9/full.webp",
+"https://m.cbhomes.com/p/716/1786795/965213aBF8c8442/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/c878f985599645D/full.webp",
+"https://m.cbhomes.com/p/716/1786795/8f41915A61E5473/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/EcEdDbF2d67e4A1/full.webp",
+"https://m.cbhomes.com/p/716/1786795/d5BD9ce3451442b/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/B338C99d09f9499/full.webp",
+"https://m.cbhomes.com/p/716/1786795/e51577Eb06Ff4c1/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/8fD25A82982B4C6/full.webp",
+"https://m.cbhomes.com/p/716/1786795/5A77E66017A64E5/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/52706Fd1C841437/full.webp",
+"https://m.cbhomes.com/p/716/1786795/a4FC0590ddCb44F/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/dD2352E7ABEE444/full.webp",
+"https://m.cbhomes.com/p/716/1786795/a3E1EBa3297345e/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/44cb7c2258b14B9/full.webp",
+"https://m.cbhomes.com/p/716/1786795/9800528a2647421/full.webp",
+"https://m1.cbhomes.com/p/716/1786795/A707eA2dC929455/full.webp",
+"https://m.cbhomes.com/p/716/1786795/B416556153E7482/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-20",
+"event": "Listed",
+"price": 149900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Looking for a spacious home that offers plenty of room to grow? This is it! A tiled entryway leading to a generously sized living room featuring high ceilings, a decorative fireplace, and ceiling fan. The dedicated dining room offers its own character with a beautiful stone-accented wood-burning fireplace, creating a warm and inviting space for gatherings. The spacious kitchen has ample counter space, accented by a charming coffered ceiling. A convenient main-floor laundry area off the kitchen can accommodate a stackable washer and dryer. Upstairs, you'll find three ample-sized bedrooms and an updated full bath, along with a walk-up attic offering the potential for a fourth bedroom, home office, or additional storage space. Enjoy relaxing outdoors on the covered back porch. Additional features include a fenced in yard, storage shed and an oversized two-car detached garage with a bonus room underneath, perfect for a workshop, hobby space, or extra storage. So much space and potential to make this home your own! New roof 2026, hot water tank 2024, newer sewer line.",
+"broker_last_sale_date": "2017-01-09",
+"broker_last_sale_price": 72000.0,
 "ideal_box": false,
 "municipality": "Glassport",
 "neighborhood": "GLASSPORT BOROUGH",
@@ -366443,69 +366506,7 @@
 "motivation_reasons": [],
 "address": "404 N Monongahela Ave",
 "list_price": 149900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/glassport/404-n-monongahela-ave/pid_75164935/",
-"broker_checked": "2026-12-21",
-"broker_mls": "1786795",
-"broker_status": "Active",
-"broker_list_date": "2026-12-20",
-"broker_original_price": 149900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 39,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786795/D9f751b602ad42B/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/52102d36EC6F497/full.webp",
-"https://m.cbhomes.com/p/716/1786795/63DA6f805dbA43C/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/E944779ab6B943d/full.webp",
-"https://m.cbhomes.com/p/716/1786795/82ff5EB316a84cb/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/5EAd6455A13c465/full.webp",
-"https://m.cbhomes.com/p/716/1786795/F5270B8b9c17474/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/Fe82f93A4685495/full.webp",
-"https://m.cbhomes.com/p/716/1786795/6ba6E7DCb0d145c/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/0AEB2c239Dd244A/full.webp",
-"https://m.cbhomes.com/p/716/1786795/21dF52A82a8d44D/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/3d3259F9aAA4491/full.webp",
-"https://m.cbhomes.com/p/716/1786795/B9a33f27DB4E4b4/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/989a4E0144A94F6/full.webp",
-"https://m.cbhomes.com/p/716/1786795/9807a8EFD4f04bC/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/62CE91784F6a402/full.webp",
-"https://m.cbhomes.com/p/716/1786795/5ab8bAA165ed40d/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/943fe3853389490/full.webp",
-"https://m.cbhomes.com/p/716/1786795/F6110C16e77241b/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/204C883EE53b4aa/full.webp",
-"https://m.cbhomes.com/p/716/1786795/8eFCBAFf4F014C8/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/12473dD5d6994E9/full.webp",
-"https://m.cbhomes.com/p/716/1786795/965213aBF8c8442/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/c878f985599645D/full.webp",
-"https://m.cbhomes.com/p/716/1786795/8f41915A61E5473/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/EcEdDbF2d67e4A1/full.webp",
-"https://m.cbhomes.com/p/716/1786795/d5BD9ce3451442b/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/B338C99d09f9499/full.webp",
-"https://m.cbhomes.com/p/716/1786795/e51577Eb06Ff4c1/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/8fD25A82982B4C6/full.webp",
-"https://m.cbhomes.com/p/716/1786795/5A77E66017A64E5/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/52706Fd1C841437/full.webp",
-"https://m.cbhomes.com/p/716/1786795/a4FC0590ddCb44F/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/dD2352E7ABEE444/full.webp",
-"https://m.cbhomes.com/p/716/1786795/a3E1EBa3297345e/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/44cb7c2258b14B9/full.webp",
-"https://m.cbhomes.com/p/716/1786795/9800528a2647421/full.webp",
-"https://m1.cbhomes.com/p/716/1786795/A707eA2dC929455/full.webp",
-"https://m.cbhomes.com/p/716/1786795/B416556153E7482/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-20",
-"event": "Listed",
-"price": 149900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Looking for a spacious home that offers plenty of room to grow? This is it! A tiled entryway leading to a generously sized living room featuring high ceilings, a decorative fireplace, and ceiling fan. The dedicated dining room offers its own character with a beautiful stone-accented wood-burning fireplace, creating a warm and inviting space for gatherings. The spacious kitchen has ample counter space, accented by a charming coffered ceiling. A convenient main-floor laundry area off the kitchen can accommodate a stackable washer and dryer. Upstairs, you'll find three ample-sized bedrooms and an updated full bath, along with a walk-up attic offering the potential for a fourth bedroom, home office, or additional storage space. Enjoy relaxing outdoors on the covered back porch. Additional features include a fenced in yard, storage shed and an oversized two-car detached garage with a bonus room underneath, perfect for a workshop, hobby space, or extra storage. So much space and potential to make this home your own! New roof 2026, hot water tank 2024, newer sewer line.",
-"broker_last_sale_date": "2017-01-09",
-"broker_last_sale_price": 72000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11565561",
@@ -366533,6 +366534,74 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-21",
 "parid": "0062E00036000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/beechview/2346-fremont-pl/pid_74181188/",
+"broker_checked": "2026-12-21",
+"broker_mls": "1778408",
+"broker_status": "Active",
+"broker_list_date": "2026-10-08",
+"broker_original_price": 145000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 39,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1778408/7fA3527b3F69495/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/B13b4d534152407/full.webp",
+"https://m.cbhomes.com/p/716/1778408/BC3d7EB8D2f34EC/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/Ed88b6D4C0cB4D2/full.webp",
+"https://m.cbhomes.com/p/716/1778408/9fCA01A0e17D4A0/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/902d90A221D0449/full.webp",
+"https://m.cbhomes.com/p/716/1778408/a5faAB25FcBB457/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/e835942EC21c4fb/full.webp",
+"https://m.cbhomes.com/p/716/1778408/7B7Bc5481a594c7/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/4d41D6bf10894c5/full.webp",
+"https://m.cbhomes.com/p/716/1778408/F9F07D3A44634E8/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/C4100cE967DE4A4/full.webp",
+"https://m.cbhomes.com/p/716/1778408/91F735AB82384Da/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/8A7CdC73ADE04e6/full.webp",
+"https://m.cbhomes.com/p/716/1778408/E59EDb66B4B344E/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/9723ee0937534A5/full.webp",
+"https://m.cbhomes.com/p/716/1778408/9820dBAEf47542f/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/EC2559E3C2a948e/full.webp",
+"https://m.cbhomes.com/p/716/1778408/c16B37B7306C4DE/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/3E65c501cB8246D/full.webp",
+"https://m.cbhomes.com/p/716/1778408/A2D015c360D4407/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/b84fB66423744D2/full.webp",
+"https://m.cbhomes.com/p/716/1778408/046338b2532c45B/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/8903f9faD36642f/full.webp",
+"https://m.cbhomes.com/p/716/1778408/27d03E71C4dA499/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/7eB8e3633C224c2/full.webp",
+"https://m.cbhomes.com/p/716/1778408/8AEfE8Dc2c7b4d6/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/c3C61dD2AE1B4ec/full.webp",
+"https://m.cbhomes.com/p/716/1778408/096a1440c00a46F/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/1dcBFE96C1b74e4/full.webp",
+"https://m.cbhomes.com/p/716/1778408/dd9A5D54175f43F/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/86665c4157d8474/full.webp",
+"https://m.cbhomes.com/p/716/1778408/5519508c90fF472/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/Bec19574cE2340E/full.webp",
+"https://m.cbhomes.com/p/716/1778408/7774b5f057C349b/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/F437AC077EaE479/full.webp",
+"https://m.cbhomes.com/p/716/1778408/AEf3854f4c3d494/full.webp",
+"https://m1.cbhomes.com/p/716/1778408/45548496bFcc44d/full.webp",
+"https://m.cbhomes.com/p/716/1778408/1775a332324F4D2/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-08",
+"event": "Listed",
+"price": 145000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-02",
+"event": "Price Reduced",
+"price": 143000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Charming Two-Bedroom Cottage with Great Bones! This home offers plenty of character and a wonderful opportunity to make it your own! Featuring beautiful Southern Longleaf Pine floors, two decorative fireplaces, a semi-updated bathroom, and a Chef's kitchen.... no seriously... the home is owned by a chef and is perfect for your culinary endeavors with friends and family.  Enjoy the covered outdoor porch, perfect for watching the evening sunsets. The large unfinished basement provides abundant storage space and endless possibilities for future use.  2 off street parking spots on the cement driveway in Beechview!!!  A block and half away from the light-rail \"T\".  Never have to find parking downtown or for a Steeler game again!  With a little TLC, this home could truly shine.  Bring your vision and unlock the potential.",
+"broker_last_sale_date": "2008-05-30",
+"broker_last_sale_price": 65000.0,
 "ideal_box": true,
 "municipality": "19th Ward - PITTSBURGH",
 "neighborhood": "11904",
@@ -366676,75 +366745,7 @@
 ],
 "address": "2346 Fremont Pl",
 "list_price": 143000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/beechview/2346-fremont-pl/pid_74181188/",
-"broker_checked": "2026-12-21",
-"broker_mls": "1778408",
-"broker_status": "Active",
-"broker_list_date": "2026-10-08",
-"broker_original_price": 145000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 39,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1778408/7fA3527b3F69495/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/B13b4d534152407/full.webp",
-"https://m.cbhomes.com/p/716/1778408/BC3d7EB8D2f34EC/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/Ed88b6D4C0cB4D2/full.webp",
-"https://m.cbhomes.com/p/716/1778408/9fCA01A0e17D4A0/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/902d90A221D0449/full.webp",
-"https://m.cbhomes.com/p/716/1778408/a5faAB25FcBB457/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/e835942EC21c4fb/full.webp",
-"https://m.cbhomes.com/p/716/1778408/7B7Bc5481a594c7/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/4d41D6bf10894c5/full.webp",
-"https://m.cbhomes.com/p/716/1778408/F9F07D3A44634E8/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/C4100cE967DE4A4/full.webp",
-"https://m.cbhomes.com/p/716/1778408/91F735AB82384Da/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/8A7CdC73ADE04e6/full.webp",
-"https://m.cbhomes.com/p/716/1778408/E59EDb66B4B344E/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/9723ee0937534A5/full.webp",
-"https://m.cbhomes.com/p/716/1778408/9820dBAEf47542f/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/EC2559E3C2a948e/full.webp",
-"https://m.cbhomes.com/p/716/1778408/c16B37B7306C4DE/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/3E65c501cB8246D/full.webp",
-"https://m.cbhomes.com/p/716/1778408/A2D015c360D4407/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/b84fB66423744D2/full.webp",
-"https://m.cbhomes.com/p/716/1778408/046338b2532c45B/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/8903f9faD36642f/full.webp",
-"https://m.cbhomes.com/p/716/1778408/27d03E71C4dA499/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/7eB8e3633C224c2/full.webp",
-"https://m.cbhomes.com/p/716/1778408/8AEfE8Dc2c7b4d6/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/c3C61dD2AE1B4ec/full.webp",
-"https://m.cbhomes.com/p/716/1778408/096a1440c00a46F/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/1dcBFE96C1b74e4/full.webp",
-"https://m.cbhomes.com/p/716/1778408/dd9A5D54175f43F/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/86665c4157d8474/full.webp",
-"https://m.cbhomes.com/p/716/1778408/5519508c90fF472/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/Bec19574cE2340E/full.webp",
-"https://m.cbhomes.com/p/716/1778408/7774b5f057C349b/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/F437AC077EaE479/full.webp",
-"https://m.cbhomes.com/p/716/1778408/AEf3854f4c3d494/full.webp",
-"https://m1.cbhomes.com/p/716/1778408/45548496bFcc44d/full.webp",
-"https://m.cbhomes.com/p/716/1778408/1775a332324F4D2/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-08",
-"event": "Listed",
-"price": 145000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-02",
-"event": "Price Reduced",
-"price": 143000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Charming Two-Bedroom Cottage with Great Bones! This home offers plenty of character and a wonderful opportunity to make it your own! Featuring beautiful Southern Longleaf Pine floors, two decorative fireplaces, a semi-updated bathroom, and a Chef's kitchen.... no seriously... the home is owned by a chef and is perfect for your culinary endeavors with friends and family.  Enjoy the covered outdoor porch, perfect for watching the evening sunsets. The large unfinished basement provides abundant storage space and endless possibilities for future use.  2 off street parking spots on the cement driveway in Beechview!!!  A block and half away from the light-rail \"T\".  Never have to find parking downtown or for a Steeler game again!  With a little TLC, this home could truly shine.  Bring your vision and unlock the potential.",
-"broker_last_sale_date": "2008-05-30",
-"broker_last_sale_price": 65000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11538850",
@@ -366772,6 +366773,71 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-21",
 "parid": "0548F00047000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/north-versailles/522-saint-george-dr/pid_74205233/",
+"broker_checked": "2026-12-21",
+"broker_mls": "1778210",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-10-09",
+"broker_original_price": 210000.0,
+"broker_price_cuts": 3,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 24,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1778210/bd313a288979458/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/45d5dFb59f914f8/full.webp",
+"https://m.cbhomes.com/p/716/1778210/6A77140498514Bf/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/177185FC5BFf4D1/full.webp",
+"https://m.cbhomes.com/p/716/1778210/Ada884F4F7334f7/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/85Efc5086b2f4d4/full.webp",
+"https://m.cbhomes.com/p/716/1778210/66C3bDc4d5e440E/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/CD55a3A05a7d412/full.webp",
+"https://m.cbhomes.com/p/716/1778210/fEaFb231B44d458/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/2f31a887012F43A/full.webp",
+"https://m.cbhomes.com/p/716/1778210/BA2845e84e9C421/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/c70a61C0ABfD445/full.webp",
+"https://m.cbhomes.com/p/716/1778210/cA7DbA8F907F489/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/aD46b21FcB87498/full.webp",
+"https://m.cbhomes.com/p/716/1778210/80B5D815E3284A8/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/D6B6333B1B09496/full.webp",
+"https://m.cbhomes.com/p/716/1778210/B711b6D27aA044C/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/E7054b9FC9c04EC/full.webp",
+"https://m.cbhomes.com/p/716/1778210/40f5fC765992481/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/1BD31B484CC0430/full.webp",
+"https://m.cbhomes.com/p/716/1778210/2C2519d9785e4ED/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/1372a83eF8E34Bd/full.webp",
+"https://m.cbhomes.com/p/716/1778210/FfA48fBF06fa421/full.webp",
+"https://m1.cbhomes.com/p/716/1778210/3366407c40f04e5/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-09",
+"event": "Listed",
+"price": 210000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-02",
+"event": "Price Reduced",
+"price": 199900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-29",
+"event": "Price Reduced",
+"price": 190000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-17",
+"event": "Price Reduced",
+"price": 175000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home to 522 Saint George Drive, tucked away on a low-traffic, no-outlet street in North Versailles! This inviting 3-bedroom, 2-full-bath split-entry home offers comfortable living spaces, timeless charm, and plenty of room to make it your own. Step inside to discover a welcoming living room featuring hardwood floors and a striking stone-accent wall, creating a warm and inviting gathering space. The adjoining dining area offers sliding glass doors leading directly to the spacious elevated deck, making indoor-outdoor entertaining a breeze! The kitchen provides ample cabinetry and workspace, while three nicely sized bedrooms offer flexibility for guests, a home office, or whatever suits your lifestyle. Outside, the fenced backyard provides room to play, garden, entertain, or simply unwind. The expansive deck, complete with a covered seating area, is ready for summer cookouts, morning coffee, and relaxing evenings. With an integral garage, additional lower-level space, and a convenient location to Monroeville shopping and dining, White Oak Park, Kennywood, and convenient access to Route 30 and the Parkway, this home offers a wonderful opportunity to add your personal touches and make it truly yours. Bring your vision and imagine the possibilities!",
+"broker_last_sale_date": "2002-04-29",
+"broker_last_sale_price": 96000.0,
 "ideal_box": false,
 "municipality": "North Versailles",
 "neighborhood": "NORTH VERSAILLES TWP",
@@ -366908,72 +366974,7 @@
 ],
 "address": "522 Saint George Dr",
 "list_price": 175000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/north-versailles/522-saint-george-dr/pid_74205233/",
-"broker_checked": "2026-12-21",
-"broker_mls": "1778210",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-10-09",
-"broker_original_price": 210000.0,
-"broker_price_cuts": 3,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 24,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1778210/bd313a288979458/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/45d5dFb59f914f8/full.webp",
-"https://m.cbhomes.com/p/716/1778210/6A77140498514Bf/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/177185FC5BFf4D1/full.webp",
-"https://m.cbhomes.com/p/716/1778210/Ada884F4F7334f7/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/85Efc5086b2f4d4/full.webp",
-"https://m.cbhomes.com/p/716/1778210/66C3bDc4d5e440E/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/CD55a3A05a7d412/full.webp",
-"https://m.cbhomes.com/p/716/1778210/fEaFb231B44d458/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/2f31a887012F43A/full.webp",
-"https://m.cbhomes.com/p/716/1778210/BA2845e84e9C421/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/c70a61C0ABfD445/full.webp",
-"https://m.cbhomes.com/p/716/1778210/cA7DbA8F907F489/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/aD46b21FcB87498/full.webp",
-"https://m.cbhomes.com/p/716/1778210/80B5D815E3284A8/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/D6B6333B1B09496/full.webp",
-"https://m.cbhomes.com/p/716/1778210/B711b6D27aA044C/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/E7054b9FC9c04EC/full.webp",
-"https://m.cbhomes.com/p/716/1778210/40f5fC765992481/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/1BD31B484CC0430/full.webp",
-"https://m.cbhomes.com/p/716/1778210/2C2519d9785e4ED/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/1372a83eF8E34Bd/full.webp",
-"https://m.cbhomes.com/p/716/1778210/FfA48fBF06fa421/full.webp",
-"https://m1.cbhomes.com/p/716/1778210/3366407c40f04e5/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-09",
-"event": "Listed",
-"price": 210000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-02",
-"event": "Price Reduced",
-"price": 199900.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-29",
-"event": "Price Reduced",
-"price": 190000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-17",
-"event": "Price Reduced",
-"price": 175000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home to 522 Saint George Drive, tucked away on a low-traffic, no-outlet street in North Versailles! This inviting 3-bedroom, 2-full-bath split-entry home offers comfortable living spaces, timeless charm, and plenty of room to make it your own. Step inside to discover a welcoming living room featuring hardwood floors and a striking stone-accent wall, creating a warm and inviting gathering space. The adjoining dining area offers sliding glass doors leading directly to the spacious elevated deck, making indoor-outdoor entertaining a breeze! The kitchen provides ample cabinetry and workspace, while three nicely sized bedrooms offer flexibility for guests, a home office, or whatever suits your lifestyle. Outside, the fenced backyard provides room to play, garden, entertain, or simply unwind. The expansive deck, complete with a covered seating area, is ready for summer cookouts, morning coffee, and relaxing evenings. With an integral garage, additional lower-level space, and a convenient location to Monroeville shopping and dining, White Oak Park, Kennywood, and convenient access to Route 30 and the Parkway, this home offers a wonderful opportunity to add your personal touches and make it truly yours. Bring your vision and imagine the possibilities!",
-"broker_last_sale_date": "2002-04-29",
-"broker_last_sale_price": 96000.0
+"price_drop_total": 0
 },
 {
 "zpid": "11532922",
@@ -367001,6 +367002,50 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-21",
 "parid": "0538S00167000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/147-ange-dr/pid_74551804/",
+"broker_checked": "2026-12-21",
+"broker_mls": "1779893",
+"broker_status": "Active",
+"broker_list_date": "2026-11-02",
+"broker_original_price": 160000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 23,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1779893/8Fd7e4724F4d44e/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/61B8892B868E417/full.webp",
+"https://m.cbhomes.com/p/716/1779893/E8Bcc5757669487/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/126D6d4150Be480/full.webp",
+"https://m.cbhomes.com/p/716/1779893/B3b521E746c4489/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/f770C3F4ff49494/full.webp",
+"https://m.cbhomes.com/p/716/1779893/726dB733B4Ac445/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/F52295Fc0c974f1/full.webp",
+"https://m.cbhomes.com/p/716/1779893/B94216F92E2B405/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/eAC7A7Cf95AB46D/full.webp",
+"https://m.cbhomes.com/p/716/1779893/dF81B17F9D9e43c/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/64f99B5168d24d0/full.webp",
+"https://m.cbhomes.com/p/716/1779893/FB86beBB2b414aa/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/E066C5AA6E374E2/full.webp",
+"https://m.cbhomes.com/p/716/1779893/28ABD10196bC4eC/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/E5A6c8583531488/full.webp",
+"https://m.cbhomes.com/p/716/1779893/07f4A69b72e1400/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/6e0038Ef7B19408/full.webp",
+"https://m.cbhomes.com/p/716/1779893/D1e04f264C9E47f/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/A93ba30Aa0C0413/full.webp",
+"https://m.cbhomes.com/p/716/1779893/344a8aAAAFD94Fa/full.webp",
+"https://m1.cbhomes.com/p/716/1779893/F55E9dbBB302426/full.webp",
+"https://m.cbhomes.com/p/716/1779893/37cd6A18349a453/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-02",
+"event": "Listed",
+"price": 160000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 147 Ange Drive! This beautifully refreshed 3-bedroom home offers a wonderful combination of comfortable living, tasteful updates, and inviting spaces. The updated kitchen and bathroom brings a fresh feel to the home, while the functional layout provides plenty of room to relax and entertain. Downstairs, you'll find a spacious game room offering additional living space with endless possibilities for entertaining, hobbies, or a cozy hangout. Step outside and enjoy the beautiful, fully enclosed backyard - a great space for outdoor gatherings, pets, gardening, or simply unwinding. Conveniently located in an established Penn Hills neighborhood, this home offers easy access to everyday shopping, dining, parks, and local amenities. With its welcoming feel, thoughtful updates, and great indoor and outdoor spaces, this is one you'll want to see!",
 "ideal_box": true,
 "municipality": "Penn Hills",
 "neighborhood": "PENN HILLS TOWNSHIP",
@@ -367014,10 +367059,11 @@
 "homestead": true,
 "area_name": "Penn Hills",
 "sqft_used": 934,
+"rent_zestimate": 1419,
 "hud_rent": 1810,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15235, 3BR $1,810. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1810,
+"rent_source": "Rent Zestimate",
+"rent_est": 1419,
 "county_arv": 189100.0,
 "county_arv_conf": "high",
 "county_arv_comps": 4,
@@ -367156,15 +367202,10 @@
 "mao_flip_60k": 63862,
 "property_tax": 3034,
 "property_tax_note": "Penn Hills Township, 45.97 mills (2026) on $66,000 assessed",
-"brrrr_cash_left": 76120,
 "brrrr_score": 0,
-"refi_terms": "70% LTV, 5yr interest-only, 5 pts @ 6.0%",
-"refi_cash_flow": 205,
-"refi_dscr": 1.7,
-"refi_ok": true,
-"mao_brrrr_0k": 73973,
-"mao_brrrr_15k": 87772,
-"mao_brrrr_30k": 101572,
+"refi_ok": false,
+"refi_cash_flow": 37,
+"refi_terms": "no refi reaches $200/mo (best $37/mo at 60% 5yr interest-only)",
 "offer_price": 144000.0,
 "priority_score": 35,
 "dom_bonus": 0,
@@ -367177,57 +367218,13 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $189,100 (county sales (high confidence); $176,221 by size-adjusted price, $201,949 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $144,000 (90% of $160,000 list); rehab $23,400 (Cosmetic, $25/sqft: county condition average; listed at 85% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $2,160 (buyer's half of 3.0%). At the offer: flip profit $-27,110 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $205/mo, $76,120 left (BRRRR score 0). MAO flip $91,461 / $77,661 / $63,862; MAO BRRRR $73,973 / $87,772 / $101,572. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby). Rent used $1,810/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $189,100 (county sales (high confidence); $176,221 by size-adjusted price, $201,949 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $144,000 (90% of $160,000 list); rehab $23,400 (Cosmetic, $25/sqft: county condition average; listed at 85% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $2,160 (buyer's half of 3.0%). At the offer: flip profit $-27,110 (flip score 0); BRRRR: no refi reaches $200/mo (best $37/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $91,461 / $77,661 / $63,862; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby). Rent used $1,419/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
 "address": "147 Ange Dr",
 "list_price": 160000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/147-ange-dr/pid_74551804/",
-"broker_checked": "2026-12-21",
-"broker_mls": "1779893",
-"broker_status": "Active",
-"broker_list_date": "2026-11-02",
-"broker_original_price": 160000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 23,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1779893/8Fd7e4724F4d44e/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/61B8892B868E417/full.webp",
-"https://m.cbhomes.com/p/716/1779893/E8Bcc5757669487/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/126D6d4150Be480/full.webp",
-"https://m.cbhomes.com/p/716/1779893/B3b521E746c4489/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/f770C3F4ff49494/full.webp",
-"https://m.cbhomes.com/p/716/1779893/726dB733B4Ac445/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/F52295Fc0c974f1/full.webp",
-"https://m.cbhomes.com/p/716/1779893/B94216F92E2B405/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/eAC7A7Cf95AB46D/full.webp",
-"https://m.cbhomes.com/p/716/1779893/dF81B17F9D9e43c/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/64f99B5168d24d0/full.webp",
-"https://m.cbhomes.com/p/716/1779893/FB86beBB2b414aa/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/E066C5AA6E374E2/full.webp",
-"https://m.cbhomes.com/p/716/1779893/28ABD10196bC4eC/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/E5A6c8583531488/full.webp",
-"https://m.cbhomes.com/p/716/1779893/07f4A69b72e1400/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/6e0038Ef7B19408/full.webp",
-"https://m.cbhomes.com/p/716/1779893/D1e04f264C9E47f/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/A93ba30Aa0C0413/full.webp",
-"https://m.cbhomes.com/p/716/1779893/344a8aAAAFD94Fa/full.webp",
-"https://m1.cbhomes.com/p/716/1779893/F55E9dbBB302426/full.webp",
-"https://m.cbhomes.com/p/716/1779893/37cd6A18349a453/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-02",
-"event": "Listed",
-"price": 160000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 147 Ange Drive! This beautifully refreshed 3-bedroom home offers a wonderful combination of comfortable living, tasteful updates, and inviting spaces. The updated kitchen and bathroom brings a fresh feel to the home, while the functional layout provides plenty of room to relax and entertain. Downstairs, you'll find a spacious game room offering additional living space with endless possibilities for entertaining, hobbies, or a cozy hangout. Step outside and enjoy the beautiful, fully enclosed backyard - a great space for outdoor gatherings, pets, gardening, or simply unwinding. Conveniently located in an established Penn Hills neighborhood, this home offers easy access to everyday shopping, dining, parks, and local amenities. With its welcoming feel, thoughtful updates, and great indoor and outdoor spaces, this is one you'll want to see!"
+"price_drop_total": 0
 },
 {
 "zpid": "11387485",
@@ -367255,6 +367252,75 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-21",
 "parid": "0023C00076000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1701-meadville-st/pid_74173390/",
+"broker_checked": "2026-12-21",
+"broker_mls": "1778378",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-10-08",
+"broker_original_price": 222000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 50,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1778378/73E481aC70474EA/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/BA2eB0a0676b4D9/full.webp",
+"https://m.cbhomes.com/p/716/1778378/AcA28A133f45436/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/e89358eb86f74d3/full.webp",
+"https://m.cbhomes.com/p/716/1778378/5739e5c4Ac50460/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/bcCB47ac7B9C4f7/full.webp",
+"https://m.cbhomes.com/p/716/1778378/1d5bb18131a44d9/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/0101e8eD683f42b/full.webp",
+"https://m.cbhomes.com/p/716/1778378/30Fa24e9391F4eA/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/12aE1C12bb5d478/full.webp",
+"https://m.cbhomes.com/p/716/1778378/c0e01B11ef314b0/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/bA058562Af6943d/full.webp",
+"https://m.cbhomes.com/p/716/1778378/fb4455fA16494B1/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/eD4A9258d11A4Cb/full.webp",
+"https://m.cbhomes.com/p/716/1778378/b60f7422940C4c0/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/1e8197c95Ab04Ff/full.webp",
+"https://m.cbhomes.com/p/716/1778378/bB36Df32e560431/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/34337b49A82c43c/full.webp",
+"https://m.cbhomes.com/p/716/1778378/8547d837DaCD4D7/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/b1CC45a58f3D4AF/full.webp",
+"https://m.cbhomes.com/p/716/1778378/7Ec3b1fB737e422/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/592393c64A6B4f4/full.webp",
+"https://m.cbhomes.com/p/716/1778378/7eD22996769d4E2/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/5cD5a0f8EFC2406/full.webp",
+"https://m.cbhomes.com/p/716/1778378/6b861365b8D04d3/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/6bCe49cDf2dd4A8/full.webp",
+"https://m.cbhomes.com/p/716/1778378/9eE4c6a0bD174C0/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/b55a8b3C960149A/full.webp",
+"https://m.cbhomes.com/p/716/1778378/e2094de8966647e/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/477FB7c6d53d440/full.webp",
+"https://m.cbhomes.com/p/716/1778378/91f2F74240224eb/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/2C9A32965064479/full.webp",
+"https://m.cbhomes.com/p/716/1778378/F48577298e904E1/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/0Ee171c9B5994A6/full.webp",
+"https://m.cbhomes.com/p/716/1778378/42EC020f48D9415/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/811B06960D71481/full.webp",
+"https://m.cbhomes.com/p/716/1778378/24237aAA9b87403/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/738a265FE01246B/full.webp",
+"https://m.cbhomes.com/p/716/1778378/8b4F172156e84Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1778378/2AdA6BaAaCE6424/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-08",
+"event": "Listed",
+"price": 222000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-18",
+"event": "Price Reduced",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "IINCREDIBLE OPPORTUNITY TO BRING A BEAUTIFULLY RENOVATED THREE-STORY HOME BACK TO LIFE WITH 4 BEDROOMS, 4.5 BATHROOMS AND EXCEPTIONAL LIVING SPACE! This home was extensively renovated with stylish, modern finishes and a smart, thoughtfully designed floor plan before a pipe break caused water damage to parts of the house. Now it's ready for an investor or buyer with vision to put it back together and enjoy everything it has to offer. With each bedroom featuring its own private full bathroom, two kitchens, expansive entertaining areas, outdoor decks and off-street parking, the possibilities are outstanding! Here's what you need to know: the water-line break affected portions of the lower level, the entry and some of the upstairs hallway areas. Repairs and renovations are needed in those spaces, but the layout, the generous room sizes and the design of the previous renovation are all still here. Rather than starting from scratch, you'll be restoring a home that was already planned and finished with care. Step through the entry into a spacious, open-concept main level made for both everyday living and entertaining. The generous living room is anchored by a beautiful decorative fireplace, and the dining area flows right into the remodeled kitchen. The open layout gives a wonderful sense of space, with plenty of room to gather, dine and entertain. A convenient powder room completes the main level. Upstairs, the second floor offers two generously sized bedrooms, each with its own private full bathroom, offering comfort and privacy you rarely find in a traditional home. A hallway laundry area adds everyday convenience to this level. The entire third floor is an impressive primary suite and a true private retreat. This spacious level features a sitting room or den, generous closet space and a beautifully designed ensuite bathroom. The combination of living space and privacy makes this one of the home's most distinctive features. The lower level adds even more possibilities, with a fourth bedroom and its own private full bathroom, a second kitchen, a sitting or recreation area, additional laundry and mechanical space. With its flexible layout and direct access to the backyard, once restored this level offers valuable additional living and entertaining space. Outdoor living is another highlight, with beautiful rear decks that extend your entertaining space outside. The fenced backyard adds more room to enjoy, and off-street parking adds everyday convenience. Located just minutes from Pittsburgh's North Shore, the property offers easy access to dining, entertainment, sporting venues and the city. AN EXCEPTIONAL OPPORTUNITY TO PUT THIS IMPRESSIVE HOME BACK TOGETHER AND MAKE IT SHINE AGAIN! Four bedrooms each with a private bath, multiple living and entertaining areas, two kitchens, outdoor decks and off-street parking, the space and the floor plan are already in place. Previously used as a short-term rental, the home's versatile layout also offers possibilities for future investment use, subject to applicable requirements. Bring your vision, finish the restoration and make this remarkable property yours!",
+"broker_last_sale_date": "2021-11-02",
+"broker_last_sale_price": 115000.0,
 "ideal_box": false,
 "municipality": "25th Ward - PITTSBURGH",
 "neighborhood": "WARD 25",
@@ -367268,10 +367334,11 @@
 "homestead": false,
 "area_name": "Pittsburgh: Fineview",
 "sqft_used": 1998,
+"rent_comp": 2600,
 "hud_rent": 2020,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15214, 4BR $2,020. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2020,
+"rent_source": "Zillow nearby rentals (no Rent Zestimate)",
+"rent_est": 2600,
 "county_arv": 405300.0,
 "county_arv_conf": "low",
 "county_arv_comps": 8,
@@ -367396,10 +367463,15 @@
 "mao_flip_60k": 125304,
 "property_tax": 2318,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $87,300 assessed",
+"brrrr_cash_left": 86273,
 "brrrr_score": 0,
-"refi_ok": false,
-"refi_cash_flow": 34,
-"refi_terms": "no refi reaches $200/mo (best $34/mo at 60% 5yr interest-only)",
+"refi_terms": "70% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 209,
+"refi_dscr": 1.61,
+"refi_ok": true,
+"mao_brrrr_0k": 101256,
+"mao_brrrr_15k": 114929,
+"mao_brrrr_30k": 128603,
 "offer_price": 179900.0,
 "priority_score": 6,
 "dom_bonus": 0,
@@ -367412,7 +367484,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $344,500 (county sales x 85% (low confidence); $464,356 by size-adjusted price, $346,274 by price/assessed (70% percentile of 8 similar sales within 1 mi, 18 months (no flips nearby), median 0.5 mi away); low confidence: no flips of a similar house within 2 miles). Offer $179,900 (90% of $199,900 list); rehab $89,900 (Medium, $45/sqft: county condition good; built 1895) + $10,000 contingency; closing $2,500 + transfer tax $4,498 (buyer's half of 5.0%). At the offer: flip profit $108 (flip score 0); BRRRR: no refi reaches $200/mo (best $34/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $152,651 / $138,977 / $125,304; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 6/20. Rent used $2,020/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $344,500 (county sales x 85% (low confidence); $464,356 by size-adjusted price, $346,274 by price/assessed (70% percentile of 8 similar sales within 1 mi, 18 months (no flips nearby), median 0.5 mi away); low confidence: no flips of a similar house within 2 miles). Offer $179,900 (90% of $199,900 list); rehab $89,900 (Medium, $45/sqft: county condition good; built 1895) + $10,000 contingency; closing $2,500 + transfer tax $4,498 (buyer's half of 5.0%). At the offer: flip profit $108 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 4 pts @ 6.2%, $209/mo, $86,273 left (BRRRR score 0). MAO flip $152,651 / $138,977 / $125,304; MAO BRRRR $101,256 / $114,929 / $128,603. Points: BRRRR 0/45, flip 0/35, confidence 6/20. Rent used $2,600/mo: Zillow nearby rentals (no Rent Zestimate).",
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 6,
@@ -367428,76 +367500,7 @@
 ],
 "address": "1701 Meadville St",
 "list_price": 199900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1701-meadville-st/pid_74173390/",
-"broker_checked": "2026-12-21",
-"broker_mls": "1778378",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-10-08",
-"broker_original_price": 222000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 50,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1778378/73E481aC70474EA/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/BA2eB0a0676b4D9/full.webp",
-"https://m.cbhomes.com/p/716/1778378/AcA28A133f45436/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/e89358eb86f74d3/full.webp",
-"https://m.cbhomes.com/p/716/1778378/5739e5c4Ac50460/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/bcCB47ac7B9C4f7/full.webp",
-"https://m.cbhomes.com/p/716/1778378/1d5bb18131a44d9/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/0101e8eD683f42b/full.webp",
-"https://m.cbhomes.com/p/716/1778378/30Fa24e9391F4eA/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/12aE1C12bb5d478/full.webp",
-"https://m.cbhomes.com/p/716/1778378/c0e01B11ef314b0/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/bA058562Af6943d/full.webp",
-"https://m.cbhomes.com/p/716/1778378/fb4455fA16494B1/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/eD4A9258d11A4Cb/full.webp",
-"https://m.cbhomes.com/p/716/1778378/b60f7422940C4c0/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/1e8197c95Ab04Ff/full.webp",
-"https://m.cbhomes.com/p/716/1778378/bB36Df32e560431/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/34337b49A82c43c/full.webp",
-"https://m.cbhomes.com/p/716/1778378/8547d837DaCD4D7/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/b1CC45a58f3D4AF/full.webp",
-"https://m.cbhomes.com/p/716/1778378/7Ec3b1fB737e422/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/592393c64A6B4f4/full.webp",
-"https://m.cbhomes.com/p/716/1778378/7eD22996769d4E2/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/5cD5a0f8EFC2406/full.webp",
-"https://m.cbhomes.com/p/716/1778378/6b861365b8D04d3/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/6bCe49cDf2dd4A8/full.webp",
-"https://m.cbhomes.com/p/716/1778378/9eE4c6a0bD174C0/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/b55a8b3C960149A/full.webp",
-"https://m.cbhomes.com/p/716/1778378/e2094de8966647e/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/477FB7c6d53d440/full.webp",
-"https://m.cbhomes.com/p/716/1778378/91f2F74240224eb/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/2C9A32965064479/full.webp",
-"https://m.cbhomes.com/p/716/1778378/F48577298e904E1/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/0Ee171c9B5994A6/full.webp",
-"https://m.cbhomes.com/p/716/1778378/42EC020f48D9415/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/811B06960D71481/full.webp",
-"https://m.cbhomes.com/p/716/1778378/24237aAA9b87403/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/738a265FE01246B/full.webp",
-"https://m.cbhomes.com/p/716/1778378/8b4F172156e84Bc/full.webp",
-"https://m1.cbhomes.com/p/716/1778378/2AdA6BaAaCE6424/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-08",
-"event": "Listed",
-"price": 222000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-18",
-"event": "Price Reduced",
-"price": 199900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "IINCREDIBLE OPPORTUNITY TO BRING A BEAUTIFULLY RENOVATED THREE-STORY HOME BACK TO LIFE WITH 4 BEDROOMS, 4.5 BATHROOMS AND EXCEPTIONAL LIVING SPACE! This home was extensively renovated with stylish, modern finishes and a smart, thoughtfully designed floor plan before a pipe break caused water damage to parts of the house. Now it's ready for an investor or buyer with vision to put it back together and enjoy everything it has to offer. With each bedroom featuring its own private full bathroom, two kitchens, expansive entertaining areas, outdoor decks and off-street parking, the possibilities are outstanding! Here's what you need to know: the water-line break affected portions of the lower level, the entry and some of the upstairs hallway areas. Repairs and renovations are needed in those spaces, but the layout, the generous room sizes and the design of the previous renovation are all still here. Rather than starting from scratch, you'll be restoring a home that was already planned and finished with care. Step through the entry into a spacious, open-concept main level made for both everyday living and entertaining. The generous living room is anchored by a beautiful decorative fireplace, and the dining area flows right into the remodeled kitchen. The open layout gives a wonderful sense of space, with plenty of room to gather, dine and entertain. A convenient powder room completes the main level. Upstairs, the second floor offers two generously sized bedrooms, each with its own private full bathroom, offering comfort and privacy you rarely find in a traditional home. A hallway laundry area adds everyday convenience to this level. The entire third floor is an impressive primary suite and a true private retreat. This spacious level features a sitting room or den, generous closet space and a beautifully designed ensuite bathroom. The combination of living space and privacy makes this one of the home's most distinctive features. The lower level adds even more possibilities, with a fourth bedroom and its own private full bathroom, a second kitchen, a sitting or recreation area, additional laundry and mechanical space. With its flexible layout and direct access to the backyard, once restored this level offers valuable additional living and entertaining space. Outdoor living is another highlight, with beautiful rear decks that extend your entertaining space outside. The fenced backyard adds more room to enjoy, and off-street parking adds everyday convenience. Located just minutes from Pittsburgh's North Shore, the property offers easy access to dining, entertainment, sporting venues and the city. AN EXCEPTIONAL OPPORTUNITY TO PUT THIS IMPRESSIVE HOME BACK TOGETHER AND MAKE IT SHINE AGAIN! Four bedrooms each with a private bath, multiple living and entertaining areas, two kitchens, outdoor decks and off-street parking, the space and the floor plan are already in place. Previously used as a short-term rental, the home's versatile layout also offers possibilities for future investment use, subject to applicable requirements. Bring your vision, finish the restoration and make this remarkable property yours!",
-"broker_last_sale_date": "2021-11-02",
-"broker_last_sale_price": 115000.0
+"price_drop_total": 0
 }
 ]
 }

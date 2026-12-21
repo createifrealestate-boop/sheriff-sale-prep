@@ -3837,5 +3837,53 @@
 "comp_rent": null,
 "date": "2026-12-20",
 "note": null
+},
+"11387485": {
+"rent": null,
+"comp_rent": 2600,
+"date": "2026-12-21",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"11532922": {
+"rent": 1419,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11598773": {
+"rent": 1114,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11453517": {
+"rent": 1506,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11417921": {
+"rent": 1401,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11307336": {
+"rent": 1471,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11255128": {
+"rent": 1437,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
+},
+"11501725": {
+"rent": 955,
+"comp_rent": null,
+"date": "2026-12-21",
+"note": null
 }
 }
