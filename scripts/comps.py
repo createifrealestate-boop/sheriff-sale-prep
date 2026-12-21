@@ -289,13 +289,17 @@ def sale_descriptions(C, today):
 def condition_factors(C, descs=None):
     """Renovated (flip resale) and distressed (as-is buy that got flipped) vs an average valid sale, as ratios of
     price/assessed within the same assessor neighborhood, then the county median of those ratios.
-    High-end renovation and needs work (Dec 21, for the CRM's five condition levels): valid sales whose MLS description
-    reads that way (desc_hint), same within-neighborhood ratio, relative to the flip resales (standard renovation).
+    Needs work (Dec 21, for the CRM's five condition levels): valid sales whose MLS description reads that way
+    (desc_hint), same within-neighborhood ratio, relative to the flip resales (standard renovation).
+    High-end renovation: flips only, flip resales whose description reads high-end against the other flip resales
+    (Yomi, Dec 21: across all sales the high-end words mostly marked houses already assessed high, which came out at
+    0.96). Kept only above 1.00: at or below it, or with fewer than MIN_LEVEL_N high-end flips, it is null and the
+    CRM leaves those comps unadjusted and out of the top 5. high_end_measured / n_high_end show what was found.
     Null when fewer than MIN_LEVEL_N such sales: the CRM then gives those comps no condition adjustment."""
     descs = descs or {}
     flips = {(f["pid"], f["sale_d"]) for f in C.flips}
     buys = {(f["pid"], f["buy_d"]) for f in C.flips}
-    nb = defaultdict(lambda: {"all": [], "reno": [], "asis": [], "high_end": [], "needs_work": []})
+    nb = defaultdict(lambda: {"all": [], "reno": [], "asis": [], "reno_high": [], "reno_std": [], "needs_work": []})
     for pid, d, price, desc in C.S:
         p = C.P[pid]
         if not p["fmv"] or p["fmv"] < 15000 or p["units"] != 1 or price < 3000:
@@ -303,14 +307,16 @@ def condition_factors(C, descs=None):
         r = price / p["fmv"]
         if (pid, d) in flips:
             nb[p["nb"]]["reno"].append(r)
+            if (pid, d) in descs:
+                nb[p["nb"]]["reno_high" if desc_hint(descs[(pid, d)]) == "high_end" else "reno_std"].append(r)
         elif (pid, d) in buys:
             nb[p["nb"]]["asis"].append(r)
         elif desc in VALID and price >= 20000:
             nb[p["nb"]]["all"].append(r)
         lvl = desc_hint(descs.get((pid, d))) if (pid, d) in descs else None
-        if lvl in ("high_end", "needs_work") and (desc in VALID or (pid, d) in flips or (pid, d) in buys) and price >= 20000:
+        if lvl == "needs_work" and (desc in VALID or (pid, d) in flips or (pid, d) in buys) and price >= 20000:
             nb[p["nb"]][lvl].append(r)
-    reno, asis, lv = [], [], {"high_end": [], "needs_work": []}
+    reno, asis, lv = [], [], {"reno_high": [], "reno_std": [], "needs_work": []}
     for g in nb.values():
         if len(g["all"]) < 8:
             continue
@@ -324,9 +330,14 @@ def condition_factors(C, descs=None):
     ap = st.median(asis) if len(asis) > 30 else 0.55
     out = {"renovated": 1.0, "average": round(1 / rp, 3), "distressed": round(ap / rp, 3),
            "n_reno": len(reno), "n_asis": len(asis)}
-    for k, xs in lv.items():
-        out[k] = round(st.median(xs) / rp, 3) if len(xs) >= MIN_LEVEL_N else None
-        out[f"n_{k}"] = len(xs)
+    nw = lv["needs_work"]
+    out["needs_work"] = round(st.median(nw) / rp, 3) if len(nw) >= MIN_LEVEL_N else None
+    out["n_needs_work"] = len(nw)
+    hi, std = lv["reno_high"], lv["reno_std"]
+    he = round(st.median(hi) / st.median(std), 3) if len(hi) >= MIN_LEVEL_N and len(std) >= MIN_LEVEL_N else None
+    out["high_end_measured"] = he
+    out["high_end"] = he if he is not None and he > 1.0 else None
+    out["n_high_end"], out["n_high_end_vs"] = len(hi), len(std)
     return out
 
 
