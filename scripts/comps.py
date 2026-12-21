@@ -23,7 +23,8 @@ Model (state/comps/model.json, committed): numbers the page uses for per-comp ad
     capped (CAPS) because rehabs add baths, so the regression still carries some renovation premium.
   - size exponent (county.py's fitted b, as in ARV v2).
   - condition factors: median within-neighborhood price/assessed of flip resales (renovated) and of as-is buys
-    (distressed) vs all valid sales (average).
+    (distressed) vs all valid sales (average); high-end renovation and needs work from sales whose MLS description
+    reads that way (null until MIN_LEVEL_N such sales).
 
 Usage: python3 scripts/comps.py            (needs cache/county.pkl.gz version 2: python3 scripts/county.py build)
 """
@@ -226,12 +227,75 @@ def dollars(c, med):
     return out
 
 
-def condition_factors(C):
+# Condition from the MLS description, checked worst first. Twin of DESC_HINTS in the CRM (src/lib/comps.js and
+# base44/functions/queryComps/entry.ts): keep all three the same.
+DESC_HINTS = [
+    ("distressed", re.compile(r"investor special|contractor special|\bgut\b|gutted|cash (buyers? )?only|not habitable|uninhabitable|fire damage|structural (issue|damage|problem)|needs (a )?(complete|full|total) (rehab|renovation)|sold (strictly )?as[- ]is")),
+    ("needs_work", re.compile(r"\btlc\b|needs (some )?(work|updating|updates|love)|handyman|fixer|bring your (ideas|vision)|cosmetic updates|sweat equity|update to your taste")),
+    ("high_end", re.compile(r"\bhigh[- ]end\b|custom[- ]built|designer (finishes|kitchen)|chef'?s kitchen|spa[- ]like|heated floors|wine (fridge|cellar)|luxury(?! vinyl| plank| lvp)")),
+    ("renovated", re.compile(r"(fully|completely|totally|newly|beautifully|recently) (renovated|remodeled|updated|rehabbed)|renovated throughout|new kitchen|new (bath|bathroom)s?\b|quartz|granite|luxury vinyl|\blvp\b|move[- ]in ready|turn[- ]?key")),
+]
+MIN_LEVEL_N = 30          # sales needed before a description-based level gets a factor (else null: not measured)
+
+
+def desc_hint(text):
+    t = (text or "").lower()
+    for lvl, rx in DESC_HINTS:
+        if rx.search(t):
+            return lvl
+    return None
+
+
+def sale_descriptions(C, today):
+    """(parcel, county sale date) -> MLS description, for county sales the broker sweep saw sold (same parcel, deed
+    45 days before to 150 days after the MLS sold date, price within 15%, as in broker_rows)."""
+    descs = {}
+    pf, lf = SWEEP / "photos.jsonl", SWEEP / "listings.jsonl"
+    if not pf.exists() or not lf.exists():
+        return descs
+    text = {}
+    for line in open(pf):
+        if line.strip():
+            r = json.loads(line)
+            t = r.get("description") or r.get("desc")
+            if t:
+                text[r["pid"]] = t
+    sales = defaultdict(list)
+    for pid, d, price, _ in C.S:
+        sales[pid].append((d, price))
+    for line in open(lf):
+        r = json.loads(line)
+        t = text.get(r["pid"])
+        if not t:
+            continue
+        log = r.get("log") or []
+        if ((log[-1]["s"] if log else "") or "") != "Sold":
+            continue
+        f = facts(r, today.isoformat())
+        sp, sd = f.get("sold_price"), f.get("sold_date")
+        if not sp or not sd:
+            continue
+        pid = C.match(r.get("line1"), (r.get("zip") or "")[:5])
+        if not pid:
+            continue
+        sd = dt.date.fromisoformat(sd)
+        for d, price in sales.get(pid, []):
+            if -45 <= (d - sd).days <= 150 and abs(price - sp) <= 0.15 * sp:
+                descs[(pid, d)] = t
+                break
+    return descs
+
+
+def condition_factors(C, descs=None):
     """Renovated (flip resale) and distressed (as-is buy that got flipped) vs an average valid sale, as ratios of
-    price/assessed within the same assessor neighborhood, then the county median of those ratios."""
+    price/assessed within the same assessor neighborhood, then the county median of those ratios.
+    High-end renovation and needs work (Dec 21, for the CRM's five condition levels): valid sales whose MLS description
+    reads that way (desc_hint), same within-neighborhood ratio, relative to the flip resales (standard renovation).
+    Null when fewer than MIN_LEVEL_N such sales: the CRM then gives those comps no condition adjustment."""
+    descs = descs or {}
     flips = {(f["pid"], f["sale_d"]) for f in C.flips}
     buys = {(f["pid"], f["buy_d"]) for f in C.flips}
-    nb = defaultdict(lambda: {"all": [], "reno": [], "asis": []})
+    nb = defaultdict(lambda: {"all": [], "reno": [], "asis": [], "high_end": [], "needs_work": []})
     for pid, d, price, desc in C.S:
         p = C.P[pid]
         if not p["fmv"] or p["fmv"] < 15000 or p["units"] != 1 or price < 3000:
@@ -243,18 +307,27 @@ def condition_factors(C):
             nb[p["nb"]]["asis"].append(r)
         elif desc in VALID and price >= 20000:
             nb[p["nb"]]["all"].append(r)
-    reno, asis = [], []
+        lvl = desc_hint(descs.get((pid, d))) if (pid, d) in descs else None
+        if lvl in ("high_end", "needs_work") and (desc in VALID or (pid, d) in flips or (pid, d) in buys) and price >= 20000:
+            nb[p["nb"]][lvl].append(r)
+    reno, asis, lv = [], [], {"high_end": [], "needs_work": []}
     for g in nb.values():
         if len(g["all"]) < 8:
             continue
         m = st.median(g["all"])
         reno += [x / m for x in g["reno"]]
         asis += [x / m for x in g["asis"]]
+        for k in lv:
+            lv[k] += [x / m for x in g[k]]
     # factor = price of a house in that condition relative to a renovated one
     rp = st.median(reno) if len(reno) > 30 else 1.35
     ap = st.median(asis) if len(asis) > 30 else 0.55
-    return {"renovated": 1.0, "average": round(1 / rp, 3), "distressed": round(ap / rp, 3),
-            "n_reno": len(reno), "n_asis": len(asis)}
+    out = {"renovated": 1.0, "average": round(1 / rp, 3), "distressed": round(ap / rp, 3),
+           "n_reno": len(reno), "n_asis": len(asis)}
+    for k, xs in lv.items():
+        out[k] = round(st.median(xs) / rp, 3) if len(xs) >= MIN_LEVEL_N else None
+        out[f"n_{k}"] = len(xs)
+    return out
 
 
 # ------------------------------------------------------------------ rows
@@ -409,7 +482,7 @@ def main():
     cty, areas = hedonic(C, idx, idx_last)
     model = {"run_date": today.isoformat(), "county_data": C.built, "size_exp": C.size_exp,
              "time_index": idx, "time_index_month": idx_last, "time_index_n": idx_n, "county": cty, "areas": areas,
-             "condition": condition_factors(C),
+             "condition": condition_factors(C, sale_descriptions(C, today)),
              "counts": {"rows": len(out), "county_deeds": n_county, **stats,
                         "sold": sum(r["status"] == "sold" for r in out), "active": sum(r["status"] == "active" for r in out),
                         "pending": sum(r["status"] == "pending" for r in out), "with_photos": sum(r["has_photos"] for r in out)}}
