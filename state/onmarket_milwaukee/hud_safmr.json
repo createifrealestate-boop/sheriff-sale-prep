@@ -1,0 +1,16 @@
+{
+"fy": 2027,
+"built": "2026-12-22",
+"source": "HUD User API via CRM hudSafmrTable",
+"area": "Milwaukee-Waukesha, WI MSA",
+"cbsa": "METRO33340M33340",
+"metro": [
+985,
+1060,
+1263,
+1553,
+1664
+],
+"note": "HUD Small Area Fair Market Rents: gross rent (incl. utilities) by ZIP for 0-4 bedrooms.",
+"zips": {}
+}
