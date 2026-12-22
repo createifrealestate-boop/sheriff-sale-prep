@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import market  # noqa: E402
 
 OUT = market.STATE_DIR / "hud_safmr.json"
+FILE = market.ROOT / "reference" / "hud_safmr_fy2027.json"  # HUD's yearly SAFMR file: every metro ZIP, not only HUD's SAFMR areas
 METRO = market.M["hud_metro"]
 URL = os.environ.get("CRM_HUD_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/hudSafmrTable"
 
@@ -42,6 +43,12 @@ def main():
         return
     zips = {z: v for z, v in (d.get("zips") or {}).items() if len(v) == 5 and all(v)}
     metro = d.get("metro") if len(d.get("metro") or []) == 5 and all(d["metro"]) else None
+    source = "HUD User API via CRM hudSafmrTable"
+    ref = json.load(open(FILE)) if FILE.exists() else {}
+    fz = ((ref.get("areas") or {}).get(d.get("cbsa")) or {}).get("zips") or {}
+    if len(zips) < market.M.get("hud_min_zips", 30) and fz and str(ref.get("fy")) == str(d.get("year") or ref.get("fy")):
+        # the API gives only a metro-wide table for areas that aren't HUD SAFMR areas; HUD's yearly file still has their ZIPs
+        zips, source = fz, f"{ref.get('source')} (metro table from the HUD User API)"
     if len(zips) < market.M.get("hud_min_zips", 30) and "hud_min_zips" in market.M and metro and str(d.get("smallarea_status")) != "1":
         zips = {}  # HUD publishes this metro as one table (no ZIP rents): keep the metro rents
     elif len(zips) < market.M.get("hud_min_zips", 30):
@@ -49,7 +56,7 @@ def main():
               f"keeping FY{have.get('fy', 'none')}")
         return
     fy = d.get("year") or (today.year + 1 if today.month >= 10 else today.year)  # HUD's year starts Oct 1
-    json.dump({"fy": fy, "built": today.isoformat(), "source": "HUD User API via CRM hudSafmrTable",
+    json.dump({"fy": fy, "built": today.isoformat(), "source": source,
                "area": d.get("area_name"), "cbsa": d.get("cbsa"), "metro": d.get("metro"),
                "note": "HUD Small Area Fair Market Rents: gross rent (incl. utilities) by ZIP for 0-4 bedrooms.",
                "zips": dict(sorted(zips.items()))}, open(OUT, "w"), indent=0)
