@@ -51,10 +51,20 @@ def main():
     munis, rel = get("060")
     tracts, _ = get("140")
     year = rel
+    p = ROOT / "reference" / "acs_allegheny.json"
+    old = json.load(open(p)) if p.exists() else {}
+    if rel and f"US Census {rel} " in old.get("source", ""):
+        return print(f"No new release: still {rel}")
+    if not rel or len(munis) < 120 or len(tracts) < 350:
+        raise SystemExit(f"Census answer looks incomplete ({rel!r}, {len(munis)} municipalities, {len(tracts)} tracts); nothing changed")
+    # a release that lost whole columns (or came as 1-year data for big places only) must not replace a good file
+    for k in ("rent_median", "value_median", "income_median", "poverty"):
+        a, b = (sum(r.get(k) is not None for r in d.values()) for d in (old.get("munis", {}), munis))
+        if b < 0.9 * a:
+            raise SystemExit(f"Census {rel}: {k} filled for {b} municipalities, was {a}; nothing changed")
     out = {"source": f"US Census {rel} via Census Reporter (api.censusreporter.org)", "built": dt.date.today().isoformat(),
            "note": "Gross rent includes utilities; all renters, not only recent movers, so it runs below asking rents.",
            "munis": munis, "tracts": tracts}
-    p = ROOT / "reference" / "acs_allegheny.json"
     json.dump(out, open(p, "w"), indent=0)
     print(f"ACS {year}: {len(munis)} municipalities, {len(tracts)} tracts -> {p}")
 

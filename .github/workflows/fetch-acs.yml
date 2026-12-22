@@ -1,6 +1,9 @@
 name: Fetch Census ACS (Allegheny)
-# One-off / yearly: Census ACS 5-year rent, value, income, tenure by municipality and tract -> reference/acs_allegheny.json
+# Checked on the 2nd of each month (the area model runs on the 3rd); saves only when the yearly release is new.
+# Census ACS 5-year rent, value, income, tenure by municipality and tract -> reference/acs_allegheny.json
 on:
+  schedule:
+    - cron: "23 9 2 * *"
   workflow_dispatch:
 permissions:
   contents: write
