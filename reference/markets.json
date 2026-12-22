@@ -7,7 +7,7 @@
  },
  "milwaukee": {
   "label": "Milwaukee", "state": "WI", "folder": "onmarket_milwaukee", "scope": "milwaukee", "region": "Milwaukee, WI",
-  "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "broker_state": "wi",
+  "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "hud_min_zips": 5, "broker_state": "wi",
   "property_tax": {"per_1000": 20.80, "note": "City of Milwaukee net combined rate on the December 2025 bills ($20.80 per $1,000), on the 2026 assessment. Update when the December 2026 rate is published."},
   "transfer_tax_rate": 0,
   "_transfer_tax_note": "Wisconsin's transfer fee is paid by the seller, so the buyer pays none.",
