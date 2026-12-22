@@ -67,9 +67,10 @@
 "2026-12-22T0412.json",
 "2026-12-22T1311.json",
 "2026-12-22T1438.json",
-"2026-12-22T1611.json"
+"2026-12-22T1611.json",
+"2026-12-22T1738.json"
 ],
-"updated_at": "2026-12-22T16:12:09+00:00",
+"updated_at": "2026-12-22T17:38:38+00:00",
 "county_data": "2026-12-21"
 },
 "deals": {
@@ -2830,6 +2831,48 @@
 ],
 "photo_urls": [],
 "last_news": "2026-12-21"
+},
+"ws:logan-koch:rochester-township:3:x": {
+"key": "ws:logan-koch:rochester-township:3:x",
+"first_seen": "2026-12-22",
+"sources": [
+{
+"wholesaler": "Logan Koch",
+"sender": "logan@logankochpgh.com",
+"date": "2026-12-22",
+"subject": "Rochester BRRRR",
+"message_id": "1a29e987ccaefefb",
+"status": "coming_soon",
+"price": 69900.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 145000.0,
+"rehab": 30000.0,
+"rent": 1400.0,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://www.reiagenthq.com/api/l/c1ba24b9-fa96-4964-a974-6116a8f49668",
+"comps_url": "https://portal.onehome.com/en-US/share/1152145D06120"
+}
+],
+"status": "active",
+"city": "Rochester Township",
+"state": "PA",
+"county": "Beaver",
+"beds": 3,
+"baths": 1.5,
+"sqft": 1283,
+"units": 1,
+"description": "Fannie Mae foreclosure, sold as is; only owner-occupants can offer until 1/21/2027, investors starting that day. Level fenced double lot with 2 car detached garage, forced air and central air.",
+"deal_name": "Rochester BRRRR",
+"package": false,
+"condition_words": [
+"pretty simple renovation",
+"keep the bones of the kitchen and baths"
+],
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-22"
 }
 }
 }

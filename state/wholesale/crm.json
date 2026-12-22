@@ -3243,6 +3243,63 @@
 "broker_remarks": "Stone-front Cape in Natrona Heights in need of a full rehab, with off-street parking, a detached garage and original hardwoods; BuyBox likes it as a flip or rental. Email lists ARV $200,000 (range $170,000 - $200,000).",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:logan-koch:rochester-township:3:x",
+"source": "wholesale",
+"status": "active",
+"address": "Rochester BRRRR",
+"city": "Rochester Township",
+"zip": "",
+"beds": 3.0,
+"baths": 1.5,
+"sqft": 1283.0,
+"units": 1.0,
+"list_price": 69900.0,
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-22",
+"ws_wholesaler": "Logan Koch",
+"ws_wholesalers": [
+"Logan Koch"
+],
+"ws_deal_name": "Rochester BRRRR",
+"ws_price_type": "asking",
+"ws_arv": 145000.0,
+"ws_rehab": 30000.0,
+"ws_rent": 1400.0,
+"ws_deal_url": "https://www.reiagenthq.com/api/l/c1ba24b9-fa96-4964-a974-6116a8f49668",
+"ws_comps_url": "https://portal.onehome.com/en-US/share/1152145D06120",
+"ws_description": "Fannie Mae foreclosure, sold as is; only owner-occupants can offer until 1/21/2027, investors starting that day. Level fenced double lot with 2 car detached garage, forced air and central air.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": true,
+"ws_stale": false,
+"ws_last_news": "2026-12-22",
+"ws_county": "Beaver",
+"ws_sources": [
+{
+"wholesaler": "Logan Koch",
+"date": "2026-12-22",
+"status": "coming_soon",
+"price": 69900.0,
+"price_type": "asking",
+"arv": 145000.0,
+"subject": "Rochester BRRRR",
+"deal_url": "https://www.reiagenthq.com/api/l/c1ba24b9-fa96-4964-a974-6116a8f49668"
+}
+],
+"ws_condition_words": [
+"pretty simple renovation",
+"keep the bones of the kitchen and baths"
+],
+"ws_rehab_per_sqft": 23,
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Fannie Mae foreclosure, sold as is; only owner-occupants can offer until 1/21/2027, investors starting that day. Level fenced double lot with 2 car detached garage, forced air and central air.",
+"needs_arv": true,
+"score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
 }
 ]
 }
