@@ -228,10 +228,11 @@ def score_listing(r, C, rents, offer_pct=None):
     rv = rents.get(r["zpid"]) or {}
     out["rent_zestimate"], out["rent_comp"] = rv.get("rent"), rv.get("comp_rent")
     out["hud_rent"], out["hud_rent_note"] = hud_rent(r, p)
-    # rent used for the BRRRR math: Rent Zestimate, else Zillow's nearby-rentals figure, else HUD's
+    # rent used for the BRRRR math: Rent Zestimate, else Zillow's nearby-rentals figure, else HUD's by ZIP (a metro-wide
+    # HUD table is shown but not used: in South Bend it runs well above the Rent Zestimates of the cheap houses we look at)
     rent, out["rent_source"] = next(((v, s) for v, s in ((out["rent_zestimate"], "Rent Zestimate"),
                                                         (out["rent_comp"], "Zillow nearby rentals (no Rent Zestimate)"),
-                                                        (out["hud_rent"], "HUD Small Area FMR (no Zillow rent)")) if v), (None, None))
+                                                        (out["hud_rent"] if HUD.get("zips") else None, "HUD Small Area FMR (no Zillow rent)")) if v), (None, None))
     out["rent_est"] = rent
     if not p:
         out.update({"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.", "needs_arv": True,
