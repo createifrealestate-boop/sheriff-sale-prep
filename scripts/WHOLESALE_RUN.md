@@ -1,6 +1,6 @@
 # Wholesale run (the Claude scheduled task "Wholesale inbox read" follows this)
 
-Schedule (user, 2026-12-16; wholesale deals go fast): every 1.5 hours 8:07am-5:07pm ET, every 3 hours the rest of the day
+Schedule (user, 2026-12-22): every 1.5 hours 8:07am-5:07pm ET, none overnight (the 8pm-5am runs never found mail)
 (two scheduled tasks share these steps). Runs are short when there is no new mail: still write the empty file.
 
 Reads new wholesale deals from the **createifdeals@gmail.com** inbox and commits the facts to the repo. Claude only
