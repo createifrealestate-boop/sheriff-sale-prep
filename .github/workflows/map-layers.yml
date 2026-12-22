@@ -27,6 +27,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - id: mo
+        run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4   # the OpenStreetMap files, so a rerun in the same month doesn't download them again
+        with:
+          path: /tmp/layers/*.osm.pbf
+          key: osm-${{ steps.mo.outputs.m }}-${{ inputs.city || 'all' }}
       - run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool && pip install -q shapely
       - name: Build
         env: { CITY: "${{ inputs.city }}" }

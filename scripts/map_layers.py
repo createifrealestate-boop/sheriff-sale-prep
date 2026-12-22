@@ -132,7 +132,7 @@ TAGS = ["w/railway=rail", "wr/landuse=railway,industrial,landfill,quarry,cemeter
 def osm(state, bbox, work):
     pbf = work / f"{state}.osm.pbf"
     if not pbf.exists():
-        subprocess.run(["curl", "-sSfL", "--retry", "4", "-o", str(pbf), f"https://download.geofabrik.de/north-america/us/{state}-latest.osm.pbf"], check=True)
+        subprocess.run(["curl", "-sSfL", "--retry", "8", "--retry-all-errors", "--retry-delay", "20", "-o", str(pbf), f"https://download.geofabrik.de/north-america/us/{state}-latest.osm.pbf"], check=True)
     a, b, c = work / "a.pbf", work / "b.pbf", work / "c.geojsonseq"
     run = lambda *x: subprocess.run(["osmium", *map(str, x)], check=True)
     run("extract", "--overwrite", "-s", "smart", "-b", ",".join(map(str, bbox)), pbf, "-o", a)
