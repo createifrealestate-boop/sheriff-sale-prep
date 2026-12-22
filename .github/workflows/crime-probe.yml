@@ -2,7 +2,7 @@ name: Crime source probe (one-off)
 on:
   push:
     branches: [crime-scores]
-    paths: [".github/workflows/crime-probe.yml", "scripts/crime_probe.sh"]
+    paths: [".github/workflows/crime-probe.yml", "scripts/crime_probe.sh", "scripts/crime_probe.py"]
 permissions:
   contents: write
 jobs:
