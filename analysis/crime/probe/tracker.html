@@ -1,0 +1,2649 @@
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta charset="utf-8" />
+    <title>Agency Monthly Tracker</title>
+
+    <meta name="description" content="UCR Repository System" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+    <!-- bootstrap & fontawesome -->
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/font-awesome.min.css" />
+    
+
+<link href="/paucrspublic/Styles/boot?v=txNBVuYoCCJpvxR9hWNHgwKvn9ePvMsKzqIMrSDWAcA1" rel="stylesheet"/>
+<link href="/paucrspublic/Styles/ace?v=bRwSt-Fpkve0tPrJNxjUNpmm7xNLm49hzh5K2-cXQOg1" rel="stylesheet"/>
+
+<link rel="stylesheet" href="/paucrspublic/assets/css/DefaultBlueColor.css" />    
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/chosen.css" />
+
+    <link rel="stylesheet" href="/paucrspublic/assets/css/PublicPortal.css" />
+            <link rel="stylesheet" href="/paucrspublic/assets/css/PA_Styles.css" />
+    <link rel="shortcut icon" href="/paucrspublic/favicon.ico" />
+    <!-- page specific plugin styles -->
+    
+    
+
+    <!--[if lte IE 9]>
+        <link rel="stylesheet" href="~/assets/css/ace-part2.min.css" />
+    <![endif]-->
+    
+
+    <!--ng-tags-inputs css-->
+    
+    <!--[if lte IE 9]>
+      <link rel="stylesheet" href="~/assets/css/ace-ie.min.css" />
+    <![endif]-->
+    <!-- inline styles related to this page -->
+    <!-- ace settings handler -->
+    
+    
+    
+    <!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+    <!--[if lte IE 8]>
+    <script src="~/assets/js/html5shiv.min.js"></script>
+    <script src="~/assets/js/respond.min.js"></script>
+    <![endif]-->
+    <script>
+
+            
+    var agencyid = '-1';
+    var LoggedINUserID = '-1';
+    var LoggedINUserName = 'PublicUser';
+    
+    var applicationURL = 'https://www.ucr.pa.gov/PAUCRSPublic/Report/';
+    var applicationBaseURL = 'https://www.ucr.pa.gov/PAUCRSPublic/'
+    var isPublicPortal = false;
+            
+    isPublicPortal = true;
+    
+    </script>
+    <style>
+        body { display : none;padding-bottom:75px; } 
+        .footer {
+                     height:75px;   /* Height of the footer */
+        }
+        .makebold td {
+            font-weight: bold !important;
+        }
+        
+        #asrJHeader td {
+            
+        }
+        #asrJBody th {
+
+        }
+        #asrBody input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px; 
+        }
+
+         #asrBody  span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+             #AgeSexRace input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px;
+        }
+
+
+
+          #AgeSexRace span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+        .SRSBigTable input 
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+        .SRSBigTable select
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+
+          #SRSBigTable span select
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+                .SRSTable input
+        {
+            
+            margin-left:14px;
+            max-width:100px
+        }
+
+          .SRSTable span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+         
+
+
+    </style>
+</head>
+
+<body class="no-skin" >
+
+    <script>
+        if (self == top) {
+            var theBody = document.getElementsByTagName('body')[0];
+            theBody.style.display = "block";
+        } else {
+            top.location = self.location;
+        }
+    </script>
+    
+
+
+<div id="navbar" class="navbar navbar-default navbar-desktopview hidden-sm hidden-xs ">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive logo-Visibility" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+
+        </small>
+
+        <center class="center-BannerImage">
+            <img alt="NIBRS Banner Repository" class="hidden-xs hidden-sm img-responsive img-banner banner-position" src="/paucrspublic/assets/images/PA_Banner.png">
+        </center>
+      
+    </div>
+
+    <div class="navbar-container" id="navbar-container">
+        <center>
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+        </center>
+    </div>
+
+    <!-- /.navbar-container -->
+</div>
+<div id="navbar" class="navbar navbar-default navbar-mobileview visible-sm visible-xs" style="padding:0!important;">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+        </small>
+    </div>
+
+    <div class="navbar-container" id="navbar-container" style="padding:0!important;">
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+    </div>
+    <!-- /.navbar-container -->
+</div>
+
+
+
+    
+    
+    
+    <div class="main-container ng-cloak" id="main-container" ng-app="WebRMS" >
+        <script type="text/javascript">try { ace.settings.check('main-container', 'fixed') } catch (e) { }</script>
+        
+
+        <div id="sidebar" class="sidebar responsive">
+            <script type="text/javascript">try { ace.settings.check('sidebar', 'fixed') } catch (e) { }</script>
+
+            <ul role="navigation" class="nav nav-list">
+                <li class="">
+                    <a aria-label="Home" alt="Home" href="/paucrspublic/Home/Index"><i class="menu-icon fa fa-home"></i><span class="menu-text"> Home </span></a>
+                    <b class="arrow"></b>
+                </li>
+
+                    <li class="hsub">
+                        <a aria-label="Crime in Pennsylvania" alt="Crime in Pennsylvania" shortcut="" href="/paucrspublic/CrimePublication/CrimePublicationReports"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-file-pdf-o"></i><span class="menu-text"> Crime in Pennsylvania</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub active open">
+                        <a aria-label="Reports" alt="Reports" shortcut="" href="/paucrspublic/ReportsIndex/List"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-line-chart"></i><span class="menu-text"> Reports</span>
+                        </a>
+                            <b class="arrow"></b>
+                            <ul class="submenu">
+                            </ul>
+                    </li>
+                    <li class="hsub">
+                        <a aria-label="PCCD Data Extracts" alt="PCCD Data Extracts" shortcut="" href="/paucrspublic/ExtractFile/ListPCCDExtractFiles"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-tachometer"></i><span class="menu-text"> PCCD Data Extracts</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="Crime Map" alt="Crime Map" shortcut="" href="/paucrspublic/CrimeAnalytics/index.html" target = &#39;_blank&#39; class=" shortcutlink">
+                            <i class="menu-icon fa fa fa-map-marker"></i><span class="menu-text"> Crime Map</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="FAQ" alt="FAQ" shortcut="" href="/paucrspublic/FAQ/SearchResults?searchTerm="  class=" shortcutlink">
+                            <i class="menu-icon fa fa-question-circle"></i><span class="menu-text"> FAQ</span>
+                        </a>
+
+                            </li>
+            </ul>
+                <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse"><i class="ace-icon fa fa-angle-double-left" data-icon1="ace-icon fa fa-angle-double-left" data-icon2="ace-icon fa fa-angle-double-right"></i></div>
+                <script type="text/javascript">try { ace.settings.check('sidebar', 'collapsed') } catch (e) { }</script>
+                                            </div>
+
+
+
+        <div class="main-content">
+            
+<div class="breadcrumbs" id="breadcrumbs">
+    <script type="text/javascript">try { ace.settings.check('breadcrumbs', 'fixed') } catch (e) { }</script>
+
+    <ul class="breadcrumb">
+        <a href="/paucrspublic/">Home</a>
+                <li>
+                    ::<span style="margin-right:8px;top:1px;font-family:FontAwesome;font-size:14px;"> </span>  
+                        <a href="/paucrspublic/ReportsIndex/List">Reports</a>
+                </li>
+                <li class="active">Agency Monthly Tracker</li>
+        
+    </ul>
+
+</div>
+
+            <div class="page-content">
+                <div class="page-content-area">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            
+ 
+                            
+
+
+
+
+
+<div class="row">
+    <form name="adminForm" id="adminForm" action="AgencyMonthlyTracker" method="post">
+
+        <input name="__RequestVerificationToken" type="hidden" value="FISL6cJSDauTtWeezcwLAd_h1Vlp6nloUzsod6uW77NkMHcKfufAp_T8Dx567xCrlNlrSjAP226BgWxEswtmMcJe4Aw1" />
+        
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="widget-box widget-color-success" id="ValidationDisplay" name="ValidationDisplay" style="display:none"><div class="widget-header"><h4 class="widget-title"  id="ValidationDisplayMessage" ><span class="glyphicon glyphicon-ok" aria-hidden="true"></span>&nbsp;The Criteria is Valid</h4><div class="widget-toolbar"><a alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body" id="ErrorListP"><div class="widget-main"   id="ValidationDisplayMain" ><div class="form-horizontal"  role="form">
+        <div id="ErrorList" class="pre-scrollable">
+<div id="AdminReportYearDisp"></div><div id="AdminAMTSubmissionTypeDisp"></div><div id="AdminAgencyDisp"></div>        </div>
+        </div></div></div></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+
+
+ function ValidateAdminReportYear(propogate) {
+           var controlCode = "AdminReportYear";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = CheckRequiredxV(value, "AdminReportYear", "Year is a required field.");                                                     
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("AdminReportYear", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateAdminAMTSubmissionType(propogate) {
+           var controlCode = "AdminAMTSubmissionType";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+ function ValidateAdminAgency(propogate) {
+           var controlCode = "AdminAgency";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+</script>
+
+        <div class="widget-box widget-color-nibrs"><div class="widget-header"><h4 class="widget-title" title="Agency Monthly Tracker Report">Agency Monthly Tracker Report</h4><div class="widget-toolbar"><a tabindex="1" alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body"><div class="widget-main"><div class="form-horizontal" role="form">
+        <div class="row">
+<div class="form-group col-sm-6 form-group-2" id="AdminReportYearG" name="AdminReportYearG">
+        <div class="col-sm-4">
+            <label id="AdminReportYearLabel" name="AdminReportYearLabel" title="Period" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="AdminReportYear"><strong>Period:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-8">
+
+            <select id="AdminReportYear" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateAdminReportYear(true);"
+                    class="form-control auto autocomplete-dropdown"
+                    name="AdminReportYear"
+                    value="2026"
+                    style="">
+
+
+                    <option value=""></option>
+                            <option value="" ></option>
+            <option value="2026"  selected=&quot;selected&quot; >2026</option>
+            <option value="2025" >2025</option>
+            <option value="2024" >2024</option>
+            <option value="2023" >2023</option>
+            <option value="2022" >2022</option>
+            <option value="2021" >2021</option>
+            <option value="2020" >2020</option>
+            <option value="2019" >2019</option>
+            <option value="2018" >2018</option>
+            <option value="2017" >2017</option>
+            <option value="2016" >2016</option>
+            <option value="2015" >2015</option>
+            <option value="2014" >2014</option>
+            <option value="2013" >2013</option>
+            <option value="2012" >2012</option>
+            <option value="2011" >2011</option>
+            <option value="2010" >2010</option>
+            <option value="2009" >2009</option>
+            <option value="2008" >2008</option>
+            <option value="2007" >2007</option>
+            <option value="2006" >2006</option>
+            <option value="2005" >2005</option>
+            <option value="2004" >2004</option>
+            <option value="2003" >2003</option>
+            <option value="2002" >2002</option>
+            <option value="2001" >2001</option>
+            <option value="2000" >2000</option>
+            <option value="1999" >1999</option>
+            <option value="1998" >1998</option>
+            <option value="1997" >1997</option>
+            <option value="1996" >1996</option>
+            <option value="1995" >1995</option>
+            <option value="1994" >1994</option>
+            <option value="1993" >1993</option>
+            <option value="1992" >1992</option>
+            <option value="1991" >1991</option>
+            <option value="1990" >1990</option>
+            <option value="1989" >1989</option>
+            <option value="1988" >1988</option>
+            <option value="1987" >1987</option>
+            <option value="1986" >1986</option>
+            <option value="1985" >1985</option>
+            <option value="1984" >1984</option>
+            <option value="1983" >1983</option>
+            <option value="1982" >1982</option>
+            <option value="1981" >1981</option>
+            <option value="1980" >1980</option>
+            <option value="1979" >1979</option>
+            <option value="1978" >1978</option>
+            <option value="1977" >1977</option>
+            <option value="1976" >1976</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="AdminReportYearIconP" name="AdminReportYearIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="AdminReportYearIcon" name="AdminReportYearIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+<div class="form-group col-sm-6 form-group-2" id="AdminAMTSubmissionTypeG" name="AdminAMTSubmissionTypeG">
+        <div class="col-sm-4">
+            <label id="AdminAMTSubmissionTypeLabel" name="AdminAMTSubmissionTypeLabel" title="Submission Type" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="AdminAMTSubmissionType"><strong>Submission Type:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-8">
+
+            <select id="AdminAMTSubmissionType" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateAdminAMTSubmissionType(true);"
+                    class="form-control auto "
+                    name="AdminAMTSubmissionType"
+                    value="1"
+                    style="">
+
+
+                            <option value="1"  selected=&quot;selected&quot; >NIBRS</option>
+            <option value="2" >SRS</option>
+            <option value="4" >Hate Crime</option>
+            <option value="10" >Use Of Force</option>
+            <option value="15" >NIBRS - Delinquency Report</option>
+            <option value="16" >SRS - Delinquency Report</option>
+            <option value="17" >Use of Force - Delinquency Report</option>
+            <option value="18" >Hate Crime - Delinquency Report</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="AdminAMTSubmissionTypeIconP" name="AdminAMTSubmissionTypeIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="AdminAMTSubmissionTypeIcon" name="AdminAMTSubmissionTypeIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+<div class="form-group col-sm-6 form-group-2" id="AdminAgencyG" name="AdminAgencyG">
+    <div class="col-sm-4">
+        <label id="AdminAgencyLabel" name="AdminAgencyLabel" title="Agency" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="AdminAgency"><strong>Agency:</strong></label>
+    </div>
+    <div class="input-group input-group-unstyled col-sm-8">
+
+        <select id="AdminAgency"
+                accesskey=""
+                tabindex="0"
+                type="text"
+                onchange="ValidateAdminAgency(true);"
+                name="AdminAgency"
+                value="-1"
+                data-placeholder=" "
+                role="listbox" class="chzn-select" multiple chosen search-contains="true" displaytext="Agency">
+
+
+
+
+
+            <option value="-1"  selected=&quot;selected&quot; >ALL</option>
+            <option value="2" >(ADMIN AGENCY) OPTIMUM NIBRS AGENCY</option>
+            <option value="1" >(ADMIN AGENCY) OPTIMUM SRS AGENCY</option>
+            <option value="7" >(ADMIN AGENCY) PENNSYLVANIA STATE POLICE - UCR UNIT - NIBRS</option>
+            <option value="1652" >(ADMIN AGENCY) PENNSYLVANIA STATE POLICE - UCR UNIT - SRS</option>
+            <option value="2197" >(ADMIN AGENCY) PENNSYLVANIA STATE POLICE (TOTAL EMPLOYEE)</option>
+            <option value="2926" >(ADMIN AGENCY) VERSATERM RMS</option>
+            <option value="907" >ABINGTON TOWNSHIP</option>
+            <option value="1780" >ADAMS COUNTY DETECTIVES</option>
+            <option value="2881" >ADAMS COUNTY DRUG TASK FORCE (PA001013A)</option>
+            <option value="84" >ADAMS COUNTY SHERIFFS</option>
+            <option value="392" >ADAMS TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="422" >ADAMS TOWNSHIP (CAMBRIA COUNTY)</option>
+            <option value="2954" >ALBRIGHT UNIVERSITY</option>
+            <option value="803" >ALBURTIS BOROUGH</option>
+            <option value="618" >ALDAN BOROUGH</option>
+            <option value="223" >ALIQUIPPA CITY</option>
+            <option value="1365" >ALLEGHENY COLLEGE</option>
+            <option value="1331" >ALLEGHENY COUNTY COMMUNITY COLLEGE</option>
+            <option value="141" >ALLEGHENY COUNTY DISTRICT ATTORNEY - INVESTIGATION DIVISION (PA002013A)</option>
+            <option value="137" >ALLEGHENY COUNTY HOUSING AUTHORITY</option>
+            <option value="149" >ALLEGHENY COUNTY POLICE</option>
+            <option value="152" >ALLEGHENY COUNTY PORT AUTHORITY</option>
+            <option value="94" >ALLEGHENY COUNTY SHERIFFS</option>
+            <option value="309" >ALLEGHENY TOWNSHIP (BLAIR COUNTY)</option>
+            <option value="1180" >ALLEGHENY TOWNSHIP (WESTMORELAND COUNTY)</option>
+            <option value="1667" >ALLEGHENY VALLEY REGIONAL</option>
+            <option value="791" >ALLENTOWN CITY</option>
+            <option value="303" >ALTOONA CITY</option>
+            <option value="2996" >ALTOONA SCHOOL DISTRICT POLICE</option>
+            <option value="2912" >ALVERNIA UNIVERSITY - COLLEGETOWNE</option>
+            <option value="1950" >ALVERNIA UNIVERSITY - MAIN CAMPUS</option>
+            <option value="2616" >ALVERNIA UNIVERSITY - SCHUYLKILL CENTER (POTTSVILLE CAMPUS)</option>
+            <option value="908" >AMBLER BOROUGH</option>
+            <option value="224" >AMBRIDGE BOROUGH</option>
+            <option value="2207" >AMERICAN COLLEGE OF FINANCIAL SERVICES</option>
+            <option value="295" >AMITY TOWNSHIP</option>
+            <option value="205" >APOLLO BOROUGH</option>
+            <option value="2509" >ARCADIA UNIVERSITY</option>
+            <option value="698" >ARCHBALD BOROUGH</option>
+            <option value="894" >ARMAGH TOWNSHIP</option>
+            <option value="1173" >ARNOLD CITY</option>
+            <option value="1038" >ASHLAND BOROUGH</option>
+            <option value="820" >ASHLEY BOROUGH</option>
+            <option value="170" >ASPINWALL BOROUGH</option>
+            <option value="580" >ASTON TOWNSHIP</option>
+            <option value="320" >ATHENS BOROUGH</option>
+            <option value="325" >ATHENS TOWNSHIP</option>
+            <option value="150" >AVALON BOROUGH</option>
+            <option value="821" >AVOCA BOROUGH</option>
+            <option value="1181" >AVONMORE BOROUGH</option>
+            <option value="95" >BALDWIN BOROUGH</option>
+            <option value="103" >BALDWIN TOWNSHIP</option>
+            <option value="285" >BALLY BOROUGH</option>
+            <option value="965" >BANGOR BOROUGH</option>
+            <option value="226" >BEAVER BOROUGH</option>
+            <option value="225" >BEAVER COUNTY DETECTIVES</option>
+            <option value="222" >BEAVER COUNTY SHERIFFS</option>
+            <option value="227" >BEAVER FALLS CITY</option>
+            <option value="443" >BEAVER MEADOWS BOROUGH</option>
+            <option value="2915" >BEAVER VALLEY REGIONAL</option>
+            <option value="259" >BEDFORD BOROUGH</option>
+            <option value="258" >BEDFORD COUNTY SHERIFFS</option>
+            <option value="367" >BEDMINSTER TOWNSHIP</option>
+            <option value="171" >BELL ACRES BOROUGH</option>
+            <option value="33" >BELLEFONTE BOROUGH</option>
+            <option value="34" >BELLEVUE BOROUGH</option>
+            <option value="307" >BELLWOOD BOROUGH</option>
+            <option value="35" >BENDERSVILLE BOROUGH</option>
+            <option value="329" >BENSALEM TOWNSHIP</option>
+            <option value="1134" >BENTLEYVILLE BOROUGH</option>
+            <option value="526" >BENTON BOROUGH</option>
+            <option value="294" >BERKS COUNTY DETECTIVES (PA006013A)</option>
+            <option value="263" >BERKS COUNTY SHERIFFS</option>
+            <option value="1077" >BERLIN BOROUGH</option>
+            <option value="286" >BERN TOWNSHIP</option>
+            <option value="2993" >BERWICK AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="1762" >BERWICK BOROUGH</option>
+            <option value="2962" >BERWICK TOWNSHIP</option>
+            <option value="760" >BESSEMER BOROUGH</option>
+            <option value="96" >BETHEL PARK BOROUGH</option>
+            <option value="3004" >BETHEL PARK SCHOOL DISTRICT POLICE</option>
+            <option value="291" >BETHEL TOWNSHIP (BERKS COUNTY)</option>
+            <option value="581" >BETHEL TOWNSHIP (DELAWARE COUNTY)</option>
+            <option value="967" >BETHLEHEM CITY</option>
+            <option value="974" >BETHLEHEM TOWNSHIP</option>
+            <option value="36" >BIGLERVILLE BOROUGH</option>
+            <option value="264" >BIRDSBORO BOROUGH</option>
+            <option value="472" >BIRMINGHAM TOWNSHIP</option>
+            <option value="410" >BLACKLICK TOWNSHIP</option>
+            <option value="302" >BLAIR COUNTY SHERIFFS</option>
+            <option value="315" >BLAIR TOWNSHIP</option>
+            <option value="679" >BLAIRSVILLE BOROUGH</option>
+            <option value="699" >BLAKELY BOROUGH</option>
+            <option value="2991" >BLOOMSBURG AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="527" >BLOOMSBURG BOROUGH</option>
+            <option value="531" >BLOOMSBURG UNIVERSITY OF PENNSYLVANIA</option>
+            <option value="1100" >BLOSSBURG BOROUGH</option>
+            <option value="2990" >BLUE RIDGE SCHOOL POLICE</option>
+            <option value="1063" >BLYTHE TOWNSHIP</option>
+            <option value="2932" >BOF FIRE PROTECTION DIVISION HARRISBURG</option>
+            <option value="92" >BONNEAUVILLE BOROUGH</option>
+            <option value="1445" >BOSWELL BOROUGH</option>
+            <option value="866" >BRADFORD CITY</option>
+            <option value="319" >BRADFORD COUNTY SHERIFFS</option>
+            <option value="869" >BRADFORD TOWNSHIP</option>
+            <option value="1061" >BRANCH TOWNSHIP</option>
+            <option value="292" >BRECKNOCK TOWNSHIP (BERKS COUNTY)</option>
+            <option value="97" >BRENTWOOD BOROUGH</option>
+            <option value="529" >BRIAR CREEK TOWNSHIP</option>
+            <option value="909" >BRIDGEPORT BOROUGH</option>
+            <option value="175" >BRIDGEVILLE BOROUGH</option>
+            <option value="245" >BRIDGEWATER BOROUGH</option>
+            <option value="231" >BRIGHTON TOWNSHIP</option>
+            <option value="330" >BRISTOL BOROUGH</option>
+            <option value="331" >BRISTOL TOWNSHIP</option>
+            <option value="688" >BROCKWAY BOROUGH</option>
+            <option value="582" >BROOKHAVEN BOROUGH</option>
+            <option value="689" >BROOKVILLE BOROUGH</option>
+            <option value="647" >BROWNSVILLE BOROUGH</option>
+            <option value="910" >BRYN ATHYN BOROUGH</option>
+            <option value="2508" >BRYN ATHYN COLLEGE</option>
+            <option value="2511" >BRYN MAWR COLLEGE</option>
+            <option value="362" >BUCKINGHAM TOWNSHIP</option>
+            <option value="2686" >BUCKNELL UNIVERSITY (PA060019E)</option>
+            <option value="1990" >BUCKS COUNTY COMMUNITY COLLEGE</option>
+            <option value="363" >BUCKS COUNTY DETECTIVES</option>
+            <option value="2960" >BUCKS COUNTY PARK POLICE</option>
+            <option value="328" >BUCKS COUNTY SHERIFFS</option>
+            <option value="384" >BUFFALO TOWNSHIP</option>
+            <option value="37" >BUFFALO VALLEY REGIONAL POLICE</option>
+            <option value="975" >BUSHKILL TOWNSHIP</option>
+            <option value="374" >BUTLER CITY</option>
+            <option value="1345" >BUTLER COUNTY COMMUNITY COLLEGE</option>
+            <option value="383" >BUTLER COUNTY DETECTIVES</option>
+            <option value="373" >BUTLER COUNTY SHERIFFS</option>
+            <option value="375" >BUTLER TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="847" >BUTLER TOWNSHIP (LUZERNE COUNTY)</option>
+            <option value="1051" >BUTLER TOWNSHIP (SCHUYLKILL COUNTY)</option>
+            <option value="281" >CAERNARVON TOWNSHIP</option>
+            <option value="1992" >CAIRN UNIVERSITY</option>
+            <option value="1132" >CALIFORNIA BOROUGH</option>
+            <option value="387" >CALLERY BOROUGH</option>
+            <option value="471" >CALN TOWNSHIP</option>
+            <option value="1686" >CAMBRIA COUNTY DISTRICT ATTORNEYS OFFICE</option>
+            <option value="1348" >CAMBRIA COUNTY SHERIFFS</option>
+            <option value="411" >CAMBRIA TOWNSHIP</option>
+            <option value="541" >CAMBRIDGE SPRINGS BOROUGH</option>
+            <option value="38" >CAMP HILL BOROUGH</option>
+            <option value="1127" >CANONSBURG BOROUGH</option>
+            <option value="321" >CANTON BOROUGH</option>
+            <option value="575" >CAPITOL POLICE</option>
+            <option value="2883" >CARBON COUNTY SHERIFFS OFFICE</option>
+            <option value="694" >CARBONDALE CITY</option>
+            <option value="719" >CARBONDALE TOWNSHIP</option>
+            <option value="39" >CARLISLE BOROUGH</option>
+            <option value="1329" >CARLOW UNIVERSITY</option>
+            <option value="98" >CARNEGIE BOROUGH</option>
+            <option value="1325" >CARNEGIE-MELLON UNIVERSITY</option>
+            <option value="1136" >CARROLL TOWNSHIP (WASHINGTON COUNTY)</option>
+            <option value="1226" >CARROLL TOWNSHIP (YORK COUNTY)</option>
+            <option value="40" >CARROLL VALLEY BOROUGH</option>
+            <option value="412" >CARROLLTOWN BOROUGH</option>
+            <option value="176" >CASTLE SHANNON BOROUGH</option>
+            <option value="792" >CATASAUQUA BOROUGH</option>
+            <option value="528" >CATAWISSA BOROUGH</option>
+            <option value="1137" >CECIL TOWNSHIP</option>
+            <option value="1421" >CEDAR CREST COLLEGE</option>
+            <option value="238" >CENTER TOWNSHIP</option>
+            <option value="1138" >CENTERVILLE BOROUGH</option>
+            <option value="289" >CENTRAL BERKS REGIONAL</option>
+            <option value="372" >CENTRAL BUCKS REGIONAL</option>
+            <option value="1446" >CENTRAL CITY BOROUGH</option>
+            <option value="3038" >CENTRAL COLUMBIA SCHOOL POLICE</option>
+            <option value="2964" >CENTRAL DAUPHIN SCHOOL DISTRICT POLICE</option>
+            <option value="2167" >CENTRAL PENN COLLEGE</option>
+            <option value="448" >CENTRE COUNTY SHERIFFS</option>
+            <option value="663" >CHAMBERSBURG BOROUGH</option>
+            <option value="1152" >CHARLEROI REGIONAL</option>
+            <option value="1139" >CHARTIERS TOWNSHIP</option>
+            <option value="1326" >CHATHAM UNIVERSITY</option>
+            <option value="911" >CHELTENHAM TOWNSHIP</option>
+            <option value="683" >CHERRY TREE BOROUGH</option>
+            <option value="583" >CHESTER CITY</option>
+            <option value="487" >CHESTER COUNTY DETECTIVES</option>
+            <option value="455" >CHESTER COUNTY SHERIFFS</option>
+            <option value="2918" >CHESTER HOUSING AUTHORITY POLICE</option>
+            <option value="619" >CHESTER TOWNSHIP</option>
+            <option value="622" >CHEYNEY UNIVERSITY OF PENNSYLVANIA</option>
+            <option value="239" >CHIPPEWA TOWNSHIP</option>
+            <option value="736" >CHRISTIANA BOROUGH</option>
+            <option value="177" >CHURCHILL BOROUGH</option>
+            <option value="99" >CLAIRTON CITY</option>
+            <option value="503" >CLARION BOROUGH</option>
+            <option value="505" >CLARION COUNTY DETECTIVES</option>
+            <option value="502" >CLARION COUNTY SHERIFFS</option>
+            <option value="506" >CLARION UNIVERSITY OF PENNSYLVANIA</option>
+            <option value="700" >CLARKS SUMMIT BOROUGH</option>
+            <option value="2909" >CLEARFIELD REGIONAL POLICE DEPARTMENT</option>
+            <option value="782" >CLEONA BOROUGH POLICE DEPARTMENT</option>
+            <option value="584" >CLIFTON HEIGHTS BOROUGH</option>
+            <option value="682" >CLYMER BOROUGH</option>
+            <option value="999" >COAL TOWNSHIP</option>
+            <option value="456" >COATESVILLE CITY</option>
+            <option value="542" >COCHRANTON BOROUGH</option>
+            <option value="912" >COLLEGEVILLE BOROUGH</option>
+            <option value="104" >COLLIER TOWNSHIP</option>
+            <option value="585" >COLLINGDALE BOROUGH</option>
+            <option value="966" >COLONIAL REGIONAL</option>
+            <option value="723" >COLUMBIA BOROUGH</option>
+            <option value="586" >COLWYN BOROUGH</option>
+            <option value="2812" >COMMUNITY COLLEGE OF PHILADELPHIA</option>
+            <option value="397" >CONEMAUGH TOWNSHIP (CAMBRIA COUNTY)</option>
+            <option value="1078" >CONEMAUGH TOWNSHIP (SOMERSET COUNTY)</option>
+            <option value="1753" >CONEWAGO TOWNSHIP (ADAMS COUNTY)</option>
+            <option value="1122" >CONEWANGO TOWNSHIP</option>
+            <option value="547" >CONNEAUT LAKE REGIONAL</option>
+            <option value="648" >CONNELLSVILLE CITY</option>
+            <option value="913" >CONSHOHOCKEN BOROUGH</option>
+            <option value="833" >CONYNGHAM BOROUGH</option>
+            <option value="793" >COOPERSBURG BOROUGH</option>
+            <option value="799" >COPLAY BOROUGH</option>
+            <option value="100" >CORAOPOLIS BOROUGH</option>
+            <option value="778" >CORNWALL BOROUGH</option>
+            <option value="631" >CORRY CITY</option>
+            <option value="1020" >COUDERSPORT BOROUGH</option>
+            <option value="850" >COURTDALE BOROUGH</option>
+            <option value="718" >COVINGTON TOWNSHIP</option>
+            <option value="178" >CRAFTON BOROUGH</option>
+            <option value="3040" >CRANBERRY SCHOOL POLICE DEPARTMENT</option>
+            <option value="382" >CRANBERRY TOWNSHIP</option>
+            <option value="135" >CRESCENT TOWNSHIP</option>
+            <option value="401" >CRESSON BOROUGH</option>
+            <option value="413" >CRESSON TOWNSHIP</option>
+            <option value="3012" >CRESTWOOD SCHOOL DISTRICT</option>
+            <option value="423" >CROYLE TOWNSHIP</option>
+            <option value="2863" >CUMBERLAND COUNTY DISTRICT ATTORNEY (PA021013A)</option>
+            <option value="549" >CUMBERLAND COUNTY SHERIFFS</option>
+            <option value="42" >CUMBERLAND TOWNSHIP (ADAMS COUNTY)</option>
+            <option value="670" >CUMBERLAND TOWNSHIP GREENE COUNTY)</option>
+            <option value="266" >CUMRU TOWNSHIP</option>
+            <option value="2813" >CURTIS INSTITUTE OF MUSIC</option>
+            <option value="510" >CURWENSVILLE BOROUGH</option>
+            <option value="43" >DALLAS BOROUGH</option>
+            <option value="44" >DALLAS TOWNSHIP</option>
+            <option value="706" >DALTON BOROUGH</option>
+            <option value="961" >DANVILLE BOROUGH</option>
+            <option value="587" >DARBY BOROUGH</option>
+            <option value="588" >DARBY TOWNSHIP</option>
+            <option value="256" >DARLINGTON TOWNSHIP</option>
+            <option value="576" >DAUPHIN COUNTY DETECTIVES</option>
+            <option value="454" >DCNR - BALD EAGLE STATE PARK</option>
+            <option value="446" >DCNR - BELTZVILLE STATE PARK</option>
+            <option value="629" >DCNR - BENDIGO STATE PARK</option>
+            <option value="1015" >DCNR - BENJAMIN RUSH STATE PARK</option>
+            <option value="453" >DCNR - BLACK MOSHANNON STATE PARK</option>
+            <option value="261" >DCNR - BLUE KNOB STATE PARK</option>
+            <option value="1855" >DCNR - BUREAU OF FORESTRY (ADAMS COUNTY)</option>
+            <option value="1873" >DCNR - BUREAU OF FORESTRY (ALLEGHENY COUNTY)</option>
+            <option value="1910" >DCNR - BUREAU OF FORESTRY (ARMSTRONG COUNTY)</option>
+            <option value="1924" >DCNR - BUREAU OF FORESTRY (BEAVER COUNTY)</option>
+            <option value="1940" >DCNR - BUREAU OF FORESTRY (BEDFORD COUNTY)</option>
+            <option value="1952" >DCNR - BUREAU OF FORESTRY (BERKS COUNTY)</option>
+            <option value="1969" >DCNR - BUREAU OF FORESTRY (BLAIR COUNTY)</option>
+            <option value="1979" >DCNR - BUREAU OF FORESTRY (BRADFORD COUNTY)</option>
+            <option value="1998" >DCNR - BUREAU OF FORESTRY (BUCKS COUNTY)</option>
+            <option value="2016" >DCNR - BUREAU OF FORESTRY (BUTLER COUNTY)</option>
+            <option value="2031" >DCNR - BUREAU OF FORESTRY (CAMBRIA COUNTY)</option>
+            <option value="2049" >DCNR - BUREAU OF FORESTRY (CAMERON COUNTY)</option>
+            <option value="2057" >DCNR - BUREAU OF FORESTRY (CARBON COUNTY)</option>
+            <option value="2067" >DCNR - BUREAU OF FORESTRY (CENTRE COUNTY)</option>
+            <option value="2080" >DCNR - BUREAU OF FORESTRY (CHESTER COUNTY)</option>
+            <option value="2097" >DCNR - BUREAU OF FORESTRY (CLARION COUNTY)</option>
+            <option value="2111" >DCNR - BUREAU OF FORESTRY (CLEARFIELD COUNTY)</option>
+            <option value="2125" >DCNR - BUREAU OF FORESTRY (CLINTON COUNTY)</option>
+            <option value="2137" >DCNR - BUREAU OF FORESTRY (COLUMBIA COUNTY)</option>
+            <option value="2154" >DCNR - BUREAU OF FORESTRY (CRAWFORD COUNTY)</option>
+            <option value="2168" >DCNR - BUREAU OF FORESTRY (CUMBERLAND COUNTY)</option>
+            <option value="2188" >DCNR - BUREAU OF FORESTRY (DAUPHIN COUNTY)</option>
+            <option value="2214" >DCNR - BUREAU OF FORESTRY (DELAWARE COUNTY)</option>
+            <option value="2226" >DCNR - BUREAU OF FORESTRY (ELK COUNTY)</option>
+            <option value="2236" >DCNR - BUREAU OF FORESTRY (ERIE COUNTY)</option>
+            <option value="2244" >DCNR - BUREAU OF FORESTRY (FAYETTE COUNTY)</option>
+            <option value="2259" >DCNR - BUREAU OF FORESTRY (FOREST COUNTY)</option>
+            <option value="2270" >DCNR - BUREAU OF FORESTRY (FRANKLIN COUNTY)</option>
+            <option value="2279" >DCNR - BUREAU OF FORESTRY (FULTON COUNTY)</option>
+            <option value="2290" >DCNR - BUREAU OF FORESTRY (GREENE COUNTY)</option>
+            <option value="2300" >DCNR - BUREAU OF FORESTRY (HUNTINGDON COUNTY)</option>
+            <option value="2309" >DCNR - BUREAU OF FORESTRY (INDIANA COUNTY)</option>
+            <option value="2318" >DCNR - BUREAU OF FORESTRY (JEFFERSON COUNTY)</option>
+            <option value="2331" >DCNR - BUREAU OF FORESTRY (JUNIATA COUNTY)</option>
+            <option value="2346" >DCNR - BUREAU OF FORESTRY (LACKAWANNA COUNTY)</option>
+            <option value="2363" >DCNR - BUREAU OF FORESTRY (LANCASTER COUNTY)</option>
+            <option value="2383" >DCNR - BUREAU OF FORESTRY (LAWRENCE COUNTY)</option>
+            <option value="2396" >DCNR - BUREAU OF FORESTRY (LEBANON COUNTY)</option>
+            <option value="2415" >DCNR - BUREAU OF FORESTRY (LEHIGH COUNTY)</option>
+            <option value="2431" >DCNR - BUREAU OF FORESTRY (LUZERNE COUNTY)</option>
+            <option value="2447" >DCNR - BUREAU OF FORESTRY (LYCOMING COUNTY)</option>
+            <option value="2455" >DCNR - BUREAU OF FORESTRY (MCKEAN COUNTY)</option>
+            <option value="2465" >DCNR - BUREAU OF FORESTRY (MERCER COUNTY)</option>
+            <option value="2478" >DCNR - BUREAU OF FORESTRY (MIFFLIN COUNTY)</option>
+            <option value="2493" >DCNR - BUREAU OF FORESTRY (MONROE COUNTY)</option>
+            <option value="2516" >DCNR - BUREAU OF FORESTRY (MONTGOMERY COUNTY)</option>
+            <option value="2547" >DCNR - BUREAU OF FORESTRY (MONTOUR COUNTY)</option>
+            <option value="2558" >DCNR - BUREAU OF FORESTRY (NORTHAMPTON COUNTY)</option>
+            <option value="2574" >DCNR - BUREAU OF FORESTRY (NORTHUMBERLAND COUNTY)</option>
+            <option value="2582" >DCNR - BUREAU OF FORESTRY (PERRY COUNTY)</option>
+            <option value="2817" >DCNR - BUREAU OF FORESTRY (PHILADELPHIA COUNTY)</option>
+            <option value="2596" >DCNR - BUREAU OF FORESTRY (PIKE COUNTY)</option>
+            <option value="2606" >DCNR - BUREAU OF FORESTRY (POTTER COUNTY)</option>
+            <option value="2617" >DCNR - BUREAU OF FORESTRY (SCHUYLKILL COUNTY)</option>
+            <option value="2632" >DCNR - BUREAU OF FORESTRY (SNYDER COUNTY)</option>
+            <option value="2641" >DCNR - BUREAU OF FORESTRY (SOMERSET COUNTY)</option>
+            <option value="2649" >DCNR - BUREAU OF FORESTRY (SULLIVAN COUNTY)</option>
+            <option value="2661" >DCNR - BUREAU OF FORESTRY (SUSQUEHANNA COUNTY)</option>
+            <option value="2675" >DCNR - BUREAU OF FORESTRY (TIOGA COUNTY)</option>
+            <option value="2687" >DCNR - BUREAU OF FORESTRY (UNION COUNTY)</option>
+            <option value="2699" >DCNR - BUREAU OF FORESTRY (VENANGO COUNTY)</option>
+            <option value="2707" >DCNR - BUREAU OF FORESTRY (WARREN COUNTY)</option>
+            <option value="2719" >DCNR - BUREAU OF FORESTRY (WASHINGTON COUNTY)</option>
+            <option value="2747" >DCNR - BUREAU OF FORESTRY (WAYNE COUNTY)</option>
+            <option value="2758" >DCNR - BUREAU OF FORESTRY (WESTMORELAND COUNTY)</option>
+            <option value="2776" >DCNR - BUREAU OF FORESTRY (WYOMING COUNTY)</option>
+            <option value="2790" >DCNR - BUREAU OF FORESTRY (YORK COUNTY)</option>
+            <option value="665" >DCNR - CALEDONIA STATE PARK</option>
+            <option value="318" >DCNR - CANOE CREEK STATE PARK</option>
+            <option value="1125" >DCNR - CHAPMAN STATE PARK</option>
+            <option value="693" >DCNR - CLEAR CREEK STATE PARK</option>
+            <option value="1212" >DCNR - CODORUS STATE PARK</option>
+            <option value="557" >DCNR - COLONEL DENNING STATE PARK</option>
+            <option value="507" >DCNR - COOK FOREST STATE PARK</option>
+            <option value="666" >DCNR - COWANS GAP STATE PARK</option>
+            <option value="355" >DCNR - DELAWARE CANAL STATE PARK</option>
+            <option value="944" >DCNR - EVANSBURG STATE PARK</option>
+            <option value="956" >DCNR - FORT WASHINGTON STATE PARK</option>
+            <option value="854" >DCNR - FRANCES SLOCUM STATE PARK</option>
+            <option value="301" >DCNR - FRENCH CREEK STATE PARK</option>
+            <option value="1215" >DCNR - GIFFORD PINCHOT STATE PARK</option>
+            <option value="677" >DCNR - GREENWOOD FURNACE STATE PARK</option>
+            <option value="447" >DCNR - HICKORY RUN STATE PARK</option>
+            <option value="1109" >DCNR - HILLS CREEK STATE PARK</option>
+            <option value="991" >DCNR - JACOBSBURG ENVIRONMENTAL EDUCATION CENTER</option>
+            <option value="394" >DCNR - JENNINGS ENVIRONMENTAL EDUCATIONAL CENTER</option>
+            <option value="525" >DCNR - KETTLE CREEK STATE PARK</option>
+            <option value="1195" >DCNR - KEYSTONE STATE PARK</option>
+            <option value="560" >DCNR - KINGS GAP ENVIRONMENTAL EDUCATION CENTER</option>
+            <option value="1086" >DCNR - KOOSER STATE PARK</option>
+            <option value="711" >DCNR - LACKAWANNA STATE PARK</option>
+            <option value="3046" >DCNR - LAUREL CAVERNS STATE PARK</option>
+            <option value="1088" >DCNR - LAUREL HILL STATE PARK</option>
+            <option value="1087" >DCNR - LAUREL RIDGE STATE PARK</option>
+            <option value="1110" >DCNR - LEONARD HARRISON STATE PARK</option>
+            <option value="1196" >DCNR - LINN RUN STATE PARK</option>
+            <option value="1011" >DCNR - LITTLE BUFFALO STATE PARK</option>
+            <option value="865" >DCNR - LITTLE PINE STATE PARK</option>
+            <option value="1026" >DCNR - LYMAN RUN STATE PARK</option>
+            <option value="497" >DCNR - MARSH CREEK STATE PARK</option>
+            <option value="891" >DCNR - MAURICE K. GODDARD STATE PARK</option>
+            <option value="777" >DCNR - MEMORIAL LAKE STATE PARK</option>
+            <option value="393" >DCNR - MORAINE STATE PARK</option>
+            <option value="327" >DCNR - MT. PISGAH STATE PARK</option>
+            <option value="353" >DCNR - NESHAMINY STATE PARK</option>
+            <option value="358" >DCNR - NOCKAMIXON STATE PARK</option>
+            <option value="660" >DCNR - OHIOPYLE STATE PARK</option>
+            <option value="1119" >DCNR - OIL CREEK STATE PARK</option>
+            <option value="1025" >DCNR - OLE BULL STATE PARK</option>
+            <option value="515" >DCNR - PARKER DAM STATE PARK</option>
+            <option value="558" >DCNR - PINE GROVE FURNACE STATE PARK</option>
+            <option value="204" >DCNR - POINT STATE PARK</option>
+            <option value="642" >DCNR - PRESQUE ISLE STATE PARK</option>
+            <option value="429" >DCNR - PRINCE GALLITZIN STATE PARK</option>
+            <option value="1019" >DCNR - PROMISED LAND STATE PARK</option>
+            <option value="544" >DCNR - PYMATUNING STATE PARK</option>
+            <option value="257" >DCNR - RACCOON CREEK STATE PARK</option>
+            <option value="1113" >DCNR - RAYMOND B. WINTER STATE PARK</option>
+            <option value="896" >DCNR - REEDS GAP STATE PARK</option>
+            <option value="834" >DCNR - RICKETTS GLEN STATE PARK</option>
+            <option value="623" >DCNR - RIDLEY CREEK STATE PARK</option>
+            <option value="671" >DCNR - RYERSON STATION STATE PARK</option>
+            <option value="1231" >DCNR - SAMUEL S. LEWIS STATE PARK</option>
+            <option value="262" >DCNR - SHAWNEE STATE PARK</option>
+            <option value="1008" >DCNR - SHIKELLAMY STATE PARK</option>
+            <option value="432" >DCNR - SINNEMAHONING STATE PARK</option>
+            <option value="431" >DCNR - SIZERVILLE STATE PARK</option>
+            <option value="755" >DCNR - SUSQUEHANNOCK STATE PARK</option>
+            <option value="905" >DCNR - TOBYHANNA STATE PARK</option>
+            <option value="676" >DCNR - TROUGH CREEK STATE PARK</option>
+            <option value="1067" >DCNR - TUSCARORA STATE PARK</option>
+            <option value="364" >DCNR - TYLER STATE PARK</option>
+            <option value="2958" >DCNR - VOSBURG NECK STATE PARK</option>
+            <option value="496" >DCNR - WHITE CLAY CREEK STATE PARK</option>
+            <option value="1089" >DCNR - WORLDS END STATE PARK</option>
+            <option value="686" >DCNR - YELLOW CREEK STATE PARK</option>
+            <option value="2853" >DELAWARE COUNTY COMMUNITY COLLEGE - DOWNINGTOWN CAMPUS</option>
+            <option value="2209" >DELAWARE COUNTY COMMUNITY COLLEGE - MAIN CAMPUS (MARPLE)</option>
+            <option value="2857" >DELAWARE COUNTY COMMUNITY COLLEGE - SOUTHEAST</option>
+            <option value="1374" >DELAWARE COUNTY DISTRICT ATTORNEY - CRIMINAL INVESTIGATIVE DIVISION</option>
+            <option value="620" >DELAWARE COUNTY PARK POLICE</option>
+            <option value="1991" >DELAWARE VALLEY UNIVERSITY (PA00901VS)</option>
+            <option value="899" >DELAWARE WATER GAP BOROUGH</option>
+            <option value="1186" >DELMONT BOROUGH</option>
+            <option value="1174" >DERRY BOROUGH</option>
+            <option value="570" >DERRY TOWNSHIP (DAUPHIN COUNTY)</option>
+            <option value="1417" >DESALES UNIVERSITY</option>
+            <option value="1367" >DICKINSON COLLEGE</option>
+            <option value="701" >DICKSON CITY BOROUGH</option>
+            <option value="1140" >DONEGAL TOWNSHIP</option>
+            <option value="1131" >DONORA BOROUGH</option>
+            <option value="101" >DORMONT BOROUGH</option>
+            <option value="288" >DOUGLASS TOWNSHIP (BERKS COUNTY)</option>
+            <option value="950" >DOUGLASS TOWNSHIP (MONTGOMERY COUNTY)</option>
+            <option value="457" >DOWNINGTOWN BOROUGH</option>
+            <option value="351" >DOYLESTOWN TOWNSHIP</option>
+            <option value="2841" >DREXEL UNIVERSITY - CENTER CITY CAMPUS</option>
+            <option value="2955" >DREXEL UNIVERSITY - ELKINS PARK CAMPUS</option>
+            <option value="2840" >DREXEL UNIVERSITY - QUEEN LANE CAMPUS</option>
+            <option value="1766" >DREXEL UNIVERSITY - UNIVERSITY CITY CAMPUS</option>
+            <option value="2910" >DREXEL UNIVERSITY COLLEG OF MEDICINE - WEST READING CAMPUS</option>
+            <option value="368" >DUBLIN BOROUGH</option>
+            <option value="509" >DUBOIS CITY</option>
+            <option value="653" >DUNBAR BOROUGH</option>
+            <option value="310" >DUNCANSVILLE BOROUGH</option>
+            <option value="695" >DUNMORE BOROUGH</option>
+            <option value="2973" >DUNMORE SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="808" >DUPONT BOROUGH</option>
+            <option value="102" >DUQUESNE CITY</option>
+            <option value="1328" >DUQUESNE UNIVERSITY</option>
+            <option value="809" >DURYEA BOROUGH</option>
+            <option value="976" >EAST BANGOR BOROUGH</option>
+            <option value="88" >EAST BERLIN BOROUGH</option>
+            <option value="490" >EAST BRANDYWINE TOWNSHIP</option>
+            <option value="746" >EAST COCALICO TOWNSHIP</option>
+            <option value="402" >EAST CONEMAUGH BOROUGH</option>
+            <option value="489" >EAST COVENTRY TOWNSHIP</option>
+            <option value="45" >EAST EARL TOWNSHIP</option>
+            <option value="473" >EAST FALLOWFIELD TOWNSHIP</option>
+            <option value="218" >EAST FRANKLIN TOWNSHIP</option>
+            <option value="960" >EAST GREENVILLE BOROUGH</option>
+            <option value="738" >EAST HEMPFIELD TOWNSHIP</option>
+            <option value="747" >EAST LAMPETER TOWNSHIP</option>
+            <option value="589" >EAST LANSDOWNE BOROUGH</option>
+            <option value="498" >EAST MARLBOROUGH TOWNSHIP</option>
+            <option value="179" >EAST MCKEESPORT BOROUGH</option>
+            <option value="914" >EAST NORRITON TOWNSHIP</option>
+            <option value="46" >EAST PENNSBORO TOWNSHIP</option>
+            <option value="480" >EAST PIKELAND TOWNSHIP</option>
+            <option value="904" >EAST STROUDSBURG UNIVERSITY</option>
+            <option value="414" >EAST TAYLOR TOWNSHIP</option>
+            <option value="1066" >EAST UNION TOWNSHIP</option>
+            <option value="481" >EAST VINCENT TOWNSHIP</option>
+            <option value="1141" >EAST WASHINGTON BOROUGH</option>
+            <option value="459" >EAST WHITELAND TOWNSHIP</option>
+            <option value="47" >EASTERN ADAMS REGIONAL</option>
+            <option value="1779" >EASTERN BERKS REGIONAL</option>
+            <option value="1018" >EASTERN PIKE REGIONAL</option>
+            <option value="2923" >EASTERN REGIONAL MON VALLEY</option>
+            <option value="2887" >EASTERN UNIVERSITY - CITY LINE</option>
+            <option value="2835" >EASTERN UNIVERSITY - ESPERANZA COLLEGE</option>
+            <option value="2210" >EASTERN UNIVERSITY - MAIN CAMPUS</option>
+            <option value="968" >EASTON CITY</option>
+            <option value="458" >EASTTOWN TOWNSHIP</option>
+            <option value="398" >EBENSBURG BOROUGH</option>
+            <option value="48" >ECONOMY BOROUGH</option>
+            <option value="590" >EDDYSTONE BOROUGH</option>
+            <option value="154" >EDGEWOOD BOROUGH</option>
+            <option value="180" >EDGEWORTH BOROUGH</option>
+            <option value="639" >EDINBORO BOROUGH</option>
+            <option value="106" >ELIZABETH TOWNSHIP</option>
+            <option value="724" >ELIZABETHTOWN BOROUGH</option>
+            <option value="2356" >ELIZABETHTOWN UNIVERSITY</option>
+            <option value="625" >ELK COUNTY SHERIFFS</option>
+            <option value="1084" >ELK LICK TOWNSHIP</option>
+            <option value="3041" >ELLWOOD CITY AREA SD POLICE DEPARTMENT</option>
+            <option value="757" >ELLWOOD CITY BOROUGH</option>
+            <option value="1117" >EMLENTON BOROUGH</option>
+            <option value="794" >EMMAUS BOROUGH</option>
+            <option value="430" >EMPORIUM BOROUGH</option>
+            <option value="725" >EPHRATA BOROUGH</option>
+            <option value="632" >ERIE CITY</option>
+            <option value="643" >ERIE COUNTY DETECTIVES</option>
+            <option value="630" >ERIE COUNTY SHERIFFS</option>
+            <option value="646" >ERIE INTERNATIONAL AIRPORT</option>
+            <option value="182" >ETNA BOROUGH</option>
+            <option value="2020" >EVANS CITY BOROUGH</option>
+            <option value="260" >EVERETT BOROUGH</option>
+            <option value="267" >EXETER TOWNSHIP (BERKS COUNTY)</option>
+            <option value="835" >FAIRVIEW TOWNSHIP (LUZERNE COUNTY)</option>
+            <option value="1211" >FAIRVIEW TOWNSHIP (YORK COUNTY)</option>
+            <option value="332" >FALLS TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="892" >FARRELL CITY</option>
+            <option value="114" >FAWN TOWNSHIP</option>
+            <option value="2925" >FAYETTE COUNTY DETECTIVES</option>
+            <option value="450" >FERGUSON TOWNSHIP</option>
+            <option value="415" >FERNDALE BOROUGH</option>
+            <option value="115" >FINDLAY TOWNSHIP</option>
+            <option value="268" >FLEETWOOD BOROUGH</option>
+            <option value="591" >FOLCROFT BOROUGH</option>
+            <option value="3021" >FOREST AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="1091" >FOREST CITY BOROUGH</option>
+            <option value="121" >FOREST HILLS BOROUGH</option>
+            <option value="2939" >FOREST RANGERS BALD EAGLE STATE FOREST DISTRICT 7</option>
+            <option value="2934" >FOREST RANGERS BUCHANAN STATE FOREST DISTRICT 2</option>
+            <option value="2940" >FOREST RANGERS CLEAR CREEK STATE FOREST DISTRICT 8</option>
+            <option value="2951" >FOREST RANGERS DELAWARE STATE FOREST DISTRICT 19</option>
+            <option value="2945" >FOREST RANGERS ELK STATE FOREST DISTRICT 13</option>
+            <option value="2936" >FOREST RANGERS FORBES STATE FOREST DISTRICT 4</option>
+            <option value="2938" >FOREST RANGERS GALLITZIN STATE FOREST DISTRICT 6</option>
+            <option value="2952" >FOREST RANGERS LOYALSOCK STATE FOREST DISTRICT 20</option>
+            <option value="2933" >FOREST RANGERS MICHAUX STATE FOREST DISTRICT 1</option>
+            <option value="2943" >FOREST RANGERS PINCHOT STATE FOREST DISTRICT 11</option>
+            <option value="2937" >FOREST RANGERS ROTHROCK STATE FOREST DISTRICT 5</option>
+            <option value="2942" >FOREST RANGERS SPROUL STATE FOREST DISTRICT 10</option>
+            <option value="2947" >FOREST RANGERS SUSQUEHANNOCK STATE FOREST DISTRICT 15</option>
+            <option value="2944" >FOREST RANGERS TIADAGHTON STATE FOREST DISTRICT 12</option>
+            <option value="2948" >FOREST RANGERS TIOGA STATE FOREST DISTRICT 16</option>
+            <option value="2935" >FOREST RANGERS TUSCARORA STATE FOREST DISTRICT 3</option>
+            <option value="2950" >FOREST RANGERS WEISER STATE FOREST DISTRICT 18</option>
+            <option value="977" >FORKS TOWNSHIP</option>
+            <option value="789" >FORT INDIANTOWN GAP POLICE</option>
+            <option value="823" >FORTY FORT BOROUGH</option>
+            <option value="870" >FOSTER TOWNSHIP (MCKEAN COUNTY)</option>
+            <option value="1068" >FOSTER TOWNSHIP (SCHUYLKILL COUNTY)</option>
+            <option value="795" >FOUNTAIN HILL BOROUGH</option>
+            <option value="183" >FOX CHAPEL BOROUGH</option>
+            <option value="1029" >FRACKVILLE BOROUGH</option>
+            <option value="952" >FRANCONIA TOWNSHIP</option>
+            <option value="2357" >FRANKLIN &amp; MARSHALL COLLEGE (PA036579E)</option>
+            <option value="3020" >FRANKLIN AREA SCHOOL DISTRICT</option>
+            <option value="1114" >FRANKLIN CITY</option>
+            <option value="50" >FRANKLIN COUNTY DRUG TASK FORCE</option>
+            <option value="51" >FRANKLIN COUNTY SHERIFFS</option>
+            <option value="1651" >FRANKLIN PARK BOROUGH</option>
+            <option value="248" >FRANKLIN TOWNSHIP (BEAVER COUNTY)</option>
+            <option value="439" >FRANKLIN TOWNSHIP (CARBON COUNTY)</option>
+            <option value="151" >FRAZER TOWNSHIP</option>
+            <option value="317" >FREEDOM TOWNSHIP (BLAIR COUNTY)</option>
+            <option value="811" >FREELAND BOROUGH</option>
+            <option value="986" >FREEMANSBURG BOROUGH</option>
+            <option value="3036" >FT. LEBOEUF SCHOOL POLICE DEPT.</option>
+            <option value="1108" >GAINES TOWNSHIP</option>
+            <option value="1021" >GALETON BOROUGH</option>
+            <option value="403" >GALLITZIN BOROUGH</option>
+            <option value="426" >GALLITZIN TOWNSHIP</option>
+            <option value="1379" >GANNON UNIVERSITY</option>
+            <option value="2972" >GATEWAY SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="2959" >GEISINGER COLLEGE OF HEALTH SCIENCES - SCHOOL OF NURSING</option>
+            <option value="2546" >GEISINGER COMMONWEALTH SCHOOL OF MEDICINE - CENTRAL CAMPUS</option>
+            <option value="1978" >GEISINGER COMMONWEALTH SCHOOL OF MEDICINE - GUTHRIE CAMPUS</option>
+            <option value="2345" >GEISINGER COMMONWEALTH SCHOOL OF MEDICINE - NORTH  CAMPUS</option>
+            <option value="2430" >GEISINGER COMMONWEALTH SCHOOL OF MEDICINE - SOUTH CAMPUS</option>
+            <option value="2920" >GEISINGER COMMONWEALTH SCHOOL OF MEDICINE - WEST CAMPUS</option>
+            <option value="404" >GEISTOWN BOROUGH</option>
+            <option value="1922" >GENEVA COLLEGE</option>
+            <option value="2899" >GETTYSBURG AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="85" >GETTYSBURG BOROUGH</option>
+            <option value="1852" >GETTYSBURG COLLEGE</option>
+            <option value="640" >GIRARD BOROUGH</option>
+            <option value="155" >GLASSPORT BOROUGH</option>
+            <option value="592" >GLENOLDEN BOROUGH</option>
+            <option value="895" >GRANVILLE TOWNSHIP</option>
+            <option value="1096" >GREAT BEND BOROUGH</option>
+            <option value="3007" >GREATER JOHNSTOWN SCHOOL DISTRICT</option>
+            <option value="122" >GREEN TREE BOROUGH</option>
+            <option value="52" >GREENCASTLE BOROUGH</option>
+            <option value="2879" >GREENCASTLE-ANTRIM SCHOOL DISTRICT</option>
+            <option value="2886" >GREENE COUNTY DISTRICT ATTORNEYS OFFICE</option>
+            <option value="667" >GREENE COUNTY SHERIFFS</option>
+            <option value="2957" >GREENE WASHINGTON REGIONAL</option>
+            <option value="313" >GREENFIELD TOWNSHIP (BLAIR COUNTY)</option>
+            <option value="716" >GREENFIELD TOWNSHIP (LACKAWANNA COUNTY)</option>
+            <option value="1161" >GREENSBURG CITY</option>
+            <option value="3013" >GREENSBURG SALEM SCHOOL DISTRICT SCHOOL POLICE</option>
+            <option value="877" >GREENVILLE BOROUGH</option>
+            <option value="878" >GROVE CITY BOROUGH</option>
+            <option value="2464" >GROVE CITY COLLEGE</option>
+            <option value="2515" >GWYNEDD MERCY UNIVERSITY</option>
+            <option value="571" >HALIFAX BOROUGH</option>
+            <option value="269" >HAMBURG BOROUGH</option>
+            <option value="53" >HAMPDEN TOWNSHIP</option>
+            <option value="156" >HAMPTON TOWNSHIP</option>
+            <option value="1207" >HANOVER BOROUGH</option>
+            <option value="54" >HANOVER TOWNSHIP (LUZERNE COUNTY)</option>
+            <option value="1463" >HANOVER TOWNSHIP (WASHINGTON COUNTY)</option>
+            <option value="2966" >HARBOR CREEK SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="117" >HARMAR TOWNSHIP</option>
+            <option value="233" >HARMONY TOWNSHIP</option>
+            <option value="1854" >HARRISBURG AREA COMMUNITY COLLEGE - GETTYSBURG CAMPUS</option>
+            <option value="2179" >HARRISBURG AREA COMMUNITY COLLEGE - HARRISBURG CAMPUS</option>
+            <option value="2361" >HARRISBURG AREA COMMUNITY COLLEGE - LANCASTER CAMPUS</option>
+            <option value="2395" >HARRISBURG AREA COMMUNITY COLLEGE - LEBANON CAMPUS</option>
+            <option value="2190" >HARRISBURG AREA COMMUNITY COLLEGE - MIDTOWN CAMPUS</option>
+            <option value="2788" >HARRISBURG AREA COMMUNITY COLLEGE - YORK CAMPUS</option>
+            <option value="561" >HARRISBURG CITY</option>
+            <option value="2184" >HARRISBURG UNIVERSITY OF SCIENCE AND TECHNOLOGY</option>
+            <option value="107" >HARRISON TOWNSHIP</option>
+            <option value="390" >HARRISVILLE BOROUGH</option>
+            <option value="839" >HARVEYS LAKE BOROUGH</option>
+            <option value="915" >HATBORO BOROUGH</option>
+            <option value="945" >HATFIELD TOWNSHIP</option>
+            <option value="2520" >Haverford College</option>
+            <option value="593" >HAVERFORD TOWNSHIP</option>
+            <option value="1155" >HAWLEY BOROUGH</option>
+            <option value="3023" >HAZLETON AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="812" >HAZLETON CITY</option>
+            <option value="1040" >HEGINS TOWNSHIP</option>
+            <option value="185" >HEIDELBERG BOROUGH</option>
+            <option value="1219" >HELLAM TOWNSHIP</option>
+            <option value="969" >HELLERTOWN BOROUGH</option>
+            <option value="533" >HEMLOCK TOWNSHIP</option>
+            <option value="884" >HEMPFIELD TOWNSHIP (MERCER COUNTY)</option>
+            <option value="879" >HERMITAGE CITY</option>
+            <option value="567" >HIGHSPIRE BOROUGH</option>
+            <option value="2904" >HILLEL ACADEMY OF PITTSBURGH SCHOOL POLICE</option>
+            <option value="352" >HILLTOWN TOWNSHIP</option>
+            <option value="304" >HOLLIDAYSBURG BOROUGH</option>
+            <option value="2815" >HOLY FAMILY UNIVERSITY</option>
+            <option value="680" >HOMER CITY BOROUGH</option>
+            <option value="123" >HOMESTEAD BOROUGH</option>
+            <option value="1154" >HONESDALE BOROUGH</option>
+            <option value="479" >HONEY BROOK BOROUGH</option>
+            <option value="1079" >HOOVERSVILLE BOROUGH</option>
+            <option value="234" >HOPEWELL TOWNSHIP</option>
+            <option value="916" >HORSHAM TOWNSHIP</option>
+            <option value="851" >HUGHESTOWN BOROUGH</option>
+            <option value="56" >HUGHESVILLE BOROUGH</option>
+            <option value="350" >HULMEVILLE BOROUGH</option>
+            <option value="562" >HUMMELSTOWN BOROUGH</option>
+            <option value="674" >HUNTINGDON BOROUGH</option>
+            <option value="2076" >IMMACULATA UNIVERSITY</option>
+            <option value="241" >INDEPENDENCE TOWNSHIP</option>
+            <option value="1082" >INDIAN LAKE BOROUGH</option>
+            <option value="681" >INDIANA BOROUGH</option>
+            <option value="2880" >INDIANA COUNTY DETECTIVES</option>
+            <option value="678" >INDIANA COUNTY SHERIFFS</option>
+            <option value="118" >INDIANA TOWNSHIP</option>
+            <option value="685" >INDIANA UNIVERSITY OF PENNSYLVANIA - MAIN CAMPUS</option>
+            <option value="1399" >INDIANA UNIVERSITY OF PENNSYLVANIA - PUNXSUTAWNEY CAMPUS</option>
+            <option value="186" >INGRAM BOROUGH</option>
+            <option value="1162" >IRWIN BOROUGH</option>
+            <option value="366" >IVYLAND BOROUGH</option>
+            <option value="386" >JACKSON TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="417" >JACKSON TOWNSHIP (CAMBRIA COUNTY)</option>
+            <option value="840" >JACKSON TOWNSHIP (LUZERNE COUNTY)</option>
+            <option value="889" >JAMESTOWN BOROUGH</option>
+            <option value="1163" >JEANNETTE CITY</option>
+            <option value="687" >JEFFERSON COUNTY SHERIFFS</option>
+            <option value="187" >JEFFERSON HILLS BOROUGH</option>
+            <option value="720" >JEFFERSON TOWNSHIP (LACKAWANNA COUNTY)</option>
+            <option value="888" >JEFFERSON TOWNSHIP (MERCER COUNTY)</option>
+            <option value="1151" >JEFFERSON TOWNSHIP (WASHINGTON COUNTY)</option>
+            <option value="842" >JENKINS TOWNSHIP</option>
+            <option value="917" >JENKINTOWN BOROUGH</option>
+            <option value="1080" >JENNERSTOWN BOROUGH</option>
+            <option value="702" >JERMYN BOROUGH</option>
+            <option value="707" >JESSUP BOROUGH</option>
+            <option value="433" >JIM THORPE BOROUGH</option>
+            <option value="626" >JOHNSONBURG BOROUGH</option>
+            <option value="399" >JOHNSTOWN CITY</option>
+            <option value="1396" >JUNIATA COLLEGE</option>
+            <option value="1752" >JUNIATA COUNTY SHERIFF</option>
+            <option value="867" >KANE BOROUGH</option>
+            <option value="108" >KENNEDY TOWNSHIP</option>
+            <option value="460" >KENNETT SQUARE BOROUGH</option>
+            <option value="499" >KENNETT TOWNSHIP</option>
+            <option value="2342" >KEYSTONE COLLEGE - MAIN CAMPUS</option>
+            <option value="440" >KIDDER TOWNSHIP</option>
+            <option value="2427" >KINGS COLLEGE</option>
+            <option value="813" >KINGSTON BOROUGH</option>
+            <option value="845" >KINGSTON TOWNSHIP</option>
+            <option value="210" >KISKIMINETAS TOWNSHIP</option>
+            <option value="208" >KITTANNING BOROUGH</option>
+            <option value="1057" >KLINE TOWNSHIP</option>
+            <option value="504" >KNOX BOROUGH</option>
+            <option value="246" >KOPPEL BOROUGH</option>
+            <option value="1000" >KULPMONT BOROUGH</option>
+            <option value="270" >KUTZTOWN BOROUGH</option>
+            <option value="297" >KUTZTOWN UNIVERSITY</option>
+            <option value="1870" >LA ROCHE UNIVERSITY</option>
+            <option value="2819" >La Salle University - Philadelphia Campus</option>
+            <option value="2429" >LACKAWANNA COLLEGE - HAZLETON CAMPUS</option>
+            <option value="2746" >LACKAWANNA COLLEGE - LAKE REGION CENTER (HAWLEY)</option>
+            <option value="2343" >LACKAWANNA COLLEGE - SCRANTON CAMPUS (PA035PP01)</option>
+            <option value="2861" >LACKAWANNA COLLEGE - SUNBURY CAMPUS</option>
+            <option value="1976" >LACKAWANNA COLLEGE - TOWANDA CAMPUS</option>
+            <option value="2660" >LACKAWANNA COLLEGE - TUNKHANNOCK CAMPUS</option>
+            <option value="715" >LACKAWANNA COUNTY DETECTIVES</option>
+            <option value="1595" >LAFAYETTE COLLEGE</option>
+            <option value="641" >LAKE CITY BOROUGH</option>
+            <option value="2234" >LAKE ERIE COLLEGE OF OSTEOPATHIC MEDICINE</option>
+            <option value="2358" >LANCASTER BIBLE COLLEGE</option>
+            <option value="726" >LANCASTER CITY</option>
+            <option value="749" >LANCASTER COUNTY DETECTIVES DRUG TASK FORCE</option>
+            <option value="722" >LANCASTER COUNTY SHERIFFS</option>
+            <option value="388" >LANCASTER TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="2928" >LANCASTER TOWNSHIP POLICE DEPARTMENT</option>
+            <option value="1092" >LANESBORO BOROUGH</option>
+            <option value="370" >LANGHORNE BOROUGH</option>
+            <option value="359" >LANGHORNE MANOR BOROUGH</option>
+            <option value="918" >LANSDALE BOROUGH</option>
+            <option value="594" >LANSDOWNE BOROUGH</option>
+            <option value="434" >LANSFORD BOROUGH</option>
+            <option value="93" >LATIMORE TOWNSHIP</option>
+            <option value="1164" >LATROBE CITY</option>
+            <option value="3008" >LAUREL SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="271" >LAURELDALE BOROUGH</option>
+            <option value="766" >LAWRENCE COUNTY DETECTIVES</option>
+            <option value="756" >LAWRENCE COUNTY SHERIFFS</option>
+            <option value="636" >LAWRENCE PARK TOWNSHIP</option>
+            <option value="1102" >LAWRENCE TOWNSHIP (TIOGA COUNTY)</option>
+            <option value="774" >LEBANON CITY</option>
+            <option value="785" >LEBANON COUNTY DETECTIVES</option>
+            <option value="2927" >LEBANON COUNTY REGIONAL POLICE DEPARTMENT</option>
+            <option value="1415" >LEBANON VALLEY COLLEGE</option>
+            <option value="209" >LEECHBURG BOROUGH</option>
+            <option value="136" >LEET TOWNSHIP</option>
+            <option value="188" >LEETSDALE BOROUGH</option>
+            <option value="1418" >LEHIGH CAREER AND TECHINCAL INSTITUTE</option>
+            <option value="2864" >LEHIGH COUNTY DISTRICT ATTORNEY (PA039013A)</option>
+            <option value="790" >LEHIGH COUNTY SHERIFFS</option>
+            <option value="805" >LEHIGH NORTHAMPTON AIRPORT AUTHORITY</option>
+            <option value="970" >LEHIGH TOWNSHIP (NORTHAMPTON COUNTY)</option>
+            <option value="1157" >LEHIGH TOWNSHIP (WAYNE COUNTY)</option>
+            <option value="989" >LEHIGH UNIVERSITY</option>
+            <option value="2413" >LEHIGH-CARBON COMMUNITY COLLEGE - DONLEY CENTER</option>
+            <option value="2411" >LEHIGH-CARBON COMMUNITY COLLEGE - MAIN CAMPUS</option>
+            <option value="2615" >LEHIGH-CARBON COMMUNITY COLLEGE - MORGAN CENTER</option>
+            <option value="435" >LEHIGHTON BOROUGH</option>
+            <option value="57" >LEHMAN TOWNSHIP POLICE DEPARTMENT</option>
+            <option value="897" >LEWISTOWN BOROUGH</option>
+            <option value="189" >LIBERTY BOROUGH</option>
+            <option value="90" >LIBERTY TOWNSHIP (ADAMS COUNTY)</option>
+            <option value="1199" >LIGONIER VALLEY REGIONAL</option>
+            <option value="954" >LIMERICK TOWNSHIP</option>
+            <option value="190" >LINCOLN BOROUGH</option>
+            <option value="1357" >LINCOLN UNIVERSITY - MAIN CAMPUS</option>
+            <option value="727" >LITITZ BOROUGH</option>
+            <option value="772" >LITTLE BEAVER TOWNSHIP</option>
+            <option value="86" >LITTLESTOWN BOROUGH</option>
+            <option value="517" >LOCK HAVEN CITY</option>
+            <option value="2124" >LOCK HAVEN UNIVERSITY - CLEARFIELD CAMPUS</option>
+            <option value="522" >LOCK HAVEN UNIVERSITY OF PENNSYLVANIA - MAIN CAMPUS</option>
+            <option value="534" >LOCUST TOWNSHIP</option>
+            <option value="305" >LOGAN TOWNSHIP</option>
+            <option value="418" >LORETTO BOROUGH</option>
+            <option value="58" >LOWER ALLEN TOWNSHIP</option>
+            <option value="1165" >LOWER BURRELL CITY</option>
+            <option value="595" >LOWER CHICHESTER TOWNSHIP</option>
+            <option value="946" >LOWER FREDERICK TOWNSHIP</option>
+            <option value="919" >LOWER GWYNEDD TOWNSHIP</option>
+            <option value="1674" >LOWER HEIDELBERG TOWNSHIP</option>
+            <option value="333" >LOWER MAKEFIELD TOWNSHIP</option>
+            <option value="920" >LOWER MERION TOWNSHIP</option>
+            <option value="921" >LOWER MORELAND TOWNSHIP</option>
+            <option value="563" >LOWER PAXTON TOWNSHIP</option>
+            <option value="922" >LOWER POTTSGROVE TOWNSHIP</option>
+            <option value="923" >LOWER PROVIDENCE TOWNSHIP</option>
+            <option value="947" >LOWER SALFORD TOWNSHIP</option>
+            <option value="978" >LOWER SAUCON TOWNSHIP</option>
+            <option value="334" >LOWER SOUTHAMPTON TOWNSHIP</option>
+            <option value="572" >LOWER SWATARA TOWNSHIP</option>
+            <option value="1230" >LOWER WINDSOR TOWNSHIP</option>
+            <option value="814" >LUZERNE BOROUGH</option>
+            <option value="2428" >LUZERNE COUNTY COMMUNITY COLLEGE (PA04002VS)</option>
+            <option value="846" >LUZERNE COUNTY DETECTIVES</option>
+            <option value="2974" >LUZERNE INTERMEDIATE UNIT 18 SCHOOL POLICE</option>
+            <option value="656" >LUZERNE TOWNSHIP</option>
+            <option value="2445" >LYCOMING COLLEGE</option>
+            <option value="857" >LYCOMING COUNTY SHERIFFS</option>
+            <option value="2905" >LYCOMING REGIONAL POLICE DEPARTMENT</option>
+            <option value="801" >MACUNGIE BOROUGH</option>
+            <option value="1032" >MAHANOY CITY BOROUGH</option>
+            <option value="441" >MAHONING TOWNSHIP (CARBON COUNTY)</option>
+            <option value="771" >MAHONING TOWNSHIP (LAWRENCE COUNTY)</option>
+            <option value="962" >MAHONING TOWNSHIP (MONTOUR COUNTY)</option>
+            <option value="537" >MAIN TOWNSHIP</option>
+            <option value="461" >MALVERN BOROUGH</option>
+            <option value="728" >MANHEIM BOROUGH</option>
+            <option value="729" >MANHEIM TOWNSHIP</option>
+            <option value="1187" >MANOR BOROUGH</option>
+            <option value="2521" >MANOR COLLEGE</option>
+            <option value="215" >MANOR TOWNSHIP (ARMSTRONG COUNTY)</option>
+            <option value="740" >MANOR TOWNSHIP (LANCASTER COUNTY)</option>
+            <option value="1099" >MANSFIELD BOROUGH</option>
+            <option value="1104" >MANSFIELD UNIVERSITY OF PENNSYLVANIA</option>
+            <option value="599" >MARCUS HOOK BOROUGH</option>
+            <option value="251" >MARION TOWNSHIP (BEAVER COUNTY)</option>
+            <option value="957" >MARLBOROUGH TOWNSHIP</option>
+            <option value="596" >MARPLE TOWNSHIP</option>
+            <option value="2969" >MARS AREA SCHOOL DISTRICT POLICE</option>
+            <option value="378" >MARS BOROUGH</option>
+            <option value="311" >MARTINSBURG BOROUGH</option>
+            <option value="1010" >MARYSVILLE BOROUGH</option>
+            <option value="2344" >MARYWOOD UNIVERSITY</option>
+            <option value="650" >MASONTOWN BOROUGH</option>
+            <option value="708" >MAYFIELD BOROUGH</option>
+            <option value="1031" >MCADOO BOROUGH</option>
+            <option value="157" >MCCANDLESS TOWNSHIP</option>
+            <option value="1133" >MCDONALD BOROUGH</option>
+            <option value="874" >MCKEAN COUNTY DETECTIVES</option>
+            <option value="125" >MCKEES ROCKS BOROUGH</option>
+            <option value="124" >MCKEESPORT CITY</option>
+            <option value="87" >MCSHERRYSTOWN BOROUGH</option>
+            <option value="539" >MEADVILLE CITY</option>
+            <option value="550" >MECHANICSBURG BOROUGH</option>
+            <option value="597" >MEDIA BOROUGH</option>
+            <option value="2247" >MENALLEN TOWNSHIP</option>
+            <option value="880" >MERCER BOROUGH</option>
+            <option value="2924" >MERCER COUNTY DETECTIVE BUREAU</option>
+            <option value="876" >MERCER COUNTY SHERIFFS OFFICE</option>
+            <option value="59" >MERCERSBURG BOROUGH</option>
+            <option value="1378" >MERCYHURST UNIVERSITY</option>
+            <option value="1201" >MESHOPPEN BOROUGH</option>
+            <option value="2165" >MESSIAH UNIVERSITY</option>
+            <option value="1074" >MEYERSDALE BOROUGH</option>
+            <option value="3026" >MID VALLEY SCHOOL POLICE DEPARTMENT</option>
+            <option value="1071" >MIDDLEBURG BOROUGH</option>
+            <option value="379" >MIDDLESEX TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="552" >MIDDLESEX TOWNSHIP (CUMBERLAND COUNTY)</option>
+            <option value="564" >MIDDLETOWN BOROUGH</option>
+            <option value="335" >MIDDLETOWN TOWNSHIP</option>
+            <option value="228" >MIDLAND BOROUGH</option>
+            <option value="1401" >MIFFLIN BOROUGH</option>
+            <option value="2477" >MIFFLIN COUNTY DETECTIVES (PA044013A)</option>
+            <option value="893" >MIFFLIN COUNTY REGIONAL</option>
+            <option value="60" >MIFFLINBURG BOROUGH</option>
+            <option value="1017" >MILFORD BOROUGH</option>
+            <option value="520" >MILL HALL BOROUGH</option>
+            <option value="598" >MILLBOURNE BOROUGH</option>
+            <option value="633" >MILLCREEK TOWNSHIP (ERIE COUNTY)</option>
+            <option value="788" >MILLCREEK TOWNSHIP (LEBANON COUNTY)</option>
+            <option value="569" >MILLERSBURG BOROUGH</option>
+            <option value="733" >MILLERSVILLE BOROUGH</option>
+            <option value="753" >MILLERSVILLE UNIVERSITY</option>
+            <option value="126" >MILLVALE BOROUGH</option>
+            <option value="994" >MILTON BOROUGH</option>
+            <option value="1033" >MINERSVILLE BOROUGH</option>
+            <option value="2426" >MISERICORDIA UNIVERSITY</option>
+            <option value="272" >MOHNTON BOROUGH</option>
+            <option value="235" >MONACA BOROUGH</option>
+            <option value="1166" >MONESSEN CITY</option>
+            <option value="1128" >MONONGAHELA CITY</option>
+            <option value="898" >MONROE COUNTY SHERIFFS</option>
+            <option value="127" >MONROEVILLE BOROUGH</option>
+            <option value="2531" >MONTGOMERY COUNTY COMMUNITY COLLEGE - BLUE BELL CAMPUS</option>
+            <option value="2522" >MONTGOMERY COUNTY COMMUNITY COLLEGE - POTTSTOWN CAMPUS</option>
+            <option value="953" >MONTGOMERY COUNTY DETECTIVES</option>
+            <option value="906" >MONTGOMERY COUNTY SHERIFFS</option>
+            <option value="924" >MONTGOMERY TOWNSHIP</option>
+            <option value="963" >MONTOUR COUNTY DETECTIVES</option>
+            <option value="532" >MONTOUR TOWNSHIP</option>
+            <option value="61" >MONTOURSVILLE BOROUGH</option>
+            <option value="1093" >MONTROSE BOROUGH</option>
+            <option value="158" >MOON TOWNSHIP</option>
+            <option value="2821" >MOORE COLLEGE OF ART &amp; DESIGN</option>
+            <option value="979" >MOORE TOWNSHIP</option>
+            <option value="712" >MOOSIC BOROUGH</option>
+            <option value="990" >MORAVIAN COLLEGE</option>
+            <option value="336" >MORRISVILLE BOROUGH</option>
+            <option value="600" >MORTON BOROUGH</option>
+            <option value="709" >MOSCOW BOROUGH</option>
+            <option value="1351" >MOUNT ALOYSIUS UNIVERSITY</option>
+            <option value="995" >MOUNT CARMEL BOROUGH</option>
+            <option value="1006" >MOUNT CARMEL TOWNSHIP</option>
+            <option value="553" >MOUNT HOLLY SPRINGS BOROUGH</option>
+            <option value="730" >MOUNT JOY BOROUGH</option>
+            <option value="128" >MOUNT LEBANON TOWNSHIP</option>
+            <option value="191" >MOUNT OLIVER BOROUGH</option>
+            <option value="3029" >MOUNT PLEASANT AREA SCHOOL DISTRICT POLICE</option>
+            <option value="1167" >MOUNT PLEASANT BOROUGH</option>
+            <option value="1146" >MOUNT PLEASANT TOWNSHIP</option>
+            <option value="675" >MOUNT UNION BOROUGH</option>
+            <option value="2985" >MOUNTAIN VIEW SCHOOL POLICE</option>
+            <option value="273" >MUHLENBERG TOWNSHIP</option>
+            <option value="2412" >MUHLENBERG UNIVERSITY</option>
+            <option value="859" >MUNCY BOROUGH</option>
+            <option value="864" >MUNCY TOWNSHIP</option>
+            <option value="159" >MUNHALL BOROUGH</option>
+            <option value="1160" >MURRYSVILLE TOWNSHIP</option>
+            <option value="815" >NANTICOKE CITY</option>
+            <option value="405" >NANTY GLO BOROUGH</option>
+            <option value="940" >NARBERTH BOROUGH</option>
+            <option value="971" >NAZARETH BOROUGH</option>
+            <option value="836" >NESCOPECK BOROUGH</option>
+            <option value="761" >NESHANNOCK TOWNSHIP</option>
+            <option value="442" >NESQUEHONING BOROUGH</option>
+            <option value="601" >NETHER PROVIDENCE TOWNSHIP</option>
+            <option value="2211" >NEUMANN UNIVERSITY</option>
+            <option value="769" >NEW BEAVER BOROUGH</option>
+            <option value="1111" >NEW BERLIN BOROUGH</option>
+            <option value="2995" >NEW BRIGHTON AREA SCHOOL DISTRICT POLICE</option>
+            <option value="236" >NEW BRIGHTON BOROUGH</option>
+            <option value="354" >NEW BRITAIN TOWNSHIP</option>
+            <option value="758" >NEW CASTLE CITY</option>
+            <option value="63" >NEW CUMBERLAND BOROUGH</option>
+            <option value="955" >NEW HANOVER TOWNSHIP</option>
+            <option value="337" >NEW HOPE BOROUGH</option>
+            <option value="1169" >NEW KENSINGTON CITY</option>
+            <option value="249" >NEW SEWICKLEY TOWNSHIP</option>
+            <option value="762" >NEW WILMINGTON BOROUGH</option>
+            <option value="1227" >NEWBERRY TOWNSHIP</option>
+            <option value="825" >NEWPORT TOWNSHIP (LUZERNE COUNTY)</option>
+            <option value="369" >NEWTOWN BOROUGH</option>
+            <option value="338" >NEWTOWN TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="602" >NEWTOWN TOWNSHIP (DELAWARE COUNTY)</option>
+            <option value="925" >NORRISTOWN BOROUGH</option>
+            <option value="3019" >NORTH ALLEGHENY SCHOOL POLICE DEPARTMENT</option>
+            <option value="763" >NORTH BEAVER TOWNSHIP</option>
+            <option value="1175" >NORTH BELLE VERNON BOROUGH</option>
+            <option value="980" >NORTH CATASAUQUA BOROUGH</option>
+            <option value="3034" >NORTH CLARION SCHOOL DISTRICT</option>
+            <option value="462" >NORTH COVENTRY TOWNSHIP</option>
+            <option value="634" >NORTH EAST BOROUGH</option>
+            <option value="119" >NORTH FAYETTE TOWNSHIP</option>
+            <option value="1229" >NORTH HOPEWELL TOWNSHIP</option>
+            <option value="1168" >NORTH HUNTINGDON TOWNSHIP</option>
+            <option value="783" >NORTH LONDONDERRY TOWNSHIP</option>
+            <option value="554" >NORTH MIDDLETON TOWNSHIP</option>
+            <option value="237" >NORTH SEWICKLEY TOWNSHIP</option>
+            <option value="1147" >NORTH STRABANE TOWNSHIP</option>
+            <option value="1058" >NORTH UNION TOWNSHIP</option>
+            <option value="161" >NORTH VERSAILLES TOWNSHIP</option>
+            <option value="1760" >NORTH WALES BOROUGH</option>
+            <option value="316" >NORTH WOODBURY TOWNSHIP</option>
+            <option value="972" >NORTHAMPTON BOROUGH</option>
+            <option value="2557" >NORTHAMPTON COMMUNITY COLLEGE - BETHLEHEM CAMPUS</option>
+            <option value="2911" >NORTHAMPTON COMMUNITY COLLEGE - FOWLER CENTER</option>
+            <option value="2492" >NORTHAMPTON COMMUNITY COLLEGE - POCONO CAMPUS</option>
+            <option value="2871" >NORTHAMPTON COUNTY DETECTIVES</option>
+            <option value="964" >NORTHAMPTON COUNTY SHERIFFS</option>
+            <option value="339" >NORTHAMPTON TOWNSHIP</option>
+            <option value="283" >NORTHERN BERKS REGIONAL</option>
+            <option value="396" >NORTHERN CAMBRIA BOROUGH</option>
+            <option value="754" >NORTHERN LANCASTER COUNTY REGIONAL</option>
+            <option value="2998" >NORTHERN LEBANON SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="3045" >NORTHERN PENNSYLVANIA REGIONAL COLLEGE</option>
+            <option value="132" >NORTHERN REGIONAL (ALLEGHENY COUNTY)</option>
+            <option value="1216" >NORTHERN YORK REGIONAL</option>
+            <option value="996" >NORTHUMBERLAND BOROUGH</option>
+            <option value="993" >NORTHUMBERLAND COUNTY SHERIFFS</option>
+            <option value="741" >NORTHWEST LANCASTER COUNTY REGIONAL</option>
+            <option value="603" >NORWOOD BOROUGH</option>
+            <option value="192" >OAKDALE BOROUGH</option>
+            <option value="129" >OAKMONT BOROUGH</option>
+            <option value="120" >OHARA TOWNSHIP</option>
+            <option value="131" >OHIO TOWNSHIP</option>
+            <option value="254" >OHIOVILLE BOROUGH</option>
+            <option value="1115" >OIL CITY</option>
+            <option value="3015" >OIL CITY AREA SCHOOL DISTRICT POLICE</option>
+            <option value="696" >OLD FORGE BOROUGH</option>
+            <option value="703" >OLYPHANT BOROUGH</option>
+            <option value="67" >ORANGE TOWNSHIP POLICE DEPARTMENT</option>
+            <option value="1044" >ORWIGSBURG BOROUGH</option>
+            <option value="1107" >OSCEOLA TOWNSHIP</option>
+            <option value="2914" >OTTO TOWNSHIP POLICE DEPARTMENT</option>
+            <option value="463" >OXFORD BOROUGH</option>
+            <option value="1953" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (BERKS COUNTY)</option>
+            <option value="1980" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (BRADFORD COUNTY)</option>
+            <option value="1999" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (BUCKS COUNTY)</option>
+            <option value="2058" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (CARBON COUNTY)</option>
+            <option value="2081" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (CHESTER COUNTY)</option>
+            <option value="2138" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (COLUMBIA COUNTY)</option>
+            <option value="2215" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (DELAWARE COUNTY)</option>
+            <option value="2347" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (LACKAWANNA COUNTY)</option>
+            <option value="2416" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (LEHIGH COUNTY)</option>
+            <option value="2432" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (LUZERNE COUNTY)</option>
+            <option value="2494" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (MONROE COUNTY)</option>
+            <option value="2517" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (MONTGOMERY COUNTY)</option>
+            <option value="2559" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (NORTHAMPTON COUNTY)</option>
+            <option value="2818" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (PHILADELPHIA COUNTY)</option>
+            <option value="2597" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (PIKE COUNTY)</option>
+            <option value="2618" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (SCHUYLKILL COUNTY)</option>
+            <option value="2650" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (SULLIVAN COUNTY)</option>
+            <option value="2662" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (SUSQUEHANNA COUNTY)</option>
+            <option value="2748" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (WAYNE COUNTY)</option>
+            <option value="2777" >PA OFFICE OF ATTORNEY GENERAL - REGION 1 (WYOMING COUNTY)</option>
+            <option value="1856" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (ADAMS COUNTY)</option>
+            <option value="1970" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (BLAIR COUNTY)</option>
+            <option value="2032" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (CAMBRIA COUNTY)</option>
+            <option value="2068" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (CENTRE COUNTY)</option>
+            <option value="2112" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (CLEARFIELD COUNTY)</option>
+            <option value="2126" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (CLINTON COUNTY)</option>
+            <option value="2169" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (CUMBERLAND COUNTY)</option>
+            <option value="2189" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (DAUPHIN COUNTY)</option>
+            <option value="2271" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (FRANKLIN COUNTY)</option>
+            <option value="2280" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (FULTON COUNTY)</option>
+            <option value="2301" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (HUNTINGDON COUNTY)</option>
+            <option value="2332" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (JUNIATA COUNTY)</option>
+            <option value="2364" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (LANCASTER COUNTY)</option>
+            <option value="2397" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (LEBANON COUNTY)</option>
+            <option value="2448" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (LYCOMING COUNTY)</option>
+            <option value="2479" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (MIFFLIN COUNTY)</option>
+            <option value="2548" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (MONTOUR COUNTY)</option>
+            <option value="2575" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (NORTHUMBERLAND COUNTY)</option>
+            <option value="2583" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (PERRY COUNTY)</option>
+            <option value="2607" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (POTTER COUNTY)</option>
+            <option value="2633" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (SNYDER COUNTY)</option>
+            <option value="2676" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (TIOGA COUNTY)</option>
+            <option value="2688" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (UNION COUNTY)</option>
+            <option value="2791" >PA OFFICE OF ATTORNEY GENERAL - REGION 2 (YORK COUNTY)</option>
+            <option value="1874" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (ALLEGHENY COUNTY)</option>
+            <option value="1911" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (ARMSTRONG COUNTY)</option>
+            <option value="1925" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (BEAVER COUNTY)</option>
+            <option value="1941" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (BEDFORD COUNTY)</option>
+            <option value="2017" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (BUTLER COUNTY)</option>
+            <option value="2050" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (CAMERON COUNTY)</option>
+            <option value="2098" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (CLARION COUNTY)</option>
+            <option value="2155" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (CRAWFORD COUNTY)</option>
+            <option value="2227" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (ELK COUNTY)</option>
+            <option value="2237" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (ERIE COUNTY)</option>
+            <option value="2245" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (FAYETTE COUNTY)</option>
+            <option value="2260" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (FOREST COUNTY)</option>
+            <option value="2291" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (GREENE COUNTY)</option>
+            <option value="2310" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (INDIANA COUNTY)</option>
+            <option value="2319" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (JEFFERSON COUNTY)</option>
+            <option value="2384" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (LAWRENCE COUNTY)</option>
+            <option value="2456" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (MCKEAN COUNTY)</option>
+            <option value="2466" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (MERCER COUNTY)</option>
+            <option value="2642" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (SOMERSET COUNTY)</option>
+            <option value="2700" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (VENANGO COUNTY)</option>
+            <option value="2708" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (WARREN COUNTY)</option>
+            <option value="2720" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (WASHINGTON COUNTY)</option>
+            <option value="2759" >PA OFFICE OF ATTORNEY GENERAL - REGION 3 (WESTMORELAND COUNTY)</option>
+            <option value="68" >PALMER TOWNSHIP</option>
+            <option value="436" >PALMERTON BOROUGH</option>
+            <option value="219" >PARKER CITY</option>
+            <option value="464" >PARKESBURG BOROUGH</option>
+            <option value="211" >PARKS TOWNSHIP</option>
+            <option value="621" >PARKSIDE BOROUGH</option>
+            <option value="242" >PATTERSON TOWNSHIP</option>
+            <option value="406" >PATTON BOROUGH</option>
+            <option value="451" >PATTON TOWNSHIP</option>
+            <option value="69" >PENBROOK BOROUGH</option>
+            <option value="1183" >PENN BOROUGH</option>
+            <option value="2030" >PENN HIGHLANDS COMMUNITY COLLEGE - JOHNSTOWN CAMPUS</option>
+            <option value="130" >PENN HILLS TOWNSHIP</option>
+            <option value="380" >PENN TOWNSHIP (BUTLER COUNTY)</option>
+            <option value="1170" >PENN TOWNSHIP (WESTMORELAND COUNTY)</option>
+            <option value="1224" >PENN TOWNSHIP (YORK COUNTY)</option>
+            <option value="2931" >PENN VIEW BIBLE INSTITUTE</option>
+            <option value="3010" >PENNCREST SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="340" >PENNDEL BOROUGH</option>
+            <option value="343" >PENNRIDGE REGIONAL</option>
+            <option value="2833" >Pennsylvania Academy of the Fine Arts</option>
+            <option value="1426" >PENNSYLVANIA COLLEGE OF TECHNOLOGY</option>
+            <option value="579" >PENNSYLVANIA FISH AND BOAT COMMISSION</option>
+            <option value="2220" >PENNSYLVANIA INSTITUTE OF TECHNOLOGY - MAIN CAMPUS</option>
+            <option value="1148" >PENNWEST UNIVERSITY - CALIFORNIA POLICE DEPARTMENT</option>
+            <option value="644" >PENNWEST UNIVERSITY - EDINBORO POLICE DEPARTMENT</option>
+            <option value="1761" >PEQUEA TOWNSHIP (LANCASTER COUNTY)</option>
+            <option value="341" >PERKASIE BOROUGH</option>
+            <option value="657" >PERRYOPOLIS BOROUGH</option>
+            <option value="1129" >PETERS TOWNSHIP</option>
+            <option value="1234" >PHILADELPHIA CITY</option>
+            <option value="465" >PHOENIXVILLE BOROUGH</option>
+            <option value="70" >PIKE COUNTY DETECTIVES</option>
+            <option value="1016" >PIKE COUNTY SHERIFFS</option>
+            <option value="524" >PINE CREEK TOWNSHIP</option>
+            <option value="1046" >PINE GROVE BOROUGH</option>
+            <option value="193" >PITCAIRN BOROUGH</option>
+            <option value="1235" >PITTSBURGH CITY</option>
+            <option value="1883" >PITTSBURGH INSTITUTE OF MORTUARY SCIENCE</option>
+            <option value="1871" >Pittsburgh Theological Seminary</option>
+            <option value="816" >PITTSTON CITY</option>
+            <option value="844" >PITTSTON TOWNSHIP</option>
+            <option value="826" >PLAINS TOWNSHIP</option>
+            <option value="142" >PLEASANT HILLS BOROUGH</option>
+            <option value="194" >PLUM BOROUGH</option>
+            <option value="360" >PLUMSTEAD TOWNSHIP</option>
+            <option value="817" >PLYMOUTH BOROUGH</option>
+            <option value="927" >PLYMOUTH TOWNSHIP (MONTGOMERY COUNTY)</option>
+            <option value="902" >POCONO MOUNTAIN REGIONAL</option>
+            <option value="900" >POCONO TOWNSHIP</option>
+            <option value="1384" >POINT MARION BOROUGH</option>
+            <option value="1330" >POINT PARK UNIVERSITY</option>
+            <option value="1005" >POINT TOWNSHIP</option>
+            <option value="1118" >POLK BOROUGH</option>
+            <option value="868" >PORT ALLEGANY BOROUGH</option>
+            <option value="71" >PORT CARBON BOROUGH</option>
+            <option value="195" >PORT VUE BOROUGH</option>
+            <option value="407" >PORTAGE BOROUGH</option>
+            <option value="981" >PORTLAND BOROUGH</option>
+            <option value="928" >POTTSTOWN BOROUGH</option>
+            <option value="3022" >POTTSVILLE AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="1034" >POTTSVILLE CITY</option>
+            <option value="391" >PROSPECT BOROUGH</option>
+            <option value="604" >PROSPECT PARK BOROUGH</option>
+            <option value="1257" >PSP - TROOP A - EBENSBURG STATION</option>
+            <option value="1268" >PSP - TROOP A - GREENSBURG STATION</option>
+            <option value="1276" >PSP - TROOP A - INDIANA STATION</option>
+            <option value="1279" >PSP - TROOP A - KISKI VALLEY STATION</option>
+            <option value="1310" >PSP - TROOP A - SOMERSET STATION</option>
+            <option value="1239" >PSP - TROOP B - BELLE VERNON STATION</option>
+            <option value="1246" >PSP - TROOP B - PITTSBURGH STATION</option>
+            <option value="1317" >PSP - TROOP B - UNIONTOWN STATION</option>
+            <option value="1319" >PSP - TROOP B - WASHINGTON STATION</option>
+            <option value="1320" >PSP - TROOP B - WAYNESBURG STATION</option>
+            <option value="1312" >PSP - TROOP C - CLARION STATION</option>
+            <option value="1248" >PSP - TROOP C - CLEARFIELD STATION</option>
+            <option value="1252" >PSP - TROOP C - DUBOIS STATION</option>
+            <option value="1278" >PSP - TROOP C - LEWIS RUN STATION</option>
+            <option value="1314" >PSP - TROOP C - MARIENVILLE STATION</option>
+            <option value="1302" >PSP - TROOP C - PUNXSUTAWNEY STATION</option>
+            <option value="1304" >PSP - TROOP C - RIDGWAY STATION</option>
+            <option value="1237" >PSP - TROOP D - BEAVER STATION</option>
+            <option value="1243" >PSP - TROOP D - BUTLER STATION</option>
+            <option value="1280" >PSP - TROOP D - KITTANNING STATION</option>
+            <option value="1291" >PSP - TROOP D - MERCER STATION</option>
+            <option value="1295" >PSP - TROOP D - NEW CASTLE STATION</option>
+            <option value="1249" >PSP - TROOP E - CORRY STATION</option>
+            <option value="1259" >PSP - TROOP E - ERIE STATION</option>
+            <option value="1264" >PSP - TROOP E - FRANKLIN STATION</option>
+            <option value="1267" >PSP - TROOP E - GIRARD STATION</option>
+            <option value="1289" >PSP - TROOP E - MEADVILLE STATION</option>
+            <option value="1318" >PSP - TROOP E - WARREN STATION</option>
+            <option value="1250" >PSP - TROOP F - COUDERSPORT STATION</option>
+            <option value="1258" >PSP - TROOP F - EMPORIUM STATION</option>
+            <option value="1284" >PSP - TROOP F - LAMAR STATION</option>
+            <option value="1287" >PSP - TROOP F - MANSFIELD STATION</option>
+            <option value="1293" >PSP - TROOP F - MILTON STATION</option>
+            <option value="1294" >PSP - TROOP F - MONTOURSVILLE STATION</option>
+            <option value="1669" >PSP - TROOP F - SELINSGROVE STATION</option>
+            <option value="1308" >PSP - TROOP F - STONINGTON STATION</option>
+            <option value="1238" >PSP - TROOP G - BEDFORD STATION</option>
+            <option value="1273" >PSP - TROOP G - HOLLIDAYSBURG STATION</option>
+            <option value="1275" >PSP - TROOP G - HUNTINGDON STATION</option>
+            <option value="1283" >PSP - TROOP G - LEWISTOWN STATION</option>
+            <option value="1288" >PSP - TROOP G - MCCONNELLSBURG STATION</option>
+            <option value="1305" >PSP - TROOP G - ROCKVIEW STATION</option>
+            <option value="1245" >PSP - TROOP H - CARLISLE STATION</option>
+            <option value="1247" >PSP - TROOP H - CHAMBERSBURG STATION</option>
+            <option value="1265" >PSP - TROOP H - GETTYSBURG STATION</option>
+            <option value="1270" >PSP - TROOP H - HARRISBURG STATION</option>
+            <option value="1285" >PSP - TROOP H - LYKENS STATION</option>
+            <option value="1253" >PSP - TROOP H - NEWPORT STATION</option>
+            <option value="1236" >PSP - TROOP J - AVONDALE STATION</option>
+            <option value="1261" >PSP - TROOP J - EMBREEVILLE STATION</option>
+            <option value="1281" >PSP - TROOP J - LANCASTER STATION</option>
+            <option value="1322" >PSP - TROOP J - YORK STATION</option>
+            <option value="1754" >PSP - TROOP K - MEDIA STATION</option>
+            <option value="1298" >PSP - TROOP K - PHILADELPHIA STATION</option>
+            <option value="1307" >PSP - TROOP K - SKIPPACK STATION</option>
+            <option value="1286" >PSP - TROOP L - FRACKVILLE STATION</option>
+            <option value="1269" >PSP - TROOP L - HAMBURG STATION</option>
+            <option value="1277" >PSP - TROOP L - JONESTOWN STATION</option>
+            <option value="1303" >PSP - TROOP L - READING STATION</option>
+            <option value="1306" >PSP - TROOP L - SCHUYLKILL HAVEN STATION</option>
+            <option value="1256" >PSP - TROOP M - BELFAST STATION</option>
+            <option value="1240" >PSP - TROOP M - BETHLEHEM STATION</option>
+            <option value="1251" >PSP - TROOP M - DUBLIN STATION</option>
+            <option value="1263" >PSP - TROOP M - FOGELSVILLE STATION</option>
+            <option value="1315" >PSP - TROOP M - TREVOSE STATION</option>
+            <option value="1241" >PSP - TROOP N - BLOOMSBURG STATION</option>
+            <option value="1262" >PSP - TROOP N - FERN RIDGE STATION</option>
+            <option value="1271" >PSP - TROOP N - HAZLETON STATION</option>
+            <option value="1282" >PSP - TROOP N - LEHIGHTON STATION</option>
+            <option value="1313" >PSP - TROOP N - STROUDSBURG STATION</option>
+            <option value="1255" >PSP - TROOP P - LAPORTE STATION</option>
+            <option value="1309" >PSP - TROOP P - SHICKSHINNY STATION</option>
+            <option value="1765" >PSP - TROOP P - TOWANDA STATION</option>
+            <option value="1316" >PSP - TROOP P - TUNKHANNOCK STATION</option>
+            <option value="1321" >PSP - TROOP P - WILKES-BARRE STATION</option>
+            <option value="1292" >PSP - TROOP R - BLOOMING GROVE STATION</option>
+            <option value="1254" >PSP - TROOP R - DUNMORE STATION</option>
+            <option value="1296" >PSP - TROOP R - GIBSON STATION</option>
+            <option value="1274" >PSP - TROOP R - HONESDALE STATION</option>
+            <option value="1242" >PSP - TROOP T - BOWMANSVILLE STATION</option>
+            <option value="1260" >PSP - TROOP T - EVERETT STATION</option>
+            <option value="1266" >PSP - TROOP T - GIBSONIA STATION</option>
+            <option value="2921" >PSP - TROOP T - JEFFERSON HILLS STATION</option>
+            <option value="1300" >PSP - TROOP T - KING OF PRUSSIA STATION</option>
+            <option value="1244" >PSP - TROOP T - NEW STANTON STATION</option>
+            <option value="1297" >PSP - TROOP T - NEWVILLE STATION</option>
+            <option value="1301" >PSP - TROOP T - POCONO STATION</option>
+            <option value="1311" >PSP - TROOP T - SOMERSET STATION</option>
+            <option value="959" >PSU - ABINGTON CAMPUS</option>
+            <option value="314" >PSU - ALTOONA CAMPUS</option>
+            <option value="255" >PSU - BEAVER CAMPUS</option>
+            <option value="645" >PSU - BEHREND CAMPUS</option>
+            <option value="298" >PSU - BERKS CAMPUS</option>
+            <option value="624" >PSU - BRANDYWINE CAMPUS</option>
+            <option value="2916" >PSU - CARLISLE CAMPUS</option>
+            <option value="2180" >PSU - COLLEGE OF MEDICINE</option>
+            <option value="516" >PSU - DUBOIS CAMPUS</option>
+            <option value="661" >PSU - FAYETTE CAMPUS</option>
+            <option value="500" >PSU - GREAT VALLEY CAMPUS</option>
+            <option value="139" >PSU - GREATER ALLEGHENY CAMPUS</option>
+            <option value="577" >PSU - HARRISBURG CAMPUS</option>
+            <option value="852" >PSU - HAZLETON CAMPUS</option>
+            <option value="807" >PSU - LEHIGH VALLEY CAMPUS</option>
+            <option value="452" >PSU - MAIN CAMPUS</option>
+            <option value="664" >PSU - MONT ALTO CAMPUS</option>
+            <option value="1198" >PSU - NEW KENSINGTON CAMPUS</option>
+            <option value="1065" >PSU - SCHUYLKILL CAMPUS</option>
+            <option value="721" >PSU - SCRANTON CAMPUS</option>
+            <option value="1430" >PSU - SHENANGO VALLEY CAMPUS</option>
+            <option value="853" >PSU - WILKES-BARRE CAMPUS</option>
+            <option value="1232" >PSU - YORK CAMPUS</option>
+            <option value="767" >PULASKI TOWNSHIP</option>
+            <option value="690" >PUNXSUTAWNEY BOROUGH</option>
+            <option value="883" >PYMATUNING TOWNSHIP</option>
+            <option value="3033" >QUAKER VALLEY SCHOOL DISTRICT POLICE</option>
+            <option value="342" >QUAKERTOWN BOROUGH</option>
+            <option value="743" >QUARRYVILLE BOROUGH</option>
+            <option value="1149" >R.E.S.A. REGIONAL</option>
+            <option value="243" >RACCOON TOWNSHIP</option>
+            <option value="605" >RADNOR TOWNSHIP</option>
+            <option value="1002" >RALPHO TOWNSHIP</option>
+            <option value="1951" >READING AREA COMMUNITY COLLEGE</option>
+            <option value="274" >READING CITY</option>
+            <option value="1028" >READING NORTHERN RAILROAD POLICE (BERKS)</option>
+            <option value="2891" >READING NORTHERN RAILROAD POLICE (BRADFORD)</option>
+            <option value="2893" >READING NORTHERN RAILROAD POLICE (CARBON)</option>
+            <option value="2892" >READING NORTHERN RAILROAD POLICE (COLUMBIA)</option>
+            <option value="2894" >READING NORTHERN RAILROAD POLICE (LACKAWANNA)</option>
+            <option value="2895" >READING NORTHERN RAILROAD POLICE (LUZERNE)</option>
+            <option value="2896" >READING NORTHERN RAILROAD POLICE (NORTHUMBERLAND)</option>
+            <option value="2897" >READING NORTHERN RAILROAD POLICE (SCHUYLKILL)</option>
+            <option value="2898" >READING NORTHERN RAILROAD POLICE (WYOMING)</option>
+            <option value="91" >READING TOWNSHIP (ADAMS COUNTY)</option>
+            <option value="2523" >RECONSTRUCTIONIST RABBINICAL COLLEGE</option>
+            <option value="658" >REDSTONE TOWNSHIP</option>
+            <option value="1872" >REFORMED PRESBYTERIAN THEOLOGICAL SEMINARY</option>
+            <option value="1064" >REILLY TOWNSHIP</option>
+            <option value="518" >RENOVO BOROUGH</option>
+            <option value="109" >RESERVE TOWNSHIP</option>
+            <option value="691" >REYNOLDSVILLE BOROUGH</option>
+            <option value="848" >RICE TOWNSHIP</option>
+            <option value="371" >RICHLAND TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="400" >RICHLAND TOWNSHIP (CAMBRIA COUNTY)</option>
+            <option value="627" >RIDGWAY BOROUGH</option>
+            <option value="606" >RIDLEY PARK BOROUGH</option>
+            <option value="607" >RIDLEY TOWNSHIP</option>
+            <option value="1047" >RINGTOWN BOROUGH</option>
+            <option value="1003" >RIVERSIDE BOROUGH</option>
+            <option value="717" >ROARING BROOK TOWNSHIP</option>
+            <option value="308" >ROARING SPRING BOROUGH</option>
+            <option value="1875" >ROBERT MORRIS UNIVERSITY (PA002019E)</option>
+            <option value="284" >ROBESON TOWNSHIP</option>
+            <option value="162" >ROBINSON TOWNSHIP (ALLEGHENY COUNTY)</option>
+            <option value="229" >ROCHESTER BOROUGH</option>
+            <option value="930" >ROCKLEDGE BOROUGH</option>
+            <option value="1083" >ROCKWOOD BOROUGH</option>
+            <option value="2524" >ROSEMONT COLLEGE</option>
+            <option value="982" >ROSETO BOROUGH</option>
+            <option value="143" >ROSS TOWNSHIP</option>
+            <option value="1190" >ROSTRAVER TOWNSHIP</option>
+            <option value="574" >ROYALTON BOROUGH</option>
+            <option value="931" >ROYERSFORD BOROUGH</option>
+            <option value="212" >RURAL VALLEY BOROUGH</option>
+            <option value="1055" >RUSH TOWNSHIP</option>
+            <option value="1053" >RYAN TOWNSHIP</option>
+            <option value="491" >SADSBURY TOWNSHIP</option>
+            <option value="72" >SAINT CLAIR BOROUGH</option>
+            <option value="1193" >SAINT CLAIR TOWNSHIP</option>
+            <option value="2028" >SAINT FRANCIS UNIVERSITY (PA011019E)</option>
+            <option value="2828" >SAINT JOSEPHS UNIVERSITY - HAWK HILL</option>
+            <option value="2362" >SAINT JOSEPHS UNIVERSITY - LANCASTER</option>
+            <option value="2919" >SAINT JOSEPHS UNIVERSITY - UNIVERSITY CITY</option>
+            <option value="628" >SAINT MARYS CITY</option>
+            <option value="2745" >SAINT TIKHONS ORTHODOX THEOLOGICAL SEMINARY</option>
+            <option value="2755" >SAINT VINCENT COLLEGE</option>
+            <option value="843" >SALEM TOWNSHIP</option>
+            <option value="796" >SALISBURY TOWNSHIP</option>
+            <option value="684" >SALTSBURG BOROUGH</option>
+            <option value="885" >SANDY LAKE BOROUGH</option>
+            <option value="419" >SANKERTOWN BOROUGH</option>
+            <option value="385" >SAXONBURG BOROUGH</option>
+            <option value="73" >SAXTON BOROUGH</option>
+            <option value="322" >SAYRE BOROUGH</option>
+            <option value="1054" >SCHUYLKILL COUNTY DETECTIVES</option>
+            <option value="1027" >SCHUYLKILL COUNTY SHERIFFS</option>
+            <option value="1035" >SCHUYLKILL HAVEN BOROUGH</option>
+            <option value="474" >SCHUYLKILL TOWNSHIP (CHESTER COUNTY)</option>
+            <option value="163" >SCOTT TOWNSHIP (ALLEGHENY COUNTY)</option>
+            <option value="530" >SCOTT TOWNSHIP (COLUMBIA COUNTY)</option>
+            <option value="714" >SCOTT TOWNSHIP (LACKAWANNA COUNTY)</option>
+            <option value="1171" >SCOTTDALE BOROUGH</option>
+            <option value="697" >SCRANTON CITY</option>
+            <option value="1070" >SELINSGROVE BOROUGH</option>
+            <option value="3042" >SETON HILL UNIVERSITY POLICE DEPARTMENT</option>
+            <option value="144" >SEWICKLEY BOROUGH</option>
+            <option value="145" >SEWICKLEY HEIGHTS BOROUGH</option>
+            <option value="1081" >SHADE TOWNSHIP</option>
+            <option value="164" >SHALER TOWNSHIP</option>
+            <option value="2981" >SHAMOKIN AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="997" >SHAMOKIN CITY</option>
+            <option value="1072" >SHAMOKIN DAM BOROUGH</option>
+            <option value="881" >SHARON CITY</option>
+            <option value="608" >SHARON HILL BOROUGH</option>
+            <option value="197" >SHARPSBURG BOROUGH</option>
+            <option value="882" >SHARPSVILLE BOROUGH</option>
+            <option value="1036" >SHENANDOAH BOROUGH</option>
+            <option value="759" >SHENANGO TOWNSHIP (LAWRENCE COUNTY)</option>
+            <option value="886" >SHENANGO TOWNSHIP (MERCER COUNTY)</option>
+            <option value="275" >SHILLINGTON BOROUGH</option>
+            <option value="1022" >SHINGLEHOUSE BOROUGH</option>
+            <option value="74" >SHIPPENSBURG BOROUGH</option>
+            <option value="555" >SHIPPENSBURG UNIVERSITY</option>
+            <option value="253" >SHIPPINGPORT BOROUGH</option>
+            <option value="551" >SHIREMANSTOWN BOROUGH</option>
+            <option value="1095" >SILVER LAKE TOWNSHIP</option>
+            <option value="75" >SILVER SPRING TOWNSHIP</option>
+            <option value="276" >SINKING SPRING BOROUGH</option>
+            <option value="992" >SLATE BELT REGIONAL</option>
+            <option value="797" >SLATINGTON BOROUGH</option>
+            <option value="376" >SLIPPERY ROCK BOROUGH</option>
+            <option value="381" >SLIPPERY ROCK UNIVERSITY</option>
+            <option value="873" >SMETHPORT BOROUGH</option>
+            <option value="1143" >SMITH TOWNSHIP</option>
+            <option value="1069" >SNYDER COUNTY SHERIFFS OFFICE</option>
+            <option value="344" >SOLEBURY TOWNSHIP</option>
+            <option value="1075" >SOMERSET BOROUGH</option>
+            <option value="932" >SOUDERTON BOROUGH</option>
+            <option value="710" >SOUTH ABINGTON TOWNSHIP</option>
+            <option value="784" >SOUTH ANNVILLE TOWNSHIP</option>
+            <option value="250" >SOUTH BEAVER TOWNSHIP</option>
+            <option value="213" >SOUTH BUFFALO TOWNSHIP</option>
+            <option value="1777" >SOUTH CENTRE TOWNSHIP</option>
+            <option value="110" >SOUTH FAYETTE TOWNSHIP</option>
+            <option value="408" >SOUTH FORK BOROUGH</option>
+            <option value="1176" >SOUTH GREENSBURG BOROUGH</option>
+            <option value="293" >SOUTH HEIDELBERG TOWNSHIP</option>
+            <option value="252" >SOUTH HEIGHTS BOROUGH</option>
+            <option value="776" >SOUTH LEBANON TOWNSHIP</option>
+            <option value="786" >SOUTH LONDONDERRY TOWNSHIP</option>
+            <option value="2983" >SOUTH PARK SCHOOL DISTRICT</option>
+            <option value="134" >SOUTH PARK TOWNSHIP</option>
+            <option value="2469" >SOUTH PYMATUNING TOWNSHIP</option>
+            <option value="1144" >SOUTH STRABANE TOWNSHIP</option>
+            <option value="802" >SOUTH WHITEHALL TOWNSHIP</option>
+            <option value="860" >SOUTH WILLIAMSPORT BOROUGH</option>
+            <option value="2902" >SOUTHERN ARMSTRONG REGIONAL POLICE DEPARTMENT</option>
+            <option value="501" >SOUTHERN CHESTER COUNTY REGIONAL</option>
+            <option value="2889" >SOUTHERN CLARION REGIONAL POLICE DEPARTMENT</option>
+            <option value="1228" >SOUTHERN REGIONAL (YORK COUNTY)</option>
+            <option value="1177" >SOUTHWEST GREENSBURG BOROUGH</option>
+            <option value="1383" >SOUTHWEST REGIONAL POLICE</option>
+            <option value="466" >SPRING CITY BOROUGH</option>
+            <option value="277" >SPRING TOWNSHIP (BERKS COUNTY)</option>
+            <option value="77" >SPRING TOWNSHIP (CENTRE COUNTY)</option>
+            <option value="198" >SPRINGDALE BOROUGH</option>
+            <option value="1210" >SPRINGETTSBURY TOWNSHIP</option>
+            <option value="356" >SPRINGFIELD TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="609" >SPRINGFIELD TOWNSHIP (DELAWARE COUNTY)</option>
+            <option value="929" >SPRINGFIELD TOWNSHIP (MONTGOMERY COUNTY)</option>
+            <option value="449" >STATE COLLEGE BOROUGH</option>
+            <option value="565" >STEELTON BOROUGH</option>
+            <option value="887" >STONEBORO BOROUGH</option>
+            <option value="420" >STONYCREEK TOWNSHIP</option>
+            <option value="165" >STOWE TOWNSHIP</option>
+            <option value="744" >STRASBURG BOROUGH</option>
+            <option value="2839" >STRAYER UNIVERSITY - CENTER CITY CAMPUS</option>
+            <option value="901" >STROUD AREA REGIONAL</option>
+            <option value="827" >SUGAR NOTCH BOROUGH</option>
+            <option value="1116" >SUGARCREEK BOROUGH</option>
+            <option value="849" >SUGARLOAF TOWNSHIP</option>
+            <option value="421" >SUMMERHILL TOWNSHIP</option>
+            <option value="437" >SUMMIT HILL BOROUGH</option>
+            <option value="1085" >SUMMIT TOWNSHIP</option>
+            <option value="998" >SUNBURY CITY</option>
+            <option value="578" >SUSQUEHANNA AREA REGIONAL AIRPORT AUTHORITY (HBG INTL AIRPORT)</option>
+            <option value="2961" >SUSQUEHANNA DEPOT BORO</option>
+            <option value="1410" >SUSQUEHANNA REGIONAL</option>
+            <option value="566" >SUSQUEHANNA TOWNSHIP (DAUPHIN COUNTY)</option>
+            <option value="2631" >SUSQUEHANNA UNIVERSITY</option>
+            <option value="610" >SWARTHMORE BOROUGH</option>
+            <option value="2212" >SWARTHMORE COLLEGE</option>
+            <option value="1371" >SWATARA TOWNSHIP</option>
+            <option value="2963" >SWISSVALE-BRADDOCK HILLS REGIONAL</option>
+            <option value="828" >SWOYERSVILLE BOROUGH</option>
+            <option value="692" >SYKESVILLE BOROUGH</option>
+            <option value="1037" >TAMAQUA BOROUGH</option>
+            <option value="199" >TARENTUM BOROUGH</option>
+            <option value="983" >TATAMY BOROUGH</option>
+            <option value="704" >TAYLOR BOROUGH</option>
+            <option value="942" >TELFORD BOROUGH</option>
+            <option value="2526" >TEMPLE UNIVERSITY - AMBLER CAMPUS</option>
+            <option value="2842" >TEMPLE UNIVERSITY - CENTER CITY CAMPUS</option>
+            <option value="2185" >TEMPLE UNIVERSITY - HARRISBURG CAMPUS</option>
+            <option value="2832" >TEMPLE UNIVERSITY - HEALTH SCIENCES CENTER</option>
+            <option value="1767" >TEMPLE UNIVERSITY - MAIN CAMPUS</option>
+            <option value="2824" >TEMPLE UNIVERSITY - SCHOOL OF PODIATRIC MEDICINE</option>
+            <option value="2360" >THADDEUS STEVENS COLLEGE OF TECHNOLOGY</option>
+            <option value="1429" >THIEL COLLEGE</option>
+            <option value="2829" >THOMAS JEFFERSON UNIVERSITY - CENTER CITY CAMPUS</option>
+            <option value="2826" >THOMAS JEFFERSON UNIVERSITY - EAST FALLS CAMPUS</option>
+            <option value="705" >THROOP BOROUGH</option>
+            <option value="300" >TILDEN TOWNSHIP</option>
+            <option value="365" >TINICUM TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="611" >TINICUM TOWNSHIP (DELAWARE COUNTY)</option>
+            <option value="2674" >TIOGA COUNTY DETECTIVES</option>
+            <option value="1097" >TIOGA COUNTY SHERIFFS</option>
+            <option value="540" >TITUSVILLE CITY</option>
+            <option value="958" >TOWAMENCIN TOWNSHIP</option>
+            <option value="323" >TOWANDA BOROUGH</option>
+            <option value="1048" >TOWER CITY BOROUGH</option>
+            <option value="1178" >TRAFFORD BOROUGH</option>
+            <option value="612" >TRAINER BOROUGH</option>
+            <option value="467" >TREDYFFRIN TOWNSHIP</option>
+            <option value="3025" >TRINITY AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="2979" >TROY AREA SCHOOL DISTRICT POLICE DEPARTMENT</option>
+            <option value="324" >TROY BOROUGH</option>
+            <option value="345" >TULLYTOWN BOROUGH</option>
+            <option value="299" >TULPEHOCKEN TOWNSHIP</option>
+            <option value="1202" >TUNKHANNOCK BOROUGH</option>
+            <option value="1205" >TUNKHANNOCK TOWNSHIP (WYOMING COUNTY)</option>
+            <option value="167" >TURTLE CREEK BOROUGH</option>
+            <option value="2978" >TUSCARORA SCHOOL DISTRICT</option>
+            <option value="1339" >TYRONE AREA SCHOOL DISTRICT</option>
+            <option value="306" >TYRONE BOROUGH</option>
+            <option value="637" >UNION CITY BOROUGH</option>
+            <option value="78" >UNION COUNTY SHERIFFS</option>
+            <option value="3014" >UNION SCHOOL DISTRICT</option>
+            <option value="764" >UNION TOWNSHIP (LAWRENCE COUNTY)</option>
+            <option value="1050" >UNION TOWNSHIP (SCHUYLKILL COUNTY)</option>
+            <option value="649" >UNIONTOWN CITY</option>
+            <option value="2956" >UNIVERSITY OF PENNSYLVANIA</option>
+            <option value="875" >UNIVERSITY OF PITTSBURGH - BRADFORD CAMPUS</option>
+            <option value="1194" >UNIVERSITY OF PITTSBURGH - GREENSBURG CAMPUS</option>
+            <option value="428" >UNIVERSITY OF PITTSBURGH - JOHNSTOWN CAMPUS</option>
+            <option value="138" >UNIVERSITY OF PITTSBURGH - MAIN CAMPUS</option>
+            <option value="548" >UNIVERSITY OF PITTSBURGH - TITUSVILLE CAMPUS</option>
+            <option value="1405" >UNIVERSITY OF SCRANTON</option>
+            <option value="613" >UPLAND BOROUGH</option>
+            <option value="79" >UPPER ALLEN TOWNSHIP</option>
+            <option value="1185" >UPPER BURRELL TOWNSHIP</option>
+            <option value="614" >UPPER CHICHESTER TOWNSHIP</option>
+            <option value="615" >UPPER DARBY TOWNSHIP</option>
+            <option value="933" >UPPER DUBLIN TOWNSHIP</option>
+            <option value="934" >UPPER GWYNEDD TOWNSHIP</option>
+            <option value="806" >UPPER MACUNGIE TOWNSHIP</option>
+            <option value="349" >UPPER MAKEFIELD TOWNSHIP</option>
+            <option value="935" >UPPER MERION TOWNSHIP</option>
+            <option value="936" >UPPER MORELAND TOWNSHIP</option>
+            <option value="987" >UPPER NAZARETH TOWNSHIP</option>
+            <option value="1775" >UPPER PERK</option>
+            <option value="948" >UPPER POTTSGROVE TOWNSHIP</option>
+            <option value="616" >UPPER PROVIDENCE TOWNSHIP (DELAWARE COUNTY)</option>
+            <option value="943" >UPPER PROVIDENCE TOWNSHIP (MONTGOMERY COUNTY)</option>
+            <option value="800" >UPPER SAUCON TOWNSHIP</option>
+            <option value="346" >UPPER SOUTHAMPTON TOWNSHIP</option>
+            <option value="146" >UPPER ST. CLAIR TOWNSHIP</option>
+            <option value="476" >UPPER UWCHLAN TOWNSHIP</option>
+            <option value="2527" >URSINUS COLLEGE</option>
+            <option value="478" >UWCHLAN TOWNSHIP</option>
+            <option value="2213" >VALLEY FORGE MILITARY ACADEMY &amp; COLLEGE</option>
+            <option value="486" >VALLEY TOWNSHIP</option>
+            <option value="1172" >VANDERGRIFT BOROUGH</option>
+            <option value="200" >VERONA BOROUGH</option>
+            <option value="201" >VERSAILLES BOROUGH</option>
+            <option value="1375" >VILLANOVA UNIVERSITY</option>
+            <option value="1060" >WALKER TOWNSHIP</option>
+            <option value="985" >WALNUTPORT BOROUGH</option>
+            <option value="768" >WAMPUM BOROUGH</option>
+            <option value="347" >WARMINSTER TOWNSHIP</option>
+            <option value="1121" >WARREN CITY</option>
+            <option value="80" >WARREN COUNTY DETECTIVES</option>
+            <option value="1120" >WARREN COUNTY SHERIFFS</option>
+            <option value="361" >WARRINGTON TOWNSHIP</option>
+            <option value="357" >WARWICK TOWNSHIP (BUCKS COUNTY)</option>
+            <option value="2953" >WASHINGTON &amp; JEFFERSON COLLEGE</option>
+            <option value="1130" >WASHINGTON CITY</option>
+            <option value="2908" >WASHINGTON COUNTY DISTRICT ATTORNEY OFFICE</option>
+            <option value="1126" >WASHINGTON COUNTY SHERIFFS</option>
+            <option value="3000" >WASHINGTON SCHOOL DISTRICT POLICE</option>
+            <option value="652" >WASHINGTON TOWNSHIP (FAYETTE COUNTY)</option>
+            <option value="81" >WASHINGTON TOWNSHIP (FRANKLIN COUNTY)</option>
+            <option value="984" >WASHINGTON TOWNSHIP (NORTHAMPTON COUNTY)</option>
+            <option value="1191" >WASHINGTON TOWNSHIP (WESTMORELAND COUNTY)</option>
+            <option value="1004" >WATSONTOWN BOROUGH</option>
+            <option value="713" >WAVERLY TOWNSHIP</option>
+            <option value="1156" >WAYMART BOROUGH</option>
+            <option value="1158" >WAYNE COUNTY DETECTIVES</option>
+            <option value="1153" >WAYNE COUNTY SHERIFFS</option>
+            <option value="82" >WAYNESBORO BOROUGH</option>
+            <option value="668" >WAYNESBURG BOROUGH</option>
+            <option value="2289" >WAYNESBURG UNIVERSITY - MAIN CAMPUS</option>
+            <option value="438" >WEATHERLY BOROUGH</option>
+            <option value="1098" >WELLSBORO BOROUGH</option>
+            <option value="635" >WESLEYVILLE BOROUGH</option>
+            <option value="494" >WEST BRANDYWINE TOWNSHIP</option>
+            <option value="1145" >WEST BROWNSVILLE BOROUGH</option>
+            <option value="492" >WEST CALN TOWNSHIP</option>
+            <option value="468" >WEST CHESTER BOROUGH</option>
+            <option value="488" >WEST CHESTER UNIVERSITY</option>
+            <option value="941" >WEST CONSHOHOCKEN BOROUGH</option>
+            <option value="133" >WEST DEER TOWNSHIP</option>
+            <option value="751" >WEST EARL TOWNSHIP</option>
+            <option value="2930" >WEST EASTON BOROUGH</option>
+            <option value="482" >WEST FALLOWFIELD TOWNSHIP</option>
+            <option value="469" >WEST GOSHEN TOWNSHIP</option>
+            <option value="829" >WEST HAZLETON BOROUGH</option>
+            <option value="745" >WEST HEMPFIELD TOWNSHIP</option>
+            <option value="427" >WEST HILLS REGIONAL</option>
+            <option value="168" >WEST HOMESTEAD BOROUGH</option>
+            <option value="217" >WEST KITTANNING BOROUGH</option>
+            <option value="734" >WEST LAMPETER TOWNSHIP</option>
+            <option value="1056" >WEST MAHANOY TOWNSHIP</option>
+            <option value="1213" >WEST MANCHESTER TOWNSHIP</option>
+            <option value="1221" >WEST MANHEIM TOWNSHIP</option>
+            <option value="546" >WEST MEAD TOWNSHIP</option>
+            <option value="169" >WEST MIFFLIN BOROUGH</option>
+            <option value="1179" >WEST NEWTON BOROUGH</option>
+            <option value="937" >WEST NORRITON TOWNSHIP</option>
+            <option value="493" >WEST NOTTINGHAM TOWNSHIP</option>
+            <option value="1059" >WEST PENN TOWNSHIP</option>
+            <option value="1150" >WEST PIKE RUN TOWNSHIP</option>
+            <option value="495" >WEST PIKELAND TOWNSHIP</option>
+            <option value="949" >WEST POTTSGROVE TOWNSHIP</option>
+            <option value="279" >WEST READING BOROUGH</option>
+            <option value="483" >WEST SADSBURY TOWNSHIP</option>
+            <option value="83" >WEST SHORE REGIONAL</option>
+            <option value="2967" >WEST SIDE REGIONAL POLICE DEPARTMENT</option>
+            <option value="202" >WEST VIEW BOROUGH</option>
+            <option value="484" >WEST VINCENT TOWNSHIP</option>
+            <option value="485" >WEST WHITELAND TOWNSHIP</option>
+            <option value="1214" >WEST YORK BOROUGH</option>
+            <option value="2922" >WESTERN LEBANON COUNTY REGIONAL POLICE DEPARTMENT</option>
+            <option value="3031" >WESTERN PENNSYLVANIA SCHOOL FOR BLIND CHILDREN</option>
+            <option value="1103" >WESTFIELD BOROUGH</option>
+            <option value="2757" >WESTMORELAND COMMUNITY COLLEGE</option>
+            <option value="1189" >WESTMORELAND COUNTY DETECTIVES</option>
+            <option value="1192" >WESTMORELAND COUNTY PARK POLICE</option>
+            <option value="1159" >WESTMORELAND COUNTY SHERIFFS</option>
+            <option value="477" >WESTTOWN-EAST GOSHEN REGIONAL</option>
+            <option value="203" >WHITAKER BOROUGH</option>
+            <option value="837" >WHITE HAVEN BOROUGH</option>
+            <option value="111" >WHITE OAK BOROUGH</option>
+            <option value="147" >WHITEHALL BOROUGH</option>
+            <option value="798" >WHITEHALL TOWNSHIP</option>
+            <option value="938" >WHITEMARSH TOWNSHIP</option>
+            <option value="939" >WHITPAIN TOWNSHIP</option>
+            <option value="573" >WICONISCO TOWNSHIP</option>
+            <option value="2181" >WIDENER LAW - COMMONWEALTH &amp; HARRISBURG CAMPUS</option>
+            <option value="2217" >WIDENER UNIVERSITY</option>
+            <option value="1423" >WILKES UNIVERSITY</option>
+            <option value="818" >WILKES-BARRE CITY</option>
+            <option value="832" >WILKES-BARRE TOWNSHIP</option>
+            <option value="112" >WILKINS TOWNSHIP</option>
+            <option value="148" >WILKINSBURG BOROUGH</option>
+            <option value="312" >WILLIAMSBURG BOROUGH</option>
+            <option value="861" >WILLIAMSPORT CITY</option>
+            <option value="470" >WILLISTOWN TOWNSHIP</option>
+            <option value="973" >WILSON BOROUGH</option>
+            <option value="1076" >WINDBER BOROUGH</option>
+            <option value="296" >WOMELSDORF BOROUGH</option>
+            <option value="519" >WOODWARD TOWNSHIP</option>
+            <option value="220" >WORTHINGTON BOROUGH</option>
+            <option value="838" >WRIGHT TOWNSHIP</option>
+            <option value="2907" >WYOMING AREA REGIONAL POLICE DEPARTMENT</option>
+            <option value="1203" >WYOMING COUNTY DETECTIVES</option>
+            <option value="1200" >WYOMING COUNTY SHERIFFS</option>
+            <option value="280" >WYOMISSING BOROUGH</option>
+            <option value="348" >YARDLEY BOROUGH</option>
+            <option value="617" >YEADON BOROUGH</option>
+            <option value="1208" >YORK CITY</option>
+            <option value="1474" >YORK COLLEGE OF PENNSYLVANIA</option>
+            <option value="1225" >YORK COUNTY DETECTIVES</option>
+            <option value="2888" >YORK COUNTY REGIONAL POLICE</option>
+            <option value="1206" >YORK COUNTY SHERIFFS</option>
+            <option value="1124" >YOUNGSVILLE BOROUGH</option>
+            <option value="377" >ZELIENOPLE BOROUGH</option>
+        </select>
+        <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+        <div class="input-group-addon" id="AdminAgencyIconP" name="AdminAgencyIconP" data-toggle="tooltip" title="" aria-label="">
+            <i id="AdminAgencyIcon" name="AdminAgencyIcon" class="fa fa-fw   text-success"></i>
+        </div>
+    </div>
+
+</div>
+    <input type="hidden" id="BeginMonthYear" name="BeginMonthYear" value="Jan - 2026" />
+    <span class="input-group-addon" id="BeginMonthYearIconP" name="BeginMonthYearIconP" data-toggle="tooltip" title="" style="display:none">
+        <i id="BeginMonthYearIcon" name="BeginMonthYearIcon" class="fa fa-fw text-success"></i>
+    </span>
+    <input type="hidden" id="AdminEndMonthYear" name="AdminEndMonthYear" value="Dec - 2026" />
+    <span class="input-group-addon" id="AdminEndMonthYearIconP" name="AdminEndMonthYearIconP" data-toggle="tooltip" title="" style="display:none">
+        <i id="AdminEndMonthYearIcon" name="AdminEndMonthYearIcon" class="fa fa-fw text-success"></i>
+    </span>
+    <input type="hidden" id="AMTReportBy" name="AMTReportBy" value="Agency" />
+    <span class="input-group-addon" id="AMTReportByIconP" name="AMTReportByIconP" data-toggle="tooltip" title="" style="display:none">
+        <i id="AMTReportByIcon" name="AMTReportByIcon" class="fa fa-fw text-success"></i>
+    </span>
+    <input type="hidden" id="AMTAgencyByReportBy" name="AMTAgencyByReportBy" value="-1" />
+    <span class="input-group-addon" id="AMTAgencyByReportByIconP" name="AMTAgencyByReportByIconP" data-toggle="tooltip" title="" style="display:none">
+        <i id="AMTAgencyByReportByIcon" name="AMTAgencyByReportByIcon" class="fa fa-fw text-success"></i>
+    </span>
+    <input type="hidden" id="AMTSubmissionType" name="AMTSubmissionType" value="1" />
+    <span class="input-group-addon" id="AMTSubmissionTypeIconP" name="AMTSubmissionTypeIconP" data-toggle="tooltip" title="" style="display:none">
+        <i id="AMTSubmissionTypeIcon" name="AMTSubmissionTypeIcon" class="fa fa-fw text-success"></i>
+    </span>
+        </div>
+
+        </div></div></div></div>
+
+        <input type="hidden" id="reportID" name="reportID" value="84" />
+
+        <div class="clearfix form-actions" style="padding: 10px 0px 10px !important">
+            <div class="pull-right">
+                <span class="pull-right">&nbsp; &nbsp; </span>
+                
+                
+                    <button title="Generate Report" class="btn btn-sm btn-success pull-right" id="Generate" value="Generate">
+                        <i class="hidden-xs ace-icon fa fa-file-text-o bigger-110"></i>
+                        Generate Report
+                    </button>
+                
+                <span class="pull-right">&nbsp; &nbsp; </span>
+                <button title="Return to Report Center" class="btn btn-sm btn-purple pull-right" type="button" onclick="ReturnCallback()">
+                    <i class="hidden-xs ace-icon fa fa-backward bigger-110"></i>
+                    Return
+                </button>
+            </div>
+        </div>
+        
+
+
+        
+
+        <div aria-live="polite" class="row">
+            
+            
+            
+                <div aria-live="polite" class="col-xs-12" style="width:100%; height:100%">
+                </div>
+        </div>
+       <div aria-live="polite" class="row" id="rptViewer" style="overflow-x: auto;">
+    <div aria-live="polite" class="col-xs-12" style="width:100%; height:100%">
+
+
+
+    </div>
+</div>
+
+    </form>
+</div>
+
+
+
+
+
+
+ 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-inner">
+                <!-- #section:basics/footer -->
+                <div class="footer-content" style="line-height:20px!important">
+                    <span class="black smaller-90">
+                            <span></span>
+                            <br />
+                        <img alt="SWIFT Repository Logo" src="/paucrspublic/assets/images/swiftRepositoryLogo.png" />
+                        <b>SWIFT</b>REPOSITORY<span style="font-size: smaller;"><sup>TM</sup></span>&nbsp;&nbsp;v3.0, © 2026 <a href="https://www.otech.com" target="_blank">Optimum Technology, Inc.</a> All Rights Reserved.
+                    </span>
+                </div>
+                <!-- /section:basics/footer -->
+            </div>
+        </div>
+
+        <a aria-label="Close" alt="Close" href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-success btn-inverse"><i class=" ace-icon fa fa-angle-double-up icon-only bigger-110"></i></a>
+    </div>
+
+<!-- basic scripts -->
+<!--[if !IE]> -->
+<script src="/paucrspublic/bundles/jqmin?v=vK_JmgvX5tZJ9jjIStyOUoQYsbyMryUUoJMqopYfHbM1"></script>
+
+<!-- <![endif]-->
+<!--[if IE]>
+<script type="text/javascript">
+ window.jQuery || document.write("<script src='/paucrspublic/assets/js/jquery1x.min.js'>"+"<"+"/script>");
+</script>
+<![endif]-->
+<script type="text/javascript">if ('ontouchstart' in document.documentElement) document.write("<script src='/paucrspublic/assets/js/jquery.mobile.custom.min.js'>" + "<" + "/script>");</script>
+
+
+
+
+
+<!-- page specific plugin scripts -->
+
+
+<!-- ace scripts -->
+
+
+
+
+<script src="/paucrspublic/bundles/jq?v=kk4NbHUw-miMYmW1SVgKix79Oj2NkhycdHOUXSr3R3w1"></script>
+
+<script src="/paucrspublic/bundles/ace?v=Ny28XxwbxuJgtSjyUZakE03TyzmDGYMNIGJutJNyy_c1"></script>
+
+<script src="/paucrspublic/bundles/tp?v=I4qfjzfBHSmiyoMTSmK47GROu3Ga9QFoBmu1WrGeU5U1"></script>
+
+<script src="/paucrspublic/bundles/jqgrid?v=xuJklTmKxUUW7oZM5xQ2wuWqy8SIUalywLG8xx9itqU1"></script>
+
+ 
+ 
+
+<script src="/paucrspublic/bundles/angular?v=npPZ2f9TEu4xdPbTpPNhMvVVSABW3ZpUSR_RY8Cl_ds1"></script>
+
+
+<!--ng-tags-inputs js-->
+<script src="/paucrspublic/bundles/tags?v=i12H-PbSolmFftv7k5G-sRMoXaG6aNnaEH-xQ7tYIKM1"></script>
+
+<script src="/paucrspublic/Scripts/chosen.js"></script>
+
+
+
+<!-- inline scripts related to this page -->
+
+ 
+<!-- the following scripts are used in demo only for onpage help and you don't need them -->
+
+
+
+
+
+<script type="text/javascript"> ace.vars['base'] = '..'; </script>
+<script src="/paucrspublic/bundles/app?v=VQEH1Ovj_rs7hSRALr4Ttk-CTaHgktN6unmJHdgbfhA1"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+    <script>
+        if (!$.fn.bootstrapDP && $.fn.datepicker && $.fn.datepicker.noConflict) {
+            var datepicker = $.fn.datepicker.noConflict();
+            $.fn.bootstrapDP = datepicker;
+        }
+    </script>
+    <script src="/paucrspublic/Scripts/jquery-ui-1.13.1.js"></script>
+    <script type="text/javascript" src="/paucrspublic/Scripts/FieldValidation.js?v=20250103.1"></script>
+    <script src="/paucrspublic/AppScripts/Reports/ReportValidationHelper.js?v=20250103.1"></script>
+    <script>
+            var dateControls = "";
+            var monthYearControls = "#BeginMonthYear,#AdminEndMonthYear";
+           // var dateAndMonthYearControls = monthYearControls + ((dateControls != "" && monthYearControls != "") ? "," : "" + dateControls);
+            var listBoxControls = "#AdminReportYear";
+            var multiselectListboxControls = "#AdminAgency,#AMTAgencyByReportBy";
+             reportPageViewID = 84;
+            var pageViewID = 6014;
+            var stateCode = 'PA';
+            var agencymonthlytrackerReportPageViewID = '6014';
+            var loggedinAgencyId = '-1';
+            var portaltype = 'Public';
+
+
+        $(document).ready(function () { 
+
+            var dropdownControls = [{"ControlCode":"AdminReportYear","ControlValue":"2026","DataTypeID":5},{"ControlCode":"AdminAMTSubmissionType","ControlValue":"1","DataTypeID":1},{"ControlCode":"AdminAgency","ControlValue":"-1","DataTypeID":5},{"ControlCode":"AMTReportBy","ControlValue":"Agency","DataTypeID":5},{"ControlCode":"AMTAgencyByReportBy","ControlValue":"-1","DataTypeID":5},{"ControlCode":"AMTSubmissionType","ControlValue":"1","DataTypeID":1}];
+            if (pageViewID == 6014 && stateCode == "PA")
+            {
+                loadSubmissionTypeValues();
+            }
+            //For Anomaly Reports - handle Agency / County dropdown
+             if ($("#reportID").val() == 83) {
+
+                 LoadDropDownData.ReportByCtrl = "#NIBRSReportBy";
+                 LoadDropDownData.AgencyReportByCtrl = "#AdminReportAgencyByReportBy";
+                 LoadDropDownData.ReportByDataUrl = 'GetCodeValues';
+                 LoadDropDownData.AgencyCodeValueDescription = 'AdminReportAgencieswithoutAll';
+                 LoadDropDownData.CountyCodeValueDescription = 'CountyDescwithCountyID-withoutAll';
+                 ReportHelper.ReloadPostbackData("#NIBRSReportBy", "#AdminReportAgencyByReportBy", "#DrillDownReportIDs", monthYearControls, dropdownControls);
+
+             }
+            if (pageViewID == 6009) {
+                LoadDropDownData.ReportByCtrl = "#NIBRSReportBy";
+                LoadDropDownData.AgencyReportByCtrl = "#AgencyByReportBy";
+                LoadDropDownData.ReportByDataUrl = 'GetReportByValues';
+                ReportHelper.ReloadPostbackData("#NIBRSReportBy", "#AgencyByReportBy", "#DrillDownReportIDs", monthYearControls, dropdownControls);
+            }
+            if (pageViewID == 6014) {
+                LoadDropDownData.ReportByCtrl = "#AMTReportBy";
+                LoadDropDownData.AgencyReportByCtrl = "#AMTAgencyByReportBy";
+                LoadDropDownData.ReportByDataUrl = 'GetReportByValues';
+                ReportHelper.ReloadPostbackData("#AMTReportBy", "#AMTAgencyByReportBy", "#DrillDownReportIDs", monthYearControls, dropdownControls);
+            }
+            if (pageViewID == 986 && stateCode == "TX") {
+                //(Poovarasan K S) NIBRS:7449 => Added "AgencyByReportBy" in LEE data report(pageViewID = 986).
+                LoadDropDownData.ReportByCtrl = "#AdminReportBy";
+                LoadDropDownData.AgencyReportByCtrl = "#AgencyByReportBy";
+                LoadDropDownData.ReportByDataUrl = 'GetReportByValues';
+                ReportHelper.ReloadPostbackData("#AdminReportBy", "#AgencyByReportBy", "#DrillDownReportIDs", monthYearControls, dropdownControls);
+            }
+             ReportHelper.MonthYearInitializer(monthYearControls);
+             ReportHelper.InitializeDatePicker(dateControls);
+
+             /*Code block - To disable / enable Generate buttons if there are /aren't Validation errors*/
+
+                 function ValidationDisplayVisibiltyEvent(entries, observer) {
+                     entries.forEach(entry => {
+                         if (entry.isIntersecting) {
+                             //when the errors div becomes visible
+                             $("#Generate").prop("disabled", true);
+                             $("#GeneratePDF").prop("disabled", true);
+                           } else {
+                             //when the errors div becomes hidden
+                             $("#Generate").prop("disabled", false);
+                             $("#GeneratePDF").prop("disabled", false);
+
+                         }
+                     });
+                 }
+
+                 // Create an intersection observer
+                 var observer = new IntersectionObserver(ValidationDisplayVisibiltyEvent, { threshold: 0.5 });
+
+                 // Target the div to handle
+                 var div = document.getElementById('ValidationDisplay');
+                 // Start observing the div
+                 observer.observe(div);
+
+             /*Ends here*/
+
+             //When no value is selected, retain the default value as selected
+             SetDefaultValues(listBoxControls);
+
+            //Make month-year controls as readonly
+            ReadOnlyMonthYearControls(monthYearControls);
+
+             //Agency Monthly Tracker Report logic and default value setting
+            if (pageViewID == agencymonthlytrackerReportPageViewID) {
+                LoadAgencyIdsSubmissionTypes();
+                loadAgencyIDsBySubmissionType();
+                 if ($('#AdminAgency').val() == null) {
+                     $('#AdminAgency').val(-1);
+                     $('#AdminAgency').trigger("chosen:updated").trigger('liszt:updated');
+
+                 }
+            }
+
+        });
+
+        //Set default values for dropdowns
+        function SetDefaultValues(listbxctrls)
+        {
+            if (listBoxControls != "") {
+
+                listbxctrls.split(',').forEach(function (ctrl) {
+                   var selectElement = document.querySelector(ctrl);
+                    if (selectElement != null && selectElement.selectedIndex == 0)
+                    {
+                        for (var i = 0; i < selectElement.options.length; i++) {
+                            selectElement.options[i].removeAttribute('selected');
+                        }
+
+                        // Set the selected attribute for the option at index 1
+                        if (ctrl == '#LoginAttempt') {
+                            selectElement.options[3].setAttribute('selected', 'selected');
+                        }
+                        else {
+                            selectElement.options[1].setAttribute('selected', 'selected');
+                        }
+                    }
+                    $(ctrl).trigger("chosen:updated");
+                    $(ctrl).trigger("liszt:updated");
+                });
+
+            }
+
+        }
+        //Make month-year controls as readonly
+        function ReadOnlyMonthYearControls(monthYearControls) {
+            if (monthYearControls != "") {
+              monthYearControls.split(',').forEach(function (ctrl) {
+                    $(ctrl).prop('readonly', true);
+                     });
+           }
+
+        }
+
+        
+
+       //Agency Monthly Tracker - Load inter-dependable Agency and Submission Type Dropdown logic
+        function LoadAgencyIdsSubmissionTypes() {
+
+            $("#AdminReportYear, #AdminAgency").change(function (evt) {
+                   loadSubmissionTypeValues();
+            });
+
+            $("#AdminAMTSubmissionType").change(function (evt) {
+                    loadAgencyIDsBySubmissionType();
+            });
+         }
+
+        //Load Submission types based on agency
+        function loadSubmissionTypeValues() {
+
+            var period = $("#AdminReportYear").val();
+            var agencyIDs = $("#AdminAgency").val();
+            if (period == null && period == undefined) {
+                period = new Date().getFullYear();
+            }
+
+            if (agencyIDs != null && agencyIDs != undefined && period != null && period != undefined) {
+                var url = applicationURL + 'GetSubmissionTypeByAgencyIDs?agencyIDs=' + agencyIDs.join(',') + '&Period=' + period;
+                var selectedSubmissionType = $('#AdminAMTSubmissionType').val();
+
+                $.ajax({
+                    type: "GET",
+                    url: url,
+                    dataType: 'json',
+                    contentType: false,
+                    processData: false,
+                    success: function (result) {
+                        if (result.entity == null || result.entity.length == 0 || result.entity == undefined) {
+                            // Do nothing
+                        } else {
+                            var options = $('#AdminAMTSubmissionType option');
+                            options.remove();
+
+                            $.each(result.entity, function (key, value) {
+                                $('#AdminAMTSubmissionType').append($('<option>', { value: value.Value, text: value.Description }));
+                            });
+
+                            var sVal = selectedSubmissionType || result.entity[0].Value;
+                            $('#AdminAMTSubmissionType').val(sVal);
+                            $('#AdminAMTSubmissionType').trigger("chosen:updated").trigger('liszt:updated');
+                        }
+                        var HasNIBRS = result.hasNIBRS;
+                        var HasSRS = result.hasSRS;
+                        //ticket-7567->AgencyMonthlyTracker on PA Public portal changes
+                        if (pageViewID == 6014 && stateCode == "PA" && portaltype == "Public") {
+                            var selectSubmissionType = $('#AdminAMTSubmissionType').val();
+                            var adminAMTDropdown = $('#AdminAMTSubmissionType option');
+
+                            adminAMTDropdown.remove();
+
+                            if (agencyIDs != "-1") {
+                                if (HasNIBRS) {
+                                    $('#AdminAMTSubmissionType').append(new Option("NIBRS - Delinquency Report", "15"));
+                                }
+                                if (HasSRS) {
+                                    $('#AdminAMTSubmissionType').append(new Option("SRS - Delinquency Report", "16"));
+                                }
+                            } else {
+                                $('#AdminAMTSubmissionType').append(new Option("NIBRS - Delinquency Report", "15"));
+                                $('#AdminAMTSubmissionType').append(new Option("SRS - Delinquency Report", "16"));
+                            }
+                            if (["16"].includes(selectSubmissionType)) {
+
+                                selectSubmissionType = "16";
+                            }
+                            else {
+                                // Default to the first value if the previous value is invalid or empty
+                                selectSubmissionType = "15";
+                            }
+                            $('#AdminAMTSubmissionType').val(selectSubmissionType);
+                            $('#AdminAMTSubmissionType').trigger("chosen:updated").trigger('liszt:updated');
+                        }  
+                    },
+                    error: function (error) {
+                        // Handle error if needed
+                    }
+                });
+
+             }
+        }
+
+        //Load Agencies based on Submission Type
+        function loadAgencyIDsBySubmissionType() {
+            var submissionTypeID = $("#AdminAMTSubmissionType").val();
+
+            if (submissionTypeID != null && submissionTypeID != undefined && !isNaN(parseInt(submissionTypeID))) {
+                var url = applicationURL + 'GetAgencyIDsBySubmissionType?SubmissionTypeID=' + submissionTypeID;
+                var selectedagencies = $('#AdminAgency').val();
+
+
+                $.ajax({
+                    type: "GET",
+                    url: url,
+                    dataType: 'json',
+                    contentType: false,
+                    processData: false,
+                    success: function (result) {
+                        if (result.entity == null || result.entity.length == 0 || result.entity == undefined) {
+                            // Do nothing
+                        } else {
+                            var options = $('#AdminAgency option');
+                            options.remove();
+
+                            if (result.entity.length > 1) {
+                                $('#AdminAgency').append($('<option>', { value: -1, text: "ALL" }));
+                            }
+
+                            $.each(result.entity, function (key, value) {
+                                $('#AdminAgency').append($('<option>', { value: value.Value, text: value.Description }));
+                            });
+
+                            var sVal = selectedagencies || "-1" || result.entity[0].Value;
+                            $('#AdminAgency').val(sVal);
+                            $('#AdminAgency').trigger("chosen:updated").trigger('liszt:updated');
+                        }
+                    },
+                    error: function (error) {
+                        // Handle error if needed
+                    }
+                });
+            }
+        }
+    </script>
+
+    <style>
+        #pdfbox {
+            border: 1px solid #ccc;
+            min-height: 500px;
+        }
+
+        .form-group {
+            padding: 0;
+            margin: 1px;
+        }
+
+        label {
+            font-weight: 700;
+            font-size: 14px;
+        }
+    </style>
+
+    <script src="/paucrspublic/assets/js/uncompressed/chosen.jquery.js"></script>
+    <script>
+
+    $(document).ready(function () {
+        $(window).trigger('resize');
+        $('.chosen-container-single').find("span").each(function () {
+            $(this).parent().html('<span style="max-width:' + ($(this).parent().width() - 40) + 'px;display: inline-block;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;vertical-align: middle;">' + $(this).html() + '</span><abbr class="search-choice-close"></abbr><div><b></b></div>');
+        });
+
+        
+        $(".datepicker").attr("autocomplete", "off");
+        $(".dateJQ").attr("autocomplete", "off");
+    });
+
+
+    try {
+        $(window).resize(function () {
+            var footerHeight = $(".footer-content").height() - 50;
+            console.log(footerHeight);
+            $(".page-content").css({
+                "padding-bottom": footerHeight + "px"
+            })
+        });
+    } catch (e) {
+    }
+        //The MACR Race dropdown set disable search contains.
+        $('.autocomplete-dropdown:not(#MACRRace)').chosen({
+            allow_single_deselect: true,
+            search_contains: true
+        });
+
+    $(".dateJQ").datepicker({
+        showOtherMonths: true,
+        selectOtherMonths: false
+
+    });
+    $(".dateJQDOB").datepicker({
+        dateFormat: 'yymmdd'
+    });
+
+    $(".dateJQGADate").datepicker({
+        dateFormat: 'mm/dd/yy',
+        onClose: function () {         
+            this.focus();
+        }
+    });
+
+    
+    </script>
+
+
+</body>
+</html>

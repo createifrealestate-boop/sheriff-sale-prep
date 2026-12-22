@@ -1,0 +1,879 @@
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta charset="utf-8" />
+    <title>Offense and Arrest Summary Report</title>
+
+    <meta name="description" content="UCR Repository System" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+    <!-- bootstrap & fontawesome -->
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/font-awesome.min.css" />
+    
+
+<link href="/paucrspublic/Styles/boot?v=txNBVuYoCCJpvxR9hWNHgwKvn9ePvMsKzqIMrSDWAcA1" rel="stylesheet"/>
+<link href="/paucrspublic/Styles/ace?v=bRwSt-Fpkve0tPrJNxjUNpmm7xNLm49hzh5K2-cXQOg1" rel="stylesheet"/>
+
+<link rel="stylesheet" href="/paucrspublic/assets/css/DefaultBlueColor.css" />    
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/chosen.css" />
+
+    <link rel="stylesheet" href="/paucrspublic/assets/css/PublicPortal.css" />
+            <link rel="stylesheet" href="/paucrspublic/assets/css/PA_Styles.css" />
+    <link rel="shortcut icon" href="/paucrspublic/favicon.ico" />
+    <!-- page specific plugin styles -->
+    
+    
+
+    <!--[if lte IE 9]>
+        <link rel="stylesheet" href="~/assets/css/ace-part2.min.css" />
+    <![endif]-->
+    
+
+    <!--ng-tags-inputs css-->
+    
+    <!--[if lte IE 9]>
+      <link rel="stylesheet" href="~/assets/css/ace-ie.min.css" />
+    <![endif]-->
+    <!-- inline styles related to this page -->
+    <!-- ace settings handler -->
+    
+    
+    
+    <!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+    <!--[if lte IE 8]>
+    <script src="~/assets/js/html5shiv.min.js"></script>
+    <script src="~/assets/js/respond.min.js"></script>
+    <![endif]-->
+    <script>
+
+            
+    var agencyid = '-1';
+    var LoggedINUserID = '-1';
+    var LoggedINUserName = 'PublicUser';
+    
+    var applicationURL = 'https://www.ucr.pa.gov/PAUCRSPublic/Report/';
+    var applicationBaseURL = 'https://www.ucr.pa.gov/PAUCRSPublic/'
+    var isPublicPortal = false;
+            
+    isPublicPortal = true;
+    
+    </script>
+    <style>
+        body { display : none;padding-bottom:75px; } 
+        .footer {
+                     height:75px;   /* Height of the footer */
+        }
+        .makebold td {
+            font-weight: bold !important;
+        }
+        
+        #asrJHeader td {
+            
+        }
+        #asrJBody th {
+
+        }
+        #asrBody input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px; 
+        }
+
+         #asrBody  span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+             #AgeSexRace input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px;
+        }
+
+
+
+          #AgeSexRace span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+        .SRSBigTable input 
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+        .SRSBigTable select
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+
+          #SRSBigTable span select
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+                .SRSTable input
+        {
+            
+            margin-left:14px;
+            max-width:100px
+        }
+
+          .SRSTable span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+         
+
+
+    </style>
+</head>
+
+<body class="no-skin" >
+
+    <script>
+        if (self == top) {
+            var theBody = document.getElementsByTagName('body')[0];
+            theBody.style.display = "block";
+        } else {
+            top.location = self.location;
+        }
+    </script>
+    
+
+
+<div id="navbar" class="navbar navbar-default navbar-desktopview hidden-sm hidden-xs ">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive logo-Visibility" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+
+        </small>
+
+        <center class="center-BannerImage">
+            <img alt="NIBRS Banner Repository" class="hidden-xs hidden-sm img-responsive img-banner banner-position" src="/paucrspublic/assets/images/PA_Banner.png">
+        </center>
+      
+    </div>
+
+    <div class="navbar-container" id="navbar-container">
+        <center>
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+        </center>
+    </div>
+
+    <!-- /.navbar-container -->
+</div>
+<div id="navbar" class="navbar navbar-default navbar-mobileview visible-sm visible-xs" style="padding:0!important;">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+        </small>
+    </div>
+
+    <div class="navbar-container" id="navbar-container" style="padding:0!important;">
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+    </div>
+    <!-- /.navbar-container -->
+</div>
+
+
+
+    
+    
+    
+    <div class="main-container ng-cloak" id="main-container" ng-app="WebRMS" >
+        <script type="text/javascript">try { ace.settings.check('main-container', 'fixed') } catch (e) { }</script>
+        
+
+        <div id="sidebar" class="sidebar responsive">
+            <script type="text/javascript">try { ace.settings.check('sidebar', 'fixed') } catch (e) { }</script>
+
+            <ul role="navigation" class="nav nav-list">
+                <li class="">
+                    <a aria-label="Home" alt="Home" href="/paucrspublic/Home/Index"><i class="menu-icon fa fa-home"></i><span class="menu-text"> Home </span></a>
+                    <b class="arrow"></b>
+                </li>
+
+                    <li class="hsub">
+                        <a aria-label="Crime in Pennsylvania" alt="Crime in Pennsylvania" shortcut="" href="/paucrspublic/CrimePublication/CrimePublicationReports"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-file-pdf-o"></i><span class="menu-text"> Crime in Pennsylvania</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="Reports" alt="Reports" shortcut="" href="/paucrspublic/ReportsIndex/List"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-line-chart"></i><span class="menu-text"> Reports</span>
+                        </a>
+                            <b class="arrow"></b>
+                            <ul class="submenu">
+                            </ul>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="PCCD Data Extracts" alt="PCCD Data Extracts" shortcut="" href="/paucrspublic/ExtractFile/ListPCCDExtractFiles"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-tachometer"></i><span class="menu-text"> PCCD Data Extracts</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="Crime Map" alt="Crime Map" shortcut="" href="/paucrspublic/CrimeAnalytics/index.html" target = &#39;_blank&#39; class=" shortcutlink">
+                            <i class="menu-icon fa fa fa-map-marker"></i><span class="menu-text"> Crime Map</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="FAQ" alt="FAQ" shortcut="" href="/paucrspublic/FAQ/SearchResults?searchTerm="  class=" shortcutlink">
+                            <i class="menu-icon fa fa-question-circle"></i><span class="menu-text"> FAQ</span>
+                        </a>
+
+                            </li>
+            </ul>
+                <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse"><i class="ace-icon fa fa-angle-double-left" data-icon1="ace-icon fa fa-angle-double-left" data-icon2="ace-icon fa fa-angle-double-right"></i></div>
+                <script type="text/javascript">try { ace.settings.check('sidebar', 'collapsed') } catch (e) { }</script>
+                                            </div>
+
+
+
+        <div class="main-content">
+            
+<div class="breadcrumbs" id="breadcrumbs">
+    <script type="text/javascript">try { ace.settings.check('breadcrumbs', 'fixed') } catch (e) { }</script>
+
+    <ul class="breadcrumb">
+        <a href="/paucrspublic/">Home</a>
+        
+    </ul>
+
+</div>
+
+            <div class="page-content">
+                <div class="page-content-area">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            
+ 
+                            
+
+
+
+
+<div class="row">
+    <form name="dataForm" id="dataForm" action="AgencySummaryReport" method="post">
+
+        <input name="__RequestVerificationToken" type="hidden" value="IfaSiOdIEJ1EiVLWtEgD1_g-heFcsPI59CqaFTQxrdjkwGR7eWxsPMQDhlHdIxjKLVccbRheFhw4uEew2nMhpGE0Xd41" />
+        
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="widget-box widget-color-success" id="ValidationDisplay" name="ValidationDisplay" style="display:none"><div class="widget-header"><h4 class="widget-title"  id="ValidationDisplayMessage" ><span class="glyphicon glyphicon-ok" aria-hidden="true"></span>&nbsp;The Criteria is Valid</h4><div class="widget-toolbar"><a alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body" id="ErrorListP"><div class="widget-main"   id="ValidationDisplayMain" ><div class="form-horizontal"  role="form">
+        <div id="ErrorList" class="pre-scrollable">
+<div id="IncidentStartDateDisp"></div><div id="IncidentEndDateDisp"></div><div id="NIBRSReportByDisp"></div><div id="AgencyByReportByDisp"></div><div id="DrillDownReportIDsDisp"></div>        </div>
+        </div></div></div></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+
+
+ function ValidateIncidentStartDate(propogate) {
+           var controlCode = "IncidentStartDate";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = DateNotGreaterThanToday("IncidentStartDate", 3, "",  "Incident Date From cannot be a future date.");                                                      
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           eM = ReportDateRangeWithinYearValidation("IncidentStartDate", 3, "IncidentEndDate|reportID|20,23,36,46",  "Incident Start Date and End Date should be in the same year.");                                                      
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           eM = IsDateValid("IncidentStartDate", 3, "MM/dd/yyyy",  "Incident Date From should have a valid date(MM/DD/YYYY)");                                                      
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           eM = IsLessThanOrEqualToValue("IncidentStartDate", 3, "IncidentEndDate",  "Incident Date From must be less than Incident Date To.");                                                    
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           eM = CheckRequiredxV(value, "IncidentStartDate", "Incident Date From is a required field.");                                                     
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("IncidentStartDate", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateIncidentEndDate(propogate) {
+           var controlCode = "IncidentEndDate";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = DateNotGreaterThanToday("IncidentEndDate", 3, "",  "Incident Date To cannot be a future date.");                                                      
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           if (propogate == true) //2
+           {
+              ValidateIncidentStartDate(false);           
+           }
+           eM = IsDateValid("IncidentEndDate", 3, "MM/dd/yyyy",  "Incident Date To should have a valid date(MM/DD/YYYY)");                                                      
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           if (propogate == true) //1
+           {
+              ValidateIncidentStartDate(false);
+           }
+           eM = IsLessThanOrEqualToValue("IncidentEndDate", 3, "ArrestEndDate",  "Incident Date To must be less than Arrest Date To.");                                                    
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+           eM = CheckRequiredxV(value, "IncidentEndDate", "Incident Date To is a required field.");                                                     
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("IncidentEndDate", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateNIBRSReportBy(propogate) {
+           var controlCode = "NIBRSReportBy";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = CheckRequiredxV(value, "NIBRSReportBy", "Report By is a required field.");                                                     
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("NIBRSReportBy", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateAgencyByReportBy(propogate) {
+           var controlCode = "AgencyByReportBy";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = CheckRequiredxV(value, "AgencyByReportBy", "Agencies is a required field.");                                                     
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("AgencyByReportBy", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateDrillDownReportIDs(propogate) {
+           var controlCode = "DrillDownReportIDs";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+</script>
+
+        <div class="widget-box widget-color-nibrs"><div class="widget-header"><h4 class="widget-title" title="Offense and Arrest Summary Report">Offense and Arrest Summary Report</h4><div class="widget-toolbar"><a tabindex="1" alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body"><div class="widget-main"><div class="form-horizontal" role="form">
+        <div class="row">
+<div class="form-group form-group-2 col-sm-6" id="IncidentStartDateG" name="IncidentStartDateG">
+        <div class="col-sm-4">
+            <label id="IncidentStartDateLabel" name="IncidentStartDateLabel" title="Incident Date From" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="IncidentStartDate"><strong>Incident Date From:</strong></label>
+        </div>
+        <div class="input-group col-sm-8">
+                <input id="IncidentStartDate"
+                       type="text"
+                       tabindex="0"
+                       accesskey="S"
+                       class="form-control"
+                       onchange="ValidateIncidentStartDate(true);"
+                       onkeypress="return formatdate(event);"
+                       onblur="return validateDate(this);"
+                       name="IncidentStartDate"
+                       style=""
+                       value="01/01/2024"
+                       data-date-format="mm/dd/yyyy" data-date-default-date="01/01/2024" maxlength="10" autocomplete="off" data-date-autoclose="true"
+                       data-date-orientation="bottom left"
+                       placeholder="mm/dd/yyyy" />
+            <div class="input-group-addon" onclick="IncidentStartDateClickEvent()">
+                <span class="icon-th"><i class="fa fa-calendar"></i></span>
+            </div>
+            <div class="input-group-addon" id="IncidentStartDateIconP" name="IncidentStartDateIconP" data-toggle="tooltip" title="" aria-label="" style="background-color:transparent; border-color: transparent; ">
+                <i id="IncidentStartDateIcon" name="IncidentStartDateIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+        <script>
+            
+            document.addEventListener("DOMContentLoaded", function(event) {
+                if(jQuery().bootstrapDP)
+                {
+                    $(function () { $('#IncidentStartDate').bootstrapDP({ startDate: '', endDate: '+0d' }); })
+
+                }else{console.log('Bootstrap DP not loaded')}
+            });
+            function IncidentStartDateClickEvent() {
+                $('#IncidentStartDate').bootstrapDP('show');
+            }
+        </script>
+
+    </div>
+<div class="form-group form-group-2 col-sm-6" id="IncidentEndDateG" name="IncidentEndDateG">
+        <div class="col-sm-4">
+            <label id="IncidentEndDateLabel" name="IncidentEndDateLabel" title="Incident Date To" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="IncidentEndDate"><strong>Incident Date To:</strong></label>
+        </div>
+        <div class="input-group col-sm-8">
+                <input id="IncidentEndDate"
+                       type="text"
+                       tabindex="0"
+                       accesskey="E"
+                       class="form-control"
+                       onchange="ValidateIncidentEndDate(true);"
+                       onkeypress="return formatdate(event);"
+                       onblur="return validateDate(this);"
+                       name="IncidentEndDate"
+                       style=""
+                       value="12/31/2024"
+                       data-date-format="mm/dd/yyyy" data-date-default-date="12/31/2024" maxlength="10" autocomplete="off" data-date-autoclose="true"
+                       data-date-orientation="bottom left"
+                       placeholder="mm/dd/yyyy" />
+            <div class="input-group-addon" onclick="IncidentEndDateClickEvent()">
+                <span class="icon-th"><i class="fa fa-calendar"></i></span>
+            </div>
+            <div class="input-group-addon" id="IncidentEndDateIconP" name="IncidentEndDateIconP" data-toggle="tooltip" title="" aria-label="" style="background-color:transparent; border-color: transparent; ">
+                <i id="IncidentEndDateIcon" name="IncidentEndDateIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+        <script>
+            
+            document.addEventListener("DOMContentLoaded", function(event) {
+                if(jQuery().bootstrapDP)
+                {
+                    $(function () { $('#IncidentEndDate').bootstrapDP({ startDate: '', endDate: '+0d' }); })
+
+                }else{console.log('Bootstrap DP not loaded')}
+            });
+            function IncidentEndDateClickEvent() {
+                $('#IncidentEndDate').bootstrapDP('show');
+            }
+        </script>
+
+    </div>
+<div class="form-group col-sm-6 form-group-2" id="NIBRSReportByG" name="NIBRSReportByG">
+        <div class="col-sm-4">
+            <label id="NIBRSReportByLabel" name="NIBRSReportByLabel" title="Report By" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="NIBRSReportBy"><strong>Report By:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-8">
+
+            <select id="NIBRSReportBy" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateNIBRSReportBy(true);"
+                    class="form-control auto "
+                    name="NIBRSReportBy"
+                    value="Agency"
+                    style="">
+
+
+                            <option value="Agency"  selected=&quot;selected&quot; >Agency</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="NIBRSReportByIconP" name="NIBRSReportByIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="NIBRSReportByIcon" name="NIBRSReportByIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+<div class="form-group col-sm-6 form-group-2" id="AgencyByReportByG" name="AgencyByReportByG">
+    <div class="col-sm-4">
+        <label id="AgencyByReportByLabel" name="AgencyByReportByLabel" title="Report By" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="AgencyByReportBy"><strong>Agencies:</strong></label>
+    </div>
+    <div class="input-group input-group-unstyled col-sm-8">
+
+        <select id="AgencyByReportBy"
+                accesskey=""
+                tabindex="0"
+                type="text"
+                onchange="ValidateAgencyByReportBy(true);"
+                name="AgencyByReportBy"
+                value="130"
+                data-placeholder=" "
+                role="listbox" class="chzn-select" multiple chosen search-contains="true" displaytext="Agencies">
+
+
+
+
+
+        </select>
+        <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+        <div class="input-group-addon" id="AgencyByReportByIconP" name="AgencyByReportByIconP" data-toggle="tooltip" title="" aria-label="">
+            <i id="AgencyByReportByIcon" name="AgencyByReportByIcon" class="fa fa-fw   text-success"></i>
+        </div>
+    </div>
+
+</div>
+<div class="form-group col-sm-6 form-group-2" id="DrillDownReportIDsG" name="DrillDownReportIDsG">
+    <div class="col-sm-4">
+        <label id="DrillDownReportIDsLabel" name="DrillDownReportIDsLabel" title="" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="DrillDownReportIDs"><strong>Municipalities:</strong></label>
+    </div>
+    <div class="input-group input-group-unstyled col-sm-8">
+
+        <select id="DrillDownReportIDs"
+                accesskey=""
+                tabindex="0"
+                type="text"
+                onchange="ValidateDrillDownReportIDs(true);"
+                name="DrillDownReportIDs"
+                value="-1"
+                data-placeholder=" "
+                role="listbox" class="chzn-select" multiple chosen search-contains="true" displaytext="Municipalities">
+
+
+
+
+
+        </select>
+        <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+        <div class="input-group-addon" id="DrillDownReportIDsIconP" name="DrillDownReportIDsIconP" data-toggle="tooltip" title="" aria-label="">
+            <i id="DrillDownReportIDsIcon" name="DrillDownReportIDsIcon" class="fa fa-fw   text-success"></i>
+        </div>
+    </div>
+
+</div>
+        </div>
+
+        </div></div></div></div>
+
+        <input type="hidden" id="reportID" name="reportID" value="20" />
+
+        <div class="clearfix form-actions" style="padding: 10px 0px 10px !important">
+            <div class="pull-right">
+                <button title="Generate Report" class="btn btn-sm btn-success pull-right" type="submit">
+                    <i class="hidden-xs ace-icon fa fa-file-text-o bigger-110"></i>
+                    Generate Report
+                </button>
+                <span class="pull-right">&nbsp; &nbsp; </span>
+                <button title="Return to Report Center" class="btn btn-sm btn-purple pull-right" type="button" onclick="ReturnCallback()">
+                    <i class="hidden-xs ace-icon fa fa-backward bigger-110"></i>
+                    Return
+                </button>
+            </div>
+        </div>
+
+            <div aria-live="polite" class="row" id="rptViewer" style="overflow-x: auto;">
+        <div aria-live="polite" class="col-xs-12" style="width:100%; height:100%">
+                <iframe id="frmReport" src=../..//PAUCRSPublic//Reports/ReportTemplate.aspx?PageViewID=971&amp;ProcParamKey=05d5b4a9-fecc-4eb4-bef9-57036e8606c4&amp;ReportParamKey=3b173b1a-ddaa-4f50-88f0-21b6d4ec758d style="height: 1057px; width: 100%;" scrolling="yes"></iframe>
+
+        </div>
+    </div>
+
+    </form>
+</div>
+
+ 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-inner">
+                <!-- #section:basics/footer -->
+                <div class="footer-content" style="line-height:20px!important">
+                    <span class="black smaller-90">
+                            <span></span>
+                            <br />
+                        <img alt="SWIFT Repository Logo" src="/paucrspublic/assets/images/swiftRepositoryLogo.png" />
+                        <b>SWIFT</b>REPOSITORY<span style="font-size: smaller;"><sup>TM</sup></span>&nbsp;&nbsp;v3.0, © 2026 <a href="https://www.otech.com" target="_blank">Optimum Technology, Inc.</a> All Rights Reserved.
+                    </span>
+                </div>
+                <!-- /section:basics/footer -->
+            </div>
+        </div>
+
+        <a aria-label="Close" alt="Close" href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-success btn-inverse"><i class=" ace-icon fa fa-angle-double-up icon-only bigger-110"></i></a>
+    </div>
+
+<!-- basic scripts -->
+<!--[if !IE]> -->
+<script src="/paucrspublic/bundles/jqmin?v=vK_JmgvX5tZJ9jjIStyOUoQYsbyMryUUoJMqopYfHbM1"></script>
+
+<!-- <![endif]-->
+<!--[if IE]>
+<script type="text/javascript">
+ window.jQuery || document.write("<script src='/paucrspublic/assets/js/jquery1x.min.js'>"+"<"+"/script>");
+</script>
+<![endif]-->
+<script type="text/javascript">if ('ontouchstart' in document.documentElement) document.write("<script src='/paucrspublic/assets/js/jquery.mobile.custom.min.js'>" + "<" + "/script>");</script>
+
+
+
+
+
+<!-- page specific plugin scripts -->
+
+
+<!-- ace scripts -->
+
+
+
+
+<script src="/paucrspublic/bundles/jq?v=kk4NbHUw-miMYmW1SVgKix79Oj2NkhycdHOUXSr3R3w1"></script>
+
+<script src="/paucrspublic/bundles/ace?v=Ny28XxwbxuJgtSjyUZakE03TyzmDGYMNIGJutJNyy_c1"></script>
+
+<script src="/paucrspublic/bundles/tp?v=I4qfjzfBHSmiyoMTSmK47GROu3Ga9QFoBmu1WrGeU5U1"></script>
+
+<script src="/paucrspublic/bundles/jqgrid?v=xuJklTmKxUUW7oZM5xQ2wuWqy8SIUalywLG8xx9itqU1"></script>
+
+ 
+ 
+
+<script src="/paucrspublic/bundles/angular?v=npPZ2f9TEu4xdPbTpPNhMvVVSABW3ZpUSR_RY8Cl_ds1"></script>
+
+
+<!--ng-tags-inputs js-->
+<script src="/paucrspublic/bundles/tags?v=i12H-PbSolmFftv7k5G-sRMoXaG6aNnaEH-xQ7tYIKM1"></script>
+
+<script src="/paucrspublic/Scripts/chosen.js"></script>
+
+
+
+<!-- inline scripts related to this page -->
+
+ 
+<!-- the following scripts are used in demo only for onpage help and you don't need them -->
+
+
+
+
+
+<script type="text/javascript"> ace.vars['base'] = '..'; </script>
+<script src="/paucrspublic/bundles/app?v=VQEH1Ovj_rs7hSRALr4Ttk-CTaHgktN6unmJHdgbfhA1"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <script>
+        if (!$.fn.bootstrapDP && $.fn.datepicker && $.fn.datepicker.noConflict) {
+            var datepicker = $.fn.datepicker.noConflict();
+            $.fn.bootstrapDP = datepicker;
+        }
+    </script>
+    <script src="/paucrspublic/Scripts/jquery-ui-1.13.1.js"></script>
+    <script type="text/javascript" src="/paucrspublic/Scripts/FieldValidation.js"></script>
+    <script src="/paucrspublic/AppScripts/Reports/ReportValidationHelper.js"></script>
+    <script>
+
+        var showDrilldownCtrlBydefault = 'PA' == 'PA' ? true : false;
+        var reportPageViewID = 20;
+        var pageViewID = 971;
+
+        $(document).ready(function () {
+
+            LoadDropDownData.ReportByCtrl = "#NIBRSReportBy";
+            LoadDropDownData.AgencyReportByCtrl = "#AgencyByReportBy";
+            //LoadDropDownData.ReportByDataUrl = 'GetNIBRSReportByDropDownValues';
+            LoadDropDownData.ReportByDataUrl = 'GetReportByValues';
+
+            var monthYearControls = "";
+            var dropdownControls = [{"ControlCode":"NIBRSReportBy","ControlValue":"Agency","DataTypeID":5},{"ControlCode":"AgencyByReportBy","ControlValue":"130","DataTypeID":5},{"ControlCode":"DrillDownReportIDs","ControlValue":"-1","DataTypeID":1}];
+            ReportHelper.ReloadPostbackData("#NIBRSReportBy", "#AgencyByReportBy", "#DrillDownReportIDs", monthYearControls, dropdownControls);
+            $("#ArrestDistributionAgeCategoryG").hide();
+            $('#NIBRSOffenseDistribution').trigger("change");
+            $('#NIBRSArrestDistribution').trigger("change");
+        });
+
+        $('#NIBRSOffenseDistribution, #NIBRSArrestDistribution').change(function(){
+            ReportHelper.SetDistributionAgeCategoryVisibility(this, $('#ArrestDistributionAgeCategoryG'));
+        });
+
+    </script>
+
+
+
+    <script src="/paucrspublic/assets/js/uncompressed/chosen.jquery.js"></script>
+    <script>
+
+    $(document).ready(function () {
+        $(window).trigger('resize');
+        $('.chosen-container-single').find("span").each(function () {
+            $(this).parent().html('<span style="max-width:' + ($(this).parent().width() - 40) + 'px;display: inline-block;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;vertical-align: middle;">' + $(this).html() + '</span><abbr class="search-choice-close"></abbr><div><b></b></div>');
+        });
+
+        
+        $(".datepicker").attr("autocomplete", "off");
+        $(".dateJQ").attr("autocomplete", "off");
+    });
+
+
+    try {
+        $(window).resize(function () {
+            var footerHeight = $(".footer-content").height() - 50;
+            console.log(footerHeight);
+            $(".page-content").css({
+                "padding-bottom": footerHeight + "px"
+            })
+        });
+    } catch (e) {
+    }
+        //The MACR Race dropdown set disable search contains.
+        $('.autocomplete-dropdown:not(#MACRRace)').chosen({
+            allow_single_deselect: true,
+            search_contains: true
+        });
+
+    $(".dateJQ").datepicker({
+        showOtherMonths: true,
+        selectOtherMonths: false
+
+    });
+    $(".dateJQDOB").datepicker({
+        dateFormat: 'yymmdd'
+    });
+
+    $(".dateJQGADate").datepicker({
+        dateFormat: 'mm/dd/yy',
+        onClose: function () {         
+            this.focus();
+        }
+    });
+
+    
+    </script>
+
+
+</body>
+</html>
