@@ -57,7 +57,7 @@ def get(url, tries=4, timeout=180):
     raise SystemExit(f"::error::source failed: {url[:180]}")
 
 
-def arcgis(url, bbox, fields="*", where="1=1", page=500, cells=1, offset=None, oid="OBJECTID"):
+def arcgis(url, bbox, fields="*", where="1=1", page=500, cells=1, offset=None, oid="OBJECTID", tries=4):
     """Every feature of an ArcGIS layer inside bbox as (attributes, shapely geometry); split in cells x cells requests."""
     seen, out = set(), []
     w, s, e, n = bbox
@@ -71,7 +71,7 @@ def arcgis(url, bbox, fields="*", where="1=1", page=500, cells=1, offset=None, o
                      "resultOffset": start, "resultRecordCount": page, "orderByFields": oid, "f": "json"}
                 if offset:
                     q["maxAllowableOffset"] = offset
-                d = get(f"{url}/query?{urllib.parse.urlencode(q)}")
+                d = get(f"{url}/query?{urllib.parse.urlencode(q)}", tries)
                 fs = d.get("features") or []
                 for f in fs:
                     a, g = f["attributes"], f.get("geometry")
@@ -230,7 +230,7 @@ CITY_MINES = "https://data.wprdc.org/api/3/action/package_show?id=undermined-are
 
 
 def flood(bbox):
-    fs = arcgis(NFHL, bbox, "OBJECTID,FLD_ZONE,ZONE_SUBTY,SFHA_TF", "SFHA_TF='T' OR ZONE_SUBTY LIKE '0.2 PCT%'", page=200, cells=5, offset=0.00002)
+    fs = arcgis(NFHL, bbox, "OBJECTID,FLD_ZONE,ZONE_SUBTY,SFHA_TF", "SFHA_TF='T' OR ZONE_SUBTY LIKE '0.2 PCT%'", page=100, cells=9, offset=0.00002, tries=9)  # FEMA's server often drops connections
     g = {"way": [], "100": [], "500": []}
     for a, geo in fs:
         sub = a.get("ZONE_SUBTY") or ""
