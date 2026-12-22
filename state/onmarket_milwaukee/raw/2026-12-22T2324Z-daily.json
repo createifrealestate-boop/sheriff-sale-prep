@@ -1,0 +1,700 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-22T23:24:38+00:00",
+"since": "2026-12-22T23:23:23Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"4143 N 26th STREET, Milwaukee, WI 53209": {
+"rent": 1925,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2754 N 49th STREET #2756, Milwaukee, WI 53210": {
+"rent": 1275,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5233 N 38th STREET, Milwaukee, WI 53209": {
+"rent": 1760,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5657 N 58th STREET, Milwaukee, WI 53218": {
+"rent": 1354,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"7320 W Silver Spring DRIVE, Milwaukee, WI 53218": {
+"rent": 1453,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3719 N 20th STREET, Milwaukee, WI 53206": {
+"rent": 1597,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5243 N Teutonia AVENUE, Milwaukee, WI 53209": {
+"rent": 1500,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1306 W Keefe AVENUE, Milwaukee, WI 53206": {
+"rent": 1219,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4822 N 18th STREET, Milwaukee, WI 53209": {
+"rent": 1862,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5335 N 68th STREET, Milwaukee, WI 53218": {
+"rent": 1622,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3544 N 23rd STREET, Milwaukee, WI 53206": {
+"rent": 1751,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"7519 W Sheridan AVENUE, Milwaukee, WI 53218": {
+"rent": null,
+"comp_rent": 1550,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"5526 W Thurston AVENUE, Milwaukee, WI 53218": {
+"rent": 1639,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"6042 N 35th STREET, Milwaukee, WI 53209": {
+"rent": 1879,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4730 N 29th STREET, Milwaukee, WI 53209": {
+"rent": 1447,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3724 N 49th STREET, Milwaukee, WI 53216": {
+"rent": 1838,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5765 N 89th STREET, Milwaukee, WI 53225": {
+"rent": 1998,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"140 W Hadley STREET, Milwaukee, WI 53212": {
+"rent": 1669,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5515 N 35th STREET, Milwaukee, WI 53209": {
+"rent": 1473,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4363 N 55th STREET, Milwaukee, WI 53216": {
+"rent": 1497,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1982 W Melvina STREET, Milwaukee, WI 53206": {
+"rent": 1281,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"8832 W Lynx AVENUE, Milwaukee, WI 53225": {
+"rent": 1583,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1929 N 49th STREET, Milwaukee, WI 53208": {
+"rent": 1964,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"212 E Townsend STREET, Milwaukee, WI 53212": {
+"rent": 1863,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5791 N Teutonia AVENUE, Milwaukee, WI 53209": {
+"rent": 1504,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5800 W Carmen AVENUE, Milwaukee, WI 53218": {
+"rent": 1339,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3331 N 44th STREET #3331A, Milwaukee, WI 53216": {
+"rent": 1194,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5069 N 57th STREET, Milwaukee, WI 53218": {
+"rent": 1865,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5062 N 39th STREET, Milwaukee, WI 53209": {
+"rent": 1217,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4830 N 58th STREET, Milwaukee, WI 53218": {
+"rent": 1337,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2966 N 23rd STREET, Milwaukee, WI 53206": {
+"rent": 1328,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4852 N 37th STREET, Milwaukee, WI 53209": {
+"rent": 1417,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4754 N 31st STREET, Milwaukee, WI 53209": {
+"rent": 1446,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4858 N 71st STREET, Milwaukee, WI 53218": {
+"rent": 1704,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1507 W Dakota STREET, Milwaukee, WI 53215": {
+"rent": 1656,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"620 W Melvina STREET, Milwaukee, WI 53212": {
+"rent": 1609,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"8805 W Bender AVENUE, Milwaukee, WI 53225": {
+"rent": 1541,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2638 N 34th STREET, Milwaukee, WI 53210": {
+"rent": 1312,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3523 N 76th STREET, Milwaukee, WI 53222": {
+"rent": 2663,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5641 N 38th STREET, Milwaukee, WI 53209": {
+"rent": 1504,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2845 N 57th STREET, Milwaukee, WI 53210": {
+"rent": 1991,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5800 N 63rd STREET, Milwaukee, WI 53218": {
+"rent": 1555,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4530 N 42nd STREET, Milwaukee, WI 53209": {
+"rent": 1841,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4542 N 37th STREET, Milwaukee, WI 53209": {
+"rent": 1870,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3930 N 24th PLACE, Milwaukee, WI 53206": {
+"rent": 1750,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4320 N 66th STREET, Milwaukee, WI 53216": {
+"rent": 1213,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3749 N 14th STREET, Milwaukee, WI 53206": {
+"rent": 1756,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5229 N 64th STREET, Milwaukee, WI 53218": {
+"rent": 1515,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4519 N 66th STREET, Milwaukee, WI 53218": {
+"rent": 1400,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3226 N 27th STREET, Milwaukee, WI 53216": {
+"rent": 1454,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1239 N 32nd STREET, Milwaukee, WI 53208": {
+"rent": 1697,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2602 S 3rd STREET, Milwaukee, WI 53207": {
+"rent": 1936,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"7722 W Kathryn AVENUE, Milwaukee, WI 53218": {
+"rent": 1673,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2338 N 7th STREET, Milwaukee, WI 53212": {
+"rent": 2457,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5062 N 54th STREET, Milwaukee, WI 53218": {
+"rent": null,
+"comp_rent": 2050,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"5426 N 60th STREET, Milwaukee, WI 53218": {
+"rent": 1504,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3210 N 41st STREET, Milwaukee, WI 53216": {
+"rent": 1227,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4244 N 42nd PLACE, Milwaukee, WI 53216": {
+"rent": 1346,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2479 S 5th PLACE, Milwaukee, WI 53207": {
+"rent": 1378,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2512 W Rogers STREET, Milwaukee, WI 53204": {
+"rent": 1373,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2311 W Burleigh STREET, Milwaukee, WI 53206": {
+"rent": 1359,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3733 N 60th STREET, Milwaukee, WI 53216": {
+"rent": 1233,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5326 N 38th STREET, Milwaukee, WI 53209": {
+"rent": 1171,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4729 W Medford AVENUE, Milwaukee, WI 53216": {
+"rent": 1226,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4202 W Hampton AVENUE, Milwaukee, WI 53209": {
+"rent": 1621,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2649 N 47th STREET #2651, Milwaukee, WI 53210": {
+"rent": 1083,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5525 W Villard AVENUE, Milwaukee, WI 53218": {
+"rent": 1317,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2856 N Holton STREET, Milwaukee, WI 53212": {
+"rent": 1166,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3042 N Dr Lester Carter DRIVE, Milwaukee, WI 53206": {
+"rent": null,
+"comp_rent": 1400,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"5037 N 32nd STREET, Milwaukee, WI 53209": {
+"rent": 1663,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3956 N 41st STREET, Milwaukee, WI 53216": {
+"rent": 2091,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5062 N 38th STREET, Milwaukee, WI 53209": {
+"rent": 1643,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4702 N 49th STREET, Milwaukee, WI 53218": {
+"rent": 1330,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5368 N 39th STREET, Milwaukee, WI 53209": {
+"rent": 1452,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4560 N 49th STREET, Milwaukee, WI 53218": {
+"rent": 1555,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3646 N 20th STREET #3646A, Milwaukee, WI 53206": {
+"rent": null,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\n\\nWhat is the Zestimate\\n\\nThe Zestimate"
+},
+"3257 N Richards STREET, Milwaukee, WI 53212": {
+"rent": 2107,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3046 N 2nd STREET, Milwaukee, WI 53212": {
+"rent": 1753,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1215 W Hadley STREET, Milwaukee, WI 53206": {
+"rent": 1672,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2038 W Neil Pl, Milwaukee, WI 53209": {
+"rent": 1535,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"515 S 93rd STREET, Milwaukee, WI 53214": {
+"rent": 1688,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3239 N 10th STREET, Milwaukee, WI 53206": {
+"rent": 1059,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1326 W Burleigh STREET, Milwaukee, WI 53206": {
+"rent": 1428,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3451 N 36th STREET, Milwaukee, WI 53216": {
+"rent": 1182,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5076 N 47th STREET, Milwaukee, WI 53218": {
+"rent": 1897,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5681 N 42nd STREET, Milwaukee, WI 53209": {
+"rent": 1766,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"7209 W Vienna COURT, Milwaukee, WI 53216": {
+"rent": 1541,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5169 N 63rd STREET, Milwaukee, WI 53218": {
+"rent": 1666,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5238 N 49th STREET, Milwaukee, WI 53218": {
+"rent": 1670,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4557 N 26th STREET, Milwaukee, WI 53209": {
+"rent": 1522,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3708 S 89th STREET, Milwaukee, WI 53228": {
+"rent": 1692,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2563 N Hubbard STREET, Milwaukee, WI 53212": {
+"rent": null,
+"comp_rent": 2000,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"4414 N 25th STREET, Milwaukee, WI 53209": {
+"rent": 1531,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4276 N 48th STREET, Milwaukee, WI 53216": {
+"rent": null,
+"comp_rent": 1650,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"5625 N 57th STREET, Milwaukee, WI 53218": {
+"rent": 1345,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2534 N 29th STREET, Milwaukee, WI 53210": {
+"rent": 1542,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2033 W Burleigh STREET #2033A, Milwaukee, WI 53206": {
+"rent": 1240,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1324 S 24th STREET, Milwaukee, WI 53204": {
+"rent": 1630,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3525 W Douglas AVENUE, Milwaukee, WI 53209": {
+"rent": 1274,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"212 W Center STREET, Milwaukee, WI 53212": {
+"rent": 1885,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2048 N 35th STREET, Milwaukee, WI 53208": {
+"rent": 1229,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3825 W Hampton AVENUE #2847, Milwaukee, WI 53209": {
+"rent": 1384,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"5175 N 27th STREET, Milwaukee, WI 53209": {
+"rent": 1844,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4661 N 49th STREET, Milwaukee, WI 53218": {
+"rent": null,
+"comp_rent": 1550,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\nThere are, however, some market signals "
+},
+"2873 N 41st STREET, Milwaukee, WI 53210": {
+"rent": 1999,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2328 S 6th STREET, Milwaukee, WI 53215": {
+"rent": 1953,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2544 S 6th STREET, Milwaukee, WI 53215": {
+"rent": 1246,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4113 N 47th STREET, Milwaukee, WI 53216": {
+"rent": 1367,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"6184 N 39th STREET, Milwaukee, WI 53209": {
+"rent": 1611,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1225 W Capitol DRIVE, Milwaukee, WI 53206": {
+"rent": 1309,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"4246 N 61st STREET, Milwaukee, WI 53216": {
+"rent": 1610,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1328 N 22nd STREET #1330, Milwaukee, WI 53205": {
+"rent": null,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\n\\nWhat is the Zestimate\\n\\nThe Zestimate"
+},
+"2903 N 46th STREET, Milwaukee, WI 53210": {
+"rent": 2360,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3113 N Palmer STREET #3115, Milwaukee, WI 53212": {
+"rent": null,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\n\\nWhat is the Zestimate\\n\\nThe Zestimate"
+},
+"4064 N 24th STREET, Milwaukee, WI 53209": {
+"rent": 1923,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+}
+}
+}
