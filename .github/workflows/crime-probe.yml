@@ -1,0 +1,18 @@
+name: Crime probe (one-off)
+on:
+  push:
+    branches: [crime-scores]
+    paths: ["scripts/crime_probe.py"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - run: python3 scripts/crime_probe.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/crime; git commit -q -m "Crime probe" && git pull --rebase -q && git push -q
