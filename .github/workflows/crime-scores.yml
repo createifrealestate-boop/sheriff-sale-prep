@@ -1,11 +1,13 @@
-name: Safety scores (every 3 months)
+name: Safety scores (new quarter, checked monthly)
 # Pittsburgh police incidents (WPRDC) + suburb counts from the PA State Police UCR site -> state/crime/scores.json
 # -> CRM (scripts/push_crime.py). The monthly area model (area-insights.yml) reads the same file.
-# Runs on the 20th of Feb/May/Aug/Nov, about 7 weeks after a quarter ends, so slow-reporting departments are in.
+# Checks on the 20th of every month. The city posts monthly, about 5 weeks behind (Dec 4 release = through October), so a new
+# full quarter normally shows up in the Feb/May/Aug/Nov checks, about 7 weeks after it ends. If a release or a run is late,
+# the next month's check picks it up. With no new quarter it skips the slow suburb pull and only re-reads the city's data.
 # Any problem (site refuses, a report can't be read, city data incomplete) stops the run and the last scores stay.
 on:
   schedule:
-    - cron: "17 10 20 2,5,8,11 *"
+    - cron: "17 10 20 * *"
   workflow_dispatch:
 permissions:
   contents: write
