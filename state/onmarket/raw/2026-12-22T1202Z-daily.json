@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-22T12:02:22+00:00",
+"since": "2026-12-22T12:02:12Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"1416 Romanhoff St, Pittsburgh, PA 15212": {
+"rent": 1894,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"112 3rd Ave, Pittsburgh, PA 15229": {
+"rent": 1622,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"3110 Churchview Ave, Pittsburgh, PA 15227": {
+"rent": 2106,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+}
+}
+}
