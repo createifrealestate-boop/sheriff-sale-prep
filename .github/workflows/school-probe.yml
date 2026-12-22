@@ -1,0 +1,26 @@
+name: School data probe (one-off)
+on:
+  push:
+    branches: [school-scores]
+    paths: [".github/workflows/school-probe.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p probe_school; cd probe_school
+          B=https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting
+          g(){ curl -sSL -m 120 -A "create-if school-scores (createifrealestate)" -o "$1" -w "$1 %{http_code} %{size_download}\n" "$2" >> log.txt 2>&1; sleep 2; }
+          g pssa2025.xlsx "$B/pssa-and-ayp-results/2025-pssa-district-level-data.xlsx"
+          g pssa2024.xlsx "$B/pssa-and-ayp-results/2024-pssa-district-data.xlsx"
+          g pssa2023.xlsx "$B/pssa-and-ayp-results/2023%20pssa%20district%20level%20data.xlsx"
+          g key2025.xlsx "$B/keystones/2025-keystone-exams-district-level-data.xlsx"
+          g key2024.xlsx "$B/keystones/2024-keystone-exams-district-grade-11-data.xlsx"
+          g key2023.xlsx "$B/keystones/2023%20keystone%20district%20level%20data.xlsx"
+          cat log.txt
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .; git commit -q -m "School data probe"; git push -q
