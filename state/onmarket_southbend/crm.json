@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-22T22:24:30+00:00",
+"updated_at": "2026-12-22T22:29:24+00:00",
 "last_sweep": null,
 "county_data": "2026-12-22",
 "active": 64,
 "gone": 0,
 "scored": 59,
-"new_today": 64
+"new_today": 0
 },
 "listings": [
 {
@@ -31,6 +31,10 @@
 "url": "https://www.zillow.com/homedetails/2830-Locust-Ln-South-Bend-IN-46615/459789752_zpid",
 "price": 36000,
 "last_seen": "2026-12-22",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "sqft_used": 560,
 "hud_rent_note": "No HUD rent file yet (scripts/hud_safmr.py).",
@@ -42,11 +46,7 @@
 "address": "2830 Locust Ln",
 "market": "southbend",
 "list_price": 36000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77043240",
@@ -72,6 +72,42 @@
 "price": 65000,
 "last_seen": "2026-12-22",
 "parid": "710314428018000003",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/51583-kenilworth-rd/pid_74869528/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202647786",
+"broker_status": "Active",
+"broker_list_date": "2026-11-23",
+"broker_original_price": 75000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 9,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202647786/fd18d15F83Fa4C2/full.webp",
+"https://m1.cbhomes.com/p/275/202647786/1Bf57F868ad2460/full.webp",
+"https://m.cbhomes.com/p/275/202647786/55368ad49f2e477/full.webp",
+"https://m1.cbhomes.com/p/275/202647786/f6272e007B1444F/full.webp",
+"https://m.cbhomes.com/p/275/202647786/aB93c3C358C14f9/full.webp",
+"https://m1.cbhomes.com/p/275/202647786/83dc651d65334B9/full.webp",
+"https://m.cbhomes.com/p/275/202647786/2733c32C801A477/full.webp",
+"https://m1.cbhomes.com/p/275/202647786/1C8A480c64b6422/full.webp",
+"https://m.cbhomes.com/p/275/202647786/126a66348d994aE/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-23",
+"event": "Listed",
+"price": 75000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-02",
+"event": "Price Reduced",
+"price": 65000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "INVESTMENT OPPORTUNITY - BRING YOUR VISION AND MAKE IT YOUR OWN!  Are you looking for your next investment opportunity, or are you a handyman or DIY enthusiast ready for your next project? This two-bedroom home, located in Clay Township, offers plenty of potential and the opportunity to transform a diamond in the rough into a true gem!  The property features a two-car garage, family room, and a nice-sized yard, offering plenty of room for outdoor entertaining, gatherings, and enjoying the outdoors.   Whether you're looking to add another property to your investment portfolio or searching for an affordable home you can renovate and make your own, this property is full of possibilities!  Bring your vision, roll up your sleeves, and unlock the potential this property has to offer!",
 "ideal_box": true,
 "municipality": "Clay Township",
 "neighborhood": "",
@@ -235,43 +271,7 @@
 "address": "51583 Kenilworth Rd",
 "market": "southbend",
 "list_price": 65000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/51583-kenilworth-rd/pid_74869528/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202647786",
-"broker_status": "Active",
-"broker_list_date": "2026-11-23",
-"broker_original_price": 75000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 9,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202647786/fd18d15F83Fa4C2/full.webp",
-"https://m1.cbhomes.com/p/275/202647786/1Bf57F868ad2460/full.webp",
-"https://m.cbhomes.com/p/275/202647786/55368ad49f2e477/full.webp",
-"https://m1.cbhomes.com/p/275/202647786/f6272e007B1444F/full.webp",
-"https://m.cbhomes.com/p/275/202647786/aB93c3C358C14f9/full.webp",
-"https://m1.cbhomes.com/p/275/202647786/83dc651d65334B9/full.webp",
-"https://m.cbhomes.com/p/275/202647786/2733c32C801A477/full.webp",
-"https://m1.cbhomes.com/p/275/202647786/1C8A480c64b6422/full.webp",
-"https://m.cbhomes.com/p/275/202647786/126a66348d994aE/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-23",
-"event": "Listed",
-"price": 75000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-02",
-"event": "Price Reduced",
-"price": 65000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "INVESTMENT OPPORTUNITY - BRING YOUR VISION AND MAKE IT YOUR OWN!  Are you looking for your next investment opportunity, or are you a handyman or DIY enthusiast ready for your next project? This two-bedroom home, located in Clay Township, offers plenty of potential and the opportunity to transform a diamond in the rough into a true gem!  The property features a two-car garage, family room, and a nice-sized yard, offering plenty of room for outdoor entertaining, gatherings, and enjoying the outdoors.   Whether you're looking to add another property to your investment portfolio or searching for an affordable home you can renovate and make your own, this property is full of possibilities!  Bring your vision, roll up your sleeves, and unlock the potential this property has to offer!"
+"price_drop_total": 0
 },
 {
 "zpid": "77019860",
@@ -297,6 +297,10 @@
 "price": 89995,
 "last_seen": "2026-12-22",
 "parid": "710805253009000025",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "Portage Township",
 "neighborhood": "",
@@ -326,11 +330,7 @@
 "address": "55452 Mayflower Rd",
 "market": "southbend",
 "list_price": 89995,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94562249",
@@ -356,6 +356,10 @@
 "price": 100000,
 "last_seen": "2026-12-22",
 "parid": "710802158020000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -563,11 +567,7 @@
 "address": "821 Diamond Ave",
 "market": "southbend",
 "list_price": 100000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77020536",
@@ -593,6 +593,10 @@
 "price": 50000,
 "last_seen": "2026-12-22",
 "parid": "710802354014000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -798,11 +802,7 @@
 "address": "529 Euclid Ave",
 "market": "southbend",
 "list_price": 50000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77032276",
@@ -828,6 +828,10 @@
 "price": 99900,
 "last_seen": "2026-12-22",
 "parid": "710908329005000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -1026,11 +1030,7 @@
 "address": "522 S 26th St",
 "market": "southbend",
 "list_price": 99900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77035944",
@@ -1056,6 +1056,10 @@
 "price": 59000,
 "last_seen": "2026-12-22",
 "parid": "710918381011000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -1224,11 +1228,7 @@
 "address": "1309 E Fox St",
 "market": "southbend",
 "list_price": 59000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94572348",
@@ -1254,6 +1254,52 @@
 "price": 79900,
 "last_seen": "2026-12-22",
 "parid": "710813477006000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/822-e-bowman-st/pid_74230256/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202642347",
+"broker_status": "Active",
+"broker_list_date": "2026-10-12",
+"broker_original_price": 89900.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 11,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202642347/11024e7d52eB4fF/full.webp",
+"https://m1.cbhomes.com/p/275/202642347/E269aADC306D477/full.webp",
+"https://m.cbhomes.com/p/275/202642347/b533E3Ca504342c/full.webp",
+"https://m1.cbhomes.com/p/275/202642347/e1eAbE6208EE49a/full.webp",
+"https://m.cbhomes.com/p/275/202642347/32B330e76Ba94F1/full.webp",
+"https://m1.cbhomes.com/p/275/202642347/81AF61deCa1B447/full.webp",
+"https://m.cbhomes.com/p/275/202642347/631D2F6a95C64E7/full.webp",
+"https://m1.cbhomes.com/p/275/202642347/67877Be318a342b/full.webp",
+"https://m.cbhomes.com/p/275/202642347/1a803ce2A82c432/full.webp",
+"https://m1.cbhomes.com/p/275/202642347/B0c23d8Cd438454/full.webp",
+"https://m.cbhomes.com/p/275/202642347/973Aa532BF92428/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-12",
+"event": "Listed",
+"price": 89900.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-22",
+"event": "Price Reduced",
+"price": 84900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-24",
+"event": "Price Reduced",
+"price": 79900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "INVESTOR ALERT! Don't miss this opportunity at 822 E Bowman Street! This spacious two-story home features 3 bedrooms, 1 bathroom, and a functional layout with tons of potential. Whether you're looking for your next investment property or a fixer-upper to make your own, this home offers a great opportunity to bring your vision to life. Property needs repairs and updates. Seller will make no repairs. Property is being sold strictly AS-IS. Schedule your showing today!",
+"broker_last_sale_date": "2018-03-27",
+"broker_last_sale_price": 42500.0,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -1468,53 +1514,7 @@
 "address": "822 E Bowman St",
 "market": "southbend",
 "list_price": 79900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/822-e-bowman-st/pid_74230256/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202642347",
-"broker_status": "Active",
-"broker_list_date": "2026-10-12",
-"broker_original_price": 89900.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 11,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202642347/11024e7d52eB4fF/full.webp",
-"https://m1.cbhomes.com/p/275/202642347/E269aADC306D477/full.webp",
-"https://m.cbhomes.com/p/275/202642347/b533E3Ca504342c/full.webp",
-"https://m1.cbhomes.com/p/275/202642347/e1eAbE6208EE49a/full.webp",
-"https://m.cbhomes.com/p/275/202642347/32B330e76Ba94F1/full.webp",
-"https://m1.cbhomes.com/p/275/202642347/81AF61deCa1B447/full.webp",
-"https://m.cbhomes.com/p/275/202642347/631D2F6a95C64E7/full.webp",
-"https://m1.cbhomes.com/p/275/202642347/67877Be318a342b/full.webp",
-"https://m.cbhomes.com/p/275/202642347/1a803ce2A82c432/full.webp",
-"https://m1.cbhomes.com/p/275/202642347/B0c23d8Cd438454/full.webp",
-"https://m.cbhomes.com/p/275/202642347/973Aa532BF92428/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-12",
-"event": "Listed",
-"price": 89900.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-22",
-"event": "Price Reduced",
-"price": 84900.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-24",
-"event": "Price Reduced",
-"price": 79900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "INVESTOR ALERT! Don't miss this opportunity at 822 E Bowman Street! This spacious two-story home features 3 bedrooms, 1 bathroom, and a functional layout with tons of potential. Whether you're looking for your next investment property or a fixer-upper to make your own, this home offers a great opportunity to bring your vision to life. Property needs repairs and updates. Seller will make no repairs. Property is being sold strictly AS-IS. Schedule your showing today!",
-"broker_last_sale_date": "2018-03-27",
-"broker_last_sale_price": 42500.0
+"price_drop_total": 0
 },
 {
 "zpid": "77020948",
@@ -1540,6 +1540,10 @@
 "price": 50000,
 "last_seen": "2026-12-22",
 "parid": "710802328002000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -1745,11 +1749,7 @@
 "address": "816 Allen St",
 "market": "southbend",
 "list_price": 50000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77021442",
@@ -1775,6 +1775,57 @@
 "price": 100000,
 "last_seen": "2026-12-22",
 "parid": "710334408010000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-obrien-st/pid_74180642/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202641885",
+"broker_status": "Active",
+"broker_list_date": "2026-10-08",
+"broker_original_price": 120000.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 18,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202641885/135C9e5b11e3485/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/1c1568a892c5476/full.webp",
+"https://m.cbhomes.com/p/275/202641885/bdcd7068F22640c/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/58066038a81B4FA/full.webp",
+"https://m.cbhomes.com/p/275/202641885/fe535A814FAA4d1/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/faE9E329f0654DC/full.webp",
+"https://m.cbhomes.com/p/275/202641885/256e33628Fb64Ad/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/390FA22521624Bc/full.webp",
+"https://m.cbhomes.com/p/275/202641885/c38d7EDe792f4CD/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/F03C45Ab99e74D5/full.webp",
+"https://m.cbhomes.com/p/275/202641885/e98A5A64FFAc44b/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/518371AECd1844c/full.webp",
+"https://m.cbhomes.com/p/275/202641885/06063BE802e548F/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/e320c175ed33409/full.webp",
+"https://m.cbhomes.com/p/275/202641885/3900225e25Ce493/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/D5b4fDAb2481492/full.webp",
+"https://m.cbhomes.com/p/275/202641885/59eaF1A70c614D9/full.webp",
+"https://m1.cbhomes.com/p/275/202641885/0e90ce7a771445C/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-08",
+"event": "Listed",
+"price": 120000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-31",
+"event": "Price Reduced",
+"price": 110000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-09",
+"event": "Price Reduced",
+"price": 100000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "HVAC recently serviced!  Welcome home to this beautifully maintained and remarkably efficient property. It features a highly functional floor plan with fresh paint and brand-new flooring throughout the main level's common areas. This smart layout maximizes every inch of useful square footage, hosting two comfortable bedrooms and a full bathroom on the main floor, while a third bedroom upstairs offers a quiet retreat or home office.  The outdoors features a fully fenced-in backyard perfect for pets, gardening, or relaxing. The property also includes a convenient single-car detached garage with easy, practical access from the back alley.  Situated on South Bend's northwest side, this location offers exceptional day-to-day convenience. Residents will enjoy quick access to 31 north and I-80/90 Toll Road to help make your commute a breeze. The home sits just minutes away from the walking trails of Muessel Grove Park, Notre Dame, local shopping along Portage Avenue, and a short drive from the vibrant dining, entertainment, and cultural events in Downtown South Bend.  Schedule your private tour today to see everything this home offers.  Fridge, range/stove, washer/dryer are included with sale.",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -1987,58 +2038,7 @@
 "address": "1722 Obrien St",
 "market": "southbend",
 "list_price": 100000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-obrien-st/pid_74180642/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202641885",
-"broker_status": "Active",
-"broker_list_date": "2026-10-08",
-"broker_original_price": 120000.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 18,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202641885/135C9e5b11e3485/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/1c1568a892c5476/full.webp",
-"https://m.cbhomes.com/p/275/202641885/bdcd7068F22640c/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/58066038a81B4FA/full.webp",
-"https://m.cbhomes.com/p/275/202641885/fe535A814FAA4d1/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/faE9E329f0654DC/full.webp",
-"https://m.cbhomes.com/p/275/202641885/256e33628Fb64Ad/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/390FA22521624Bc/full.webp",
-"https://m.cbhomes.com/p/275/202641885/c38d7EDe792f4CD/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/F03C45Ab99e74D5/full.webp",
-"https://m.cbhomes.com/p/275/202641885/e98A5A64FFAc44b/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/518371AECd1844c/full.webp",
-"https://m.cbhomes.com/p/275/202641885/06063BE802e548F/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/e320c175ed33409/full.webp",
-"https://m.cbhomes.com/p/275/202641885/3900225e25Ce493/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/D5b4fDAb2481492/full.webp",
-"https://m.cbhomes.com/p/275/202641885/59eaF1A70c614D9/full.webp",
-"https://m1.cbhomes.com/p/275/202641885/0e90ce7a771445C/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-08",
-"event": "Listed",
-"price": 120000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-31",
-"event": "Price Reduced",
-"price": 110000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-09",
-"event": "Price Reduced",
-"price": 100000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "HVAC recently serviced!  Welcome home to this beautifully maintained and remarkably efficient property. It features a highly functional floor plan with fresh paint and brand-new flooring throughout the main level's common areas. This smart layout maximizes every inch of useful square footage, hosting two comfortable bedrooms and a full bathroom on the main floor, while a third bedroom upstairs offers a quiet retreat or home office.  The outdoors features a fully fenced-in backyard perfect for pets, gardening, or relaxing. The property also includes a convenient single-car detached garage with easy, practical access from the back alley.  Situated on South Bend's northwest side, this location offers exceptional day-to-day convenience. Residents will enjoy quick access to 31 north and I-80/90 Toll Road to help make your commute a breeze. The home sits just minutes away from the walking trails of Muessel Grove Park, Notre Dame, local shopping along Portage Avenue, and a short drive from the vibrant dining, entertainment, and cultural events in Downtown South Bend.  Schedule your private tour today to see everything this home offers.  Fridge, range/stove, washer/dryer are included with sale."
+"price_drop_total": 0
 },
 {
 "zpid": "77053896",
@@ -2063,6 +2063,10 @@
 "url": "https://www.zillow.com/homedetails/52758-Lynnwood-Ave-South-Bend-IN-46628/77053896_zpid",
 "price": 79500,
 "last_seen": "2026-12-22",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "sqft_used": 950,
 "hud_rent_note": "No HUD rent file yet (scripts/hud_safmr.py).",
@@ -2074,11 +2078,7 @@
 "address": "52758 Lynnwood Ave",
 "market": "southbend",
 "list_price": 79500,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94562875",
@@ -2104,6 +2104,10 @@
 "price": 49000,
 "last_seen": "2026-12-22",
 "parid": "710803438004000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -2308,11 +2312,7 @@
 "address": "1810 Werwinski St",
 "market": "southbend",
 "list_price": 49000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94565438",
@@ -2338,6 +2338,56 @@
 "price": 75000,
 "last_seen": "2026-12-22",
 "parid": "710809207012000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/3617-w-washington-st/pid_74722726/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202646458",
+"broker_status": "Contingent",
+"broker_list_date": "2026-11-11",
+"broker_original_price": 75000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202646458/7df0Cb527f7945e/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/Fb54ff4aD1034d5/full.webp",
+"https://m.cbhomes.com/p/275/202646458/bdb66BBE6E40470/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/420756F14fef438/full.webp",
+"https://m.cbhomes.com/p/275/202646458/39821bC3Afb44a0/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/2ebDc708f2F24B2/full.webp",
+"https://m.cbhomes.com/p/275/202646458/15187547884943C/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/CFfe352fCb72409/full.webp",
+"https://m.cbhomes.com/p/275/202646458/48F0B382cf29425/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/b61E61EAe1394B3/full.webp",
+"https://m.cbhomes.com/p/275/202646458/4bAa29934382428/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/04961b84f066408/full.webp",
+"https://m.cbhomes.com/p/275/202646458/494A1D4e1c3D409/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/Dc7F4CDc3e88469/full.webp",
+"https://m.cbhomes.com/p/275/202646458/10015A25250144b/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/DD0B8e45bbf941a/full.webp",
+"https://m.cbhomes.com/p/275/202646458/366F0231cEf149C/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/a6D5d0e30FEe477/full.webp",
+"https://m.cbhomes.com/p/275/202646458/567b4Fa8E4484CF/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/8664fC11069345a/full.webp",
+"https://m.cbhomes.com/p/275/202646458/79cD69c74749432/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/BfC6E0AFd083484/full.webp",
+"https://m.cbhomes.com/p/275/202646458/cBC6C249865947d/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/C506120Fd6454a7/full.webp",
+"https://m.cbhomes.com/p/275/202646458/1Bb1A1a06483472/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/8Eb75D6dDA7A4B7/full.webp",
+"https://m.cbhomes.com/p/275/202646458/dB1AED42C731458/full.webp",
+"https://m1.cbhomes.com/p/275/202646458/d76970024a11438/full.webp",
+"https://m.cbhomes.com/p/275/202646458/fe8CC489eA95460/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-11",
+"event": "Listed",
+"price": 75000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Take a look at this 3 bedroom home on a corner lot.  It has a newer water heater , updated kitchen and hardwood floors. The spacious side yards offer plenty of opportunity for enjoying the outdoors or adding a garage. With some TLC you could turn this home into just what you've been looking for. Schedule your showing today.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -2538,57 +2588,7 @@
 "address": "3617 W Washington St",
 "market": "southbend",
 "list_price": 75000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/3617-w-washington-st/pid_74722726/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202646458",
-"broker_status": "Contingent",
-"broker_list_date": "2026-11-11",
-"broker_original_price": 75000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202646458/7df0Cb527f7945e/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/Fb54ff4aD1034d5/full.webp",
-"https://m.cbhomes.com/p/275/202646458/bdb66BBE6E40470/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/420756F14fef438/full.webp",
-"https://m.cbhomes.com/p/275/202646458/39821bC3Afb44a0/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/2ebDc708f2F24B2/full.webp",
-"https://m.cbhomes.com/p/275/202646458/15187547884943C/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/CFfe352fCb72409/full.webp",
-"https://m.cbhomes.com/p/275/202646458/48F0B382cf29425/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/b61E61EAe1394B3/full.webp",
-"https://m.cbhomes.com/p/275/202646458/4bAa29934382428/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/04961b84f066408/full.webp",
-"https://m.cbhomes.com/p/275/202646458/494A1D4e1c3D409/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/Dc7F4CDc3e88469/full.webp",
-"https://m.cbhomes.com/p/275/202646458/10015A25250144b/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/DD0B8e45bbf941a/full.webp",
-"https://m.cbhomes.com/p/275/202646458/366F0231cEf149C/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/a6D5d0e30FEe477/full.webp",
-"https://m.cbhomes.com/p/275/202646458/567b4Fa8E4484CF/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/8664fC11069345a/full.webp",
-"https://m.cbhomes.com/p/275/202646458/79cD69c74749432/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/BfC6E0AFd083484/full.webp",
-"https://m.cbhomes.com/p/275/202646458/cBC6C249865947d/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/C506120Fd6454a7/full.webp",
-"https://m.cbhomes.com/p/275/202646458/1Bb1A1a06483472/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/8Eb75D6dDA7A4B7/full.webp",
-"https://m.cbhomes.com/p/275/202646458/dB1AED42C731458/full.webp",
-"https://m1.cbhomes.com/p/275/202646458/d76970024a11438/full.webp",
-"https://m.cbhomes.com/p/275/202646458/fe8CC489eA95460/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-11",
-"event": "Listed",
-"price": 75000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Take a look at this 3 bedroom home on a corner lot.  It has a newer water heater , updated kitchen and hardwood floors. The spacious side yards offer plenty of opportunity for enjoying the outdoors or adding a garage. With some TLC you could turn this home into just what you've been looking for. Schedule your showing today."
+"price_drop_total": 0
 },
 {
 "zpid": "77021141",
@@ -2614,6 +2614,52 @@
 "price": 84900,
 "last_seen": "2026-12-22",
 "parid": "710802102034000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1109-diamond-ave/pid_74621888/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202645658",
+"broker_status": "Active",
+"broker_list_date": "2026-11-05",
+"broker_original_price": 84900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 25,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202645658/9A359BAEdAfA462/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/9C31A39556C6485/full.webp",
+"https://m.cbhomes.com/p/275/202645658/Bc7a2010Bf4c471/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/C76CCbd6d28244F/full.webp",
+"https://m.cbhomes.com/p/275/202645658/de17C238fc0845F/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/e1cD66ab1cFf4e7/full.webp",
+"https://m.cbhomes.com/p/275/202645658/e7539A5A5c054BD/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/fa45a926B30944b/full.webp",
+"https://m.cbhomes.com/p/275/202645658/6F48B315b30c49f/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/5Bf159D7bAA5439/full.webp",
+"https://m.cbhomes.com/p/275/202645658/36DB62F6307a470/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/6737209E214b4dd/full.webp",
+"https://m.cbhomes.com/p/275/202645658/56cd70E01F48435/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/22C1253085E148a/full.webp",
+"https://m.cbhomes.com/p/275/202645658/1295EB6296E14dD/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/888d137420644b4/full.webp",
+"https://m.cbhomes.com/p/275/202645658/8281B118B781493/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/9B4da4D6F1264c3/full.webp",
+"https://m.cbhomes.com/p/275/202645658/3F35f9dd7FfE44e/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/313E7518C0d44a5/full.webp",
+"https://m.cbhomes.com/p/275/202645658/2F57b4643a28408/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/A369b0A2E551410/full.webp",
+"https://m.cbhomes.com/p/275/202645658/75Ee904918EF4e9/full.webp",
+"https://m1.cbhomes.com/p/275/202645658/6c26bd832c1d42a/full.webp",
+"https://m.cbhomes.com/p/275/202645658/5391e0a110BB4b5/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-05",
+"event": "Listed",
+"price": 84900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Bring Your Vision! South Bend Renovation Opportunity!  Looking for your next investment or renovation project? Much of the interior has already been taken down to the studs, giving you a head start on bringing this property back to life. Features include spacious bedrooms, original hardwood floors, a fireplace, and a large fenced backyard.  Enjoy nearby neighborhood parks and walking paths, plus a short drive to downtown South Bend and the University of Notre Dame. Whether you're considering a flip, rental, or personal renovation project, this property offers plenty of possibilities.  Sold strictly as-is and requires substantial renovation. Schedule your showing today!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -2823,53 +2869,7 @@
 "address": "1109 Diamond Ave",
 "market": "southbend",
 "list_price": 84900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1109-diamond-ave/pid_74621888/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202645658",
-"broker_status": "Active",
-"broker_list_date": "2026-11-05",
-"broker_original_price": 84900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 25,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202645658/9A359BAEdAfA462/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/9C31A39556C6485/full.webp",
-"https://m.cbhomes.com/p/275/202645658/Bc7a2010Bf4c471/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/C76CCbd6d28244F/full.webp",
-"https://m.cbhomes.com/p/275/202645658/de17C238fc0845F/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/e1cD66ab1cFf4e7/full.webp",
-"https://m.cbhomes.com/p/275/202645658/e7539A5A5c054BD/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/fa45a926B30944b/full.webp",
-"https://m.cbhomes.com/p/275/202645658/6F48B315b30c49f/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/5Bf159D7bAA5439/full.webp",
-"https://m.cbhomes.com/p/275/202645658/36DB62F6307a470/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/6737209E214b4dd/full.webp",
-"https://m.cbhomes.com/p/275/202645658/56cd70E01F48435/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/22C1253085E148a/full.webp",
-"https://m.cbhomes.com/p/275/202645658/1295EB6296E14dD/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/888d137420644b4/full.webp",
-"https://m.cbhomes.com/p/275/202645658/8281B118B781493/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/9B4da4D6F1264c3/full.webp",
-"https://m.cbhomes.com/p/275/202645658/3F35f9dd7FfE44e/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/313E7518C0d44a5/full.webp",
-"https://m.cbhomes.com/p/275/202645658/2F57b4643a28408/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/A369b0A2E551410/full.webp",
-"https://m.cbhomes.com/p/275/202645658/75Ee904918EF4e9/full.webp",
-"https://m1.cbhomes.com/p/275/202645658/6c26bd832c1d42a/full.webp",
-"https://m.cbhomes.com/p/275/202645658/5391e0a110BB4b5/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-05",
-"event": "Listed",
-"price": 84900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Bring Your Vision! South Bend Renovation Opportunity!  Looking for your next investment or renovation project? Much of the interior has already been taken down to the studs, giving you a head start on bringing this property back to life. Features include spacious bedrooms, original hardwood floors, a fireplace, and a large fenced backyard.  Enjoy nearby neighborhood parks and walking paths, plus a short drive to downtown South Bend and the University of Notre Dame. Whether you're considering a flip, rental, or personal renovation project, this property offers plenty of possibilities.  Sold strictly as-is and requires substantial renovation. Schedule your showing today!"
+"price_drop_total": 0
 },
 {
 "zpid": "77021675",
@@ -2895,6 +2895,46 @@
 "price": 49900,
 "last_seen": "2026-12-22",
 "parid": "710803483013000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1604-fassnacht-ave/pid_75009804/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202648884",
+"broker_status": "Active",
+"broker_list_date": "2026-12-05",
+"broker_original_price": 55000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202648884/0eA2170ed203477/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/978fFcCea89847f/full.webp",
+"https://m.cbhomes.com/p/275/202648884/1428A575C8bB465/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/1176c96CC1c1417/full.webp",
+"https://m.cbhomes.com/p/275/202648884/D7Ff84e661E443a/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/94E645691b5D4A7/full.webp",
+"https://m.cbhomes.com/p/275/202648884/b4b2618f63b1448/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/D4420C4980E0493/full.webp",
+"https://m.cbhomes.com/p/275/202648884/01bAbaEDecDc469/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/72734DD64893440/full.webp",
+"https://m.cbhomes.com/p/275/202648884/FDb2f4aEEdF847b/full.webp",
+"https://m1.cbhomes.com/p/275/202648884/79738ab8DCb24d1/full.webp",
+"https://m.cbhomes.com/p/275/202648884/05f12d966DcB460/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-05",
+"event": "Listed",
+"price": 55000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-14",
+"event": "Price Reduced",
+"price": 49900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Investors Alert!   Solid home in South Bend's West Side that's ready for rehab. Cleaned and Clear with good living space.  Roof and siding in good shape. Floors and walls are solid.  Basement is dry and useful. City lot with vacant lots surrounding. Ductwork, plumbing and 100amp service in place.  No utilities on so bring a flashlight. House has potential as owner occupied or rental - make it your home or winter investment project.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -3107,47 +3147,7 @@
 "address": "1604 Fassnacht Ave",
 "market": "southbend",
 "list_price": 49900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1604-fassnacht-ave/pid_75009804/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202648884",
-"broker_status": "Active",
-"broker_list_date": "2026-12-05",
-"broker_original_price": 55000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202648884/0eA2170ed203477/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/978fFcCea89847f/full.webp",
-"https://m.cbhomes.com/p/275/202648884/1428A575C8bB465/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/1176c96CC1c1417/full.webp",
-"https://m.cbhomes.com/p/275/202648884/D7Ff84e661E443a/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/94E645691b5D4A7/full.webp",
-"https://m.cbhomes.com/p/275/202648884/b4b2618f63b1448/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/D4420C4980E0493/full.webp",
-"https://m.cbhomes.com/p/275/202648884/01bAbaEDecDc469/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/72734DD64893440/full.webp",
-"https://m.cbhomes.com/p/275/202648884/FDb2f4aEEdF847b/full.webp",
-"https://m1.cbhomes.com/p/275/202648884/79738ab8DCb24d1/full.webp",
-"https://m.cbhomes.com/p/275/202648884/05f12d966DcB460/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-05",
-"event": "Listed",
-"price": 55000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-14",
-"event": "Price Reduced",
-"price": 49900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Investors Alert!   Solid home in South Bend's West Side that's ready for rehab. Cleaned and Clear with good living space.  Roof and siding in good shape. Floors and walls are solid.  Basement is dry and useful. City lot with vacant lots surrounding. Ductwork, plumbing and 100amp service in place.  No utilities on so bring a flashlight. House has potential as owner occupied or rental - make it your home or winter investment project."
+"price_drop_total": 0
 },
 {
 "zpid": "94562428",
@@ -3173,6 +3173,10 @@
 "price": 64900,
 "last_seen": "2026-12-22",
 "parid": "710334276025000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -3359,11 +3363,7 @@
 "address": "1910 Johnson St",
 "market": "southbend",
 "list_price": 64900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94566181",
@@ -3389,6 +3389,10 @@
 "price": 100000,
 "last_seen": "2026-12-22",
 "parid": "710810381010000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -3548,11 +3552,7 @@
 "address": "2502 Poland St",
 "market": "southbend",
 "list_price": 100000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "99218588",
@@ -3578,6 +3578,44 @@
 "price": 85000,
 "last_seen": "2026-12-22",
 "parid": "710810483017000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/819-pulaski-st/pid_72572835/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202628797",
+"broker_status": "Active",
+"broker_list_date": "2026-07-17",
+"broker_original_price": 85000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 17,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202628797/F22a84D8b14241F/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/9FeC41F557aA49f/full.webp",
+"https://m.cbhomes.com/p/275/202628797/AD9a7C23d1Df49c/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/28c463974e2C46F/full.webp",
+"https://m.cbhomes.com/p/275/202628797/9a44292F3E68483/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/CF3c31A31b0b427/full.webp",
+"https://m.cbhomes.com/p/275/202628797/C141A3690B9c436/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/F30fea003c0D486/full.webp",
+"https://m.cbhomes.com/p/275/202628797/052E273637674cD/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/4De48783F9D94BC/full.webp",
+"https://m.cbhomes.com/p/275/202628797/2143DfF1539346a/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/814f3956c72f48e/full.webp",
+"https://m.cbhomes.com/p/275/202628797/7Eab91Eda30F4B3/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/f968095118d94DC/full.webp",
+"https://m.cbhomes.com/p/275/202628797/Fd20EF7b179C44e/full.webp",
+"https://m1.cbhomes.com/p/275/202628797/87FCAC7383dA4C8/full.webp",
+"https://m.cbhomes.com/p/275/202628797/6E6633a37aB342B/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-07-17",
+"event": "Listed",
+"price": 85000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Come see this affordable home just a short drive from Downtown South Bend, Four Winds Casino, and the US 20 bypass! This 5 bedroom charmer is perfect for a first-time home buyer, someone who needs expanded living space, or an investor looking for a turn-key rental. The house features a main level laundry, two main floor bedrooms, and main level bathroom. You'll love bonuses like the tall ceilings, detached garage and huge front porch which add even more to this home's amazing value. Don't wait, book a showing today before it's gone!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -3741,45 +3779,7 @@
 "address": "819 Pulaski St",
 "market": "southbend",
 "list_price": 85000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/819-pulaski-st/pid_72572835/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202628797",
-"broker_status": "Active",
-"broker_list_date": "2026-07-17",
-"broker_original_price": 85000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 17,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202628797/F22a84D8b14241F/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/9FeC41F557aA49f/full.webp",
-"https://m.cbhomes.com/p/275/202628797/AD9a7C23d1Df49c/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/28c463974e2C46F/full.webp",
-"https://m.cbhomes.com/p/275/202628797/9a44292F3E68483/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/CF3c31A31b0b427/full.webp",
-"https://m.cbhomes.com/p/275/202628797/C141A3690B9c436/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/F30fea003c0D486/full.webp",
-"https://m.cbhomes.com/p/275/202628797/052E273637674cD/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/4De48783F9D94BC/full.webp",
-"https://m.cbhomes.com/p/275/202628797/2143DfF1539346a/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/814f3956c72f48e/full.webp",
-"https://m.cbhomes.com/p/275/202628797/7Eab91Eda30F4B3/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/f968095118d94DC/full.webp",
-"https://m.cbhomes.com/p/275/202628797/Fd20EF7b179C44e/full.webp",
-"https://m1.cbhomes.com/p/275/202628797/87FCAC7383dA4C8/full.webp",
-"https://m.cbhomes.com/p/275/202628797/6E6633a37aB342B/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-07-17",
-"event": "Listed",
-"price": 85000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Come see this affordable home just a short drive from Downtown South Bend, Four Winds Casino, and the US 20 bypass! This 5 bedroom charmer is perfect for a first-time home buyer, someone who needs expanded living space, or an investor looking for a turn-key rental. The house features a main level laundry, two main floor bedrooms, and main level bathroom. You'll love bonuses like the tall ceilings, detached garage and huge front porch which add even more to this home's amazing value. Don't wait, book a showing today before it's gone!"
+"price_drop_total": 0
 },
 {
 "zpid": "77021724",
@@ -3805,6 +3805,10 @@
 "price": 75000,
 "last_seen": "2026-12-22",
 "parid": "710334329017000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -4003,11 +4007,7 @@
 "address": "1861 N Olive St",
 "market": "southbend",
 "list_price": 75000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94562084",
@@ -4033,6 +4033,48 @@
 "price": 76500,
 "last_seen": "2026-12-22",
 "parid": "710802307020000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/753-cleveland-ave/pid_71637787/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202620745",
+"broker_status": "Active",
+"broker_list_date": "2026-05-29",
+"broker_original_price": 90000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202620745/89a44Ef114A54a0/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/875303aB3A464e2/full.webp",
+"https://m.cbhomes.com/p/275/202620745/8BB4AC6cc3d847B/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/Fa6c16a01815423/full.webp",
+"https://m.cbhomes.com/p/275/202620745/7D243490D508437/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/91e799897b5F459/full.webp",
+"https://m.cbhomes.com/p/275/202620745/1e7B78D015Bb483/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/C6455fACc94b4F5/full.webp",
+"https://m.cbhomes.com/p/275/202620745/C6B5AbA649a74ED/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/4C1b3d7b24dd470/full.webp",
+"https://m.cbhomes.com/p/275/202620745/94D57F675F82419/full.webp",
+"https://m1.cbhomes.com/p/275/202620745/B1794DE89090405/full.webp",
+"https://m.cbhomes.com/p/275/202620745/2033f5FB1182499/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-05-29",
+"event": "Listed",
+"price": 90000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-03",
+"event": "Price Reduced",
+"price": 76500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to this spacious 4-bedroom, 2-bath home located in South Bend. Offering a versatile floor plan and generous living space, this property is ideal for growing families or investors looking to add to their portfolio.",
+"broker_last_sale_date": "2009-04-17",
+"broker_last_sale_price": 14900.0,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -4248,49 +4290,7 @@
 "address": "753 Cleveland Ave",
 "market": "southbend",
 "list_price": 76500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/753-cleveland-ave/pid_71637787/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202620745",
-"broker_status": "Active",
-"broker_list_date": "2026-05-29",
-"broker_original_price": 90000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202620745/89a44Ef114A54a0/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/875303aB3A464e2/full.webp",
-"https://m.cbhomes.com/p/275/202620745/8BB4AC6cc3d847B/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/Fa6c16a01815423/full.webp",
-"https://m.cbhomes.com/p/275/202620745/7D243490D508437/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/91e799897b5F459/full.webp",
-"https://m.cbhomes.com/p/275/202620745/1e7B78D015Bb483/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/C6455fACc94b4F5/full.webp",
-"https://m.cbhomes.com/p/275/202620745/C6B5AbA649a74ED/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/4C1b3d7b24dd470/full.webp",
-"https://m.cbhomes.com/p/275/202620745/94D57F675F82419/full.webp",
-"https://m1.cbhomes.com/p/275/202620745/B1794DE89090405/full.webp",
-"https://m.cbhomes.com/p/275/202620745/2033f5FB1182499/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-05-29",
-"event": "Listed",
-"price": 90000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-03",
-"event": "Price Reduced",
-"price": 76500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to this spacious 4-bedroom, 2-bath home located in South Bend. Offering a versatile floor plan and generous living space, this property is ideal for growing families or investors looking to add to their portfolio.",
-"broker_last_sale_date": "2009-04-17",
-"broker_last_sale_price": 14900.0
+"price_drop_total": 0
 },
 {
 "zpid": "77038482",
@@ -4316,6 +4316,10 @@
 "price": 84900,
 "last_seen": "2026-12-22",
 "parid": "710711202003000029",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "Warren Township",
 "neighborhood": "",
@@ -4418,11 +4422,7 @@
 "address": "26408 Tyris Ave",
 "market": "southbend",
 "list_price": 84900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77024783",
@@ -4448,6 +4448,58 @@
 "price": 95000,
 "last_seen": "2026-12-22",
 "parid": "710811353002000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1534-dunham-st/pid_74871611/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202647817",
+"broker_status": "Active",
+"broker_list_date": "2026-11-23",
+"broker_original_price": 95000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202647817/426637bF0B18448/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/D771712d1ce2432/full.webp",
+"https://m.cbhomes.com/p/275/202647817/dAfAc3b36f6E461/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/AF4fABAAe3E349F/full.webp",
+"https://m.cbhomes.com/p/275/202647817/966465D4A2E645e/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/2F5f6e9dD7CA44D/full.webp",
+"https://m.cbhomes.com/p/275/202647817/9e7f48722270400/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/C1EFfBc0515a4B5/full.webp",
+"https://m.cbhomes.com/p/275/202647817/01ccCED4c56B49A/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/9AE2b4D95C76454/full.webp",
+"https://m.cbhomes.com/p/275/202647817/3138e3C9cd3A4b9/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/F1aeE8A7c5E241a/full.webp",
+"https://m.cbhomes.com/p/275/202647817/2705bf9C2C2a41d/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/f6437D84E3684AA/full.webp",
+"https://m.cbhomes.com/p/275/202647817/F601226c7581438/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/181869Ae3db8480/full.webp",
+"https://m.cbhomes.com/p/275/202647817/7F171eA0E7384b0/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/088041EaB62f405/full.webp",
+"https://m.cbhomes.com/p/275/202647817/9C35501e0a524e8/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/6f579bDeee4a48C/full.webp",
+"https://m.cbhomes.com/p/275/202647817/066048E814C84Dd/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/6B6125A35ae34DB/full.webp",
+"https://m.cbhomes.com/p/275/202647817/C66e7E79D3cC431/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/Fd48c87D1F714AE/full.webp",
+"https://m.cbhomes.com/p/275/202647817/de14b7E6c41f453/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/fcDfd37C91AF464/full.webp",
+"https://m.cbhomes.com/p/275/202647817/3f6b1d308d7445c/full.webp",
+"https://m1.cbhomes.com/p/275/202647817/0DCF10CdB0D7464/full.webp",
+"https://m.cbhomes.com/p/275/202647817/8D4Ca0F6497c494/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-23",
+"event": "Listed",
+"price": 95000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "SPACE, POTENTIAL & OPPORTUNITY This 1.5-story home offers over 1,800 square feet of living space, featuring 4 bedrooms and 1 full bathroom. The functional layout includes 1 bedroom on the main level and 3 additional bedrooms upstairs. Enjoy a large kitchen, separate living and family rooms, and plenty of space to create a layout that fits your needs. A detached 2-car garage provides additional parking and storage. With a little TLC and personal vision, this property has the potential to become a great home or investment opportunity. Bring your ideas and explore the possibilities! Sold AS-IS.",
+"broker_last_sale_date": "2017-10-12",
+"broker_last_sale_price": 18500.0,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -4640,59 +4692,7 @@
 "address": "1534 Dunham St",
 "market": "southbend",
 "list_price": 95000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1534-dunham-st/pid_74871611/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202647817",
-"broker_status": "Active",
-"broker_list_date": "2026-11-23",
-"broker_original_price": 95000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202647817/426637bF0B18448/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/D771712d1ce2432/full.webp",
-"https://m.cbhomes.com/p/275/202647817/dAfAc3b36f6E461/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/AF4fABAAe3E349F/full.webp",
-"https://m.cbhomes.com/p/275/202647817/966465D4A2E645e/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/2F5f6e9dD7CA44D/full.webp",
-"https://m.cbhomes.com/p/275/202647817/9e7f48722270400/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/C1EFfBc0515a4B5/full.webp",
-"https://m.cbhomes.com/p/275/202647817/01ccCED4c56B49A/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/9AE2b4D95C76454/full.webp",
-"https://m.cbhomes.com/p/275/202647817/3138e3C9cd3A4b9/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/F1aeE8A7c5E241a/full.webp",
-"https://m.cbhomes.com/p/275/202647817/2705bf9C2C2a41d/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/f6437D84E3684AA/full.webp",
-"https://m.cbhomes.com/p/275/202647817/F601226c7581438/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/181869Ae3db8480/full.webp",
-"https://m.cbhomes.com/p/275/202647817/7F171eA0E7384b0/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/088041EaB62f405/full.webp",
-"https://m.cbhomes.com/p/275/202647817/9C35501e0a524e8/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/6f579bDeee4a48C/full.webp",
-"https://m.cbhomes.com/p/275/202647817/066048E814C84Dd/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/6B6125A35ae34DB/full.webp",
-"https://m.cbhomes.com/p/275/202647817/C66e7E79D3cC431/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/Fd48c87D1F714AE/full.webp",
-"https://m.cbhomes.com/p/275/202647817/de14b7E6c41f453/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/fcDfd37C91AF464/full.webp",
-"https://m.cbhomes.com/p/275/202647817/3f6b1d308d7445c/full.webp",
-"https://m1.cbhomes.com/p/275/202647817/0DCF10CdB0D7464/full.webp",
-"https://m.cbhomes.com/p/275/202647817/8D4Ca0F6497c494/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-23",
-"event": "Listed",
-"price": 95000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "SPACE, POTENTIAL & OPPORTUNITY This 1.5-story home offers over 1,800 square feet of living space, featuring 4 bedrooms and 1 full bathroom. The functional layout includes 1 bedroom on the main level and 3 additional bedrooms upstairs. Enjoy a large kitchen, separate living and family rooms, and plenty of space to create a layout that fits your needs. A detached 2-car garage provides additional parking and storage. With a little TLC and personal vision, this property has the potential to become a great home or investment opportunity. Bring your ideas and explore the possibilities! Sold AS-IS.",
-"broker_last_sale_date": "2017-10-12",
-"broker_last_sale_price": 18500.0
+"price_drop_total": 0
 },
 {
 "zpid": "94570064",
@@ -4718,6 +4718,28 @@
 "price": 89500,
 "last_seen": "2026-12-22",
 "parid": "710908305003000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/510-s-ironwood-dr/pid_73031579/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202632845",
+"broker_status": "Active",
+"broker_list_date": "2026-08-12",
+"broker_original_price": 89500.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 1,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202632845/644f0ADcdf1B448/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-08-12",
+"event": "Listed",
+"price": 89500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Investors Welcome! Charming 2 bedroom 1 bath home. Eat-in kitchen, living room with fireplace, main floor laundry, fenced in backyard and detached garage. Being sold AS-IS. Home is occupied, Tenant's rights apply.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -4896,34 +4918,12 @@
 },
 "motivation_reasons": [
 "132 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "510 S Ironwood Dr",
 "market": "southbend",
 "list_price": 89500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/510-s-ironwood-dr/pid_73031579/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202632845",
-"broker_status": "Active",
-"broker_list_date": "2026-08-12",
-"broker_original_price": 89500.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 1,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202632845/644f0ADcdf1B448/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-08-12",
-"event": "Listed",
-"price": 89500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Investors Welcome! Charming 2 bedroom 1 bath home. Eat-in kitchen, living room with fireplace, main floor laundry, fenced in backyard and detached garage. Being sold AS-IS. Home is occupied, Tenant's rights apply."
+"price_drop_total": 0
 },
 {
 "zpid": "94564422",
@@ -4949,6 +4949,76 @@
 "price": 88000,
 "last_seen": "2026-12-22",
 "parid": "710803201019000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1214-n-olive-st/pid_72158878/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202625002",
+"broker_status": "Active",
+"broker_list_date": "2026-06-25",
+"broker_original_price": 112000.0,
+"broker_price_cuts": 4,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 23,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202625002/F11c4EdF68664ab/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/640829686034427/full.webp",
+"https://m.cbhomes.com/p/275/202625002/0e024512eed447E/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/B7b25aAB42f14F4/full.webp",
+"https://m.cbhomes.com/p/275/202625002/a6D2C537945940F/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/b5C333A3a9dc492/full.webp",
+"https://m.cbhomes.com/p/275/202625002/226063A4d213484/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/d72272Ce532C4E4/full.webp",
+"https://m.cbhomes.com/p/275/202625002/FDC92239002543a/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/45AC65565f0145a/full.webp",
+"https://m.cbhomes.com/p/275/202625002/Ce6DD55C890C41f/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/E012abAd7bcE497/full.webp",
+"https://m.cbhomes.com/p/275/202625002/53CF1aB4A72B4B8/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/e47BDdaD28c142C/full.webp",
+"https://m.cbhomes.com/p/275/202625002/2dFc913973FF4fa/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/e3F04deBEC0345e/full.webp",
+"https://m.cbhomes.com/p/275/202625002/5b702EA27dF143e/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/0C9402b87db54F4/full.webp",
+"https://m.cbhomes.com/p/275/202625002/e18a8F736C744EE/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/2b3D3Cf4Cd3b4cC/full.webp",
+"https://m.cbhomes.com/p/275/202625002/8A7eB8279c4843F/full.webp",
+"https://m1.cbhomes.com/p/275/202625002/31A04aC1551D40E/full.webp",
+"https://m.cbhomes.com/p/275/202625002/2C139598c77643E/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-06-25",
+"event": "Listed",
+"price": 112000.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-26",
+"event": "Price Reduced",
+"price": 106000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-01",
+"event": "Price Reduced",
+"price": 103000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-02",
+"event": "Price Reduced",
+"price": 90000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-08",
+"event": "Price Reduced",
+"price": 88000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "MOTIVATED SELLER!  Thought you were priced out of owning a move in ready home? Think again. Offered at $90,000, this single story two bedroom property is the perfect opportunity to stop paying rent and start building equity .Fully remodeled in 2023, the home features a clean layout, galley style kitchen with appliances included, and a dedicated laundry room that opens up to a fully fenced backyard. To help make the transition into homeownership even easier, the seller is considering all forms of traditional financing including FHA and VA, with or without available down payment assistance options. They are also offering a home warranty and are open to negotiating concessions to help lower your upfront costs. Connect with your agent to schedule a showing today.",
+"broker_last_sale_date": "2023-12-05",
+"broker_last_sale_price": 85000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -5166,77 +5236,7 @@
 "address": "1214 N Olive St",
 "market": "southbend",
 "list_price": 88000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1214-n-olive-st/pid_72158878/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202625002",
-"broker_status": "Active",
-"broker_list_date": "2026-06-25",
-"broker_original_price": 112000.0,
-"broker_price_cuts": 4,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 23,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202625002/F11c4EdF68664ab/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/640829686034427/full.webp",
-"https://m.cbhomes.com/p/275/202625002/0e024512eed447E/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/B7b25aAB42f14F4/full.webp",
-"https://m.cbhomes.com/p/275/202625002/a6D2C537945940F/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/b5C333A3a9dc492/full.webp",
-"https://m.cbhomes.com/p/275/202625002/226063A4d213484/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/d72272Ce532C4E4/full.webp",
-"https://m.cbhomes.com/p/275/202625002/FDC92239002543a/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/45AC65565f0145a/full.webp",
-"https://m.cbhomes.com/p/275/202625002/Ce6DD55C890C41f/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/E012abAd7bcE497/full.webp",
-"https://m.cbhomes.com/p/275/202625002/53CF1aB4A72B4B8/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/e47BDdaD28c142C/full.webp",
-"https://m.cbhomes.com/p/275/202625002/2dFc913973FF4fa/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/e3F04deBEC0345e/full.webp",
-"https://m.cbhomes.com/p/275/202625002/5b702EA27dF143e/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/0C9402b87db54F4/full.webp",
-"https://m.cbhomes.com/p/275/202625002/e18a8F736C744EE/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/2b3D3Cf4Cd3b4cC/full.webp",
-"https://m.cbhomes.com/p/275/202625002/8A7eB8279c4843F/full.webp",
-"https://m1.cbhomes.com/p/275/202625002/31A04aC1551D40E/full.webp",
-"https://m.cbhomes.com/p/275/202625002/2C139598c77643E/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-06-25",
-"event": "Listed",
-"price": 112000.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-26",
-"event": "Price Reduced",
-"price": 106000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-01",
-"event": "Price Reduced",
-"price": 103000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-02",
-"event": "Price Reduced",
-"price": 90000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-08",
-"event": "Price Reduced",
-"price": 88000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "MOTIVATED SELLER!  Thought you were priced out of owning a move in ready home? Think again. Offered at $90,000, this single story two bedroom property is the perfect opportunity to stop paying rent and start building equity .Fully remodeled in 2023, the home features a clean layout, galley style kitchen with appliances included, and a dedicated laundry room that opens up to a fully fenced backyard. To help make the transition into homeownership even easier, the seller is considering all forms of traditional financing including FHA and VA, with or without available down payment assistance options. They are also offering a home warranty and are open to negotiating concessions to help lower your upfront costs. Connect with your agent to schedule a showing today.",
-"broker_last_sale_date": "2023-12-05",
-"broker_last_sale_price": 85000.0
+"price_drop_total": 0
 },
 {
 "zpid": "455303057",
@@ -5262,6 +5262,10 @@
 "price": 96800,
 "last_seen": "2026-12-22",
 "parid": "710810357014000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -5449,11 +5453,7 @@
 "address": "809 Camden St",
 "market": "southbend",
 "list_price": 96800,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77022036",
@@ -5479,6 +5479,37 @@
 "price": 95000,
 "last_seen": "2026-12-22",
 "parid": "710334476009000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1626-johnson-st/pid_73399301/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202636268",
+"broker_status": "Active",
+"broker_list_date": "2026-09-02",
+"broker_original_price": 95000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 10,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202636268/79BF2E8acc0743d/full.webp",
+"https://m1.cbhomes.com/p/275/202636268/6bB09Efba502425/full.webp",
+"https://m.cbhomes.com/p/275/202636268/Ee4Bcf2b6DF8410/full.webp",
+"https://m1.cbhomes.com/p/275/202636268/bB3b84edA1a9425/full.webp",
+"https://m.cbhomes.com/p/275/202636268/A37E2B437A8744E/full.webp",
+"https://m1.cbhomes.com/p/275/202636268/2A4AC073d86F43c/full.webp",
+"https://m.cbhomes.com/p/275/202636268/e1bd0BFdbEc6485/full.webp",
+"https://m1.cbhomes.com/p/275/202636268/b79a9B185c024Df/full.webp",
+"https://m.cbhomes.com/p/275/202636268/ae2825Ba9464442/full.webp",
+"https://m1.cbhomes.com/p/275/202636268/6Ad4e00ff6b84ac/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-02",
+"event": "Listed",
+"price": 95000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This spacious 3-bedroom, 2.5-bath home offers plenty of potential for investors or buyers looking to add value. The main level features 1 bedroom, a large living room with fireplace, dining room, functional kitchen, and a sun porch off the back. The second floor offers 2 additional bedrooms and a half bathroom. The partially finished basement provides additional space and includes a full bath, offering plenty of possibilities for future use. A standout feature is the attached garage with extra parking. Bring your vision and unlock the potential of this unique property! Being sold AS-IS!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -5680,38 +5711,7 @@
 "address": "1626 Johnson St",
 "market": "southbend",
 "list_price": 95000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1626-johnson-st/pid_73399301/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202636268",
-"broker_status": "Active",
-"broker_list_date": "2026-09-02",
-"broker_original_price": 95000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 10,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202636268/79BF2E8acc0743d/full.webp",
-"https://m1.cbhomes.com/p/275/202636268/6bB09Efba502425/full.webp",
-"https://m.cbhomes.com/p/275/202636268/Ee4Bcf2b6DF8410/full.webp",
-"https://m1.cbhomes.com/p/275/202636268/bB3b84edA1a9425/full.webp",
-"https://m.cbhomes.com/p/275/202636268/A37E2B437A8744E/full.webp",
-"https://m1.cbhomes.com/p/275/202636268/2A4AC073d86F43c/full.webp",
-"https://m.cbhomes.com/p/275/202636268/e1bd0BFdbEc6485/full.webp",
-"https://m1.cbhomes.com/p/275/202636268/b79a9B185c024Df/full.webp",
-"https://m.cbhomes.com/p/275/202636268/ae2825Ba9464442/full.webp",
-"https://m1.cbhomes.com/p/275/202636268/6Ad4e00ff6b84ac/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-02",
-"event": "Listed",
-"price": 95000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This spacious 3-bedroom, 2.5-bath home offers plenty of potential for investors or buyers looking to add value. The main level features 1 bedroom, a large living room with fireplace, dining room, functional kitchen, and a sun porch off the back. The second floor offers 2 additional bedrooms and a half bathroom. The partially finished basement provides additional space and includes a full bath, offering plenty of possibilities for future use. A standout feature is the attached garage with extra parking. Bring your vision and unlock the potential of this unique property! Being sold AS-IS!"
+"price_drop_total": 0
 },
 {
 "zpid": "99219216",
@@ -5737,6 +5737,66 @@
 "price": 85000,
 "last_seen": "2026-12-22",
 "parid": "710803254018000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1131-johnson-st/pid_73578977/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202637063",
+"broker_status": "Active",
+"broker_list_date": "2026-09-09",
+"broker_original_price": 105000.0,
+"broker_price_cuts": 3,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 19,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202637063/8DE9a0a6cABa446/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/386dD4fDC4634F0/full.webp",
+"https://m.cbhomes.com/p/275/202637063/e019049395dA490/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/07298abe2a59499/full.webp",
+"https://m.cbhomes.com/p/275/202637063/4dcf3715D9A84dD/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/0dE566007E8B4f5/full.webp",
+"https://m.cbhomes.com/p/275/202637063/823E6Be870C546F/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/DD0096f96c454F8/full.webp",
+"https://m.cbhomes.com/p/275/202637063/d3F110D0C59741e/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/87F9A39486a040C/full.webp",
+"https://m.cbhomes.com/p/275/202637063/BF90EEa864bF4D2/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/C78B4F6E8Bd74bc/full.webp",
+"https://m.cbhomes.com/p/275/202637063/dcCD4D677948497/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/7C5a71CB8568455/full.webp",
+"https://m.cbhomes.com/p/275/202637063/36837D4Fcd554dD/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/B0B28B7bAb30404/full.webp",
+"https://m.cbhomes.com/p/275/202637063/b681e476618A460/full.webp",
+"https://m1.cbhomes.com/p/275/202637063/85590C41132240f/full.webp",
+"https://m.cbhomes.com/p/275/202637063/9Cca9CB420a0443/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-09",
+"event": "Listed",
+"price": 105000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-02",
+"event": "Price Reduced",
+"price": 95000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-30",
+"event": "Price Reduced",
+"price": 90000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-08",
+"event": "Price Reduced",
+"price": 85000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This 2-bedroom, 1-bathroom home is priced affordably at $95,000. Tucked off the street for a little extra privacy, this single-story house has main floor laundry and a flexible extra room that works great as a home office, playroom, or walk-in closet. It's ready for its next owner and has plenty of potential. Reach out to your agent if you'd like more details or want to come take a look. Seller is willing to offer sellers concessions and home warranty!",
+"broker_last_sale_date": "2024-06-10",
+"broker_last_sale_price": 50000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -5952,67 +6012,7 @@
 "address": "1131 Johnson St",
 "market": "southbend",
 "list_price": 85000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1131-johnson-st/pid_73578977/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202637063",
-"broker_status": "Active",
-"broker_list_date": "2026-09-09",
-"broker_original_price": 105000.0,
-"broker_price_cuts": 3,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 19,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202637063/8DE9a0a6cABa446/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/386dD4fDC4634F0/full.webp",
-"https://m.cbhomes.com/p/275/202637063/e019049395dA490/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/07298abe2a59499/full.webp",
-"https://m.cbhomes.com/p/275/202637063/4dcf3715D9A84dD/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/0dE566007E8B4f5/full.webp",
-"https://m.cbhomes.com/p/275/202637063/823E6Be870C546F/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/DD0096f96c454F8/full.webp",
-"https://m.cbhomes.com/p/275/202637063/d3F110D0C59741e/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/87F9A39486a040C/full.webp",
-"https://m.cbhomes.com/p/275/202637063/BF90EEa864bF4D2/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/C78B4F6E8Bd74bc/full.webp",
-"https://m.cbhomes.com/p/275/202637063/dcCD4D677948497/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/7C5a71CB8568455/full.webp",
-"https://m.cbhomes.com/p/275/202637063/36837D4Fcd554dD/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/B0B28B7bAb30404/full.webp",
-"https://m.cbhomes.com/p/275/202637063/b681e476618A460/full.webp",
-"https://m1.cbhomes.com/p/275/202637063/85590C41132240f/full.webp",
-"https://m.cbhomes.com/p/275/202637063/9Cca9CB420a0443/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-09",
-"event": "Listed",
-"price": 105000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-02",
-"event": "Price Reduced",
-"price": 95000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-30",
-"event": "Price Reduced",
-"price": 90000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-08",
-"event": "Price Reduced",
-"price": 85000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This 2-bedroom, 1-bathroom home is priced affordably at $95,000. Tucked off the street for a little extra privacy, this single-story house has main floor laundry and a flexible extra room that works great as a home office, playroom, or walk-in closet. It's ready for its next owner and has plenty of potential. Reach out to your agent if you'd like more details or want to come take a look. Seller is willing to offer sellers concessions and home warranty!",
-"broker_last_sale_date": "2024-06-10",
-"broker_last_sale_price": 50000.0
+"price_drop_total": 0
 },
 {
 "zpid": "77027061",
@@ -6038,6 +6038,28 @@
 "price": 80000,
 "last_seen": "2026-12-22",
 "parid": "710809376030000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/713-s-edison-ave/pid_74264977/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202642635",
+"broker_status": "Active",
+"broker_list_date": "2026-10-14",
+"broker_original_price": 80000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 1,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202642635/093abE16316242e/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-14",
+"event": "Listed",
+"price": 80000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Opportunity awaits at 713 S. Edison Avenue! This detached single-family home offers a practical main-level layout with a basement providing additional space and possibilities. Whether you're looking for your next home or an investment property, this property offers an opportunity to make it your own. No showings at this time",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -6248,29 +6270,7 @@
 "address": "713 S Edison Ave",
 "market": "southbend",
 "list_price": 80000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/713-s-edison-ave/pid_74264977/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202642635",
-"broker_status": "Active",
-"broker_list_date": "2026-10-14",
-"broker_original_price": 80000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 1,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202642635/093abE16316242e/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-14",
-"event": "Listed",
-"price": 80000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Opportunity awaits at 713 S. Edison Avenue! This detached single-family home offers a practical main-level layout with a basement providing additional space and possibilities. Whether you're looking for your next home or an investment property, this property offers an opportunity to make it your own. No showings at this time"
+"price_drop_total": 0
 },
 {
 "zpid": "94571983",
@@ -6296,6 +6296,10 @@
 "price": 90000,
 "last_seen": "2026-12-22",
 "parid": "710813384019000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -6500,11 +6504,7 @@
 "address": "403 E Bowman St",
 "market": "southbend",
 "list_price": 90000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94564304",
@@ -6530,6 +6530,40 @@
 "price": 99500,
 "last_seen": "2026-12-22",
 "parid": "710803276003000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1142-johnson-st/pid_75063491/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202649332",
+"broker_status": "Active",
+"broker_list_date": "2026-12-10",
+"broker_original_price": 99500.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202649332/4bD16B65F1cF494/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/bD69C4D6E9A14B7/full.webp",
+"https://m.cbhomes.com/p/275/202649332/cb9Fd8A0D962435/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/B12B4B6BE4Dc47f/full.webp",
+"https://m.cbhomes.com/p/275/202649332/e0AA3e2575A04de/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/81aFF15BEBD44c0/full.webp",
+"https://m.cbhomes.com/p/275/202649332/08FD38Dc19F8413/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/16EE1B9098DF4B5/full.webp",
+"https://m.cbhomes.com/p/275/202649332/FB907a73F60C463/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/21b225Ad89f3478/full.webp",
+"https://m.cbhomes.com/p/275/202649332/Cd3F480F4FA9484/full.webp",
+"https://m1.cbhomes.com/p/275/202649332/08fa34810703481/full.webp",
+"https://m.cbhomes.com/p/275/202649332/28eE522102Db485/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-10",
+"event": "Listed",
+"price": 99500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Investors, come check out your next rental.  Two-story single-family home in South Bend's LaSalle area with 3 bedrooms and 1 full bath, across 1,248 sq. ft. Built in 1920, this wood-frame home has classic character and a welcoming covered front porch, a great spot to enjoy the neighborhood.  Inside the layout offers a living room and a dining room and a kitchen, with LVP flooring. All bedrooms are upstairs and the full unfinished basement adds potential for storage or future workspace.  Outside the roughly 40 by 125 ft. lot offers extra parking and yard space. With some light and love this home would make a wonderful place for a first-time homebuyer to put down roots or a solid addition for an investor looking to expand their portfolio.  Schedule your showing today to see the possibilities.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -6735,41 +6769,7 @@
 "address": "1142 Johnson St",
 "market": "southbend",
 "list_price": 99500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1142-johnson-st/pid_75063491/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202649332",
-"broker_status": "Active",
-"broker_list_date": "2026-12-10",
-"broker_original_price": 99500.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202649332/4bD16B65F1cF494/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/bD69C4D6E9A14B7/full.webp",
-"https://m.cbhomes.com/p/275/202649332/cb9Fd8A0D962435/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/B12B4B6BE4Dc47f/full.webp",
-"https://m.cbhomes.com/p/275/202649332/e0AA3e2575A04de/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/81aFF15BEBD44c0/full.webp",
-"https://m.cbhomes.com/p/275/202649332/08FD38Dc19F8413/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/16EE1B9098DF4B5/full.webp",
-"https://m.cbhomes.com/p/275/202649332/FB907a73F60C463/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/21b225Ad89f3478/full.webp",
-"https://m.cbhomes.com/p/275/202649332/Cd3F480F4FA9484/full.webp",
-"https://m1.cbhomes.com/p/275/202649332/08fa34810703481/full.webp",
-"https://m.cbhomes.com/p/275/202649332/28eE522102Db485/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-10",
-"event": "Listed",
-"price": 99500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Investors, come check out your next rental.  Two-story single-family home in South Bend's LaSalle area with 3 bedrooms and 1 full bath, across 1,248 sq. ft. Built in 1920, this wood-frame home has classic character and a welcoming covered front porch, a great spot to enjoy the neighborhood.  Inside the layout offers a living room and a dining room and a kitchen, with LVP flooring. All bedrooms are upstairs and the full unfinished basement adds potential for storage or future workspace.  Outside the roughly 40 by 125 ft. lot offers extra parking and yard space. With some light and love this home would make a wonderful place for a first-time homebuyer to put down roots or a solid addition for an investor looking to expand their portfolio.  Schedule your showing today to see the possibilities."
+"price_drop_total": 0
 },
 {
 "zpid": "94572816",
@@ -6795,6 +6795,10 @@
 "price": 83750,
 "last_seen": "2026-12-22",
 "parid": "710918326010000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -6963,11 +6967,7 @@
 "address": "1322 E Indiana Ave",
 "market": "southbend",
 "list_price": 83750,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77035915",
@@ -6993,6 +6993,33 @@
 "price": 75000,
 "last_seen": "2026-12-22",
 "parid": "710918379011000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1414-bowman-st/pid_73618754/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202637221",
+"broker_status": "Active",
+"broker_list_date": "2026-09-09",
+"broker_original_price": 75000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 6,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202637221/4b6Af5c340084f1/full.webp",
+"https://m1.cbhomes.com/p/275/202637221/f7731748879d418/full.webp",
+"https://m.cbhomes.com/p/275/202637221/4846A82F946A4c5/full.webp",
+"https://m1.cbhomes.com/p/275/202637221/8A6C805e79Ff4b5/full.webp",
+"https://m.cbhomes.com/p/275/202637221/29d5212cBAA6409/full.webp",
+"https://m1.cbhomes.com/p/275/202637221/51c534A5795745F/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-09",
+"event": "Listed",
+"price": 75000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Check out this home! Offering excellent potential for investors. Whether you're looking to renovate and flip, or add to your rental portfolio, this property has great upside. The home sits on a nice lot with easy access to local shops, dining, and schools.",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -7195,34 +7222,7 @@
 "address": "1414 E Bowman St",
 "market": "southbend",
 "list_price": 75000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1414-bowman-st/pid_73618754/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202637221",
-"broker_status": "Active",
-"broker_list_date": "2026-09-09",
-"broker_original_price": 75000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 6,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202637221/4b6Af5c340084f1/full.webp",
-"https://m1.cbhomes.com/p/275/202637221/f7731748879d418/full.webp",
-"https://m.cbhomes.com/p/275/202637221/4846A82F946A4c5/full.webp",
-"https://m1.cbhomes.com/p/275/202637221/8A6C805e79Ff4b5/full.webp",
-"https://m.cbhomes.com/p/275/202637221/29d5212cBAA6409/full.webp",
-"https://m1.cbhomes.com/p/275/202637221/51c534A5795745F/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-09",
-"event": "Listed",
-"price": 75000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Check out this home! Offering excellent potential for investors. Whether you're looking to renovate and flip, or add to your rental portfolio, this property has great upside. The home sits on a nice lot with easy access to local shops, dining, and schools."
+"price_drop_total": 0
 },
 {
 "zpid": "77022102",
@@ -7248,6 +7248,56 @@
 "price": 79000,
 "last_seen": "2026-12-22",
 "parid": "710334478015000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1649-n-adams-st/pid_68115168/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202542922",
+"broker_status": "Active",
+"broker_list_date": "2025-10-22",
+"broker_original_price": 95000.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 17,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202542922/3ec402C3f734445/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/4474eE7aC8DB41F/full.webp",
+"https://m.cbhomes.com/p/275/202542922/046A5c2FB0f744c/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/c9FAfd12Ea254b5/full.webp",
+"https://m.cbhomes.com/p/275/202542922/9046208Cc19c41d/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/830F559A5a1A460/full.webp",
+"https://m.cbhomes.com/p/275/202542922/5672965da245457/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/3bbBddd2C69244f/full.webp",
+"https://m.cbhomes.com/p/275/202542922/64C25045453441c/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/247D3fe8C4B0486/full.webp",
+"https://m.cbhomes.com/p/275/202542922/D15558b2d3ff4d1/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/4803Eb0a1a1847b/full.webp",
+"https://m.cbhomes.com/p/275/202542922/eD4DEc05aD09411/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/4Edd962459FF437/full.webp",
+"https://m.cbhomes.com/p/275/202542922/59cd17fddCB4453/full.webp",
+"https://m1.cbhomes.com/p/275/202542922/F36f5caaf9434c5/full.webp",
+"https://m.cbhomes.com/p/275/202542922/abF5f3f73ba54ec/full.webp"
+],
+"broker_history": [
+{
+"date": "2025-10-22",
+"event": "Listed",
+"price": 95000.0,
+"source": "MLS"
+},
+{
+"date": "2026-01-25",
+"event": "Price Reduced",
+"price": 85000.0,
+"source": "MLS"
+},
+{
+"date": "2026-04-23",
+"event": "Price Reduced",
+"price": 79000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Check out an excellent investment property near NOTRE DAME! This 3-bedroom, 1-bathroom home features a 1-stall garage, with the interior/exterior still needing some attention, giving you the perfect chance to add value and increase curb appeal. Conveniently located near local amenities, schools, and downtown access, this property is ideal for anyone looking to finish a project and unlock its full potential.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -7460,57 +7510,7 @@
 "address": "1649 N Adams St",
 "market": "southbend",
 "list_price": 79000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1649-n-adams-st/pid_68115168/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202542922",
-"broker_status": "Active",
-"broker_list_date": "2025-10-22",
-"broker_original_price": 95000.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 17,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202542922/3ec402C3f734445/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/4474eE7aC8DB41F/full.webp",
-"https://m.cbhomes.com/p/275/202542922/046A5c2FB0f744c/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/c9FAfd12Ea254b5/full.webp",
-"https://m.cbhomes.com/p/275/202542922/9046208Cc19c41d/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/830F559A5a1A460/full.webp",
-"https://m.cbhomes.com/p/275/202542922/5672965da245457/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/3bbBddd2C69244f/full.webp",
-"https://m.cbhomes.com/p/275/202542922/64C25045453441c/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/247D3fe8C4B0486/full.webp",
-"https://m.cbhomes.com/p/275/202542922/D15558b2d3ff4d1/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/4803Eb0a1a1847b/full.webp",
-"https://m.cbhomes.com/p/275/202542922/eD4DEc05aD09411/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/4Edd962459FF437/full.webp",
-"https://m.cbhomes.com/p/275/202542922/59cd17fddCB4453/full.webp",
-"https://m1.cbhomes.com/p/275/202542922/F36f5caaf9434c5/full.webp",
-"https://m.cbhomes.com/p/275/202542922/abF5f3f73ba54ec/full.webp"
-],
-"broker_history": [
-{
-"date": "2025-10-22",
-"event": "Listed",
-"price": 95000.0,
-"source": "MLS"
-},
-{
-"date": "2026-01-25",
-"event": "Price Reduced",
-"price": 85000.0,
-"source": "MLS"
-},
-{
-"date": "2026-04-23",
-"event": "Price Reduced",
-"price": 79000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Check out an excellent investment property near NOTRE DAME! This 3-bedroom, 1-bathroom home features a 1-stall garage, with the interior/exterior still needing some attention, giving you the perfect chance to add value and increase curb appeal. Conveniently located near local amenities, schools, and downtown access, this property is ideal for anyone looking to finish a project and unlock its full potential."
+"price_drop_total": 0
 },
 {
 "zpid": "94563917",
@@ -7536,6 +7536,50 @@
 "price": 79000,
 "last_seen": "2026-12-22",
 "parid": "710803179002000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1150-fremont-st/pid_74711484/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202646426",
+"broker_status": "Active",
+"broker_list_date": "2026-11-11",
+"broker_original_price": 85000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 17,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202646426/3d0038D009e14D6/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/84e605F552884CA/full.webp",
+"https://m.cbhomes.com/p/275/202646426/dC9D096aeB2d4eb/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/e1EE35542d724aE/full.webp",
+"https://m.cbhomes.com/p/275/202646426/bd08860D2a5C4C3/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/D2846c4fc05645C/full.webp",
+"https://m.cbhomes.com/p/275/202646426/81C296EAA81b4ec/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/Ce650e64b2Af4F4/full.webp",
+"https://m.cbhomes.com/p/275/202646426/2f67b9837801443/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/A3f34DD1De594E0/full.webp",
+"https://m.cbhomes.com/p/275/202646426/c500a6d362DD4e8/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/4DB732dc81AB424/full.webp",
+"https://m.cbhomes.com/p/275/202646426/38dEDe9EC372406/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/47C8843B902C44A/full.webp",
+"https://m.cbhomes.com/p/275/202646426/32444Ab2F39C4D4/full.webp",
+"https://m1.cbhomes.com/p/275/202646426/4Fc360a597f3410/full.webp",
+"https://m.cbhomes.com/p/275/202646426/d12D868b97344e8/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-11",
+"event": "Listed",
+"price": 85000.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-24",
+"event": "Price Reduced",
+"price": 79000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Formerly used a day care, this 2 bedroom 1 bath home is ready for it's next transformation!  This home is being sold with an additional lot, which sits directly to the south.  Hardwood floors, ceramic tile, covered porch and a full basement make this home appealing to investors and homeowners alike.  The home is sold as is but is priced to move fast.  Inquire today!",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -7748,51 +7792,7 @@
 "address": "1150 Fremont St",
 "market": "southbend",
 "list_price": 79000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1150-fremont-st/pid_74711484/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202646426",
-"broker_status": "Active",
-"broker_list_date": "2026-11-11",
-"broker_original_price": 85000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 17,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202646426/3d0038D009e14D6/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/84e605F552884CA/full.webp",
-"https://m.cbhomes.com/p/275/202646426/dC9D096aeB2d4eb/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/e1EE35542d724aE/full.webp",
-"https://m.cbhomes.com/p/275/202646426/bd08860D2a5C4C3/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/D2846c4fc05645C/full.webp",
-"https://m.cbhomes.com/p/275/202646426/81C296EAA81b4ec/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/Ce650e64b2Af4F4/full.webp",
-"https://m.cbhomes.com/p/275/202646426/2f67b9837801443/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/A3f34DD1De594E0/full.webp",
-"https://m.cbhomes.com/p/275/202646426/c500a6d362DD4e8/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/4DB732dc81AB424/full.webp",
-"https://m.cbhomes.com/p/275/202646426/38dEDe9EC372406/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/47C8843B902C44A/full.webp",
-"https://m.cbhomes.com/p/275/202646426/32444Ab2F39C4D4/full.webp",
-"https://m1.cbhomes.com/p/275/202646426/4Fc360a597f3410/full.webp",
-"https://m.cbhomes.com/p/275/202646426/d12D868b97344e8/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-11",
-"event": "Listed",
-"price": 85000.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-24",
-"event": "Price Reduced",
-"price": 79000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Formerly used a day care, this 2 bedroom 1 bath home is ready for it's next transformation!  This home is being sold with an additional lot, which sits directly to the south.  Hardwood floors, ceramic tile, covered porch and a full basement make this home appealing to investors and homeowners alike.  The home is sold as is but is priced to move fast.  Inquire today!"
+"price_drop_total": 0
 },
 {
 "zpid": "450568497",
@@ -7818,6 +7818,10 @@
 "price": 89900,
 "last_seen": "2026-12-22",
 "parid": "710810357018000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -8016,11 +8020,7 @@
 "address": "825 Camden St",
 "market": "southbend",
 "list_price": 89900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94572206",
@@ -8046,6 +8046,34 @@
 "price": 92000,
 "last_seen": "2026-12-22",
 "parid": "710813451005000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/516-e-dayton-st/pid_74079853/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202640995",
+"broker_status": "Active",
+"broker_list_date": "2026-10-02",
+"broker_original_price": 95000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 1,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202640995/273024b3dcE64e4/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-02",
+"event": "Listed",
+"price": 95000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-02",
+"event": "Price Reduced",
+"price": 92000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "County lists it as a 3 bedroom but one room adjoins another and does not have a closet but it is a very nice size room that can fit several beds. Under 100K and in an area with lots of new construction and remodeling underway. Riley High School is right behind. Main level features living room, dining room, kitchen. Upper level has a very spacious full bath and the bedrooms. This is a great house for the price. Gas Heat with Central A/C. Nice appliance package is included: Stove, Refrigerator, Microwave, Washer and gas dryer. Don't miss your chance with this cutie! Property is in an estate. No interior photos as requested by Seller.",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -8258,35 +8286,7 @@
 "address": "516 E Dayton St",
 "market": "southbend",
 "list_price": 92000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/516-e-dayton-st/pid_74079853/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202640995",
-"broker_status": "Active",
-"broker_list_date": "2026-10-02",
-"broker_original_price": 95000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 1,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202640995/273024b3dcE64e4/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-02",
-"event": "Listed",
-"price": 95000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-02",
-"event": "Price Reduced",
-"price": 92000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "County lists it as a 3 bedroom but one room adjoins another and does not have a closet but it is a very nice size room that can fit several beds. Under 100K and in an area with lots of new construction and remodeling underway. Riley High School is right behind. Main level features living room, dining room, kitchen. Upper level has a very spacious full bath and the bedrooms. This is a great house for the price. Gas Heat with Central A/C. Nice appliance package is included: Stove, Refrigerator, Microwave, Washer and gas dryer. Don't miss your chance with this cutie! Property is in an estate. No interior photos as requested by Seller."
+"price_drop_total": 0
 },
 {
 "zpid": "462768437",
@@ -8312,6 +8312,54 @@
 "price": 97000,
 "last_seen": "2026-12-22",
 "parid": "710803457009000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2022-roger-st/pid_71637777/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202620636",
+"broker_status": "Active",
+"broker_list_date": "2026-05-29",
+"broker_original_price": 99000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 21,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202620636/586091770FBd493/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/c0Aa797fD4434dF/full.webp",
+"https://m.cbhomes.com/p/275/202620636/2B94D2b9E16743f/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/1092A5f50dae4Ca/full.webp",
+"https://m.cbhomes.com/p/275/202620636/22691F1258d24c9/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/17E630E99097470/full.webp",
+"https://m.cbhomes.com/p/275/202620636/80C8fb362534443/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/C807097b8896453/full.webp",
+"https://m.cbhomes.com/p/275/202620636/0EaC2d893E1643f/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/d0997C0286a64e3/full.webp",
+"https://m.cbhomes.com/p/275/202620636/e8E508ef122b485/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/02619413B9474Fb/full.webp",
+"https://m.cbhomes.com/p/275/202620636/6339dD6acf03402/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/f07509AdC2d54F9/full.webp",
+"https://m.cbhomes.com/p/275/202620636/5C7971e3c04446F/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/6de9280C4b06429/full.webp",
+"https://m.cbhomes.com/p/275/202620636/5F234bEA35eE480/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/cBd1ea047AF6415/full.webp",
+"https://m.cbhomes.com/p/275/202620636/1E5c90D882404de/full.webp",
+"https://m1.cbhomes.com/p/275/202620636/4bf8Aa1e45Fe41e/full.webp",
+"https://m.cbhomes.com/p/275/202620636/4A8Fca1545a54D9/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-05-29",
+"event": "Listed",
+"price": 99000.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-11",
+"event": "Price Reduced",
+"price": 97000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to this charming 3-bedroom, 1-bath home located in the heart of South Bend. Offering a functional floor plan and comfortable living spaces, this property is full of potential for homeowners and investors alike. The home features spacious bedrooms, a welcoming living area, and plenty of opportunity to add your personal touch.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -8495,55 +8543,7 @@
 "address": "2022 Roger St",
 "market": "southbend",
 "list_price": 97000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2022-roger-st/pid_71637777/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202620636",
-"broker_status": "Active",
-"broker_list_date": "2026-05-29",
-"broker_original_price": 99000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 21,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202620636/586091770FBd493/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/c0Aa797fD4434dF/full.webp",
-"https://m.cbhomes.com/p/275/202620636/2B94D2b9E16743f/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/1092A5f50dae4Ca/full.webp",
-"https://m.cbhomes.com/p/275/202620636/22691F1258d24c9/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/17E630E99097470/full.webp",
-"https://m.cbhomes.com/p/275/202620636/80C8fb362534443/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/C807097b8896453/full.webp",
-"https://m.cbhomes.com/p/275/202620636/0EaC2d893E1643f/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/d0997C0286a64e3/full.webp",
-"https://m.cbhomes.com/p/275/202620636/e8E508ef122b485/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/02619413B9474Fb/full.webp",
-"https://m.cbhomes.com/p/275/202620636/6339dD6acf03402/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/f07509AdC2d54F9/full.webp",
-"https://m.cbhomes.com/p/275/202620636/5C7971e3c04446F/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/6de9280C4b06429/full.webp",
-"https://m.cbhomes.com/p/275/202620636/5F234bEA35eE480/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/cBd1ea047AF6415/full.webp",
-"https://m.cbhomes.com/p/275/202620636/1E5c90D882404de/full.webp",
-"https://m1.cbhomes.com/p/275/202620636/4bf8Aa1e45Fe41e/full.webp",
-"https://m.cbhomes.com/p/275/202620636/4A8Fca1545a54D9/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-05-29",
-"event": "Listed",
-"price": 99000.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-11",
-"event": "Price Reduced",
-"price": 97000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to this charming 3-bedroom, 1-bath home located in the heart of South Bend. Offering a functional floor plan and comfortable living spaces, this property is full of potential for homeowners and investors alike. The home features spacious bedrooms, a welcoming living area, and plenty of opportunity to add your personal touch."
+"price_drop_total": 0
 },
 {
 "zpid": "99214802",
@@ -8569,6 +8569,10 @@
 "price": 85000,
 "last_seen": "2026-12-22",
 "parid": "710334451007000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -8765,11 +8769,7 @@
 "address": "1634 N Olive St",
 "market": "southbend",
 "list_price": 85000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94562768",
@@ -8795,6 +8795,54 @@
 "price": 89900,
 "last_seen": "2026-12-22",
 "parid": "710334455006000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1506-n-olive-st/pid_74478376/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202644502",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-10-27",
+"broker_original_price": 99900.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202644502/30aCcD508B5E4Db/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/042ded5Dacb447D/full.webp",
+"https://m.cbhomes.com/p/275/202644502/C91eFc9A97594b5/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/e8fA7819Aa6d449/full.webp",
+"https://m.cbhomes.com/p/275/202644502/2D8170501eca4ee/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/9D705937FfE7498/full.webp",
+"https://m.cbhomes.com/p/275/202644502/4eE1e4d49e9F4B5/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/589a5f3b1B1442d/full.webp",
+"https://m.cbhomes.com/p/275/202644502/AF81E36A2df6480/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/1B3EAFF0aC984a9/full.webp",
+"https://m.cbhomes.com/p/275/202644502/dcc37555331c45d/full.webp",
+"https://m1.cbhomes.com/p/275/202644502/426716Ef9AcA467/full.webp",
+"https://m.cbhomes.com/p/275/202644502/608F177B99124dB/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-27",
+"event": "Listed",
+"price": 99900.0,
+"source": "MLS"
+},
+{
+"date": "2026-11-15",
+"event": "Price Reduced",
+"price": 95000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-20",
+"event": "Price Reduced",
+"price": 89900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Completely renovated and ready for its next chapter! This two-bedroom, one-bath South Bend home features a new roof, new flooring, fresh paint, and updated finishes and fixtures throughout. The kitchen shines with brand-new cabinetry and appliances, while the fully renovated bathroom adds to the home's fresh, cohesive feel.  Outside, enjoy a partially fenced yard with room to relax or garden, plus the convenience of off-street parking. Whether you're looking for a move-in-ready home of your own or an investment property to add to your portfolio, this beautifully refreshed home is an opportunity worth exploring!",
+"broker_last_sale_date": "2021-03-08",
+"broker_last_sale_price": 26000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -9010,55 +9058,7 @@
 "address": "1506 N Olive St",
 "market": "southbend",
 "list_price": 89900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1506-n-olive-st/pid_74478376/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202644502",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-10-27",
-"broker_original_price": 99900.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202644502/30aCcD508B5E4Db/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/042ded5Dacb447D/full.webp",
-"https://m.cbhomes.com/p/275/202644502/C91eFc9A97594b5/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/e8fA7819Aa6d449/full.webp",
-"https://m.cbhomes.com/p/275/202644502/2D8170501eca4ee/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/9D705937FfE7498/full.webp",
-"https://m.cbhomes.com/p/275/202644502/4eE1e4d49e9F4B5/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/589a5f3b1B1442d/full.webp",
-"https://m.cbhomes.com/p/275/202644502/AF81E36A2df6480/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/1B3EAFF0aC984a9/full.webp",
-"https://m.cbhomes.com/p/275/202644502/dcc37555331c45d/full.webp",
-"https://m1.cbhomes.com/p/275/202644502/426716Ef9AcA467/full.webp",
-"https://m.cbhomes.com/p/275/202644502/608F177B99124dB/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-27",
-"event": "Listed",
-"price": 99900.0,
-"source": "MLS"
-},
-{
-"date": "2026-11-15",
-"event": "Price Reduced",
-"price": 95000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-20",
-"event": "Price Reduced",
-"price": 89900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Completely renovated and ready for its next chapter! This two-bedroom, one-bath South Bend home features a new roof, new flooring, fresh paint, and updated finishes and fixtures throughout. The kitchen shines with brand-new cabinetry and appliances, while the fully renovated bathroom adds to the home's fresh, cohesive feel.  Outside, enjoy a partially fenced yard with room to relax or garden, plus the convenience of off-street parking. Whether you're looking for a move-in-ready home of your own or an investment property to add to your portfolio, this beautifully refreshed home is an opportunity worth exploring!",
-"broker_last_sale_date": "2021-03-08",
-"broker_last_sale_price": 26000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94561971",
@@ -9084,6 +9084,10 @@
 "price": 99900,
 "last_seen": "2026-12-22",
 "parid": "710802327012000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -9289,11 +9293,7 @@
 "address": "807 Allen St",
 "market": "southbend",
 "list_price": 99900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "444982001",
@@ -9318,22 +9318,6 @@
 "url": "https://www.zillow.com/homedetails/1306-N-Johnson-St-South-Bend-IN-46628/444982001_zpid",
 "price": 49900,
 "last_seen": "2026-12-22",
-"ideal_box": true,
-"sqft_used": 1056,
-"hud_rent_note": "No HUD rent file yet (scripts/hud_safmr.py).",
-"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
-"needs_arv": true,
-"motivation_score": 6,
-"motivation_points": {
-"words": 6
-},
-"motivation_reasons": [
-"Listing says: as-is"
-],
-"address": "1306 N Johnson St",
-"market": "southbend",
-"list_price": 49900,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1306-n-johnson-st/pid_74595756/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202645425",
@@ -9365,7 +9349,23 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Investor and handyman opportunity in a convenient location. This 3 bed, 1 bath home sits on a nice lot and is priced accordingly. Solid bones, a functional layout, and plenty of upside for the right buyer. Ideal for a flip, rental, or first-time buyer looking to build equity. Sold as-is."
+"broker_remarks": "Investor and handyman opportunity in a convenient location. This 3 bed, 1 bath home sits on a nice lot and is priced accordingly. Solid bones, a functional layout, and plenty of upside for the right buyer. Ideal for a flip, rental, or first-time buyer looking to build equity. Sold as-is.",
+"ideal_box": true,
+"sqft_used": 1056,
+"hud_rent_note": "No HUD rent file yet (scripts/hud_safmr.py).",
+"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
+"needs_arv": true,
+"motivation_score": 6,
+"motivation_points": {
+"words": 6
+},
+"motivation_reasons": [
+"Listing says: as-is"
+],
+"address": "1306 N Johnson St",
+"market": "southbend",
+"list_price": 49900,
+"price_drop_total": 0
 },
 {
 "zpid": "94562425",
@@ -9391,6 +9391,39 @@
 "price": 75000,
 "last_seen": "2026-12-22",
 "parid": "710334276017000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1942-n-johnson-st/pid_72697246/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202629912",
+"broker_status": "Active",
+"broker_list_date": "2026-07-24",
+"broker_original_price": 75000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 12,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202629912/5CAaa7DB70604D3/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/2bc1fc4B89Bf4c1/full.webp",
+"https://m.cbhomes.com/p/275/202629912/Cbc9E6DfA43a4a8/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/70fFb4763e8349C/full.webp",
+"https://m.cbhomes.com/p/275/202629912/08b2cB7dC50d49C/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/BD8c39732a7A422/full.webp",
+"https://m.cbhomes.com/p/275/202629912/60c8b0c7202149A/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/e0Bd148a11fB4B9/full.webp",
+"https://m.cbhomes.com/p/275/202629912/0Ee3c1E7F0E1468/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/bea72F9360574aB/full.webp",
+"https://m.cbhomes.com/p/275/202629912/2BC5213acA7445E/full.webp",
+"https://m1.cbhomes.com/p/275/202629912/0ee9EB08fC9D44B/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-07-24",
+"event": "Listed",
+"price": 75000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Check out an excellent investment property near NOTRE DAME! This 2-bedroom, 1-bathroom home features an oversized 1-stallgarage, with the interior/exterior still needing some attention, giving you the perfect chance to add value and increase curb appeal. Conveniently located near local amenities, schools,and downtown access, this property is ideal for anyone looking to finish a project and unlock its full potential.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -9556,40 +9589,7 @@
 "address": "1942 Johnson St",
 "market": "southbend",
 "list_price": 75000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1942-n-johnson-st/pid_72697246/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202629912",
-"broker_status": "Active",
-"broker_list_date": "2026-07-24",
-"broker_original_price": 75000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 12,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202629912/5CAaa7DB70604D3/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/2bc1fc4B89Bf4c1/full.webp",
-"https://m.cbhomes.com/p/275/202629912/Cbc9E6DfA43a4a8/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/70fFb4763e8349C/full.webp",
-"https://m.cbhomes.com/p/275/202629912/08b2cB7dC50d49C/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/BD8c39732a7A422/full.webp",
-"https://m.cbhomes.com/p/275/202629912/60c8b0c7202149A/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/e0Bd148a11fB4B9/full.webp",
-"https://m.cbhomes.com/p/275/202629912/0Ee3c1E7F0E1468/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/bea72F9360574aB/full.webp",
-"https://m.cbhomes.com/p/275/202629912/2BC5213acA7445E/full.webp",
-"https://m1.cbhomes.com/p/275/202629912/0ee9EB08fC9D44B/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-07-24",
-"event": "Listed",
-"price": 75000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Check out an excellent investment property near NOTRE DAME! This 2-bedroom, 1-bathroom home features an oversized 1-stallgarage, with the interior/exterior still needing some attention, giving you the perfect chance to add value and increase curb appeal. Conveniently located near local amenities, schools,and downtown access, this property is ideal for anyone looking to finish a project and unlock its full potential."
+"price_drop_total": 0
 },
 {
 "zpid": "77036862",
@@ -9615,6 +9615,52 @@
 "price": 109900,
 "last_seen": "2026-12-22",
 "parid": "710814311014000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1709-swygart-ave/pid_75182926/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202650409",
+"broker_status": "Active",
+"broker_list_date": "2026-12-22",
+"broker_original_price": 109900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 25,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/8df7662Cc5B545D/full.webp",
+"https://m.cbhomes.com/p/275/202650409/Ecb77B1cac3b409/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/e9A882d0eae7426/full.webp",
+"https://m.cbhomes.com/p/275/202650409/8061c7e575dd400/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/cbA7F66c8359418/full.webp",
+"https://m.cbhomes.com/p/275/202650409/Ae4Dc487B0b8482/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/7EF945E015a2419/full.webp",
+"https://m.cbhomes.com/p/275/202650409/E407ED8d5Cb54CF/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/292a3223E721455/full.webp",
+"https://m.cbhomes.com/p/275/202650409/dbD572A14e0d426/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/632dda0a573d466/full.webp",
+"https://m.cbhomes.com/p/275/202650409/0CeB0cA27a88477/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/E04C6338d129472/full.webp",
+"https://m.cbhomes.com/p/275/202650409/dab80aD47A9647A/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/fEd5270339d84b0/full.webp",
+"https://m.cbhomes.com/p/275/202650409/33cc6ccB0a7246C/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/9C90BFC13a344Aa/full.webp",
+"https://m.cbhomes.com/p/275/202650409/04d91dBf582b452/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/B022C4adb3274f0/full.webp",
+"https://m.cbhomes.com/p/275/202650409/D046CCbFC51e429/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/64320B73B4e34f8/full.webp",
+"https://m.cbhomes.com/p/275/202650409/8d14AA0DfE55443/full.webp",
+"https://m1.cbhomes.com/p/275/202650409/7535dee13c2A49C/full.webp",
+"https://m.cbhomes.com/p/275/202650409/88fC07A90c6544a/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-22",
+"event": "Listed",
+"price": 109900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Bring your vision to life in this spacious 4 bedroom 2 bathroom home filled with character and potential! The inviting covered front porch welcomes you into a home featuring generously sized rooms, arched doorways, and plenty of natural light. The spacious kitchen offers ample cabinet and counter space, while the separate living and dining areas provide a flexible layout. Upstairs, additional rooms offer even more possibilities. Outside, you'll find a sizable backyard and detached garage. With a little creativity and some updates, this home offers a wonderful opportunity to make it your own!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -9776,53 +9822,7 @@
 "address": "1709 Swygart Ave",
 "market": "southbend",
 "list_price": 109900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1709-swygart-ave/pid_75182926/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202650409",
-"broker_status": "Active",
-"broker_list_date": "2026-12-22",
-"broker_original_price": 109900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 25,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/8df7662Cc5B545D/full.webp",
-"https://m.cbhomes.com/p/275/202650409/Ecb77B1cac3b409/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/e9A882d0eae7426/full.webp",
-"https://m.cbhomes.com/p/275/202650409/8061c7e575dd400/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/cbA7F66c8359418/full.webp",
-"https://m.cbhomes.com/p/275/202650409/Ae4Dc487B0b8482/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/7EF945E015a2419/full.webp",
-"https://m.cbhomes.com/p/275/202650409/E407ED8d5Cb54CF/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/292a3223E721455/full.webp",
-"https://m.cbhomes.com/p/275/202650409/dbD572A14e0d426/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/632dda0a573d466/full.webp",
-"https://m.cbhomes.com/p/275/202650409/0CeB0cA27a88477/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/E04C6338d129472/full.webp",
-"https://m.cbhomes.com/p/275/202650409/dab80aD47A9647A/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/fEd5270339d84b0/full.webp",
-"https://m.cbhomes.com/p/275/202650409/33cc6ccB0a7246C/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/9C90BFC13a344Aa/full.webp",
-"https://m.cbhomes.com/p/275/202650409/04d91dBf582b452/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/B022C4adb3274f0/full.webp",
-"https://m.cbhomes.com/p/275/202650409/D046CCbFC51e429/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/64320B73B4e34f8/full.webp",
-"https://m.cbhomes.com/p/275/202650409/8d14AA0DfE55443/full.webp",
-"https://m1.cbhomes.com/p/275/202650409/7535dee13c2A49C/full.webp",
-"https://m.cbhomes.com/p/275/202650409/88fC07A90c6544a/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-22",
-"event": "Listed",
-"price": 109900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Bring your vision to life in this spacious 4 bedroom 2 bathroom home filled with character and potential! The inviting covered front porch welcomes you into a home featuring generously sized rooms, arched doorways, and plenty of natural light. The spacious kitchen offers ample cabinet and counter space, while the separate living and dining areas provide a flexible layout. Upstairs, additional rooms offer even more possibilities. Outside, you'll find a sizable backyard and detached garage. With a little creativity and some updates, this home offers a wonderful opportunity to make it your own!"
+"price_drop_total": 0
 },
 {
 "zpid": "77026084",
@@ -9848,6 +9848,61 @@
 "price": 110000,
 "last_seen": "2026-12-22",
 "parid": "710810408017000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/511-s-grant-st/pid_75105742/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202649751",
+"broker_status": "Contingent",
+"broker_list_date": "2026-12-14",
+"broker_original_price": 110000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 34,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202649751/239F2324893f4e6/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/Cd5c2E80a5084ff/full.webp",
+"https://m.cbhomes.com/p/275/202649751/49999a3E7E8F4eD/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/a3609c618d3249c/full.webp",
+"https://m.cbhomes.com/p/275/202649751/b42ccCBdC03D4c8/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/6dca267c35bA4b1/full.webp",
+"https://m.cbhomes.com/p/275/202649751/6E96DeBBFCB74e2/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/8F7de20Bbe3448A/full.webp",
+"https://m.cbhomes.com/p/275/202649751/fE892b00700d4B4/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/eD338A3Aa71B495/full.webp",
+"https://m.cbhomes.com/p/275/202649751/DA8EB68Ef0F84D6/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/65a05a5e2456427/full.webp",
+"https://m.cbhomes.com/p/275/202649751/a69591A1293F4F4/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/9ba99E46Ba17442/full.webp",
+"https://m.cbhomes.com/p/275/202649751/5352b53f8dC4490/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/09e75b7bb7f2418/full.webp",
+"https://m.cbhomes.com/p/275/202649751/C82f93536e84406/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/03E3c4390882470/full.webp",
+"https://m.cbhomes.com/p/275/202649751/4bEEa3E66B924aE/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/9Eda2a21155D439/full.webp",
+"https://m.cbhomes.com/p/275/202649751/6fcA9752faCe41A/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/d6487d76165b49b/full.webp",
+"https://m.cbhomes.com/p/275/202649751/18d3ff3b581c428/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/Ae733Ed8aA65409/full.webp",
+"https://m.cbhomes.com/p/275/202649751/49Bf7f8A824b441/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/170840eE254C436/full.webp",
+"https://m.cbhomes.com/p/275/202649751/6414B29A912a4A5/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/A79dAfd436B54fe/full.webp",
+"https://m.cbhomes.com/p/275/202649751/af049494AD6940A/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/D14284791C9f484/full.webp",
+"https://m.cbhomes.com/p/275/202649751/b99b08caEdC145b/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/0d00E431243741b/full.webp",
+"https://m.cbhomes.com/p/275/202649751/CCd246464Db64ca/full.webp",
+"https://m1.cbhomes.com/p/275/202649751/f81B142CeAb94f2/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-14",
+"event": "Listed",
+"price": 110000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Affordable homeownership starts here! This charming two-story home offers plenty of space, character, and endless potential for its next owner. Inside, you'll find spacious living areas, a generously sized kitchen with ample cabinetry and counter space, and a separate laundry area. Enjoy a covered front porch, a spacious backyard, and a detached garage for additional storage. With a little TLC and your personal touches, this home could truly shine! Whether you're looking to purchase your first home, build equity, or expand your investment portfolio, this property offers a wonderful opportunity at an affordable price. Bring your vision and make this house your home!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -10056,62 +10111,7 @@
 "address": "511 S Grant St",
 "market": "southbend",
 "list_price": 110000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/511-s-grant-st/pid_75105742/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202649751",
-"broker_status": "Contingent",
-"broker_list_date": "2026-12-14",
-"broker_original_price": 110000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 34,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202649751/239F2324893f4e6/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/Cd5c2E80a5084ff/full.webp",
-"https://m.cbhomes.com/p/275/202649751/49999a3E7E8F4eD/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/a3609c618d3249c/full.webp",
-"https://m.cbhomes.com/p/275/202649751/b42ccCBdC03D4c8/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/6dca267c35bA4b1/full.webp",
-"https://m.cbhomes.com/p/275/202649751/6E96DeBBFCB74e2/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/8F7de20Bbe3448A/full.webp",
-"https://m.cbhomes.com/p/275/202649751/fE892b00700d4B4/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/eD338A3Aa71B495/full.webp",
-"https://m.cbhomes.com/p/275/202649751/DA8EB68Ef0F84D6/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/65a05a5e2456427/full.webp",
-"https://m.cbhomes.com/p/275/202649751/a69591A1293F4F4/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/9ba99E46Ba17442/full.webp",
-"https://m.cbhomes.com/p/275/202649751/5352b53f8dC4490/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/09e75b7bb7f2418/full.webp",
-"https://m.cbhomes.com/p/275/202649751/C82f93536e84406/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/03E3c4390882470/full.webp",
-"https://m.cbhomes.com/p/275/202649751/4bEEa3E66B924aE/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/9Eda2a21155D439/full.webp",
-"https://m.cbhomes.com/p/275/202649751/6fcA9752faCe41A/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/d6487d76165b49b/full.webp",
-"https://m.cbhomes.com/p/275/202649751/18d3ff3b581c428/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/Ae733Ed8aA65409/full.webp",
-"https://m.cbhomes.com/p/275/202649751/49Bf7f8A824b441/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/170840eE254C436/full.webp",
-"https://m.cbhomes.com/p/275/202649751/6414B29A912a4A5/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/A79dAfd436B54fe/full.webp",
-"https://m.cbhomes.com/p/275/202649751/af049494AD6940A/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/D14284791C9f484/full.webp",
-"https://m.cbhomes.com/p/275/202649751/b99b08caEdC145b/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/0d00E431243741b/full.webp",
-"https://m.cbhomes.com/p/275/202649751/CCd246464Db64ca/full.webp",
-"https://m1.cbhomes.com/p/275/202649751/f81B142CeAb94f2/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-14",
-"event": "Listed",
-"price": 110000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Affordable homeownership starts here! This charming two-story home offers plenty of space, character, and endless potential for its next owner. Inside, you'll find spacious living areas, a generously sized kitchen with ample cabinetry and counter space, and a separate laundry area. Enjoy a covered front porch, a spacious backyard, and a detached garage for additional storage. With a little TLC and your personal touches, this home could truly shine! Whether you're looking to purchase your first home, build equity, or expand your investment portfolio, this property offers a wonderful opportunity at an affordable price. Bring your vision and make this house your home!"
+"price_drop_total": 0
 },
 {
 "zpid": "94561043",
@@ -10137,6 +10137,40 @@
 "price": 115000,
 "last_seen": "2026-12-22",
 "parid": "710802483016000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/319-kunstman-ct/pid_74678706/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202646156",
+"broker_status": "Active",
+"broker_list_date": "2026-11-09",
+"broker_original_price": 155000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 7,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202646156/187bEC920b8349E/full.webp",
+"https://m1.cbhomes.com/p/275/202646156/E48877056658489/full.webp",
+"https://m.cbhomes.com/p/275/202646156/Ca597b9497ca4bb/full.webp",
+"https://m1.cbhomes.com/p/275/202646156/d781AF43C45841e/full.webp",
+"https://m.cbhomes.com/p/275/202646156/908aAEdAAFCc49F/full.webp",
+"https://m1.cbhomes.com/p/275/202646156/e573492E237D489/full.webp",
+"https://m.cbhomes.com/p/275/202646156/82Ac78b3769C40E/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-09",
+"event": "Listed",
+"price": 155000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-07",
+"event": "Price Reduced",
+"price": 115000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Calling all investors! Currently zoned as a deplex. This property presents an exciting value-add opportunity for those looking to expand their portfolio or take on their next renovation project. Featuring 5 bedrooms, 2 full bathrooms, a two-story layout, and additional unfinished space, this property offers plenty of potential for a strategic renovation and future resale or rental investment. Bring your vision, unlock its possibilities, and turn this opportunity into your next successful investment!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -10305,41 +10339,7 @@
 "address": "319 Kunstman Ct",
 "market": "southbend",
 "list_price": 115000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/319-kunstman-ct/pid_74678706/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202646156",
-"broker_status": "Active",
-"broker_list_date": "2026-11-09",
-"broker_original_price": 155000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 7,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202646156/187bEC920b8349E/full.webp",
-"https://m1.cbhomes.com/p/275/202646156/E48877056658489/full.webp",
-"https://m.cbhomes.com/p/275/202646156/Ca597b9497ca4bb/full.webp",
-"https://m1.cbhomes.com/p/275/202646156/d781AF43C45841e/full.webp",
-"https://m.cbhomes.com/p/275/202646156/908aAEdAAFCc49F/full.webp",
-"https://m1.cbhomes.com/p/275/202646156/e573492E237D489/full.webp",
-"https://m.cbhomes.com/p/275/202646156/82Ac78b3769C40E/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-09",
-"event": "Listed",
-"price": 155000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-07",
-"event": "Price Reduced",
-"price": 115000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Calling all investors! Currently zoned as a deplex. This property presents an exciting value-add opportunity for those looking to expand their portfolio or take on their next renovation project. Featuring 5 bedrooms, 2 full bathrooms, a two-story layout, and additional unfinished space, this property offers plenty of potential for a strategic renovation and future resale or rental investment. Bring your vision, unlock its possibilities, and turn this opportunity into your next successful investment!"
+"price_drop_total": 0
 },
 {
 "zpid": "77035918",
@@ -10365,6 +10365,45 @@
 "price": 109900,
 "last_seen": "2026-12-22",
 "parid": "710918379005000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1344-e-bowman-st/pid_74767672/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202646874",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-11-14",
+"broker_original_price": 115000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 10,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202646874/C32b08C0D0254Ae/full.webp",
+"https://m1.cbhomes.com/p/275/202646874/4ee6729Bd042452/full.webp",
+"https://m.cbhomes.com/p/275/202646874/2bfc4768576D40e/full.webp",
+"https://m1.cbhomes.com/p/275/202646874/E0eacBe0fCe84af/full.webp",
+"https://m.cbhomes.com/p/275/202646874/7247C6C42Da940D/full.webp",
+"https://m1.cbhomes.com/p/275/202646874/aac29B010F69472/full.webp",
+"https://m.cbhomes.com/p/275/202646874/04948C433645472/full.webp",
+"https://m1.cbhomes.com/p/275/202646874/Bc9bA993BAaF490/full.webp",
+"https://m.cbhomes.com/p/275/202646874/63A830991B1944C/full.webp",
+"https://m1.cbhomes.com/p/275/202646874/44c4EAE4bbeB485/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-14",
+"event": "Listed",
+"price": 115000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-20",
+"event": "Price Reduced",
+"price": 109900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 1344 E Bowman Street! This South Bend home offers a great opportunity to make a space your own. Inside, you'll find hardwood flooring, a kitchen with wood cabinetry and black appliances, and plenty of natural light throughout. The enclosed front porch provides additional space to enjoy, while the oversized 1.5-car garage offers plenty of room for parking, storage, or a workshop. With its unique character and potential for updates, this property is ready for its next chapter. Schedule your showing today and see the possibilities for yourself!",
+"broker_last_sale_date": "2022-06-17",
+"broker_last_sale_price": 84000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -10567,46 +10606,7 @@
 "address": "1344 E Bowman St",
 "market": "southbend",
 "list_price": 109900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1344-e-bowman-st/pid_74767672/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202646874",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-11-14",
-"broker_original_price": 115000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 10,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202646874/C32b08C0D0254Ae/full.webp",
-"https://m1.cbhomes.com/p/275/202646874/4ee6729Bd042452/full.webp",
-"https://m.cbhomes.com/p/275/202646874/2bfc4768576D40e/full.webp",
-"https://m1.cbhomes.com/p/275/202646874/E0eacBe0fCe84af/full.webp",
-"https://m.cbhomes.com/p/275/202646874/7247C6C42Da940D/full.webp",
-"https://m1.cbhomes.com/p/275/202646874/aac29B010F69472/full.webp",
-"https://m.cbhomes.com/p/275/202646874/04948C433645472/full.webp",
-"https://m1.cbhomes.com/p/275/202646874/Bc9bA993BAaF490/full.webp",
-"https://m.cbhomes.com/p/275/202646874/63A830991B1944C/full.webp",
-"https://m1.cbhomes.com/p/275/202646874/44c4EAE4bbeB485/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-14",
-"event": "Listed",
-"price": 115000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-20",
-"event": "Price Reduced",
-"price": 109900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 1344 E Bowman Street! This South Bend home offers a great opportunity to make a space your own. Inside, you'll find hardwood flooring, a kitchen with wood cabinetry and black appliances, and plenty of natural light throughout. The enclosed front porch provides additional space to enjoy, while the oversized 1.5-car garage offers plenty of room for parking, storage, or a workshop. With its unique character and potential for updates, this property is ready for its next chapter. Schedule your showing today and see the possibilities for yourself!",
-"broker_last_sale_date": "2022-06-17",
-"broker_last_sale_price": 84000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94564623",
@@ -10632,6 +10632,67 @@
 "price": 119000,
 "last_seen": "2026-12-22",
 "parid": "710334178012000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2506-bergan-st/pid_75085341/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202649565",
+"broker_status": "Active",
+"broker_list_date": "2026-12-11",
+"broker_original_price": 119000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 41,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202649565/2eA1A317A42c48F/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/3F4C14742e434c8/full.webp",
+"https://m.cbhomes.com/p/275/202649565/b8a8078067A546C/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/cde1dab85fd742D/full.webp",
+"https://m.cbhomes.com/p/275/202649565/F6F34bCF825549d/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/bd031E78ab45455/full.webp",
+"https://m.cbhomes.com/p/275/202649565/8791c20eC9a0409/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/2DC55CeF57a8405/full.webp",
+"https://m.cbhomes.com/p/275/202649565/A114990CBd084C9/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/8EC344d7BBbD4E9/full.webp",
+"https://m.cbhomes.com/p/275/202649565/4Ff6fcEfeD9f4e7/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/bDEf14FBb36444A/full.webp",
+"https://m.cbhomes.com/p/275/202649565/0eA059d97fe4419/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/A5d27477064648d/full.webp",
+"https://m.cbhomes.com/p/275/202649565/fC2eeFe931a74B5/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/83C2fBae56C443b/full.webp",
+"https://m.cbhomes.com/p/275/202649565/dA1187f46F6643E/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/73c693a8AE9b4E0/full.webp",
+"https://m.cbhomes.com/p/275/202649565/c4d2423fC80e456/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/4A9bB053b5c44ea/full.webp",
+"https://m.cbhomes.com/p/275/202649565/da069e6C82744BD/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/Bb4d6110428B49C/full.webp",
+"https://m.cbhomes.com/p/275/202649565/bA779D1CC6004F3/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/55C2150a7686445/full.webp",
+"https://m.cbhomes.com/p/275/202649565/1f31C8c27250486/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/bc94e5b92b0049d/full.webp",
+"https://m.cbhomes.com/p/275/202649565/3F327dA236cA4C4/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/DAD05f165026457/full.webp",
+"https://m.cbhomes.com/p/275/202649565/679F352E987f44C/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/3f1C5b0c1354435/full.webp",
+"https://m.cbhomes.com/p/275/202649565/d2F3F81C4Ff0497/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/919597cd9d944eE/full.webp",
+"https://m.cbhomes.com/p/275/202649565/B44B7B09E7EE4E8/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/d0a11Ee55Bd04bC/full.webp",
+"https://m.cbhomes.com/p/275/202649565/Dff7940184924F4/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/30D534ce9876426/full.webp",
+"https://m.cbhomes.com/p/275/202649565/36070D190cA8481/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/388Fdde363EC471/full.webp",
+"https://m.cbhomes.com/p/275/202649565/B286383146CE4bf/full.webp",
+"https://m1.cbhomes.com/p/275/202649565/dAEE092AaA1944f/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 119000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This three-bedroom, two-bath home sits on a corner lot, with all three bedrooms and bathroom on the main level. The full concrete poured basement offers room to create additional living space and a potential fourth bedroom.  The entire interior has been gutted and is ready to be finished to your taste. The primary suite's former Jacuzzi tub has been removed, leaving space for a new bathtub. Fresh concrete has been poured on half of the garage floor, and a garage door will be installed before closing.  A great opportunity for investors or buyers ready to take on a renovation. Bring your ideas and your offer in \"as is\" condition.",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -10804,68 +10865,7 @@
 "address": "2506 Bergan St",
 "market": "southbend",
 "list_price": 119000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2506-bergan-st/pid_75085341/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202649565",
-"broker_status": "Active",
-"broker_list_date": "2026-12-11",
-"broker_original_price": 119000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 41,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202649565/2eA1A317A42c48F/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/3F4C14742e434c8/full.webp",
-"https://m.cbhomes.com/p/275/202649565/b8a8078067A546C/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/cde1dab85fd742D/full.webp",
-"https://m.cbhomes.com/p/275/202649565/F6F34bCF825549d/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/bd031E78ab45455/full.webp",
-"https://m.cbhomes.com/p/275/202649565/8791c20eC9a0409/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/2DC55CeF57a8405/full.webp",
-"https://m.cbhomes.com/p/275/202649565/A114990CBd084C9/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/8EC344d7BBbD4E9/full.webp",
-"https://m.cbhomes.com/p/275/202649565/4Ff6fcEfeD9f4e7/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/bDEf14FBb36444A/full.webp",
-"https://m.cbhomes.com/p/275/202649565/0eA059d97fe4419/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/A5d27477064648d/full.webp",
-"https://m.cbhomes.com/p/275/202649565/fC2eeFe931a74B5/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/83C2fBae56C443b/full.webp",
-"https://m.cbhomes.com/p/275/202649565/dA1187f46F6643E/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/73c693a8AE9b4E0/full.webp",
-"https://m.cbhomes.com/p/275/202649565/c4d2423fC80e456/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/4A9bB053b5c44ea/full.webp",
-"https://m.cbhomes.com/p/275/202649565/da069e6C82744BD/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/Bb4d6110428B49C/full.webp",
-"https://m.cbhomes.com/p/275/202649565/bA779D1CC6004F3/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/55C2150a7686445/full.webp",
-"https://m.cbhomes.com/p/275/202649565/1f31C8c27250486/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/bc94e5b92b0049d/full.webp",
-"https://m.cbhomes.com/p/275/202649565/3F327dA236cA4C4/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/DAD05f165026457/full.webp",
-"https://m.cbhomes.com/p/275/202649565/679F352E987f44C/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/3f1C5b0c1354435/full.webp",
-"https://m.cbhomes.com/p/275/202649565/d2F3F81C4Ff0497/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/919597cd9d944eE/full.webp",
-"https://m.cbhomes.com/p/275/202649565/B44B7B09E7EE4E8/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/d0a11Ee55Bd04bC/full.webp",
-"https://m.cbhomes.com/p/275/202649565/Dff7940184924F4/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/30D534ce9876426/full.webp",
-"https://m.cbhomes.com/p/275/202649565/36070D190cA8481/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/388Fdde363EC471/full.webp",
-"https://m.cbhomes.com/p/275/202649565/B286383146CE4bf/full.webp",
-"https://m1.cbhomes.com/p/275/202649565/dAEE092AaA1944f/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-11",
-"event": "Listed",
-"price": 119000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This three-bedroom, two-bath home sits on a corner lot, with all three bedrooms and bathroom on the main level. The full concrete poured basement offers room to create additional living space and a potential fourth bedroom.  The entire interior has been gutted and is ready to be finished to your taste. The primary suite's former Jacuzzi tub has been removed, leaving space for a new bathtub. Fresh concrete has been poured on half of the garage floor, and a garage door will be installed before closing.  A great opportunity for investors or buyers ready to take on a renovation. Bring your ideas and your offer in \"as is\" condition."
+"price_drop_total": 0
 },
 {
 "zpid": "94563965",
@@ -10891,6 +10891,10 @@
 "price": 124900,
 "last_seen": "2026-12-22",
 "parid": "710803154008000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -11054,11 +11058,7 @@
 "address": "3006 Hartzer St",
 "market": "southbend",
 "list_price": 124900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77033950",
@@ -11084,6 +11084,42 @@
 "price": 124900,
 "last_seen": "2026-12-22",
 "parid": "710824251005000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/518-e-irvington-ave/pid_74507978/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202644696",
+"broker_status": "Contingent",
+"broker_list_date": "2026-10-29",
+"broker_original_price": 124900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 13,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202644696/B7a9658c0F3f4D7/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/072a0f43793F4F0/full.webp",
+"https://m.cbhomes.com/p/275/202644696/4938af8D01ef4c5/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/cA526888c36e4fc/full.webp",
+"https://m.cbhomes.com/p/275/202644696/6d49574079d74AE/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/23892c38882D45B/full.webp",
+"https://m.cbhomes.com/p/275/202644696/E1bA0bD57a52432/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/113a03e9385A4B1/full.webp",
+"https://m.cbhomes.com/p/275/202644696/53A4aA9A3Ef7471/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/910a8F48c1D34bF/full.webp",
+"https://m.cbhomes.com/p/275/202644696/4ab8Ca0c0A7A4f8/full.webp",
+"https://m1.cbhomes.com/p/275/202644696/405F22d8ACcb475/full.webp",
+"https://m.cbhomes.com/p/275/202644696/dc58D54aEF1E497/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-29",
+"event": "Listed",
+"price": 124900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "You'll want to move quickly if you want to make this south side charmer your own! Newly renovated, this inviting home features fresh paint, new flooring, and a full suite of stainless steel kitchen appliances. Inside, you'll find a cozy living room, formal dining room, and two comfortable bedrooms. The clean basement offers additional recreational and storage space, while the partially fenced backyard features a covered patio for outdoor relaxation. A two-car garage adds extra convenience. Ideally located near south side shopping and dining, this charming home has so much to offer and won't last long! So don't wait - schedule your showing today!",
+"broker_last_sale_date": "2024-08-20",
+"broker_last_sale_price": 42000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -11297,43 +11333,7 @@
 "address": "518 E Irvington Ave",
 "market": "southbend",
 "list_price": 124900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/518-e-irvington-ave/pid_74507978/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202644696",
-"broker_status": "Contingent",
-"broker_list_date": "2026-10-29",
-"broker_original_price": 124900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 13,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202644696/B7a9658c0F3f4D7/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/072a0f43793F4F0/full.webp",
-"https://m.cbhomes.com/p/275/202644696/4938af8D01ef4c5/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/cA526888c36e4fc/full.webp",
-"https://m.cbhomes.com/p/275/202644696/6d49574079d74AE/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/23892c38882D45B/full.webp",
-"https://m.cbhomes.com/p/275/202644696/E1bA0bD57a52432/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/113a03e9385A4B1/full.webp",
-"https://m.cbhomes.com/p/275/202644696/53A4aA9A3Ef7471/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/910a8F48c1D34bF/full.webp",
-"https://m.cbhomes.com/p/275/202644696/4ab8Ca0c0A7A4f8/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/405F22d8ACcb475/full.webp",
-"https://m.cbhomes.com/p/275/202644696/dc58D54aEF1E497/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-29",
-"event": "Listed",
-"price": 124900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "You'll want to move quickly if you want to make this south side charmer your own! Newly renovated, this inviting home features fresh paint, new flooring, and a full suite of stainless steel kitchen appliances. Inside, you'll find a cozy living room, formal dining room, and two comfortable bedrooms. The clean basement offers additional recreational and storage space, while the partially fenced backyard features a covered patio for outdoor relaxation. A two-car garage adds extra convenience. Ideally located near south side shopping and dining, this charming home has so much to offer and won't last long! So don't wait - schedule your showing today!",
-"broker_last_sale_date": "2024-08-20",
-"broker_last_sale_price": 42000.0
+"price_drop_total": 0
 },
 {
 "zpid": "466252425",
@@ -11358,6 +11358,10 @@
 "url": "https://www.zillow.com/homedetails/817-Adams-Rd-South-Bend-IN-46628/466252425_zpid",
 "price": 115000,
 "last_seen": "2026-12-22",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "sqft_used": 1232,
 "hud_rent_note": "No HUD rent file yet (scripts/hud_safmr.py).",
@@ -11369,11 +11373,7 @@
 "address": "817 Adams Rd",
 "market": "southbend",
 "list_price": 115000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94573899",
@@ -11399,6 +11399,10 @@
 "price": 123000,
 "last_seen": "2026-12-22",
 "parid": "710814329009000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -11559,11 +11563,7 @@
 "address": "1618 Webster St",
 "market": "southbend",
 "list_price": 123000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94576214",
@@ -11589,6 +11589,10 @@
 "price": 119000,
 "last_seen": "2026-12-22",
 "parid": "710313303007000003",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "Clay Township",
 "neighborhood": "",
@@ -11699,11 +11703,7 @@
 "address": "19952 Jane St",
 "market": "southbend",
 "list_price": 119000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77023796",
@@ -11729,6 +11729,53 @@
 "price": 115000,
 "last_seen": "2026-12-22",
 "parid": "710803126019000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1305-n-kaley-st/pid_73695095/",
+"broker_checked": "2026-12-22",
+"broker_mls": "845189",
+"broker_status": "Active",
+"broker_list_date": "2026-09-11",
+"broker_original_price": 155000.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 12,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/255/845189/395990f8E1B04f6/full.webp",
+"https://m1.cbhomes.com/p/255/845189/3426DF66c0BD4c7/full.webp",
+"https://m.cbhomes.com/p/255/845189/A7f8f976f5A84AD/full.webp",
+"https://m1.cbhomes.com/p/255/845189/AAC468a6Cba74e5/full.webp",
+"https://m.cbhomes.com/p/255/845189/d7F601b138c94a3/full.webp",
+"https://m1.cbhomes.com/p/255/845189/3B169645030a4a3/full.webp",
+"https://m.cbhomes.com/p/255/845189/229dEf92f2f546E/full.webp",
+"https://m1.cbhomes.com/p/255/845189/Df340Aa3A1234Dd/full.webp",
+"https://m.cbhomes.com/p/255/845189/3A9dC6820105441/full.webp",
+"https://m1.cbhomes.com/p/255/845189/2E507C741A9540E/full.webp",
+"https://m.cbhomes.com/p/255/845189/8233Fc1720C549A/full.webp",
+"https://m1.cbhomes.com/p/255/845189/6c1ecd85Ad2641b/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-11",
+"event": "Listed",
+"price": 155000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-29",
+"event": "Price Reduced",
+"price": 140000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-12",
+"event": "Price Reduced",
+"price": 115000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home! This spacious three bedroom home offers plenty of space, character, and potential for its next owner. The spacious living areas offer great natural lightand flexible space for everyday living, entertaining, a home office, or additional storage. The kitchen provides ample cabinetry and workspace, while the upper-level area adds evenmore versatility. Several major improvements have already been completed, including a new roof in 2022, front window in 2023, water heater in 2023, and furnace and central air in2025--giving the next owner a great head start on the big-ticket items. The washer, dryer, and refrigerator will remain with the home; stove is negotiable. Outside, enjoy a nice-sizedyard along with a detached garage/outbuilding providing additional parking, storage, or workspace. The home does need some TLC and updating, making it a great opportunity for a buyer looking to add their own style and finishing touches.",
+"broker_last_sale_date": "2021-02-03",
+"broker_last_sale_price": 63000.0,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -11905,54 +11952,7 @@
 "address": "1305 N Kaley St",
 "market": "southbend",
 "list_price": 115000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1305-n-kaley-st/pid_73695095/",
-"broker_checked": "2026-12-22",
-"broker_mls": "845189",
-"broker_status": "Active",
-"broker_list_date": "2026-09-11",
-"broker_original_price": 155000.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 12,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/255/845189/395990f8E1B04f6/full.webp",
-"https://m1.cbhomes.com/p/255/845189/3426DF66c0BD4c7/full.webp",
-"https://m.cbhomes.com/p/255/845189/A7f8f976f5A84AD/full.webp",
-"https://m1.cbhomes.com/p/255/845189/AAC468a6Cba74e5/full.webp",
-"https://m.cbhomes.com/p/255/845189/d7F601b138c94a3/full.webp",
-"https://m1.cbhomes.com/p/255/845189/3B169645030a4a3/full.webp",
-"https://m.cbhomes.com/p/255/845189/229dEf92f2f546E/full.webp",
-"https://m1.cbhomes.com/p/255/845189/Df340Aa3A1234Dd/full.webp",
-"https://m.cbhomes.com/p/255/845189/3A9dC6820105441/full.webp",
-"https://m1.cbhomes.com/p/255/845189/2E507C741A9540E/full.webp",
-"https://m.cbhomes.com/p/255/845189/8233Fc1720C549A/full.webp",
-"https://m1.cbhomes.com/p/255/845189/6c1ecd85Ad2641b/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-11",
-"event": "Listed",
-"price": 155000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-29",
-"event": "Price Reduced",
-"price": 140000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-12",
-"event": "Price Reduced",
-"price": 115000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home! This spacious three bedroom home offers plenty of space, character, and potential for its next owner. The spacious living areas offer great natural lightand flexible space for everyday living, entertaining, a home office, or additional storage. The kitchen provides ample cabinetry and workspace, while the upper-level area adds evenmore versatility. Several major improvements have already been completed, including a new roof in 2022, front window in 2023, water heater in 2023, and furnace and central air in2025--giving the next owner a great head start on the big-ticket items. The washer, dryer, and refrigerator will remain with the home; stove is negotiable. Outside, enjoy a nice-sizedyard along with a detached garage/outbuilding providing additional parking, storage, or workspace. The home does need some TLC and updating, making it a great opportunity for a buyer looking to add their own style and finishing touches.",
-"broker_last_sale_date": "2021-02-03",
-"broker_last_sale_price": 63000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94562667",
@@ -11978,6 +11978,44 @@
 "price": 124900,
 "last_seen": "2026-12-22",
 "parid": "710335329021000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1125-w-rose-st/pid_75052810/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202649252",
+"broker_status": "Active",
+"broker_list_date": "2026-12-09",
+"broker_original_price": 124900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 15,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202649252/497a170Cd3a348D/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/36409d7c8d55413/full.webp",
+"https://m.cbhomes.com/p/275/202649252/d5A290a6B8fC4fe/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/631C1ABc5d544c1/full.webp",
+"https://m.cbhomes.com/p/275/202649252/c6290a4447E340f/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/daFF69B0EC82420/full.webp",
+"https://m.cbhomes.com/p/275/202649252/9540Fc5F0Ff643b/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/C34869dF0e94478/full.webp",
+"https://m.cbhomes.com/p/275/202649252/17b6b8dD4de34d6/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/4F2014A7B69b4E5/full.webp",
+"https://m.cbhomes.com/p/275/202649252/9905F1c0215D4A2/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/f80D4Eeabe704CA/full.webp",
+"https://m.cbhomes.com/p/275/202649252/17333e42AE21462/full.webp",
+"https://m1.cbhomes.com/p/275/202649252/1308F136E5Ef400/full.webp",
+"https://m.cbhomes.com/p/275/202649252/2C186649720F41B/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-09",
+"event": "Listed",
+"price": 124900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Freshly remodeled with lots for the price!  Inside you'll find all new LVP flooring.  Updated kitchen with new cabinets, countertops, and sink.  Appliances to stay with new owner.  Two nice sized bedrooms and a generous full bath with tile surround.  Detached garage for additional storage.  Good sized yard.  New windows throughout,",
+"broker_last_sale_date": "2021-11-17",
+"broker_last_sale_price": 30000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -12162,45 +12200,7 @@
 "address": "1125 W Rose St",
 "market": "southbend",
 "list_price": 124900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1125-w-rose-st/pid_75052810/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202649252",
-"broker_status": "Active",
-"broker_list_date": "2026-12-09",
-"broker_original_price": 124900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 15,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202649252/497a170Cd3a348D/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/36409d7c8d55413/full.webp",
-"https://m.cbhomes.com/p/275/202649252/d5A290a6B8fC4fe/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/631C1ABc5d544c1/full.webp",
-"https://m.cbhomes.com/p/275/202649252/c6290a4447E340f/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/daFF69B0EC82420/full.webp",
-"https://m.cbhomes.com/p/275/202649252/9540Fc5F0Ff643b/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/C34869dF0e94478/full.webp",
-"https://m.cbhomes.com/p/275/202649252/17b6b8dD4de34d6/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/4F2014A7B69b4E5/full.webp",
-"https://m.cbhomes.com/p/275/202649252/9905F1c0215D4A2/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/f80D4Eeabe704CA/full.webp",
-"https://m.cbhomes.com/p/275/202649252/17333e42AE21462/full.webp",
-"https://m1.cbhomes.com/p/275/202649252/1308F136E5Ef400/full.webp",
-"https://m.cbhomes.com/p/275/202649252/2C186649720F41B/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-09",
-"event": "Listed",
-"price": 124900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Freshly remodeled with lots for the price!  Inside you'll find all new LVP flooring.  Updated kitchen with new cabinets, countertops, and sink.  Appliances to stay with new owner.  Two nice sized bedrooms and a generous full bath with tile surround.  Detached garage for additional storage.  Good sized yard.  New windows throughout,",
-"broker_last_sale_date": "2021-11-17",
-"broker_last_sale_price": 30000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94562068",
@@ -12226,6 +12226,55 @@
 "price": 117500,
 "last_seen": "2026-12-22",
 "parid": "710802302011000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1419-van-buren-st/pid_71924906/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202622811",
+"broker_status": "Active",
+"broker_list_date": "2026-06-11",
+"broker_original_price": 120000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 20,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202622811/45530Aa912e24A2/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/6f8608a25Dbb4B7/full.webp",
+"https://m.cbhomes.com/p/275/202622811/0B2F51fCC6cA403/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/09321a5D9A3a414/full.webp",
+"https://m.cbhomes.com/p/275/202622811/5bdBa5639d83495/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/D2f179DeC95e43e/full.webp",
+"https://m.cbhomes.com/p/275/202622811/8351039c7b42424/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/9d74E6A1824740C/full.webp",
+"https://m.cbhomes.com/p/275/202622811/57773A69644B4e5/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/146c7c9ee7414fC/full.webp",
+"https://m.cbhomes.com/p/275/202622811/8857C0527a874bD/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/06eEC117B7744AF/full.webp",
+"https://m.cbhomes.com/p/275/202622811/599E0EA1903e47d/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/7DAf7bbC1f20403/full.webp",
+"https://m.cbhomes.com/p/275/202622811/F0977C20B4dB4B7/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/cE71b2656AF7414/full.webp",
+"https://m.cbhomes.com/p/275/202622811/08a2e4C1796c42a/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/c9616fBf7D464c9/full.webp",
+"https://m.cbhomes.com/p/275/202622811/52B116Aa76654DC/full.webp",
+"https://m1.cbhomes.com/p/275/202622811/3023241A357846D/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-06-11",
+"event": "Listed",
+"price": 120000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-15",
+"event": "Price Reduced",
+"price": 117500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Calling ALL Investors - this incoming producing property is waiting for you. Property remodeled 24/25 to include roof, gutters and mechanicals.  This property has main floor laundry with an open concept living area with 3 bedrooms and 1 bath with a full unfinished basement.  Tenant Lease in place until June 12, 2027 min. 24 hour notice for all showings. Photos taken prior to tenant taking possession. Property rented for 1200/mo. Selling AS-IS",
+"broker_last_sale_date": "2024-07-17",
+"broker_last_sale_price": 55000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -12440,56 +12489,7 @@
 "address": "1419 Van Buren St",
 "market": "southbend",
 "list_price": 117500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1419-van-buren-st/pid_71924906/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202622811",
-"broker_status": "Active",
-"broker_list_date": "2026-06-11",
-"broker_original_price": 120000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 20,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202622811/45530Aa912e24A2/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/6f8608a25Dbb4B7/full.webp",
-"https://m.cbhomes.com/p/275/202622811/0B2F51fCC6cA403/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/09321a5D9A3a414/full.webp",
-"https://m.cbhomes.com/p/275/202622811/5bdBa5639d83495/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/D2f179DeC95e43e/full.webp",
-"https://m.cbhomes.com/p/275/202622811/8351039c7b42424/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/9d74E6A1824740C/full.webp",
-"https://m.cbhomes.com/p/275/202622811/57773A69644B4e5/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/146c7c9ee7414fC/full.webp",
-"https://m.cbhomes.com/p/275/202622811/8857C0527a874bD/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/06eEC117B7744AF/full.webp",
-"https://m.cbhomes.com/p/275/202622811/599E0EA1903e47d/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/7DAf7bbC1f20403/full.webp",
-"https://m.cbhomes.com/p/275/202622811/F0977C20B4dB4B7/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/cE71b2656AF7414/full.webp",
-"https://m.cbhomes.com/p/275/202622811/08a2e4C1796c42a/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/c9616fBf7D464c9/full.webp",
-"https://m.cbhomes.com/p/275/202622811/52B116Aa76654DC/full.webp",
-"https://m1.cbhomes.com/p/275/202622811/3023241A357846D/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-06-11",
-"event": "Listed",
-"price": 120000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-15",
-"event": "Price Reduced",
-"price": 117500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Calling ALL Investors - this incoming producing property is waiting for you. Property remodeled 24/25 to include roof, gutters and mechanicals.  This property has main floor laundry with an open concept living area with 3 bedrooms and 1 bath with a full unfinished basement.  Tenant Lease in place until June 12, 2027 min. 24 hour notice for all showings. Photos taken prior to tenant taking possession. Property rented for 1200/mo. Selling AS-IS",
-"broker_last_sale_date": "2024-07-17",
-"broker_last_sale_price": 55000.0
+"price_drop_total": 0
 },
 {
 "zpid": "148075883",
@@ -12515,6 +12515,57 @@
 "price": 119900,
 "last_seen": "2026-12-22",
 "parid": "710334276031000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2017-n-brookfield-st/pid_74993505/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202648760",
+"broker_status": "Active",
+"broker_list_date": "2026-12-04",
+"broker_original_price": 119900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 28,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202648760/53d68F9CbdF4415/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/1Cb1351fDf944df/full.webp",
+"https://m.cbhomes.com/p/275/202648760/8227212489584B3/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/CE65ce78254341f/full.webp",
+"https://m.cbhomes.com/p/275/202648760/957390a3801F431/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/ac499EE49779409/full.webp",
+"https://m.cbhomes.com/p/275/202648760/F288c6119f4945c/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/Aeb928E5253a44D/full.webp",
+"https://m.cbhomes.com/p/275/202648760/FC800dF8904845a/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/9511FA88a3cC483/full.webp",
+"https://m.cbhomes.com/p/275/202648760/09a1E2073Fdf481/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/05b8178A503E470/full.webp",
+"https://m.cbhomes.com/p/275/202648760/1E6B7bAE60F14A5/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/20378745cd9a460/full.webp",
+"https://m.cbhomes.com/p/275/202648760/2Ece347D0bC2453/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/A1C78c8D37584b8/full.webp",
+"https://m.cbhomes.com/p/275/202648760/0c9B04455E944ef/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/c30A663F2aA24dA/full.webp",
+"https://m.cbhomes.com/p/275/202648760/0845B41e840E439/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/2984f4F0f5aA451/full.webp",
+"https://m.cbhomes.com/p/275/202648760/5A4bdb301BB9471/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/5b2A8867e87745b/full.webp",
+"https://m.cbhomes.com/p/275/202648760/11B824Ad46194b5/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/fCF609b24E8D4C6/full.webp",
+"https://m.cbhomes.com/p/275/202648760/93c0135F2E30488/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/C4052F2dbe2f4Bc/full.webp",
+"https://m.cbhomes.com/p/275/202648760/79929E39612B42d/full.webp",
+"https://m1.cbhomes.com/p/275/202648760/4Ab19e45FF65439/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-04",
+"event": "Listed",
+"price": 119900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This well-maintained 3-bedroom, 1-bath home offers comfortable one-level living with vinyl siding and a convenient main-level laundry area. The kitchen features white cabinetry, laminate countertops, and a tile backsplash. The bathroom includes tile flooring and tile shower walls. Additional features include central air approximately 1.5 years old and a water softener. Situated on a slab foundation, this home offers easy living!",
+"broker_last_sale_date": "2023-05-12",
+"broker_last_sale_price": 100000.0,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -12713,58 +12764,7 @@
 "address": "2017 N Brookfield St",
 "market": "southbend",
 "list_price": 119900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2017-n-brookfield-st/pid_74993505/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202648760",
-"broker_status": "Active",
-"broker_list_date": "2026-12-04",
-"broker_original_price": 119900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 28,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202648760/53d68F9CbdF4415/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/1Cb1351fDf944df/full.webp",
-"https://m.cbhomes.com/p/275/202648760/8227212489584B3/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/CE65ce78254341f/full.webp",
-"https://m.cbhomes.com/p/275/202648760/957390a3801F431/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/ac499EE49779409/full.webp",
-"https://m.cbhomes.com/p/275/202648760/F288c6119f4945c/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/Aeb928E5253a44D/full.webp",
-"https://m.cbhomes.com/p/275/202648760/FC800dF8904845a/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/9511FA88a3cC483/full.webp",
-"https://m.cbhomes.com/p/275/202648760/09a1E2073Fdf481/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/05b8178A503E470/full.webp",
-"https://m.cbhomes.com/p/275/202648760/1E6B7bAE60F14A5/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/20378745cd9a460/full.webp",
-"https://m.cbhomes.com/p/275/202648760/2Ece347D0bC2453/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/A1C78c8D37584b8/full.webp",
-"https://m.cbhomes.com/p/275/202648760/0c9B04455E944ef/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/c30A663F2aA24dA/full.webp",
-"https://m.cbhomes.com/p/275/202648760/0845B41e840E439/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/2984f4F0f5aA451/full.webp",
-"https://m.cbhomes.com/p/275/202648760/5A4bdb301BB9471/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/5b2A8867e87745b/full.webp",
-"https://m.cbhomes.com/p/275/202648760/11B824Ad46194b5/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/fCF609b24E8D4C6/full.webp",
-"https://m.cbhomes.com/p/275/202648760/93c0135F2E30488/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/C4052F2dbe2f4Bc/full.webp",
-"https://m.cbhomes.com/p/275/202648760/79929E39612B42d/full.webp",
-"https://m1.cbhomes.com/p/275/202648760/4Ab19e45FF65439/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-04",
-"event": "Listed",
-"price": 119900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This well-maintained 3-bedroom, 1-bath home offers comfortable one-level living with vinyl siding and a convenient main-level laundry area. The kitchen features white cabinetry, laminate countertops, and a tile backsplash. The bathroom includes tile flooring and tile shower walls. Additional features include central air approximately 1.5 years old and a water softener. Situated on a slab foundation, this home offers easy living!",
-"broker_last_sale_date": "2023-05-12",
-"broker_last_sale_price": 100000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94564448",
@@ -12790,6 +12790,10 @@
 "price": 104900,
 "last_seen": "2026-12-22",
 "parid": "710803202047000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -12995,11 +12999,7 @@
 "address": "1213 Huey St",
 "market": "southbend",
 "list_price": 104900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94572073",
@@ -13025,6 +13025,10 @@
 "price": 110000,
 "last_seen": "2026-12-22",
 "parid": "710813382025000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -13232,11 +13236,7 @@
 "address": "235 E Fox St",
 "market": "southbend",
 "list_price": 110000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "99220553",
@@ -13262,6 +13262,32 @@
 "price": 110000,
 "last_seen": "2026-12-22",
 "parid": "710918408013000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1733-caroline-st/pid_74086592/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202641047",
+"broker_status": "Active",
+"broker_list_date": "2026-10-03",
+"broker_original_price": 110000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 5,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202641047/1A9403F29FeE4bE/full.webp",
+"https://m1.cbhomes.com/p/275/202641047/26a2A6e9718242b/full.webp",
+"https://m.cbhomes.com/p/275/202641047/4276aE0820d7466/full.webp",
+"https://m1.cbhomes.com/p/275/202641047/be0734FC42E141F/full.webp",
+"https://m.cbhomes.com/p/275/202641047/d21C323F6b3D483/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-10-03",
+"event": "Listed",
+"price": 110000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome to 1733 Caroline St! This inviting South Bend home offers a comfortable layout and convenient location. Featuring two levels of living space plus a basement, the property provides flexibility for everyday living, entertaining, and storage. Enjoy the convenience of being close to area amenities, shopping, dining, schools, and major roadways. A great opportunity to make this home your own!",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -13472,33 +13498,7 @@
 "address": "1733 Caroline St",
 "market": "southbend",
 "list_price": 110000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1733-caroline-st/pid_74086592/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202641047",
-"broker_status": "Active",
-"broker_list_date": "2026-10-03",
-"broker_original_price": 110000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 5,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202641047/1A9403F29FeE4bE/full.webp",
-"https://m1.cbhomes.com/p/275/202641047/26a2A6e9718242b/full.webp",
-"https://m.cbhomes.com/p/275/202641047/4276aE0820d7466/full.webp",
-"https://m1.cbhomes.com/p/275/202641047/be0734FC42E141F/full.webp",
-"https://m.cbhomes.com/p/275/202641047/d21C323F6b3D483/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-10-03",
-"event": "Listed",
-"price": 110000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome to 1733 Caroline St! This inviting South Bend home offers a comfortable layout and convenient location. Featuring two levels of living space plus a basement, the property provides flexibility for everyday living, entertaining, and storage. Enjoy the convenience of being close to area amenities, shopping, dining, schools, and major roadways. A great opportunity to make this home your own!"
+"price_drop_total": 0
 },
 {
 "zpid": "450583865",
@@ -13524,6 +13524,62 @@
 "price": 116500,
 "last_seen": "2026-12-22",
 "parid": "710810356001000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/801-dundee-st/pid_72385045/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202627045",
+"broker_status": "Active",
+"broker_list_date": "2026-07-08",
+"broker_original_price": 131000.0,
+"broker_price_cuts": 3,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 15,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202627045/3344791aE96a4a0/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/75914a01AaFc492/full.webp",
+"https://m.cbhomes.com/p/275/202627045/7F624BFebBc44bc/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/19a81626644146f/full.webp",
+"https://m.cbhomes.com/p/275/202627045/F4b51d87672A44d/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/B8E4174ce79149F/full.webp",
+"https://m.cbhomes.com/p/275/202627045/2751EdB36693431/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/485a2E4fBE634C9/full.webp",
+"https://m.cbhomes.com/p/275/202627045/DD5bF5794E15491/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/02A4143cB8864AE/full.webp",
+"https://m.cbhomes.com/p/275/202627045/686b1F214311413/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/8386c833175d443/full.webp",
+"https://m.cbhomes.com/p/275/202627045/0C90C628Ca8F4c0/full.webp",
+"https://m1.cbhomes.com/p/275/202627045/Ac3c783A7976470/full.webp",
+"https://m.cbhomes.com/p/275/202627045/82c41e037291489/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-07-08",
+"event": "Listed",
+"price": 131000.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-16",
+"event": "Price Reduced",
+"price": 126500.0,
+"source": "MLS"
+},
+{
+"date": "2026-08-21",
+"event": "Price Reduced",
+"price": 121500.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-23",
+"event": "Price Reduced",
+"price": 116500.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Welcome home to this well-maintained 2-bedroom home featuring a bright, open floor plan that's perfect for comfortable everyday living. The spacious eat-in kitchen flows seamlessly into the main living area, while large windows fill the home with an abundance of natural sunlight, creating a warm and inviting atmosphere.  The full basement provides plenty of additional space for storage. Step outside to a generously sized backyard, perfect for entertaining, relaxing, or enjoying outdoor activities.   This move-in-ready home combines comfort, functionality, and charm. Don't miss your opportunity to make it yours!",
+"broker_last_sale_date": "2024-09-13",
+"broker_last_sale_price": 30000.0,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -13712,63 +13768,7 @@
 "address": "801 Dundee St",
 "market": "southbend",
 "list_price": 116500,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/801-dundee-st/pid_72385045/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202627045",
-"broker_status": "Active",
-"broker_list_date": "2026-07-08",
-"broker_original_price": 131000.0,
-"broker_price_cuts": 3,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 15,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202627045/3344791aE96a4a0/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/75914a01AaFc492/full.webp",
-"https://m.cbhomes.com/p/275/202627045/7F624BFebBc44bc/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/19a81626644146f/full.webp",
-"https://m.cbhomes.com/p/275/202627045/F4b51d87672A44d/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/B8E4174ce79149F/full.webp",
-"https://m.cbhomes.com/p/275/202627045/2751EdB36693431/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/485a2E4fBE634C9/full.webp",
-"https://m.cbhomes.com/p/275/202627045/DD5bF5794E15491/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/02A4143cB8864AE/full.webp",
-"https://m.cbhomes.com/p/275/202627045/686b1F214311413/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/8386c833175d443/full.webp",
-"https://m.cbhomes.com/p/275/202627045/0C90C628Ca8F4c0/full.webp",
-"https://m1.cbhomes.com/p/275/202627045/Ac3c783A7976470/full.webp",
-"https://m.cbhomes.com/p/275/202627045/82c41e037291489/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-07-08",
-"event": "Listed",
-"price": 131000.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-16",
-"event": "Price Reduced",
-"price": 126500.0,
-"source": "MLS"
-},
-{
-"date": "2026-08-21",
-"event": "Price Reduced",
-"price": 121500.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-23",
-"event": "Price Reduced",
-"price": 116500.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Welcome home to this well-maintained 2-bedroom home featuring a bright, open floor plan that's perfect for comfortable everyday living. The spacious eat-in kitchen flows seamlessly into the main living area, while large windows fill the home with an abundance of natural sunlight, creating a warm and inviting atmosphere.  The full basement provides plenty of additional space for storage. Step outside to a generously sized backyard, perfect for entertaining, relaxing, or enjoying outdoor activities.   This move-in-ready home combines comfort, functionality, and charm. Don't miss your opportunity to make it yours!",
-"broker_last_sale_date": "2024-09-13",
-"broker_last_sale_price": 30000.0
+"price_drop_total": 0
 },
 {
 "zpid": "94574122",
@@ -13794,6 +13794,10 @@
 "price": 119900,
 "last_seen": "2026-12-22",
 "parid": "710815431003000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -13966,11 +13970,7 @@
 "address": "1818 W Indiana Ave",
 "market": "southbend",
 "list_price": 119900,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "94561337",
@@ -13996,6 +13996,10 @@
 "price": 125000,
 "last_seen": "2026-12-22",
 "parid": "710802308015000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -14204,11 +14208,7 @@
 "address": "710 Laporte Ave",
 "market": "southbend",
 "list_price": 125000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77036722",
@@ -14234,6 +14234,10 @@
 "price": 119000,
 "last_seen": "2026-12-22",
 "parid": "710814480023000026",
+"broker_checked": "2026-12-22",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -14403,11 +14407,7 @@
 "address": "2215 S William St",
 "market": "southbend",
 "list_price": 119000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-22",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77037038",
@@ -14433,6 +14433,92 @@
 "price": 119999,
 "last_seen": "2026-12-22",
 "parid": "710815439005000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-nash-st/pid_67408979/",
+"broker_checked": "2026-12-22",
+"broker_mls": "202536839",
+"broker_status": "Active",
+"broker_list_date": "2025-09-12",
+"broker_original_price": 149900.0,
+"broker_price_cuts": 6,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202536839/88f13AA84FFb449/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/A19A6cfA1b9540c/full.webp",
+"https://m.cbhomes.com/p/275/202536839/0287153CE83246e/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/b49946139462457/full.webp",
+"https://m.cbhomes.com/p/275/202536839/4f586dcAb40f4F2/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/20Aed60f441c4EA/full.webp",
+"https://m.cbhomes.com/p/275/202536839/8c199b249a8e4dF/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/94222AE4F65B45B/full.webp",
+"https://m.cbhomes.com/p/275/202536839/a78FAFc16C274E2/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/D41E052280954d5/full.webp",
+"https://m.cbhomes.com/p/275/202536839/fDc3BfbBa54a49f/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/9f3f633920C74f2/full.webp",
+"https://m.cbhomes.com/p/275/202536839/fD5afea98Dc249E/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/7CED0B718d38464/full.webp",
+"https://m.cbhomes.com/p/275/202536839/644641c5950C4BA/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/59D649fFB64a452/full.webp",
+"https://m.cbhomes.com/p/275/202536839/71AC5F5E581D4F0/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/D64ae6213195410/full.webp",
+"https://m.cbhomes.com/p/275/202536839/6A01dc00BCb5482/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/1639F9b43DD6426/full.webp",
+"https://m.cbhomes.com/p/275/202536839/f00D2Cf355C4484/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/E81e19092Ad7428/full.webp",
+"https://m.cbhomes.com/p/275/202536839/8cb14a954605488/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/B81Be4aF2292468/full.webp",
+"https://m.cbhomes.com/p/275/202536839/620147bA340443E/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/771CCfbFf11b4E9/full.webp",
+"https://m.cbhomes.com/p/275/202536839/462882f1B2374De/full.webp",
+"https://m1.cbhomes.com/p/275/202536839/4FEd3A43118A452/full.webp",
+"https://m.cbhomes.com/p/275/202536839/825D3e771c584A3/full.webp"
+],
+"broker_history": [
+{
+"date": "2025-09-12",
+"event": "Listed",
+"price": 149900.0,
+"source": "MLS"
+},
+{
+"date": "2025-09-29",
+"event": "Price Reduced",
+"price": 144900.0,
+"source": "MLS"
+},
+{
+"date": "2025-10-28",
+"event": "Price Reduced",
+"price": 139900.0,
+"source": "MLS"
+},
+{
+"date": "2025-11-14",
+"event": "Price Reduced",
+"price": 134900.0,
+"source": "MLS"
+},
+{
+"date": "2026-01-04",
+"event": "Price Reduced",
+"price": 129999.0,
+"source": "MLS"
+},
+{
+"date": "2026-05-05",
+"event": "Price Reduced",
+"price": 124999.0,
+"source": "MLS"
+},
+{
+"date": "2026-07-09",
+"event": "Price Reduced",
+"price": 119999.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Discover the ideal combination of move-in readiness and opportunities for personalization in this beautifully updated home! This home has been thoughtfully updated and refreshed, with renovations and upgrades that enhance its appeal!  Inside, you'll find spacious bedrooms designed for comfort and privacy, while the backyard provides a versatile space, perfect for outdoor fun or future enhancements to fit your needs!  Whether you're a family seeking a starter home, something move in ready, or an investor looking to add value to your portfolio, this property offers a unique and flexible opportunity. Schedule a showing today and imagine the possibilities!",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "",
@@ -14628,93 +14714,7 @@
 "address": "1722 Nash St",
 "market": "southbend",
 "list_price": 119999,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-nash-st/pid_67408979/",
-"broker_checked": "2026-12-22",
-"broker_mls": "202536839",
-"broker_status": "Active",
-"broker_list_date": "2025-09-12",
-"broker_original_price": 149900.0,
-"broker_price_cuts": 6,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202536839/88f13AA84FFb449/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/A19A6cfA1b9540c/full.webp",
-"https://m.cbhomes.com/p/275/202536839/0287153CE83246e/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/b49946139462457/full.webp",
-"https://m.cbhomes.com/p/275/202536839/4f586dcAb40f4F2/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/20Aed60f441c4EA/full.webp",
-"https://m.cbhomes.com/p/275/202536839/8c199b249a8e4dF/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/94222AE4F65B45B/full.webp",
-"https://m.cbhomes.com/p/275/202536839/a78FAFc16C274E2/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/D41E052280954d5/full.webp",
-"https://m.cbhomes.com/p/275/202536839/fDc3BfbBa54a49f/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/9f3f633920C74f2/full.webp",
-"https://m.cbhomes.com/p/275/202536839/fD5afea98Dc249E/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/7CED0B718d38464/full.webp",
-"https://m.cbhomes.com/p/275/202536839/644641c5950C4BA/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/59D649fFB64a452/full.webp",
-"https://m.cbhomes.com/p/275/202536839/71AC5F5E581D4F0/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/D64ae6213195410/full.webp",
-"https://m.cbhomes.com/p/275/202536839/6A01dc00BCb5482/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/1639F9b43DD6426/full.webp",
-"https://m.cbhomes.com/p/275/202536839/f00D2Cf355C4484/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/E81e19092Ad7428/full.webp",
-"https://m.cbhomes.com/p/275/202536839/8cb14a954605488/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/B81Be4aF2292468/full.webp",
-"https://m.cbhomes.com/p/275/202536839/620147bA340443E/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/771CCfbFf11b4E9/full.webp",
-"https://m.cbhomes.com/p/275/202536839/462882f1B2374De/full.webp",
-"https://m1.cbhomes.com/p/275/202536839/4FEd3A43118A452/full.webp",
-"https://m.cbhomes.com/p/275/202536839/825D3e771c584A3/full.webp"
-],
-"broker_history": [
-{
-"date": "2025-09-12",
-"event": "Listed",
-"price": 149900.0,
-"source": "MLS"
-},
-{
-"date": "2025-09-29",
-"event": "Price Reduced",
-"price": 144900.0,
-"source": "MLS"
-},
-{
-"date": "2025-10-28",
-"event": "Price Reduced",
-"price": 139900.0,
-"source": "MLS"
-},
-{
-"date": "2025-11-14",
-"event": "Price Reduced",
-"price": 134900.0,
-"source": "MLS"
-},
-{
-"date": "2026-01-04",
-"event": "Price Reduced",
-"price": 129999.0,
-"source": "MLS"
-},
-{
-"date": "2026-05-05",
-"event": "Price Reduced",
-"price": 124999.0,
-"source": "MLS"
-},
-{
-"date": "2026-07-09",
-"event": "Price Reduced",
-"price": 119999.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Discover the ideal combination of move-in readiness and opportunities for personalization in this beautifully updated home! This home has been thoughtfully updated and refreshed, with renovations and upgrades that enhance its appeal!  Inside, you'll find spacious bedrooms designed for comfort and privacy, while the backyard provides a versatile space, perfect for outdoor fun or future enhancements to fit your needs!  Whether you're a family seeking a starter home, something move in ready, or an investor looking to add value to your portfolio, this property offers a unique and flexible opportunity. Schedule a showing today and imagine the possibilities!"
+"price_drop_total": 0
 }
 ]
 }
