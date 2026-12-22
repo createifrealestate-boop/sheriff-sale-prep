@@ -1,5 +1,20 @@
 [
 {
+"zpid": "77021675",
+"query": "1604 Fassnacht Ave, South Bend, IN 46628",
+"flip_profit": 1077
+},
+{
+"zpid": "94562428",
+"query": "1910 Johnson St, South Bend, IN 46628",
+"flip_profit": -2325
+},
+{
+"zpid": "94572206",
+"query": "516 E Dayton St, South Bend, IN 46613",
+"flip_profit": -9222
+},
+{
 "zpid": "77043240",
 "query": "51583 Kenilworth Rd, South Bend, IN 46637",
 "flip_profit": -13574
@@ -15,19 +30,9 @@
 "flip_profit": -15123
 },
 {
-"zpid": "94562428",
-"query": "1910 Johnson St, South Bend, IN 46628",
-"flip_profit": -15285
-},
-{
 "zpid": "77027061",
 "query": "713 S Edison Ave, South Bend, IN 46619",
 "flip_profit": -15644
-},
-{
-"zpid": "77021675",
-"query": "1604 Fassnacht Ave, South Bend, IN 46628",
-"flip_profit": -20091
 },
 {
 "zpid": "450568497",
@@ -40,16 +45,6 @@
 "flip_profit": -26336
 },
 {
-"zpid": "94571983",
-"query": "403 E Bowman St, South Bend, IN 46613",
-"flip_profit": -26552
-},
-{
-"zpid": "94565438",
-"query": "3617 W Washington St, South Bend, IN 46619",
-"flip_profit": -26948
-},
-{
 "zpid": "99214802",
 "query": "1634 N Olive St, South Bend, IN 46628",
 "flip_profit": -29918
@@ -58,11 +53,6 @@
 "zpid": "462768437",
 "query": "2022 Roger St, South Bend, IN 46628",
 "flip_profit": -30030
-},
-{
-"zpid": "94566181",
-"query": "2502 Poland St, South Bend, IN 46619",
-"flip_profit": -30260
 },
 {
 "zpid": "94564422",
@@ -75,24 +65,9 @@
 "flip_profit": -33537
 },
 {
-"zpid": "94562875",
-"query": "1810 Werwinski St, South Bend, IN 46628",
-"flip_profit": -33561
-},
-{
 "zpid": "77022102",
 "query": "1649 N Adams St, South Bend, IN 46628",
 "flip_profit": -33651
-},
-{
-"zpid": "77036722",
-"query": "2215 S William St, South Bend, IN 46613",
-"flip_profit": -35703
-},
-{
-"zpid": "94562249",
-"query": "821 Diamond Ave, South Bend, IN 46628",
-"flip_profit": -35768
 },
 {
 "zpid": "94563965",
@@ -100,18 +75,8 @@
 "flip_profit": -36147
 },
 {
-"zpid": "94572206",
-"query": "516 E Dayton St, South Bend, IN 46613",
-"flip_profit": -37734
-},
-{
 "zpid": "99219216",
 "query": "1131 Johnson St, South Bend, IN 46628",
 "flip_profit": -37964
-},
-{
-"zpid": "94563917",
-"query": "1150 Fremont St, South Bend, IN 46628",
-"flip_profit": -39123
 }
 ]
