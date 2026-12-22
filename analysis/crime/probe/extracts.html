@@ -1,0 +1,909 @@
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta charset="utf-8" />
+    <title>PCCD Data Extracts</title>
+
+    <meta name="description" content="UCR Repository System" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+    <!-- bootstrap & fontawesome -->
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/font-awesome.min.css" />
+    
+
+<link href="/paucrspublic/Styles/boot?v=txNBVuYoCCJpvxR9hWNHgwKvn9ePvMsKzqIMrSDWAcA1" rel="stylesheet"/>
+<link href="/paucrspublic/Styles/ace?v=bRwSt-Fpkve0tPrJNxjUNpmm7xNLm49hzh5K2-cXQOg1" rel="stylesheet"/>
+
+<link rel="stylesheet" href="/paucrspublic/assets/css/DefaultBlueColor.css" />    
+    
+    <link rel="stylesheet" href="/paucrspublic/assets/css/chosen.css" />
+
+    <link rel="stylesheet" href="/paucrspublic/assets/css/PublicPortal.css" />
+            <link rel="stylesheet" href="/paucrspublic/assets/css/PA_Styles.css" />
+    <link rel="shortcut icon" href="/paucrspublic/favicon.ico" />
+    <!-- page specific plugin styles -->
+    
+    
+
+    <!--[if lte IE 9]>
+        <link rel="stylesheet" href="~/assets/css/ace-part2.min.css" />
+    <![endif]-->
+    
+
+    <!--ng-tags-inputs css-->
+    
+    <!--[if lte IE 9]>
+      <link rel="stylesheet" href="~/assets/css/ace-ie.min.css" />
+    <![endif]-->
+    <!-- inline styles related to this page -->
+    <!-- ace settings handler -->
+    
+    
+    
+    <!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+    <!--[if lte IE 8]>
+    <script src="~/assets/js/html5shiv.min.js"></script>
+    <script src="~/assets/js/respond.min.js"></script>
+    <![endif]-->
+    <script>
+
+            
+    var agencyid = '-1';
+    var LoggedINUserID = '-1';
+    var LoggedINUserName = 'PublicUser';
+    
+    var applicationURL = 'https://www.ucr.pa.gov/PAUCRSPublic/ExtractFile/';
+    var applicationBaseURL = 'https://www.ucr.pa.gov/PAUCRSPublic/'
+    var isPublicPortal = false;
+            
+    isPublicPortal = true;
+    
+    </script>
+    <style>
+        body { display : none;padding-bottom:75px; } 
+        .footer {
+                     height:75px;   /* Height of the footer */
+        }
+        .makebold td {
+            font-weight: bold !important;
+        }
+        
+        #asrJHeader td {
+            
+        }
+        #asrJBody th {
+
+        }
+        #asrBody input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px; 
+        }
+
+         #asrBody  span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+             #AgeSexRace input
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:4px;
+        }
+
+
+
+          #AgeSexRace span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+        .SRSBigTable input 
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+        .SRSBigTable select
+        {
+            width: 44px;
+            font-size: 12px;
+            height: 25px;
+            color:black;
+            padding:0px;
+            margin:0px;
+            margin-left:2px;
+        }
+
+
+          #SRSBigTable span select
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+                .SRSTable input
+        {
+            
+            margin-left:14px;
+            max-width:100px
+        }
+
+          .SRSTable span
+        {
+            padding:0px;
+            font-size:10px;
+        }
+
+         
+
+
+    </style>
+</head>
+
+<body class="no-skin" >
+
+    <script>
+        if (self == top) {
+            var theBody = document.getElementsByTagName('body')[0];
+            theBody.style.display = "block";
+        } else {
+            top.location = self.location;
+        }
+    </script>
+    
+
+
+<div id="navbar" class="navbar navbar-default navbar-desktopview hidden-sm hidden-xs ">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive logo-Visibility" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+
+        </small>
+
+        <center class="center-BannerImage">
+            <img alt="NIBRS Banner Repository" class="hidden-xs hidden-sm img-responsive img-banner banner-position" src="/paucrspublic/assets/images/PA_Banner.png">
+        </center>
+      
+    </div>
+
+    <div class="navbar-container" id="navbar-container">
+        <center>
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+        </center>
+    </div>
+
+    <!-- /.navbar-container -->
+</div>
+<div id="navbar" class="navbar navbar-default navbar-mobileview visible-sm visible-xs" style="padding:0!important;">
+    <script type="text/javascript">
+                    try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+
+    <div>
+        <small>
+            <img alt="Swift Repository" class="hidden-xs hidden-sm img-responsive" src="/paucrspublic/assets/images/PA_Logo.png" style=" position: relative; z-index: 1;" />
+        </small>
+    </div>
+
+    <div class="navbar-container" id="navbar-container" style="padding:0!important;">
+
+<div class="row">
+    <div class="col-xs-12">
+        <div class="BannerHeader">
+            <div class="navbar-header center-block">
+            </div>
+        </div>
+
+    </div>
+    <div class="col-xs-12">
+
+        <button type="button" class="navbar-toggle menu-toggler pull-left" title="Toggle sidebar" id="menu-toggler">
+            <span class="sr-only">Toggle sidebar</span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+            <span class="icon-bar smaller-90"></span>
+        </button>
+
+
+            <div class="ProductTitleTab visible-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitle text-center hidden-sm hidden-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+            <div class="ProductTitleMobile hidden-sm visible-xs">
+                <span>&nbsp;&nbsp;Crime in Pennsylvania Online</span>
+            </div>
+
+    </div>
+</div>
+
+
+
+    </div>
+    <!-- /.navbar-container -->
+</div>
+
+
+
+    
+    
+    
+    <div class="main-container ng-cloak" id="main-container" ng-app="WebRMS" >
+        <script type="text/javascript">try { ace.settings.check('main-container', 'fixed') } catch (e) { }</script>
+        
+
+        <div id="sidebar" class="sidebar responsive">
+            <script type="text/javascript">try { ace.settings.check('sidebar', 'fixed') } catch (e) { }</script>
+
+            <ul role="navigation" class="nav nav-list">
+                <li class="">
+                    <a aria-label="Home" alt="Home" href="/paucrspublic/Home/Index"><i class="menu-icon fa fa-home"></i><span class="menu-text"> Home </span></a>
+                    <b class="arrow"></b>
+                </li>
+
+                    <li class="hsub">
+                        <a aria-label="Crime in Pennsylvania" alt="Crime in Pennsylvania" shortcut="" href="/paucrspublic/CrimePublication/CrimePublicationReports"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-file-pdf-o"></i><span class="menu-text"> Crime in Pennsylvania</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="Reports" alt="Reports" shortcut="" href="/paucrspublic/ReportsIndex/List"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-line-chart"></i><span class="menu-text"> Reports</span>
+                        </a>
+                            <b class="arrow"></b>
+                            <ul class="submenu">
+                            </ul>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="PCCD Data Extracts" alt="PCCD Data Extracts" shortcut="" href="/paucrspublic/ExtractFile/ListPCCDExtractFiles"  class=" shortcutlink">
+                            <i class="menu-icon fa fa-tachometer"></i><span class="menu-text"> PCCD Data Extracts</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="Crime Map" alt="Crime Map" shortcut="" href="/paucrspublic/CrimeAnalytics/index.html" target = &#39;_blank&#39; class=" shortcutlink">
+                            <i class="menu-icon fa fa fa-map-marker"></i><span class="menu-text"> Crime Map</span>
+                        </a>
+
+                            </li>
+                    <li class="hsub">
+                        <a aria-label="FAQ" alt="FAQ" shortcut="" href="/paucrspublic/FAQ/SearchResults?searchTerm="  class=" shortcutlink">
+                            <i class="menu-icon fa fa-question-circle"></i><span class="menu-text"> FAQ</span>
+                        </a>
+
+                            </li>
+            </ul>
+                <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse"><i class="ace-icon fa fa-angle-double-left" data-icon1="ace-icon fa fa-angle-double-left" data-icon2="ace-icon fa fa-angle-double-right"></i></div>
+                <script type="text/javascript">try { ace.settings.check('sidebar', 'collapsed') } catch (e) { }</script>
+                                            </div>
+
+
+
+        <div class="main-content">
+            
+<div class="breadcrumbs" id="breadcrumbs">
+    <script type="text/javascript">try { ace.settings.check('breadcrumbs', 'fixed') } catch (e) { }</script>
+
+    <ul class="breadcrumb">
+        <a href="/paucrspublic/">Home</a>
+                <span>::</span><li class="active">PCCD Data Extracts</li>
+        
+    </ul>
+
+</div>
+
+            <div class="page-content">
+                <div class="page-content-area">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            
+ 
+                            
+
+
+
+
+
+
+
+
+<div class="row">
+    <form name="dataForm" id="dataForm">
+        <input name="__RequestVerificationToken" type="hidden" value="qbX_GPOZTgMjFJ4mNpzk1lxneZWCGRpeFgwFdz3dZcoFu4NCYvOfKWG18NGIAHGH_-8xoxZtTCtAZUMkmMUmZpfm6Jk1" />
+        
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="widget-box widget-color-success" id="ValidationDisplay" name="ValidationDisplay" style="display:none"><div class="widget-header"><h4 class="widget-title"  id="ValidationDisplayMessage" ><span class="glyphicon glyphicon-ok" aria-hidden="true"></span>&nbsp;The Criteria is Valid</h4><div class="widget-toolbar"><a alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body" id="ErrorListP"><div class="widget-main"   id="ValidationDisplayMain" ><div class="form-horizontal"  role="form">
+        <div id="ErrorList" class="pre-scrollable">
+<div id="SubmissionSubmittedByDisp"></div><div id="CustomExtractFileTypeAllDisp"></div><div id="SearchSubmissionMonthAllDisp"></div><div id="SearchSubmissionYearAllDisp"></div><div id="SearchExtractDateFromDisp"></div><div id="SearchExtractDateToDisp"></div>        </div>
+        </div></div></div></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+
+
+ function ValidateSubmissionSubmittedBy(propogate) {
+           var controlCode = "SubmissionSubmittedBy";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+ function ValidateCustomExtractFileTypeAll(propogate) {
+           var controlCode = "CustomExtractFileTypeAll";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+ function ValidateSearchSubmissionMonthAll(propogate) {
+           var controlCode = "SearchSubmissionMonthAll";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+ function ValidateSearchSubmissionYearAll(propogate) {
+           var controlCode = "SearchSubmissionYearAll";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+
+       }
+    
+ function ValidateSearchExtractDateFrom(propogate) {
+           var controlCode = "SearchExtractDateFrom";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           eM = IsLessThanOrEqualToValue("SearchExtractDateFrom", 3, "SearchExtractDateTo",  "Extract Date (From) must be less than or equal to Extract Date (To).");                                                    
+           if (eM.length > 0) {
+               errorSummary += "<li>ERROR: " + eM + "</li>";
+           }
+
+
+           UpdateUI2("SearchExtractDateFrom", "", errorSummary, controlCode, warningSummary); 
+       }
+    
+ function ValidateSearchExtractDateTo(propogate) {
+           var controlCode = "SearchExtractDateTo";
+           var eM = "";
+           var errorSummary = "";
+           var warningSummary = "";
+           var value = GetValue(controlCode);
+           
+           if (propogate == true) //1
+           {
+              ValidateSearchExtractDateFrom(false);
+           }
+
+       }
+    
+</script>
+        <div class="widget-box widget-color-nibrs"><div class="widget-header"><h4 class="widget-title" title=" Search Criteria"><i class="ace-icon fa fa-search white"></i> Search Criteria</h4><div class="widget-toolbar"><a tabindex="1" alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body"><div class="widget-main"><div class="form-horizontal" role="form">
+        <div class="row" id="extractdatediv">
+            <div class="form-group form-group-2 col-sm-6" id="SearchExtractDateFromG" name="SearchExtractDateFromG">
+        <div class="col-sm-6">
+            <label id="SearchExtractDateFromLabel" name="SearchExtractDateFromLabel" title="" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="SearchExtractDateFrom"><strong>Extract Date (From):</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-6">
+                <input id="SearchExtractDateFrom"
+                       type="text"
+                       tabindex="0"
+                       accesskey=""
+                       class="form-control dateJQ"
+                       onchange="ValidateSearchExtractDateFrom(true);"
+                       onkeypress=""
+                       onblur="return validateDate(this);"
+                       name="SearchExtractDateFrom"
+                       style=""
+                       value=""
+                       placeholder="mm/dd/yyyy" />
+            <div class="input-group-addon" id="SearchExtractDateFromIconP" name="SearchExtractDateFromIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="SearchExtractDateFromIcon" name="SearchExtractDateFromIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>    
+    </div>
+
+            <div class="form-group form-group-2 col-sm-6" id="SearchExtractDateToG" name="SearchExtractDateToG">
+        <div class="col-sm-6">
+            <label id="SearchExtractDateToLabel" name="SearchExtractDateToLabel" title="" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="SearchExtractDateTo"><strong>Extract Date (To):</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-6">
+                <input id="SearchExtractDateTo"
+                       type="text"
+                       tabindex="0"
+                       accesskey=""
+                       class="form-control dateJQ"
+                       onchange="ValidateSearchExtractDateTo(true);"
+                       onkeypress=""
+                       onblur="return validateDate(this);"
+                       name="SearchExtractDateTo"
+                       style=""
+                       value=""
+                       placeholder="mm/dd/yyyy" />
+            <div class="input-group-addon" id="SearchExtractDateToIconP" name="SearchExtractDateToIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="SearchExtractDateToIcon" name="SearchExtractDateToIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>    
+    </div>
+
+        </div>
+        <div class="row">
+            <div class="form-group col-sm-6 form-group-2" id="SearchSubmissionMonthAllG" name="SearchSubmissionMonthAllG">
+        <div class="col-sm-6">
+            <label id="SearchSubmissionMonthAllLabel" name="SearchSubmissionMonthAllLabel" title="Month of Extract with All option" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="SearchSubmissionMonthAll"><strong>Month of Extract:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-6">
+
+            <select id="SearchSubmissionMonthAll" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateSearchSubmissionMonthAll(true);"
+                    class="form-control auto "
+                    name="SearchSubmissionMonthAll"
+                    value=""
+                    style="">
+
+
+                            <option value="-1" >All</option>
+            <option value="1" >January</option>
+            <option value="2" >February</option>
+            <option value="3" >March</option>
+            <option value="4" >April</option>
+            <option value="5" >May</option>
+            <option value="6" >June</option>
+            <option value="7" >July</option>
+            <option value="8" >August</option>
+            <option value="9" >September</option>
+            <option value="10" >October</option>
+            <option value="11" >November</option>
+            <option value="12" >December</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="SearchSubmissionMonthAllIconP" name="SearchSubmissionMonthAllIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="SearchSubmissionMonthAllIcon" name="SearchSubmissionMonthAllIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+
+            <div class="form-group col-sm-6 form-group-2" id="SearchSubmissionYearAllG" name="SearchSubmissionYearAllG">
+        <div class="col-sm-6">
+            <label id="SearchSubmissionYearAllLabel" name="SearchSubmissionYearAllLabel" title="Year of Extract with All option" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="SearchSubmissionYearAll"><strong>Year of Extract:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-6">
+
+            <select id="SearchSubmissionYearAll" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateSearchSubmissionYearAll(true);"
+                    class="form-control auto "
+                    name="SearchSubmissionYearAll"
+                    value=""
+                    style="">
+
+
+                            <option value="-1" >All</option>
+            <option value="2026" >2026</option>
+            <option value="2025" >2025</option>
+            <option value="2024" >2024</option>
+            <option value="2023" >2023</option>
+            <option value="2022" >2022</option>
+            <option value="2021" >2021</option>
+            <option value="2020" >2020</option>
+            <option value="2019" >2019</option>
+            <option value="2018" >2018</option>
+            <option value="2017" >2017</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="SearchSubmissionYearAllIconP" name="SearchSubmissionYearAllIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="SearchSubmissionYearAllIcon" name="SearchSubmissionYearAllIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+
+        </div>
+        <div class="row">
+            <div class="form-group col-sm-6 form-group-2" id="CustomExtractFileTypeAllG" name="CustomExtractFileTypeAllG">
+        <div class="col-sm-6">
+            <label id="CustomExtractFileTypeAllLabel" name="CustomExtractFileTypeAllLabel" title="Custom File Extract Type All" data-toggle="tooltip" class="control-label control-label-2 pull-right" for="CustomExtractFileTypeAll"><strong>File Extract Type:</strong></label>
+        </div>
+        <div class="input-group input-group-unstyled col-sm-6">
+
+            <select id="CustomExtractFileTypeAll" role="listbox"
+                    accesskey=""
+                    tabindex="0"
+                    type="text"
+                    onchange="ValidateCustomExtractFileTypeAll(true);"
+                    class="form-control auto "
+                    name="CustomExtractFileTypeAll"
+                    value=""
+                    style="">
+
+
+                            <option value="-1" >All</option>
+            <option value="101" >PCCD NIBRS Flat File</option>
+            <option value="104" >PCCD Hate Crime</option>
+            <option value="105" >PCCD SRS</option>
+
+                
+
+            </select>
+            <span class="input-group-addon" style="width:0px; padding-left:0px; padding-right:0px; border:none;"></span>
+            <div class="input-group-addon" id="CustomExtractFileTypeAllIconP" name="CustomExtractFileTypeAllIconP" data-toggle="tooltip" title="" aria-label="">
+                <i id="CustomExtractFileTypeAllIcon" name="CustomExtractFileTypeAllIcon" class="fa fa-fw   text-success"></i>
+            </div>
+        </div>
+
+    </div>
+
+        </div>
+        </div></div></div></div>
+        <div class="clearfix form-actions">
+            <div class="pull-right">
+                <button title="Search" class="btn  btn-sm btn-success" type="button" onclick="javascript: searchClickValue = true; $('#ExtractFiles').jtable('load');">
+                    <i class="hidden-xs ace-icon fa  fa-search bigger-110"></i>
+                    Search
+                </button>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-xs-12">
+                <div class="widget-box widget-color-nibrs"><div class="widget-header"><h4 class="widget-title"  title=" PCCD Extracts"><i class="ace-icon fa fa-tachometer white"></i> PCCD Extracts</h4><div class="widget-toolbar"><a tabindex="1" alt="Open and Close the Section" aria-label="Open and Close the Section" href="#" data-action="collapse"><i class="ace-icon fa fa-chevron-up"></i></a></div></div><div class="widget-body  "><div class="widget-main   "><div class="form-horizontal  " role="form">
+                <div id="ExtractFiles"></div>
+                </div></div></div></div>
+            </div>
+        </div>
+    </form>
+</div>
+
+ 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-inner">
+                <!-- #section:basics/footer -->
+                <div class="footer-content" style="line-height:20px!important">
+                    <span class="black smaller-90">
+                            <span></span>
+                            <br />
+                        <img alt="SWIFT Repository Logo" src="/paucrspublic/assets/images/swiftRepositoryLogo.png" />
+                        <b>SWIFT</b>REPOSITORY<span style="font-size: smaller;"><sup>TM</sup></span>&nbsp;&nbsp;v3.0, © 2026 <a href="https://www.otech.com" target="_blank">Optimum Technology, Inc.</a> All Rights Reserved.
+                    </span>
+                </div>
+                <!-- /section:basics/footer -->
+            </div>
+        </div>
+
+        <a aria-label="Close" alt="Close" href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-success btn-inverse"><i class=" ace-icon fa fa-angle-double-up icon-only bigger-110"></i></a>
+    </div>
+
+<!-- basic scripts -->
+<!--[if !IE]> -->
+<script src="/paucrspublic/bundles/jqmin?v=vK_JmgvX5tZJ9jjIStyOUoQYsbyMryUUoJMqopYfHbM1"></script>
+
+<!-- <![endif]-->
+<!--[if IE]>
+<script type="text/javascript">
+ window.jQuery || document.write("<script src='/paucrspublic/assets/js/jquery1x.min.js'>"+"<"+"/script>");
+</script>
+<![endif]-->
+<script type="text/javascript">if ('ontouchstart' in document.documentElement) document.write("<script src='/paucrspublic/assets/js/jquery.mobile.custom.min.js'>" + "<" + "/script>");</script>
+
+
+
+
+
+<!-- page specific plugin scripts -->
+
+
+<!-- ace scripts -->
+
+
+
+
+<script src="/paucrspublic/bundles/jq?v=kk4NbHUw-miMYmW1SVgKix79Oj2NkhycdHOUXSr3R3w1"></script>
+
+<script src="/paucrspublic/bundles/ace?v=Ny28XxwbxuJgtSjyUZakE03TyzmDGYMNIGJutJNyy_c1"></script>
+
+<script src="/paucrspublic/bundles/tp?v=I4qfjzfBHSmiyoMTSmK47GROu3Ga9QFoBmu1WrGeU5U1"></script>
+
+<script src="/paucrspublic/bundles/jqgrid?v=xuJklTmKxUUW7oZM5xQ2wuWqy8SIUalywLG8xx9itqU1"></script>
+
+ 
+ 
+
+<script src="/paucrspublic/bundles/angular?v=npPZ2f9TEu4xdPbTpPNhMvVVSABW3ZpUSR_RY8Cl_ds1"></script>
+
+
+<!--ng-tags-inputs js-->
+<script src="/paucrspublic/bundles/tags?v=i12H-PbSolmFftv7k5G-sRMoXaG6aNnaEH-xQ7tYIKM1"></script>
+
+<script src="/paucrspublic/Scripts/chosen.js"></script>
+
+
+
+<!-- inline scripts related to this page -->
+
+ 
+<!-- the following scripts are used in demo only for onpage help and you don't need them -->
+
+
+
+
+
+<script type="text/javascript"> ace.vars['base'] = '..'; </script>
+<script src="/paucrspublic/bundles/app?v=VQEH1Ovj_rs7hSRALr4Ttk-CTaHgktN6unmJHdgbfhA1"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="/paucrspublic/assets/js/jquery.min.js"></script>
+    <script src="/paucrspublic/Scripts/jquery-ui-1.13.1.js"></script>
+    <script type="text/javascript" src="/paucrspublic/Scripts/jtable/jquery.jtable.js"></script>
+    <script src="/paucrspublic/Scripts/stepindex.js"></script>
+    <script type="text/javascript" src="/paucrspublic/Scripts/FieldValidation.js"></script>
+
+    <link href="/paucrspublic/Scripts/stepstyle.css" rel="stylesheet" />
+    <link href="/paucrspublic/Scripts/jtable/themes/metro/nibrs/jtable.css" rel="stylesheet" />
+
+
+
+    <script type="text/javascript">
+
+        var searchClickValue = false
+
+    /*
+     Start Table Setup
+     */
+    function tableSetUp() {
+
+        $('#ExtractFiles').jtable({
+            paging: true, /* Enable paging */
+            pageSize: 10, /* Set page size (default: 10) */
+            useBootstrap: true,
+            sorting: true, /* Enable sorting */
+            defaultSorting: 'ExtractFileID DESC', /* Set default sorting */
+            title:'Table showing FBI extracts',
+            actions: {
+                listAction: function (postData, jtParams) {
+                    console.log("Loading from custom function...");
+                    return $.Deferred(function ($dfd) {
+                        $.ajax({
+                            url: '/paucrspublic/ExtractFile/ListCustomExtractFilesPaging?jtStartIndex=' + jtParams.jtStartIndex + '&jtPageSize=' + jtParams.jtPageSize + '&jtSorting=' + jtParams.jtSorting + '&MonthOfSubmission=' + $('#SearchSubmissionMonthAll').val() + '&YearOfSubmission=' + $('#SearchSubmissionYearAll').val() + '&FileType=' + $('#CustomExtractFileTypeAll').val() + '&User=' + $('#SubmissionSubmittedBy').val() + '&ExtractFromDate=' + $('#SearchExtractDateFrom').val() + '&ExtractToDate=' + $('#SearchExtractDateTo').val(),
+                            type: 'POST',
+                            dataType: 'json',
+                            data: { __RequestVerificationToken: $('[name=__RequestVerificationToken]').val() },
+                            success: function (data) {
+                                $dfd.resolve(data);
+                                $('[data-toggle="tooltip"]').tooltip();
+                            },
+                            error: function () {
+                                $dfd.reject();
+                            }
+                        });
+                    });
+                },
+                    
+                },
+                fields: {
+                    ExtractFileID: {
+                        key: true,
+                        create: false,
+                        edit: false,
+                        list: false
+                    },
+                    FileTypeDescription: {
+                        title: 'File Type',
+                    },
+                    MonthOfSubmissionPresentation: {
+                        title: 'Month of PCCD Extract',
+                    },
+                    YearOfSubmission: {
+                        title: 'Year of PCCD Extract',
+                    },
+                    // Only add "Extracted By" and "Status" columns if in secured portal
+                    LastUpdateTimePresentation: {
+                        title: 'Extracted On'
+                    },
+                    Description: {
+                        title: 'Description'
+                    },
+                    Link: {
+                        // Column header changes based on portal type
+                        title: isPublicPortal ? 'Download' : 'View',
+                        width: '1%',
+                        sorting: false,
+                         display: function (data) {
+                            if (true) {
+                                 // Public portal → direct file download
+                                 // No navigation to details page
+                                return '<a href="/paucrspublic/ExtractFile/ExtractFile?ExtractFileID=' + data.record.ExtractFileID + '"><span title="Download Extract File" class="ace-icon fa fa-arrow-circle-down"></span></a>';
+                            } else {
+                                 // Secured portal → normal view page navigation
+                                return '<a href="/paucrspublic/ExtractFile/ViewPCCDExtractFile?ExtractFileID=' + data.record.ExtractFileID + '"><span title="View Extract File" class="ace-icon fa fa-arrow-circle-right"></span></a>';
+                            }
+                        }
+                    }
+                }
+              ,
+                messages:
+                {
+                    noDataAvailable: function () {
+                        if (searchClickValue)
+                            return "No data available!"
+                        else
+                            return "&nbsp"
+                    }
+                }
+            });
+
+        }
+        /*
+        End Table Setup
+        */
+
+
+
+    $(document).ready(function () {
+        tableSetUp();
+        var model = null;
+
+        if(model != null){
+            $('#ExtractFiles').jtable('load');
+        }
+    });
+    </script>
+
+    <script src="/paucrspublic/assets/js/uncompressed/chosen.jquery.js"></script>
+    <script>
+
+    $(document).ready(function () {
+        $(window).trigger('resize');
+        $('.chosen-container-single').find("span").each(function () {
+            $(this).parent().html('<span style="max-width:' + ($(this).parent().width() - 40) + 'px;display: inline-block;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;vertical-align: middle;">' + $(this).html() + '</span><abbr class="search-choice-close"></abbr><div><b></b></div>');
+        });
+
+        
+        $(".datepicker").attr("autocomplete", "off");
+        $(".dateJQ").attr("autocomplete", "off");
+    });
+
+
+    try {
+        $(window).resize(function () {
+            var footerHeight = $(".footer-content").height() - 50;
+            console.log(footerHeight);
+            $(".page-content").css({
+                "padding-bottom": footerHeight + "px"
+            })
+        });
+    } catch (e) {
+    }
+        //The MACR Race dropdown set disable search contains.
+        $('.autocomplete-dropdown:not(#MACRRace)').chosen({
+            allow_single_deselect: true,
+            search_contains: true
+        });
+
+    $(".dateJQ").datepicker({
+        showOtherMonths: true,
+        selectOtherMonths: false
+
+    });
+    $(".dateJQDOB").datepicker({
+        dateFormat: 'yymmdd'
+    });
+
+    $(".dateJQGADate").datepicker({
+        dateFormat: 'mm/dd/yy',
+        onClose: function () {         
+            this.focus();
+        }
+    });
+
+    
+    </script>
+
+
+</body>
+</html>
