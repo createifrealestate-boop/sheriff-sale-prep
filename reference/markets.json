@@ -11,8 +11,8 @@
   "property_tax": {"per_1000": 20.80, "note": "City of Milwaukee net combined rate on the December 2025 bills ($20.80 per $1,000), on the 2026 assessment. Update when the December 2026 rate is published."},
   "transfer_tax_rate": 0,
   "_transfer_tax_note": "Wisconsin's transfer fee is paid by the seller, so the buyer pays none.",
-  "crm_live": false,
-  "_crm_live_note": "false = score and save, but send nothing to the CRM. Turn on only after the CRM page with the city switch is published: the older page would mix these listings into Pittsburgh.",
+  "crm_live": true,
+  "_crm_live_note": "On since 2026-12-22. scripts/push_onmarket.py still sends nothing until the live CRM function answers with the market scope, which arrives with the same publish as the city switch. Set false to stop sending.",
   "auction": false, "areas": false, "area_risk": false, "alerts": false,
   "_off_note": "auction: Milwaukee County sheriff sales are not collected yet. areas: no Market insights areas yet. area_risk: the city publishes arm's-length sales only, so 'cheap buys rarely flipped here' would be undercounted. alerts: no email (the team doesn't read them)."
  }
