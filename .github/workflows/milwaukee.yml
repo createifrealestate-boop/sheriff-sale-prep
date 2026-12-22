@@ -1,0 +1,83 @@
+name: Milwaukee update
+# The On-Market pipeline for Milwaukee: same scripts and parameters as onmarket.yml, with MARKET=milwaukee
+# (reference/markets.json), the City of Milwaukee's records (scripts/county_milwaukee.py) and its own state folder.
+# Kept apart from the Pittsburgh workflow so a problem here can't touch it. No alert email.
+on:
+  push:
+    branches: [main]
+    paths: ["state/onmarket_milwaukee/raw/**"]
+  workflow_dispatch:
+    inputs:
+      push_all:
+        description: "Resend every listing to the CRM (not just changed ones)"
+        type: boolean
+        default: false
+      broker_minutes:
+        description: "Minutes for Coldwell Banker history and photos"
+        type: string
+        default: "10"
+permissions:
+  contents: write
+concurrency:
+  group: milwaukee
+  cancel-in-progress: false
+env:
+  MARKET: milwaukee
+  COUNTY_CACHE: cache_milwaukee/county.pkl.gz
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Week
+        id: wk
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore city data
+        uses: actions/cache@v4
+        with:
+          path: cache_milwaukee
+          key: milwaukee-${{ steps.wk.outputs.week }}
+          restore-keys: milwaukee-
+      - name: Build city data (weekly)
+        run: |
+          built=$(cat cache_milwaukee/county.built 2>/dev/null || echo 2000-01-01)
+          age=$(( ( $(date -u +%s) - $(date -u -d "$built" +%s) ) / 86400 ))
+          if [ ! -f cache_milwaukee/county.pkl.gz ] || [ "$age" -ge 7 ]; then
+            pip install -q pyshp pyproj
+            if python3 scripts/county_milwaukee.py build /tmp/milwaukee; then date -u +%F > cache_milwaukee/county.built
+            elif [ -f cache_milwaukee/county.pkl.gz ]; then echo "::warning::city data not refreshed; using the copy from $built"
+            else exit 1; fi
+          else
+            echo "city data from $built ($age days old)"
+          fi
+      - name: HUD rents (monthly check)
+        continue-on-error: true
+        env: { CRM_API_KEY: "${{ secrets.CRM_API_KEY }}" }
+        run: python3 scripts/hud_safmr.py
+      - name: Update listings
+        run: python3 scripts/onmarket_update.py
+      - name: Broker history (Coldwell Banker)
+        continue-on-error: true
+        timeout-minutes: 65
+        env: { MINUTES: "${{ inputs.broker_minutes || '10' }}" }
+        run: python3 scripts/broker_cb.py --minutes "$MINUTES"
+      - name: Update CRM
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+          PUSH_ALL: ${{ inputs.push_all }}
+        run: |
+          if [ "$PUSH_ALL" = "true" ]; then python3 scripts/push_onmarket.py --all; else python3 scripts/push_onmarket.py; fi
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/onmarket_milwaukee
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Milwaukee update $(date -u +%FT%H%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::error::could not push the Milwaukee state"; exit 1

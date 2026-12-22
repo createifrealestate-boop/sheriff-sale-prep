@@ -1,0 +1,17 @@
+{
+ "_readme": "One entry per market (city) the On-Market pipeline runs in. scripts/market.py reads the MARKET environment variable (default pittsburgh). Buy box, rehab prices, financing, targets and scores are shared (reference/onmarket_config.json, reference/deal_model.json): the user wants Milwaukee on Pittsburgh's parameters (2026-12-22). Only local facts differ here.",
+ "pittsburgh": {
+  "label": "Pittsburgh", "state": "PA", "folder": "onmarket", "scope": "onmarket", "region": "Allegheny County, PA",
+  "miles_per_deg_lon": 52.6, "hud_metro": "pittsburgh, pa", "broker_state": "pa",
+  "property_tax": "millage", "transfer_tax_rate": null, "auction": true, "areas": true, "area_risk": true, "alerts": true
+ },
+ "milwaukee": {
+  "label": "Milwaukee", "state": "WI", "folder": "onmarket_milwaukee", "scope": "milwaukee", "region": "Milwaukee, WI",
+  "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "broker_state": "wi",
+  "property_tax": {"per_1000": 20.80, "note": "City of Milwaukee net combined rate on the December 2025 bills ($20.80 per $1,000), on the 2026 assessment. Update when the December 2026 rate is published."},
+  "transfer_tax_rate": 0,
+  "_transfer_tax_note": "Wisconsin's transfer fee is paid by the seller, so the buyer pays none.",
+  "auction": false, "areas": false, "area_risk": false, "alerts": false,
+  "_off_note": "auction: Milwaukee County sheriff sales are not collected yet. areas: no Market insights areas yet. area_risk: the city publishes arm's-length sales only, so 'cheap buys rarely flipped here' would be undercounted. alerts: no email (the team doesn't read them)."
+ }
+}

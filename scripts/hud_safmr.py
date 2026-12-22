@@ -10,8 +10,11 @@ Usage: python3 scripts/hud_safmr.py [--force]
 import datetime as dt, json, os, sys, urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "state" / "onmarket" / "hud_safmr.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
+
+OUT = market.STATE_DIR / "hud_safmr.json"
+METRO = market.M["hud_metro"]
 URL = os.environ.get("CRM_HUD_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/hudSafmrTable"
 
 
@@ -25,7 +28,7 @@ def main():
     if not key:
         print("::warning::CRM_API_KEY not set; cannot get HUD rents")
         return
-    req = urllib.request.Request(URL, data=b"{}", method="POST", headers={"content-type": "application/json", "x-api-key": key})
+    req = urllib.request.Request(URL, data=json.dumps({"metro": METRO}).encode(), method="POST", headers={"content-type": "application/json", "x-api-key": key})
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             d = json.loads(r.read())
@@ -33,8 +36,12 @@ def main():
         msg = getattr(e, "read", lambda: b"")()[:300]
         print(f"::warning::HUD rents not refreshed: {e} {msg!r}; keeping FY{have.get('fy', 'none')}")
         return
+    if METRO not in (d.get("area_name") or "").lower():
+        # a CRM function without the metro option answers with Pittsburgh: never save that as another city's rents
+        print(f"::warning::HUD rents: asked for {METRO!r}, got {d.get('area_name')!r}; keeping FY{have.get('fy', 'none')}")
+        return
     zips = {z: v for z, v in (d.get("zips") or {}).items() if len(v) == 5 and all(v)}
-    if len(zips) < 50:
+    if len(zips) < 30:
         print(f"::warning::HUD returned {len(zips)} ZIP rents (smallarea_status {d.get('smallarea_status')}, metro {d.get('metro')}); "
               f"keeping FY{have.get('fy', 'none')}")
         return

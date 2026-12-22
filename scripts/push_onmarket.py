@@ -8,8 +8,12 @@ import hashlib, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SCOPE = sys.argv[sys.argv.index("--scope") + 1] if "--scope" in sys.argv else "onmarket"
-ST = ROOT / "state" / ("wholesale" if SCOPE == "wholesale" else "onmarket")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
+
+SCOPE = sys.argv[sys.argv.index("--scope") + 1] if "--scope" in sys.argv else market.M["scope"]
+ST = ROOT / "state" / "wholesale" if SCOPE == "wholesale" else market.STATE_DIR
+GUARD = {"wholesale": "wholesale scope", "milwaukee": "market scope"}.get(SCOPE)  # the CRM function must know this scope
 URL = os.environ.get("CRM_ONMARKET_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/ingestMarketListings"
 key = os.environ.get("CRM_API_KEY", "").strip()
 if not key:
@@ -33,6 +37,13 @@ def post(body):
         sys.exit(f"CRM update failed: HTTP {e.code} {e.read()[:500]!r}")
 
 
+if SCOPE not in ("onmarket", "wholesale"):
+    # Ask first, sending nothing: a CRM function that doesn't know markets would file these rows under Pittsburgh.
+    res = post({"scope": SCOPE, "listings": []})
+    if GUARD not in str(res.get("v", "")):
+        print(f"::warning::the CRM is not ready for {SCOPE} yet (v={res.get('v')!r}); nothing sent")
+        sys.exit(0)
+
 tot = {"created": 0, "updated": 0, "retired": 0}
 chunks = [changed[i:i + 120] for i in range(0, len(changed), 120)] or [[]]
 for i, ch in enumerate(chunks):
@@ -41,7 +52,7 @@ for i, ch in enumerate(chunks):
         time.sleep(62)
     # wholesale: keep_zpids goes only to a CRM function that knows the scope (an older one would retire every
     # On-Market listing not in the wholesale list), so it is sent in its own call after the version check below
-    send_keep = last and SCOPE != "wholesale"
+    send_keep = last and not GUARD
     res = post({"scope": SCOPE, "run": payload.get("run"), "listings": ch, **({"keep_zpids": keep} if send_keep else {})})
     if not res.get("ok"):
         sys.exit(f"CRM update failed: {res}")
@@ -50,9 +61,9 @@ for i, ch in enumerate(chunks):
     for p in ch:
         pushed[p["zpid"]] = h(p)
     json.dump({z: pushed[z] for z in keep if z in pushed}, open(ST / "pushed.json", "w"), indent=0)
-if SCOPE == "wholesale":
-    if "wholesale scope" not in str(res.get("v", "")):
-        sys.exit(f"CRM function is older than the wholesale scope (v={res.get('v')!r}); not sending keep_zpids")
+if GUARD:
+    if GUARD not in str(res.get("v", "")):
+        sys.exit(f"CRM function is older than the {GUARD} (v={res.get('v')!r}); not sending keep_zpids")
     res = post({"scope": SCOPE, "listings": [], "keep_zpids": keep})
     if not res.get("ok"):
         sys.exit(f"CRM update failed: {res}")

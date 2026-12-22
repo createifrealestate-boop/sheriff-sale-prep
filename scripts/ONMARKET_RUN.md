@@ -61,7 +61,10 @@ with the attribution lines the session gives). The push starts the workflow.
 3. `python3 -I scripts/onmarket_extract.py --since "$T2" --kind daily`, commit and push as above. The workflow
    rescores with the rents (no new searches are in this file, so nothing else changes).
 
-## 4. Report
+## 4. Milwaukee
+Once Pittsburgh is done, follow `scripts/MILWAUKEE_RUN.md` (same steps, second city; user 2026-12-22).
+
+## 5. Report
 Say: kind of run, listings found (new / sold / total active from the workflow's "Update listings" output), rents
 added, and whether an alert email went out (the workflow's "Send alert" step). If the Zillow tool is missing or
 fails, say so and stop; never push an empty sweep (it would mark every listing gone; the extract refuses a sweep

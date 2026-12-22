@@ -13,13 +13,17 @@ State (state/onmarket/):
   alert_email.json  alert email (only when something new reaches the threshold)
 
 Settings: reference/onmarket_config.json; underwriting: reference/deal_model.json (on_market) and scripts/deal.py.
+Other cities: MARKET=milwaukee (scripts/market.py, reference/markets.json) keeps its own state folder and city records
+(COUNTY_CACHE, built by scripts/county_milwaukee.py); the parameters are the same.
 Usage: python3 scripts/onmarket_update.py
 """
 import datetime as dt, glob, json, os, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from deal import underwrite, property_tax, market_costs, M as DM  # noqa: E402
+import market  # noqa: E402
+from deal import underwrite, property_tax as millage_tax, market_costs, M as DM  # noqa: E402
+import county  # noqa: E402
 from county import County  # noqa: E402
 from risk import danger  # noqa: E402
 from rehab_level import level as rehab_level  # noqa: E402
@@ -28,7 +32,9 @@ import area_lookup  # noqa: E402
 import broker_cb as broker  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-ST = ROOT / "state" / "onmarket"
+MK = market.M
+ST = market.STATE_DIR
+county.MI_LON = MK["miles_per_deg_lon"]
 CFG = json.load(open(ROOT / "reference" / "onmarket_config.json"))
 TODAY = dt.date.today()
 HUD = json.load(open(ST / "hud_safmr.json")) if (ST / "hud_safmr.json").exists() else {}
@@ -45,7 +51,7 @@ def dom_today(r):
 
 
 def query_addr(r):
-    return f"{r['line1']}, {r['city']}, PA {r['zip']}"
+    return f"{r['line1']}, {r['city']}, {MK['state']} {r['zip']}"
 
 
 def hud_rent(r, p):
@@ -54,7 +60,7 @@ def hud_rent(r, p):
         return None, "No HUD rent file yet (scripts/hud_safmr.py)."
     t = HUD["zips"].get(str(r.get("zip") or "").zfill(5))
     if not t:
-        return None, f"ZIP {r.get('zip')} is not in HUD's Pittsburgh-area Small Area FMR list."
+        return None, f"ZIP {r.get('zip')} is not in HUD's {MK['label']}-area Small Area FMR list."
     units = (p or {}).get("units") or 0
     guessed = False
     if units < 1:
@@ -180,6 +186,23 @@ def apply_raw(L, meta):
     return rents, events
 
 
+def property_tax(rec):
+    """Yearly property tax: Allegheny millage tables, or one city-wide rate on the assessment (reference/markets.json)."""
+    T = MK["property_tax"]
+    if T == "millage":
+        return millage_tax(rec)
+    if not rec or not rec.get("fmv"):
+        return None, "no city assessment"
+    return round(rec["fmv"] * T["per_1000"] / 1000), f"{MK['label']}, ${T['per_1000']:.2f} per $1,000 on ${rec['fmv']:,.0f} assessed"
+
+
+def buy_costs(muni):
+    c = market_costs(muni)
+    if MK["transfer_tax_rate"] is not None:
+        c.update(tt_rate=MK["transfer_tax_rate"], tt_pct=MK["transfer_tax_rate"] * DM["on_market"]["transfer_tax_buyer_share"])
+    return c
+
+
 def score_listing(r, C, rents, offer_pct=None):
     """offer_pct: share of the price used as our offer (default: deal_model on_market offer_pct_of_list, 90%).
     Wholesale deals (scripts/wholesale.py) are scored at the asking price (1.0)."""
@@ -195,7 +218,8 @@ def score_listing(r, C, rents, offer_pct=None):
         if p["units"] > CFG["buy_box"]["max_units"]:
             out["out_of_box"] = "more than 4 units"
         xy = (C.XY.get(pid) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
-        out["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]  # key of the CRM's AreaInsight (Market insights)
+        if MK["areas"]:
+            out["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]  # key of the CRM's AreaInsight (Market insights)
     sqft = r.get("sqft") or (p or {}).get("sqft")
     out["sqft_used"] = sqft
     rv = rents.get(r["zpid"]) or {}
@@ -212,7 +236,7 @@ def score_listing(r, C, rents, offer_pct=None):
         return out
     a = C.arv(pid, sqft=sqft, list_price=r["price"])
     out.update(a)
-    dpts, dwhy = danger(C.assessed_rec(pid), C.area, price=r["price"], arv=a.get("county_arv"))
+    dpts, dwhy = danger(C.assessed_rec(pid), C.area if MK["area_risk"] else {}, price=r["price"], arv=a.get("county_arv"))
     out.update({"danger_points": dpts, "danger_reasons": dwhy, "area_flip_rate": (C.area.get(p["muni"]) or {}).get("rate")})
     fl = C.flips_like(pid, beds=r.get("beds"), sqft=sqft, months=S["flip_area_months"])
     out["flips_nearby"] = fl[:6]
@@ -231,7 +255,7 @@ def score_listing(r, C, rents, offer_pct=None):
                 "needs_arv": not hi or bool(a.get("county_arv_check"))})
     pct = offer_pct or DM["on_market"]["offer_pct_of_list"]
     offer = round(r["price"] * pct, -2)
-    costs = market_costs(p["muni"])
+    costs = buy_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
                                   p["last_sale"], p["last_price"], TODAY,
                                   price_signal=not (r.get("words_from_email") and r.get("listing_words")))
@@ -248,7 +272,7 @@ def score_listing(r, C, rents, offer_pct=None):
     fm = lambda k: "n/a" if uw.get(k) is None else f"${uw[k]:,.0f}"
     notes = (f"ARV ${arv:,.0f} ({out['arv_source']}; {a['county_arv_note']}). Offer ${offer:,.0f} ({pct:.0%} of ${r['price']:,.0f} {"asking" if offer_pct else "list"}); "
              f"rehab ${uw['rehab_est']:,.0f} ({lvl}, ${uw['rehab_rate']}/sqft: {'; '.join(lvl_why)}) + ${uw['contingency']:,.0f} contingency; closing ${costs['closing']:,} + transfer tax ${uw['transfer_tax']:,.0f} "
-             f"(buyer's half of {(costs['tt_rate'] or DM['on_market']['transfer_rate_default']):.1%}). At the offer: flip profit ${uw['flip_profit']:,.0f} (flip score {uw['flip_score']}); "
+             f"(buyer's half of {(DM['on_market']['transfer_rate_default'] if costs['tt_rate'] is None else costs['tt_rate']):.1%}). At the offer: flip profit ${uw['flip_profit']:,.0f} (flip score {uw['flip_score']}); "
              + (f"BRRRR {uw['refi_terms']}, ${uw['refi_cash_flow']:,.0f}/mo, ${uw['brrrr_cash_left']:,.0f} left (BRRRR score {uw['brrrr_score']})"
                 if uw.get("refi_ok") else f"BRRRR: {uw['refi_terms']} (BRRRR score 0)")
              + f". MAO flip {fm('mao_flip_30k')} / {fm('mao_flip_45k')} / {fm('mao_flip_60k')}; MAO BRRRR {fm('mao_brrrr_0k')} / {fm('mao_brrrr_15k')} / {fm('mao_brrrr_30k')}. "
@@ -297,8 +321,9 @@ def main():
     before = {z: r.get("priority_score") for z, r in L.items()}
     rents, events = apply_raw(L, meta)
     C = County()
-    AH = auction.load()  # Sheriff sale history by parcel (every results file in analysis/results)
-    json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
+    AH = auction.load() if MK["auction"] else {}  # Sheriff sale history by parcel (every results file in analysis/results)
+    if market.DEFAULT:
+        json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
     BR = broker.load()  # Coldwell Banker listing history by zpid (scripts/broker_cb.py)
     for z, r in L.items():  # gone listings are kept for good (our own listing database)
         r.update(broker.fields(BR.get(z)))
@@ -334,7 +359,7 @@ def main():
     # market area (CRM AreaInsight key) for listings scored before area_name existed, gone ones included
     for z, r in L.items():
         p = C.P.get(r.get("parid")) if r.get("parid") else None
-        if p and not r.get("area_name"):
+        if MK["areas"] and p and not r.get("area_name"):
             xy = (C.XY.get(r["parid"]) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
             r["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]
 
@@ -343,6 +368,8 @@ def main():
     for z, r in L.items():
         p = {k: v for k, v in r.items() if v is not None and k != "dom"}  # the page works out days on market from dom_floor
         p["address"] = r.get("line1")
+        if not market.DEFAULT:
+            p["market"] = market.KEY
         p["list_price"] = r.get("price")
         drops = [h["price"] for h in r.get("price_history", [])]
         p["price_drop_total"] = (max(drops) - r["price"]) if drops and r.get("price") else 0
@@ -370,7 +397,7 @@ def main():
             or (r.get("flip_profit") or 0) >= 30000
         if good and not (kind == "drop" and (before.get(z) or 0) >= A["min_priority"]):
             hits.append((kind, r))
-    if hits:
+    if hits and MK["alerts"]:
         label = {"new": "New", "drop": "Price drop", "back": "Back on market"}
         rows = "".join(
             f"<tr><td>{label[k]}</td><td><b>{r.get('priority_score') if r.get('priority_score') is not None else '-'}</b></td>"

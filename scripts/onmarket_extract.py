@@ -17,6 +17,7 @@ import argparse, datetime as dt, glob, json, os, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+MARKETS = {k: v for k, v in json.load(open(ROOT / "reference" / "markets.json")).items() if not k.startswith("_")}
 
 
 def transcripts():
@@ -42,8 +43,11 @@ def main():
     ap.add_argument("--kind", choices=["daily", "sweep"], required=True)
     ap.add_argument("--complete", action="store_true",
                     help="sweep only: every capped search was re-run in narrower bands, so the sweep covers the whole buy box")
-    ap.add_argument("--out", default=str(ROOT / "state" / "onmarket" / "raw"))
+    ap.add_argument("--market", choices=list(MARKETS), default="pittsburgh", help="keep only this city's searches and rents")
+    ap.add_argument("--out")
     a = ap.parse_args()
+    MK = MARKETS[a.market]
+    a.out = a.out or str(ROOT / "state" / MK["folder"] / "raw")
     since = a.since.replace("Z", "+00:00")
     uses, results = {}, {}
     for f in transcripts():
@@ -67,8 +71,13 @@ def main():
                     # Large results are not inlined: the harness saves them to a file and leaves its path here.
                     sm = re.search(r"(?:Output has been saved to|[Oo]utput saved to:)\s*(\S+?\.(?:txt|json))", txt)
                     if sm and os.path.isfile(sm.group(1)) and os.path.realpath(sm.group(1)).startswith(
-                            os.path.realpath(os.path.expanduser("~/.claude"))):
+                            (os.path.realpath(os.path.expanduser("~/.claude")), "/tmp/claude-tool-results/")):
                         txt = open(sm.group(1), encoding="utf-8", errors="replace").read()
+                        if txt.lstrip().startswith("["):  # saved as the list of text blocks
+                            try:
+                                txt = text_of(json.loads(txt))
+                            except ValueError:
+                                pass
                     results[b["tool_use_id"]] = txt
 
     listings, searches, rents, capped = {}, [], {}, []
@@ -79,6 +88,9 @@ def main():
         if name == "get_rent_zestimate":
             mm = re.search(r"Rent Zestimate for the given address: (.+?) is \$([\d,]+)", res)
             addr = inp.get("address", "")
+            st = re.search(r",\s*([A-Z]{2})\b[ ,]*\d{0,5}\s*$", addr)
+            if (st.group(1) if st else "PA") != MK["state"]:
+                continue
             # No Rent Zestimate: Zillow often still quotes "around $X per month" from 3 nearby rentals.
             cm = None if mm else re.search(r"works out to around \$([\d,]+) per month", res)
             rents[addr] = {"rent": int(mm.group(2).replace(",", "")) if mm else None,
@@ -87,6 +99,11 @@ def main():
             continue
         req = inp.get("request") or {}
         pf = req.get("propertyFiltersRequest") or {}
+        # one session can pull several cities: each search belongs to the city whose region it names
+        regions = {g.get("name") for g in (req.get("propertySearchRegionFiltersRequest") or {}).get("propertySearchRegions") or []}
+        if (a.market != "pittsburgh" and MK["region"] not in regions) or any(
+                v["region"] in regions for k, v in MARKETS.items() if k != a.market) or "forRent" in (pf.get("homeStatuses") or []):
+            continue
         sold = "recentlySold" in (pf.get("homeStatuses") or [])
         doz = pf.get("daysOnZillow") or {}
         kw = (pf.get("keywords") or "").strip().lower() or None

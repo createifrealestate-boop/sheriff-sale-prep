@@ -26,10 +26,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from county import split_line1, _SUFX  # noqa: E402
+import market  # noqa: E402
 import motivation  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-ST = ROOT / "state" / "onmarket"
+ST = market.STATE_DIR
 FILE = ST / "broker.json"
 BASE = "https://www.coldwellbankerhomes.com"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -186,7 +187,7 @@ class Fetcher:
     def search_page(self, zip5, n):
         key = (zip5, n)
         if key not in self.search:
-            url = f"{BASE}/pa/{zip5}/" + (f"p_{n}/" if n > 1 else "") + "?sortId=1"
+            url = f"{BASE}/{market.M['broker_state']}/{zip5}/" + (f"p_{n}/" if n > 1 else "") + "?sortId=1"
             _, h = self.get(url)
             self.search[key] = parse_search(h) if h else ([], False)
         return self.search[key]
