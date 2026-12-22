@@ -48,11 +48,12 @@ def main():
         print(f"::warning::HUD returned {len(zips)} ZIP rents (smallarea_status {d.get('smallarea_status')}, metro {d.get('metro')}); "
               f"keeping FY{have.get('fy', 'none')}")
         return
-    json.dump({"fy": d.get("year"), "built": today.isoformat(), "source": "HUD User API via CRM hudSafmrTable",
+    fy = d.get("year") or (today.year + 1 if today.month >= 10 else today.year)  # HUD's year starts Oct 1
+    json.dump({"fy": fy, "built": today.isoformat(), "source": "HUD User API via CRM hudSafmrTable",
                "area": d.get("area_name"), "cbsa": d.get("cbsa"), "metro": d.get("metro"),
                "note": "HUD Small Area Fair Market Rents: gross rent (incl. utilities) by ZIP for 0-4 bedrooms.",
                "zips": dict(sorted(zips.items()))}, open(OUT, "w"), indent=0)
-    print(f"HUD SAFMR FY{d.get('year')}: {len(zips)} ZIPs in {d.get('area_name')}")
+    print(f"HUD rents FY{fy}: {len(zips)} ZIPs{'' if zips else ' (one table for the metro)'} in {d.get('area_name')}")
 
 
 if __name__ == "__main__":

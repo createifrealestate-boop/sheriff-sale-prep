@@ -37,7 +37,11 @@ def post(body):
         with urllib.request.urlopen(req, timeout=300) as r:
             return json.loads(r.read() or b"{}")
     except urllib.error.HTTPError as e:
-        sys.exit(f"CRM update failed: HTTP {e.code} {e.read()[:500]!r}")
+        msg = e.read()[:500]
+        if e.code == 400 and b"Unknown scope" in msg:  # the city's CRM side is saved but not published yet
+            print(f"::warning::the CRM is not ready for {SCOPE} yet (publish it in the Base44 editor); nothing sent")
+            sys.exit(0)
+        sys.exit(f"CRM update failed: HTTP {e.code} {msg!r}")
 
 
 if SCOPE not in ("onmarket", "wholesale"):
