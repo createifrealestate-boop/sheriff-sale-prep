@@ -23,7 +23,7 @@ GIS = "https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_Coun
 SDF = "https://www.stats.indiana.edu/sdfdata/SDF_{}.zip"
 FIRST_YEAR = 2023
 FIELDS = ["OBJECTID", "PARCELSTAT", "CLASSCODE", "neighborho", "PROP_ADDR", "PROP_CITY", "PROP_ZIP", "REALLANDVA", "REALIMPROV",
-          "Total_Fini", "SALESDATE", "SALESPRICE", "TNETTAX", "PastTNetTa", "PTaxPayYr", "TAXPAYYR", "EXEMPT1", "EXEMPT2", "EXEMPT3", "ACREAGE", "last_edited_date"]
+          "Total_Fini", "SALESDATE", "SALESPRICE", "PastTNetTa", "EXEMPT1", "EXEMPT2", "EXEMPT3", "ACREAGE", "last_edited_date"]
 # Taxing district = last three digits of the state parcel number: (place, school corporation). State 2026 budget order.
 DISTRICTS = {
     "001": ("Centre Township", "SB"), "002": ("South Bend", "SB"), "003": ("Clay Township", "SB"), "004": ("South Bend", "SB"),
@@ -169,7 +169,7 @@ def build(work, report=None):
         if hn and street:
             ADDR[f"{hn}|{street}|{z}"].append(pid)
             ADDR[f"{hn}|{street}"].append(pid)
-        t = _num(re.sub(r"[^\d.]", "", str(a["TNETTAX"] or a["PastTNetTa"] or "")))
+        t = _num(re.sub(r"[^\d.]", "", str(a["PastTNetTa"] or "")))  # the last full year's bills (TNETTAX is 0 until the new bills are out)
         if t and land + bldg > 20000:
             tax[(pid[-3:], ex.strip()[:24])].append(1000 * t / (land + bldg))
     every = sales(work)
@@ -205,7 +205,7 @@ def diagnose(path, P, S, flips, tax, raw):
          f"units {Counter(p['units'] for p in P.values())}; places {Counter(p['muni'] for p in P.values()).most_common(12)}",
          f"no size {sum(not p['sqft'] for p in P.values())}; no assessment {sum(not p['fmv'] for p in P.values())}; no address {sum(not p['addr'] for p in P.values())}",
          f"assessor areas {len({p['nb'] for p in P.values()})}; exemption codes {Counter(str(a.get('EXEMPT1')) for a in raw).most_common(8)}",
-         f"last edited {Counter(str(a.get('last_edited_date'))[:6] for a in raw).most_common(3)}", f"tax columns {[{k: a.get(k) for k in ('TNETTAX', 'PastTNetTa', 'PTaxPayYr', 'TAXPAYYR', 'REALLANDVA', 'REALIMPROV', 'EXEMPT1')} for a in raw[5000:5006]]}",
+         f"last edited {Counter(str(a.get('last_edited_date'))[:6] for a in raw).most_common(3)}",
          "net tax per $1,000 assessed, by district and exemption (30+ houses):"]
     L += [f"  {k}: median {st.median(v):.2f} (n {len(v)})" for k, v in sorted(tax.items()) if len(v) >= 30]
     Path(path).parent.mkdir(parents=True, exist_ok=True)

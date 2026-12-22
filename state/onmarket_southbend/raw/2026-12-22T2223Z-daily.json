@@ -1223,5 +1223,54 @@
 "words": []
 }
 ],
-"rents": {}
+"rents": {
+"26408 Tyris Ave, South Bend, IN 46619": {
+"rent": 1473,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"753 Cleveland Ave, South Bend, IN 46628": {
+"rent": 1171,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1414 E Bowman St, South Bend, IN 46613": {
+"rent": 1004,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1309 E Fox St, South Bend, IN 46613": {
+"rent": 1156,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1733 Caroline St, South Bend, IN 46613": {
+"rent": 1268,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"2506 Bergan St, South Bend, IN 46628": {
+"rent": 1731,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"1861 N Olive St, South Bend, IN 46628": {
+"rent": 1338,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+},
+"510 S Ironwood Dr, South Bend, IN 46615": {
+"rent": 1025,
+"comp_rent": null,
+"date": "2026-12-22",
+"note": null
+}
+}
 }
