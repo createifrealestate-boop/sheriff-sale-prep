@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-22T12:02:49+00:00",
+"updated_at": "2026-12-22T23:10:55+00:00",
 "last_sweep": "2026-12-21",
 "county_data": "2026-12-21",
-"active": 1374,
+"active": 1376,
 "gone": 375,
-"scored": 1169,
-"new_today": 0
+"scored": 1171,
+"new_today": 2
 },
 "listings": [
 {
@@ -860,7 +860,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "106 days on the market",
-"Listing says: investor special, as-is",
+"Listing says: as-is, investor special",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -1050,7 +1050,7 @@
 },
 "motivation_reasons": [
 "175 days on the market",
-"Listing says: investor special, as-is, seller will not repair"
+"Listing says: as-is, investor special, seller will not repair"
 ],
 "address": "1111 Soles St",
 "list_price": 60000,
@@ -2817,7 +2817,7 @@
 },
 "motivation_reasons": [
 "151 days on the market",
-"Listing says: investor special, as-is",
+"Listing says: as-is, investor special",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -5659,7 +5659,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -9867,7 +9867,7 @@
 "motivation_reasons": [
 "Down 15% from $65,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 10 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 55000,
@@ -19028,7 +19028,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: handyman special, investor special, as-is"
+"Listing says: as-is, investor special, handyman special"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -27894,7 +27894,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 15 days ago)",
-"Listing says: handyman special, as-is, tlc",
+"Listing says: as-is, handyman special, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -68928,7 +68928,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -71411,7 +71411,7 @@
 },
 "motivation_reasons": [
 "63 days on the market",
-"Listing says: investor special, as-is",
+"Listing says: as-is, investor special",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -71622,7 +71622,7 @@
 },
 "motivation_reasons": [
 "67 days on the market",
-"Listing says: contractor special, investor special"
+"Listing says: investor special, contractor special"
 ],
 "address": "1740 Wesley St",
 "list_price": 4500,
@@ -73630,7 +73630,7 @@
 "Down 31% from $49,000 in 3 cuts",
 "2 cuts in the last 45 days (latest 11 days ago)",
 "72 days on the market",
-"Listing says: investor special, as-is"
+"Listing says: as-is, investor special"
 ],
 "address": "912 Summit St",
 "list_price": 34000,
@@ -75511,7 +75511,7 @@
 },
 "motivation_reasons": [
 "74 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -76833,7 +76833,7 @@
 },
 "motivation_reasons": [
 "62 days on the market",
-"Listing says: investor special, as-is, needs work"
+"Listing says: as-is, investor special, needs work"
 ],
 "address": "1149 Stowe Ave",
 "list_price": 33000,
@@ -175536,7 +175536,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 38 days ago)",
 "142 days on the market",
-"Listing says: handyman special, investor special, as-is",
+"Listing says: as-is, investor special, handyman special",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -191401,7 +191401,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "139 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -204587,7 +204587,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 21 days ago)",
 "180 days on the market",
-"Listing says: investor special, as-is, vacant"
+"Listing says: as-is, investor special, vacant"
 ],
 "address": "721 Monongahela Ave",
 "list_price": 30000,
@@ -213822,6 +213822,10 @@
 {
 "date": "2026-11-20",
 "price": 195000
+},
+{
+"date": "2026-12-22",
+"price": 185000
 }
 ],
 "status": "active",
@@ -213836,15 +213840,15 @@
 "lot_sqft": 3489,
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1425-Forsythe-St-Pittsburgh-PA-15212/11492722_zpid",
-"price": 195000,
-"last_seen": "2026-12-21",
+"price": 185000,
+"last_seen": "2026-12-22",
 "dom_floor": 150,
 "dom_floor_date": "2026-11-27",
 "parid": "0044D00284000000",
 "broker_url": "https://www.coldwellbankerhomes.com/pittsburgh/1425-forsythe-st/pid_72188779/",
-"broker_checked": "2026-12-02",
+"broker_checked": "2026-12-22",
 "broker_mls": "1761123",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-06-25",
 "broker_original_price": 200000.0,
 "broker_price_cuts": 1,
@@ -213967,15 +213971,15 @@
 "rehab_level": "Medium",
 "rehab_level_why": [
 "county condition average",
-"listed at 94% of the ARV",
+"listed at 89% of the ARV",
 "built 1920"
 ],
 "rehab_est": 70200,
 "rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0.05,
-"transfer_tax": 4388,
-"flip_profit": -97090,
+"transfer_tax": 4162,
+"flip_profit": -87216,
 "flip_score": 0,
 "buy_closing": 2500,
 "mao_flip_30k": 59648,
@@ -213983,7 +213987,7 @@
 "mao_flip_60k": 32301,
 "property_tax": 1601,
 "property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $60,300 assessed",
-"brrrr_cash_left": 135040,
+"brrrr_cash_left": 125166,
 "brrrr_score": 0,
 "refi_terms": "75% LTV, 5yr interest-only, 1 pts @ 6.8%",
 "refi_cash_flow": 212,
@@ -213992,7 +213996,7 @@
 "mao_brrrr_0k": 52401,
 "mao_brrrr_15k": 66075,
 "mao_brrrr_30k": 79748,
-"offer_price": 175500.0,
+"offer_price": 166500.0,
 "priority_score": 24,
 "dom_bonus": 9,
 "flip_area_bonus": 0,
@@ -214004,21 +214008,22 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $207,500 (county sales (high confidence); $182,408 by size-adjusted price, $232,540 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); high confidence). Offer $175,500 (90% of $195,000 list); rehab $70,200 (Medium, $45/sqft: county condition average; listed at 94% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $4,388 (buyer's half of 5.0%). At the offer: flip profit $-97,090 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $212/mo, $135,040 left (BRRRR score 0). MAO flip $59,648 / $45,974 / $32,301; MAO BRRRR $52,401 / $66,075 / $79,748. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 175+ days on market +9. Rent used $1,970/mo: HUD Small Area FMR (no Zillow rent).",
-"motivation_score": 22,
+"score_notes": "ARV $207,500 (county sales (high confidence); $182,408 by size-adjusted price, $232,540 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); high confidence). Offer $166,500 (90% of $185,000 list); rehab $70,200 (Medium, $45/sqft: county condition average; listed at 89% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $4,162 (buyer's half of 5.0%). At the offer: flip profit $-87,216 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $212/mo, $125,166 left (BRRRR score 0). MAO flip $59,648 / $45,974 / $32,301; MAO BRRRR $52,401 / $66,075 / $79,748. Points: BRRRR 0/45, flip 0/35, confidence 15/20, 175+ days on market +9. Rent used $1,970/mo: HUD Small Area FMR (no Zillow rent).",
+"motivation_score": 24,
 "motivation_points": {
-"cuts": 2,
+"cuts": 4,
 "days": 15,
 "owner": 5
 },
 "motivation_reasons": [
-"Down 2% from $200,000 in 1 cut",
+"Down 8% from $200,000 in 1 cut",
 "180 days on the market",
 "Owner bought it in 2016 for $105,000"
 ],
 "address": "1425 Forsythe St",
-"list_price": 195000,
-"price_drop_total": 0
+"list_price": 185000,
+"price_drop_total": 10000,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "11418929",
@@ -270530,7 +270535,7 @@
 },
 "motivation_reasons": [
 "349 days on the market",
-"Listing says: investor special, as-is"
+"Listing says: as-is, investor special"
 ],
 "address": "1303 Olivant St",
 "list_price": 33500,
@@ -305219,7 +305224,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: investor special, as-is, needs work, tlc"
+"Listing says: as-is, investor special, needs work, tlc"
 ],
 "address": "2614 Merwyn Ave",
 "list_price": 50000,
@@ -342833,7 +342838,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: investor special, as-is, seller will not repair",
+"Listing says: as-is, investor special, seller will not repair",
 "Owner bought it in 2018 for $1,026 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -368784,6 +368789,429 @@
 "address": "112 3rd Ave",
 "list_price": 164990,
 "price_drop_total": 0
+},
+{
+"zpid": "11448440",
+"first_seen": "2026-12-22",
+"price_history": [
+{
+"date": "2026-12-22",
+"price": 69000
+}
+],
+"status": "active",
+"line1": "850 3rd St",
+"city": "Verona",
+"zip": "15147",
+"lat": 40.507793,
+"lng": -79.83513,
+"beds": 3,
+"baths": 1,
+"sqft": 1574,
+"lot_sqft": 4726,
+"home_type": "singleFamily",
+"url": "https://www.zillow.com/homedetails/850-3rd-St-Verona-PA-15147/11448440_zpid",
+"price": 69000,
+"last_seen": "2026-12-22",
+"listing_words": [
+"renovated"
+],
+"dom_floor": 0,
+"dom_floor_date": "2026-12-22",
+"parid": "0364H00212000000",
+"ideal_box": false,
+"municipality": "Verona",
+"neighborhood": "VERONA BOROUGH",
+"units": 1,
+"year_built": 1920.0,
+"county_sqft": 1574.0,
+"county_beds": 3.0,
+"condition": "FAIR",
+"assessed_value": 35900.0,
+"last_sale_price": 1.0,
+"homestead": true,
+"area_name": "Verona",
+"sqft_used": 1574,
+"hud_rent": 1720,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15147, 3BR $1,720. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 1720,
+"county_arv": 196200.0,
+"county_arv_conf": "medium",
+"county_arv_comps": 5,
+"county_arv_flips": 5,
+"county_arv_method": "flips",
+"county_arv_radius_mi": 1.0,
+"county_arv_parts": [
+289092.55353821913,
+103395.0749464668
+],
+"county_arv_note": "$289,093 by size-adjusted price, $103,395 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 95%; CHECK: ARV is 2.8x the list price",
+"county_arv_top": [
+{
+"addr": "809 3RD ST",
+"date": "2026-08-06",
+"price": 250000.0,
+"sqft": 1524.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.07
+},
+{
+"addr": "664 3RD ST",
+"date": "2025-01-16",
+"price": 335000.0,
+"sqft": 1661.0,
+"beds": 4.0,
+"flip": true,
+"miles": 0.28
+},
+{
+"addr": "219 7TH ST",
+"date": "2025-03-20",
+"price": 450000.0,
+"sqft": 1886.0,
+"beds": 4.0,
+"flip": true,
+"miles": 0.46
+},
+{
+"addr": "1406 ELLIOTT ST",
+"date": "2025-02-18",
+"price": 150000.0,
+"sqft": 1458.0,
+"beds": 2.0,
+"flip": true,
+"miles": 0.72
+},
+{
+"addr": "329 GOLDEN GATE DR",
+"date": "2026-06-25",
+"price": 269000.0,
+"sqft": 1428.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.93
+}
+],
+"county_arv_check": true,
+"danger_points": -5,
+"danger_reasons": [
+"building only 46% of the assessed value (-5)"
+],
+"area_flip_rate": 0.0,
+"flips_nearby": [
+{
+"addr": "809 3RD ST",
+"buy": 100000.0,
+"buy_date": "2025-10-01",
+"sale": 250000.0,
+"sale_date": "2026-08-06",
+"days": 309,
+"beds": 3.0,
+"sqft": 1524.0
+},
+{
+"addr": "664 3RD ST",
+"buy": 5000.0,
+"buy_date": "2023-11-17",
+"sale": 335000.0,
+"sale_date": "2025-01-16",
+"days": 426,
+"beds": 4.0,
+"sqft": 1661.0
+}
+],
+"flips_nearby_count": 2,
+"flips_work": true,
+"arv": 180500.0,
+"arv_source": "county sales x 92% (medium confidence)",
+"needs_arv": true,
+"rehab_level": "Heavy",
+"rehab_level_why": [
+"county condition fair",
+"listed at 35% of the ARV",
+"built 1920"
+],
+"rehab_est": 102300,
+"rehab_rate": 65,
+"contingency": 10230,
+"transfer_rate": 0.02,
+"transfer_tax": 621,
+"flip_profit": -30956,
+"flip_score": 0,
+"buy_closing": 2500,
+"mao_flip_30k": 5763,
+"mao_flip_45k": -8100,
+"mao_flip_60k": -21963,
+"property_tax": 1578,
+"property_tax_note": "Verona Borough, 43.96 mills (2026) on $35,900 assessed",
+"brrrr_cash_left": 66754,
+"brrrr_score": 11,
+"refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
+"refi_cash_flow": 206,
+"refi_dscr": 1.72,
+"refi_ok": true,
+"mao_brrrr_0k": 405,
+"mao_brrrr_15k": 14268,
+"mao_brrrr_30k": 28132,
+"offer_price": 62100.0,
+"priority_score": 30,
+"dom_bonus": 0,
+"flip_area_bonus": 20,
+"score_points": {
+"brrrr": 5.0,
+"flip": 0.0,
+"confidence": 10,
+"flips_work": 20,
+"days_on_market": 0,
+"danger": -5
+},
+"score_notes": "ARV $180,500 (county sales x 92% (medium confidence); $289,093 by size-adjusted price, $103,395 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 95%; CHECK: ARV is 2.8x the list price). Offer $62,100 (90% of $69,000 list); rehab $102,300 (Heavy, $65/sqft: county condition fair; listed at 35% of the ARV; built 1920) + $10,230 contingency; closing $2,500 + transfer tax $621 (buyer's half of 2.0%). At the offer: flip profit $-30,956 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $206/mo, $66,754 left (BRRRR score 11). MAO flip $5,763 / $-8,100 / $-21,963; MAO BRRRR $405 / $14,268 / $28,132. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (2 similar flips nearby), danger -5: building only 46% of the assessed value (-5). Rent used $1,720/mo: HUD Small Area FMR (no Zillow rent).",
+"motivation_score": 0,
+"motivation_points": {},
+"motivation_reasons": [],
+"address": "850 3rd St",
+"list_price": 69000,
+"price_drop_total": 0,
+"broker_url": "https://www.coldwellbankerhomes.com/pa/verona/850-3rd-st/pid_75180546/",
+"broker_checked": "2026-12-22",
+"broker_mls": "1786929",
+"broker_status": "Active",
+"broker_list_date": "2026-12-22",
+"broker_original_price": 69000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786929/Ba18a96cd4b34a1/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/56FCAE071FB1474/full.webp",
+"https://m.cbhomes.com/p/716/1786929/8aB47813BeD9445/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/0fF38DB248074D5/full.webp",
+"https://m.cbhomes.com/p/716/1786929/C7a17D14Db084EB/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/0aB2846582bb44d/full.webp",
+"https://m.cbhomes.com/p/716/1786929/F2Fb2441c202426/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/9C824af3790747d/full.webp",
+"https://m.cbhomes.com/p/716/1786929/e5B413af31A94DA/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/2C4A19a1986C4cF/full.webp",
+"https://m.cbhomes.com/p/716/1786929/5b89e8940914470/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/18fAc2030ED444A/full.webp",
+"https://m.cbhomes.com/p/716/1786929/89C9eA9207Eb40c/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/C0Efd15a3aeD4e8/full.webp",
+"https://m.cbhomes.com/p/716/1786929/8bF492a693E0447/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/59699C54054B493/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-22",
+"event": "Listed",
+"price": 69000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Great opportunity for an investor or handy homeowner looking to build equity! This 3-bedroom, 1-bath home has great bones, an updated HVAC system, and plenty of upside for someone ready to bring their vision and finishing touches. Situated on a private, dead-end street, this property offers a great opportunity to renovate, add value, and unlock its full potential."
+},
+{
+"zpid": "11499811",
+"first_seen": "2026-12-22",
+"price_history": [
+{
+"date": "2026-12-22",
+"price": 114900
+}
+],
+"status": "active",
+"line1": "807 Leech St",
+"city": "McKeesport",
+"zip": "15132",
+"lat": 40.356342,
+"lng": -79.829384,
+"beds": 3,
+"baths": 1,
+"sqft": 1088,
+"lot_sqft": 1699,
+"home_type": "singleFamily",
+"url": "https://www.zillow.com/homedetails/807-Leech-St-McKeesport-PA-15132/11499811_zpid",
+"price": 114900,
+"last_seen": "2026-12-22",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-22",
+"parid": "0460N00157000000",
+"ideal_box": true,
+"municipality": "8th Ward  - McKEESPORT",
+"neighborhood": "CITY OF MCKEESPORT",
+"units": 1,
+"year_built": 1906.0,
+"county_sqft": 1088.0,
+"county_beds": 2.0,
+"condition": "AVERAGE",
+"assessed_value": 14500.0,
+"last_sale_price": 25000.0,
+"homestead": false,
+"area_name": "McKeesport",
+"sqft_used": 1088,
+"hud_rent": 1380,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15132, 3BR $1,380. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 1380,
+"county_arv": 96400.0,
+"county_arv_conf": "medium",
+"county_arv_comps": 4,
+"county_arv_flips": 4,
+"county_arv_method": "flips",
+"county_arv_radius_mi": 1.0,
+"county_arv_parts": [
+157064.1438920049,
+35660.401268225694
+],
+"county_arv_note": "$157,064 by size-adjusted price, $35,660 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.9 mi away); medium confidence: the two methods differ by 126%, under $100k, where it tends to read high",
+"county_arv_top": [
+{
+"addr": "1102 VERMONT AVE",
+"date": "2025-10-22",
+"price": 139000.0,
+"sqft": 917.0,
+"beds": 2.0,
+"flip": true,
+"miles": 0.5
+},
+{
+"addr": "3506 BEVAN RD",
+"date": "2026-09-02",
+"price": 139900.0,
+"sqft": 936.0,
+"beds": 2.0,
+"flip": true,
+"miles": 0.85
+},
+{
+"addr": "511 OAKHURST AVE",
+"date": "2025-08-04",
+"price": 110000.0,
+"sqft": 850.0,
+"beds": 2.0,
+"flip": true,
+"miles": 0.92
+},
+{
+"addr": "145 CARMELLA DR",
+"date": "2026-06-26",
+"price": 215000.0,
+"sqft": 1370.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.93
+}
+],
+"county_arv_check": false,
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.0308,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"arv": 88700.0,
+"arv_source": "county sales x 92% (medium confidence)",
+"needs_arv": true,
+"rehab_level": "Medium",
+"rehab_level_why": [
+"county condition average",
+"listed at 119% of the ARV",
+"built 1906"
+],
+"rehab_est": 49000,
+"rehab_rate": 45,
+"contingency": 10000,
+"transfer_rate": 0.030000000000000002,
+"transfer_tax": 1551,
+"flip_profit": -100986,
+"flip_score": 0,
+"buy_closing": 2500,
+"mao_flip_30k": -17102,
+"mao_flip_45k": -30902,
+"mao_flip_60k": -44701,
+"property_tax": 632,
+"property_tax_note": "City of McKeesport, 2026 land/building rates, on $14,500 assessed",
+"brrrr_cash_left": 116887,
+"brrrr_score": 0,
+"refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
+"refi_cash_flow": 337,
+"refi_dscr": 2.19,
+"refi_ok": true,
+"mao_brrrr_0k": -4131,
+"mao_brrrr_15k": 9668,
+"mao_brrrr_30k": 23468,
+"offer_price": 103400.0,
+"priority_score": 10,
+"dom_bonus": 0,
+"flip_area_bonus": 0,
+"score_points": {
+"brrrr": 0.0,
+"flip": 0.0,
+"confidence": 10,
+"flips_work": 0,
+"days_on_market": 0,
+"danger": 0
+},
+"score_notes": "ARV $88,700 (county sales x 92% (medium confidence); $157,064 by size-adjusted price, $35,660 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.9 mi away); medium confidence: the two methods differ by 126%, under $100k, where it tends to read high). Offer $103,400 (90% of $114,900 list); rehab $49,000 (Medium, $45/sqft: county condition average; listed at 119% of the ARV; built 1906) + $10,000 contingency; closing $2,500 + transfer tax $1,551 (buyer's half of 3.0%). At the offer: flip profit $-100,986 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $337/mo, $116,887 left (BRRRR score 0). MAO flip $-17,102 / $-30,902 / $-44,701; MAO BRRRR $-4,131 / $9,668 / $23,468. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,380/mo: HUD Small Area FMR (no Zillow rent).",
+"motivation_score": 16,
+"motivation_points": {
+"words": 4,
+"owner": 7,
+"absentee": 5
+},
+"motivation_reasons": [
+"Listing says: vacant",
+"Owner bought it in 2024 for $25,000 (lots of equity)",
+"Not owner-occupied (no homestead)"
+],
+"address": "807 Leech St",
+"list_price": 114900,
+"price_drop_total": 0,
+"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/807-leech-st/pid_75182533/",
+"broker_checked": "2026-12-22",
+"broker_mls": "1786952",
+"broker_status": "Active",
+"broker_list_date": "2026-12-22",
+"broker_original_price": 114900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 20,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786952/E3919631DE5d459/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/53128f39fffb486/full.webp",
+"https://m.cbhomes.com/p/716/1786952/FaE537D5E6194f5/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/4345Ba5F85c7498/full.webp",
+"https://m.cbhomes.com/p/716/1786952/7b435fb121354d1/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/7Ba2131159844db/full.webp",
+"https://m.cbhomes.com/p/716/1786952/04fceacAd35c49F/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/1ea74de83e5B432/full.webp",
+"https://m.cbhomes.com/p/716/1786952/6e1793b8b3c94B5/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/3EC9b6C66F924b7/full.webp",
+"https://m.cbhomes.com/p/716/1786952/27702E0f9a95482/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/ca97a59dEA2B492/full.webp",
+"https://m.cbhomes.com/p/716/1786952/b6E44Ace62B0468/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/d682e172EEE54AC/full.webp",
+"https://m.cbhomes.com/p/716/1786952/B40A27fde95f49e/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/f4a4b55E1A35498/full.webp",
+"https://m.cbhomes.com/p/716/1786952/1d9C53428a4C402/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/A36E13d85E8243C/full.webp",
+"https://m.cbhomes.com/p/716/1786952/C1bDa8134Fe041A/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/d1499eb885E143d/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-22",
+"event": "Listed",
+"price": 114900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Two-story frame Colonial in McKeesport's Orbin Plan with 3 bedrooms, 1 full bath and 1,088 sq ft. The main level has a living room, dining room and kitchen, with all three bedrooms upstairs. Gas forced-air heat, asphalt roof, full basement, public water and sewer, and on-street parking. Vacant and easy to show.",
+"broker_last_sale_date": "2024-07-03",
+"broker_last_sale_price": 25000.0
 }
 ]
 }
