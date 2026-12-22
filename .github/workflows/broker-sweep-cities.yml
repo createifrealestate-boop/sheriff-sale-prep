@@ -1,0 +1,65 @@
+name: Broker sweep (Milwaukee, South Bend)
+# The Allegheny County sweep (broker-sweep.yml) for the other cities: every listing and recent sale on Coldwell Banker,
+# with price history, status log, sold prices and photos (scripts/broker_sweep.py, "sweep" in reference/markets.json).
+# One city at a time so the site gets one slow reader. Afternoon US time, away from the Pittsburgh sweep and the morning
+# On-Market runs. The first run reads the whole backlog (~2,200 pages South Bend, ~3,900 Milwaukee); later runs only changes.
+on:
+  schedule:
+    - cron: "41 19 * * *"   # 14:41 ET (winter)
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Which city"
+        type: choice
+        options: [both, southbend, milwaukee]
+        default: both
+      minutes:
+        description: "Time budget per city for listing pages, in minutes"
+        type: string
+        default: "120"
+      search:
+        description: "Also read the search pages; false = listing pages only"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: broker-sweep-cities
+  cancel-in-progress: false
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        city: ${{ fromJSON((inputs.city == 'southbend' && '["southbend"]') || (inputs.city == 'milwaukee' && '["milwaukee"]') || '["southbend","milwaukee"]') }}
+    env:
+      MARKET: ${{ matrix.city }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Sweep
+        env:
+          MINUTES: ${{ inputs.minutes || '120' }}
+          SEARCH: ${{ inputs.search }}
+        run: |
+          ARGS=""; [ "$SEARCH" = "false" ] && ARGS="--no-search"
+          python3 scripts/broker_sweep.py --minutes "$MINUTES" $ARGS
+      - name: Acceptance model
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/acceptance.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "state/broker_sweep_$MARKET"
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Broker sweep $MARKET $(date -u +%FT%H%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::error::could not push the broker sweep state"; exit 1

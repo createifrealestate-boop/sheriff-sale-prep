@@ -3,11 +3,13 @@
  "pittsburgh": {
   "label": "Pittsburgh", "state": "PA", "folder": "onmarket", "scope": "onmarket", "region": "Allegheny County, PA",
   "miles_per_deg_lon": 52.6, "hud_metro": "pittsburgh, pa", "broker_state": "pa",
+  "sweep": {"path": "pa/allegheny-county", "folder": "broker_sweep", "place": "Allegheny County"},
   "property_tax": "millage", "transfer_tax_rate": null, "auction": true, "areas": true, "area_risk": true, "alerts": true
  },
  "milwaukee": {
   "label": "Milwaukee", "state": "WI", "folder": "onmarket_milwaukee", "scope": "milwaukee", "region": "Milwaukee, WI",
   "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "hud_min_zips": 5, "broker_state": "wi",
+  "sweep": {"path": "wi/milwaukee", "folder": "broker_sweep_milwaukee", "place": "City of Milwaukee"},
   "property_tax": {"per_1000": 20.80, "note": "City of Milwaukee net combined rate on the December 2025 bills ($20.80 per $1,000), on the 2026 assessment. Update when the December 2026 rate is published."},
   "transfer_tax_rate": 0,
   "_transfer_tax_note": "Wisconsin's transfer fee is paid by the seller, so the buyer pays none.",
@@ -19,6 +21,7 @@
  "southbend": {
   "label": "South Bend", "state": "IN", "folder": "onmarket_southbend", "scope": "southbend", "region": "South Bend, IN",
   "miles_per_deg_lon": 51.7, "hud_metro": "south bend-mishawaka", "hud_min_zips": 5, "broker_state": "in",
+  "sweep": {"path": "in/saint-joseph-county", "folder": "broker_sweep_southbend", "place": "St. Joseph County"},
   "max_price": 125000,
   "_max_price_note": "Lower than the shared $200k buy box: renovated houses here typically resell around $170k, so nothing much above $125k can work (test 2026-12-22). Raise it here and in scripts/SOUTHBEND_RUN.md together.",
   "property_tax": {"per_1000": 23.46, "note": "Checked against the 2026 bills of 10,875 non-owner houses in the city: median $23.25. Indiana caps tax on a rental house at 2% of the assessment; voter-approved school rates come on top ($0.3087 + $0.0373 per $100 for South Bend schools, state 2026 budget order). Update from the next budget order (January)."},

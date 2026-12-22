@@ -15,10 +15,14 @@ Outputs: state/broker_sweep/acceptance_model.json (group stats), state/broker_sw
 Usage: python3 scripts/acceptance.py
 """
 import csv, datetime as dt, json, statistics as S
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
-DIR = ROOT / "state" / "broker_sweep"
+DIR = ROOT / "state" / market.M["sweep"]["folder"]  # Pittsburgh: state/broker_sweep
 MIN_N = 25
 CLOSING_DAYS = 30
 LEVELS = (0.80, 0.85, 0.90, 0.95, 1.00)
@@ -97,7 +101,7 @@ def lookup(model, price, days, cuts):
 
 
 def for_onmarket(model, today):
-    f = ROOT / "state" / "onmarket" / "listings.json"
+    f = market.STATE_DIR / "listings.json"
     L = json.load(open(f))["listings"] if f.exists() else {}
     out = []
     for z, r in L.items():
@@ -133,7 +137,7 @@ def report(model, rows, om, today):
     head = ("| Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |\n"
             "|---|---|---|---|---|---|---|---|")
     md = [f"# Acceptance model (first version) — {today}", "",
-          f"{len(rows):,} Allegheny County house sales with full MLS history (Coldwell Banker sweep). "
+          f"{len(rows):,} {market.M['sweep']['place']} house sales with full MLS history (Coldwell Banker sweep). "
           "\"Asking\" is the last list price before the deal. \"Sold ≤90%\" = share of these sales that closed at 90% "
           "of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; "
           "lower offers the seller turned down are not visible.", "",

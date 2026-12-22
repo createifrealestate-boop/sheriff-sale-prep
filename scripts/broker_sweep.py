@@ -1,4 +1,4 @@
-"""County-wide broker sweep (open-work item 3): every Allegheny County listing on Coldwell Banker, active and recently
+"""County-wide broker sweep (open-work items 3 and 11): every Allegheny County listing on Coldwell Banker, active and recently
 sold, tracked over time. Feeds the acceptance model (how far below asking sellers actually sell).
 
 scripts/broker_cb.py reads broker history only for our On-Market listings (Zillow buy box). This sweep covers the whole
@@ -23,6 +23,8 @@ State: state/broker_sweep/listings.jsonl, one listing per line (sorted by pid, s
 Photos: state/broker_sweep/photos.jsonl keeps each listing's richest gallery (up to 30, short form; photo_url() expands)
 and description, for the comp tool. Listings with no photo record are read after everything else: pending, active, sold.
 Outputs: state/broker_sweep/acceptance.csv (one row per sold listing) and summary.json / summary.md.
+Other cities: MARKET=milwaukee (the city) or southbend (St. Joseph County) uses that entry's "sweep" in reference/markets.json:
+its own site path and state folder (state/broker_sweep_milwaukee, state/broker_sweep_southbend), same files and rules.
 Usage: python3 scripts/broker_sweep.py [--minutes 150] [--no-search]
        python3 scripts/broker_sweep.py --summary   (outputs only, no requests)
 """
@@ -30,14 +32,15 @@ import csv, datetime as dt, json, re, zlib, statistics as S, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
 from broker_cb import BASE, Blocked, Fetcher, parse_detail, parse_search, _lds  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-DIR = ROOT / "state" / "broker_sweep"
+SWEEP = market.M["sweep"]  # {"path": site path, "folder": state folder, "place": name for the reports}
+DIR = ROOT / "state" / SWEEP["folder"]
 FILE = DIR / "listings.jsonl"
 PHOTOS = DIR / "photos.jsonl"   # pid -> gallery + description, for the comp tool (open-work 6)
 MAX_PHOTOS = 30
-AREA = "allegheny-county"
 REFRESH_DAYS = 30
 MAX_PAGES = 400
 MIN_COVERAGE = 0.95  # share of the reported total a sweep must see before missing listings count as off market
@@ -95,7 +98,7 @@ def photo_url(s, size="full"):
 def keep_photos(P, pid, d, today, status):
     """Keep the richest gallery seen: Coldwell Banker shows the full gallery while a house is for sale and often
     only one photo once it has sold, so a later read never replaces a bigger gallery with a smaller one."""
-    urls = [short_url(u) for u in (d.get("photo_urls") or [])][:MAX_PHOTOS]
+    urls = [short_url(u) for u in (d.get("photo_urls") or []) if "not-available" not in u][:MAX_PHOTOS]
     old = P.get(pid)
     rec = old or {"pid": pid, "first_photo_read": today}
     rec["last_photo_read"], rec["photos_now"] = today, len(urls)
@@ -167,7 +170,7 @@ def sweep(F, L, kind, today):
     """Read every search page of one kind ("active" or "sold"); returns (pids seen, reported total, complete)."""
     seen, total = set(), None
     for n in range(1, MAX_PAGES + 1):
-        path = f"/pa/{AREA}/" + ("recent-sales/" if kind == "sold" else "") + (f"p_{n}/" if n > 1 else "")
+        path = f"/{SWEEP['path']}/" + ("recent-sales/" if kind == "sold" else "") + (f"p_{n}/" if n > 1 else "")
         _, h = F.get(BASE + path + ("" if kind == "sold" else "?sortId=1"))
         if not h:
             break
@@ -356,7 +359,7 @@ def summary_md(o):
                 + " |" for k, v in d.items()]
         return (f"\n### {title}\n| | Sales | Median sale ÷ asking | ≥100% | ≥95% | ≥90% | ≥85% |\n|---|---|---|---|---|---|---|\n"
                 + "\n".join(rows) + "\n")
-    return (f"# Broker sweep, Allegheny County (Coldwell Banker) — {o['date']}\n\n"
+    return (f"# Broker sweep, {SWEEP['place']} (Coldwell Banker) — {o['date']}\n\n"
             f"- Listings tracked: {o['listings_tracked']:,}; active now {o['active']:,} (pending/contingent {o['active_pending']:,}, "
             f"with price cuts {o['active_with_cuts']:,} of {o['active_read']:,} read)\n"
             f"- Back on market after pending (seen so far): {o['back_on_market_seen']:,}; went off market unsold: {o['off_market']:,}\n"
