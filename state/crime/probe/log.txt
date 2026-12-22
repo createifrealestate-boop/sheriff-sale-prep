@@ -1,0 +1,7 @@
+comma ['NIBRS_AgencySummaryReport_V1']
+76
+repeat ['NIBRS_AgencySummaryReport_V1']
+64
+trackA 155171 ['<iframe id="frmReport" src=../..//PAUCRSPublic//Reports/ReportTemplate.aspx?PageViewID=6014&amp;ProcParamKey=81d9b324-3edc-44ff-a0ee-b4dd8f447fd6&amp;ReportParamKey=07360d9d-cf2a-45a8-b5cd-f1c24f660d31 style="height: 1057px; width: 100%;" scrolling="yes">'] ['ValidationDisplay" name="ValidationDisplay" style="display:none">', 'ValidationDisplayMessage" >', 'ErrorListP">', 'ValidationDisplayMain" >', 'ErrorList" class="pre-scrollable">\r\n', 'errorSummary = "";\r\n           var warningSummary = "";\r\n           var value = GetValue(controlCode);\r\n           \r\n           eM = CheckRequiredxV(value,', 'errorSummary += "', 'ERROR: " + eM + "']
+id="reportID" name="reportID" value="84" /> &nbsp; &nbsp; Generate Report &nbsp; &nbsp; Return SWIFT REPOSITORY TM &nbsp;&nbsp;v3.0, © 2026 Optimum Technology, Inc. All Rights Reserved. --> #pdfbox { border: 1px solid #ccc; min-height: 500px; } .form-group { padding: 0; margin: 1px; } label { font-weight: 700; font-size: 14px; } 
+trackA ['AMT - NIBRS']
