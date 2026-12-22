@@ -2,13 +2,6 @@
 "meta": {
 "pulls": [
 {
-"file": "2026-11-24T1149Z-daily.json",
-"kind": "daily",
-"complete": false,
-"listings": 99,
-"rents": 0
-},
-{
 "file": "2026-11-24T1158Z-daily.json",
 "kind": "daily",
 "complete": false,
@@ -420,6 +413,13 @@
 "complete": false,
 "listings": 124,
 "rents": 0
+},
+{
+"file": "2026-12-22T2312Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 1
 }
 ],
 "processed": [
@@ -497,9 +497,10 @@
 "2026-12-21T1216Z-daily.json",
 "2026-12-22T1150Z-daily.json",
 "2026-12-22T1202Z-daily.json",
-"2026-12-22T2310Z-daily.json"
+"2026-12-22T2310Z-daily.json",
+"2026-12-22T2312Z-daily.json"
 ],
-"updated_at": "2026-12-22T23:10:55+00:00",
+"updated_at": "2026-12-22T23:12:42+00:00",
 "county_data": "2026-12-21",
 "last_sweep": "2026-12-21",
 "words_backfill": "2026-11-22"
@@ -1405,7 +1406,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "106 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -1605,7 +1606,7 @@
 },
 "motivation_reasons": [
 "175 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ]
 },
 "11478521": {
@@ -3459,7 +3460,7 @@
 },
 "motivation_reasons": [
 "151 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -6475,7 +6476,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, tlc"
+"Listing says: as-is, needs work, tlc, vacant"
 ]
 },
 "11576466": {
@@ -10924,7 +10925,7 @@
 "motivation_reasons": [
 "Down 15% from $65,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 10 days ago)",
-"Listing says: as-is, fixer upper, needs work"
+"Listing says: as-is, needs work, fixer upper"
 ]
 },
 "11362448": {
@@ -20616,7 +20617,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: handyman special, investor special, as-is"
 ]
 },
 "11436838": {
@@ -22152,7 +22153,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, seller will not repair"
+"Listing says: as-is, needs work, seller will not repair, vacant"
 ]
 },
 "466697489": {
@@ -29997,7 +29998,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 15 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ]
 },
@@ -73173,7 +73174,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: vacant, tlc"
+"Listing says: tlc, vacant"
 ]
 },
 "11632520": {
@@ -75804,7 +75805,7 @@
 },
 "motivation_reasons": [
 "63 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -78117,7 +78118,7 @@
 "Down 31% from $49,000 in 3 cuts",
 "2 cuts in the last 45 days (latest 11 days ago)",
 "72 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "11602250": {
@@ -81516,7 +81517,7 @@
 },
 "motivation_reasons": [
 "62 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ]
 },
 "11537049": {
@@ -185636,7 +185637,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 38 days ago)",
 "142 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: handyman special, investor special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -216151,7 +216152,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 21 days ago)",
 "180 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ]
 },
 "11531268": {
@@ -285617,7 +285618,7 @@
 },
 "motivation_reasons": [
 "349 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "11291042": {
@@ -322405,7 +322406,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ]
 },
 "11325988": {
@@ -361972,7 +361973,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, seller will not repair",
+"Listing says: investor special, as-is, seller will not repair",
 "Owner bought it in 2018 for $1,026 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -389502,6 +389503,46 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-22",
 "parid": "0364H00212000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/verona/850-3rd-st/pid_75180546/",
+"broker_checked": "2026-12-22",
+"broker_mls": "1786929",
+"broker_status": "Active",
+"broker_list_date": "2026-12-22",
+"broker_original_price": 69000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1786929/Ba18a96cd4b34a1/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/56FCAE071FB1474/full.webp",
+"https://m.cbhomes.com/p/716/1786929/8aB47813BeD9445/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/0fF38DB248074D5/full.webp",
+"https://m.cbhomes.com/p/716/1786929/C7a17D14Db084EB/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/0aB2846582bb44d/full.webp",
+"https://m.cbhomes.com/p/716/1786929/F2Fb2441c202426/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/9C824af3790747d/full.webp",
+"https://m.cbhomes.com/p/716/1786929/e5B413af31A94DA/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/2C4A19a1986C4cF/full.webp",
+"https://m.cbhomes.com/p/716/1786929/5b89e8940914470/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/18fAc2030ED444A/full.webp",
+"https://m.cbhomes.com/p/716/1786929/89C9eA9207Eb40c/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/C0Efd15a3aeD4e8/full.webp",
+"https://m.cbhomes.com/p/716/1786929/8bF492a693E0447/full.webp",
+"https://m1.cbhomes.com/p/716/1786929/59699C54054B493/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-22",
+"event": "Listed",
+"price": 69000.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Great opportunity for an investor or handy homeowner looking to build equity! This 3-bedroom, 1-bath home has great bones, an updated HVAC system, and plenty of upside for someone ready to bring their vision and finishing touches. Situated on a private, dead-end street, this property offers a great opportunity to renovate, add value, and unlock its full potential.",
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": false,
 "municipality": "Verona",
 "neighborhood": "VERONA BOROUGH",
@@ -389517,11 +389558,11 @@
 "area_name": "Verona",
 "sqft_used": 1574,
 "rent_zestimate": null,
-"rent_comp": null,
+"rent_comp": 1550,
 "hud_rent": 1720,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15147, 3BR $1,720. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1720,
+"rent_source": "Zillow nearby rentals (no Rent Zestimate)",
+"rent_est": 1550,
 "county_arv": 196200.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 5,
@@ -389632,28 +389673,28 @@
 "mao_flip_60k": -21963,
 "property_tax": 1578,
 "property_tax_note": "Verona Borough, 43.96 mills (2026) on $35,900 assessed",
-"brrrr_cash_left": 66754,
-"brrrr_score": 11,
-"refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
-"refi_cash_flow": 206,
-"refi_dscr": 1.72,
+"brrrr_cash_left": 84894,
+"brrrr_score": 0,
+"refi_terms": "65% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 208,
+"refi_dscr": 1.77,
 "refi_ok": true,
-"mao_brrrr_0k": 405,
-"mao_brrrr_15k": 14268,
-"mao_brrrr_30k": 28132,
+"mao_brrrr_0k": -16360,
+"mao_brrrr_15k": -2497,
+"mao_brrrr_30k": 11366,
 "offer_price": 62100.0,
-"priority_score": 30,
+"priority_score": 25,
 "dom_bonus": 0,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 5.0,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 20,
 "days_on_market": 0,
 "danger": -5
 },
-"score_notes": "ARV $180,500 (county sales x 92% (medium confidence); $289,093 by size-adjusted price, $103,395 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 95%; CHECK: ARV is 2.8x the list price). Offer $62,100 (90% of $69,000 list); rehab $102,300 (Heavy, $65/sqft: county condition fair; listed at 35% of the ARV; built 1920) + $10,230 contingency; closing $2,500 + transfer tax $621 (buyer's half of 2.0%). At the offer: flip profit $-30,956 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $206/mo, $66,754 left (BRRRR score 11). MAO flip $5,763 / $-8,100 / $-21,963; MAO BRRRR $405 / $14,268 / $28,132. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (2 similar flips nearby), danger -5: building only 46% of the assessed value (-5). Rent used $1,720/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $180,500 (county sales x 92% (medium confidence); $289,093 by size-adjusted price, $103,395 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 95%; CHECK: ARV is 2.8x the list price). Offer $62,100 (90% of $69,000 list); rehab $102,300 (Heavy, $65/sqft: county condition fair; listed at 35% of the ARV; built 1920) + $10,230 contingency; closing $2,500 + transfer tax $621 (buyer's half of 2.0%). At the offer: flip profit $-30,956 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $208/mo, $84,894 left (BRRRR score 0). MAO flip $5,763 / $-8,100 / $-21,963; MAO BRRRR $-16,360 / $-2,497 / $11,366. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (2 similar flips nearby), danger -5: building only 46% of the assessed value (-5). Rent used $1,550/mo: Zillow nearby rentals (no Rent Zestimate).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -389663,46 +389704,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/verona/850-3rd-st/pid_75180546/",
-"broker_checked": "2026-12-22",
-"broker_mls": "1786929",
-"broker_status": "Active",
-"broker_list_date": "2026-12-22",
-"broker_original_price": 69000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 16,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1786929/Ba18a96cd4b34a1/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/56FCAE071FB1474/full.webp",
-"https://m.cbhomes.com/p/716/1786929/8aB47813BeD9445/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/0fF38DB248074D5/full.webp",
-"https://m.cbhomes.com/p/716/1786929/C7a17D14Db084EB/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/0aB2846582bb44d/full.webp",
-"https://m.cbhomes.com/p/716/1786929/F2Fb2441c202426/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/9C824af3790747d/full.webp",
-"https://m.cbhomes.com/p/716/1786929/e5B413af31A94DA/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/2C4A19a1986C4cF/full.webp",
-"https://m.cbhomes.com/p/716/1786929/5b89e8940914470/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/18fAc2030ED444A/full.webp",
-"https://m.cbhomes.com/p/716/1786929/89C9eA9207Eb40c/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/C0Efd15a3aeD4e8/full.webp",
-"https://m.cbhomes.com/p/716/1786929/8bF492a693E0447/full.webp",
-"https://m1.cbhomes.com/p/716/1786929/59699C54054B493/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-22",
-"event": "Listed",
-"price": 69000.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Great opportunity for an investor or handy homeowner looking to build equity! This 3-bedroom, 1-bath home has great bones, an updated HVAC system, and plenty of upside for someone ready to bring their vision and finishing touches. Situated on a private, dead-end street, this property offers a great opportunity to renovate, add value, and unlock its full potential.",
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -389733,6 +389734,50 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-22",
 "parid": "0460N00157000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/807-leech-st/pid_75182533/",
+"broker_checked": "2026-12-22",
+"broker_mls": "1786952",
+"broker_status": "Active",
+"broker_list_date": "2026-12-22",
+"broker_original_price": 114900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 20,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1786952/E3919631DE5d459/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/53128f39fffb486/full.webp",
+"https://m.cbhomes.com/p/716/1786952/FaE537D5E6194f5/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/4345Ba5F85c7498/full.webp",
+"https://m.cbhomes.com/p/716/1786952/7b435fb121354d1/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/7Ba2131159844db/full.webp",
+"https://m.cbhomes.com/p/716/1786952/04fceacAd35c49F/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/1ea74de83e5B432/full.webp",
+"https://m.cbhomes.com/p/716/1786952/6e1793b8b3c94B5/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/3EC9b6C66F924b7/full.webp",
+"https://m.cbhomes.com/p/716/1786952/27702E0f9a95482/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/ca97a59dEA2B492/full.webp",
+"https://m.cbhomes.com/p/716/1786952/b6E44Ace62B0468/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/d682e172EEE54AC/full.webp",
+"https://m.cbhomes.com/p/716/1786952/B40A27fde95f49e/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/f4a4b55E1A35498/full.webp",
+"https://m.cbhomes.com/p/716/1786952/1d9C53428a4C402/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/A36E13d85E8243C/full.webp",
+"https://m.cbhomes.com/p/716/1786952/C1bDa8134Fe041A/full.webp",
+"https://m1.cbhomes.com/p/716/1786952/d1499eb885E143d/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-22",
+"event": "Listed",
+"price": 114900.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Two-story frame Colonial in McKeesport's Orbin Plan with 3 bedrooms, 1 full bath and 1,088 sq ft. The main level has a living room, dining room and kitchen, with all three bedrooms upstairs. Gas forced-air heat, asphalt roof, full basement, public water and sewer, and on-street parking. Vacant and easy to show.",
+"broker_last_sale_date": "2024-07-03",
+"broker_last_sale_price": 25000.0,
 "ideal_box": true,
 "municipality": "8th Ward  - McKEESPORT",
 "neighborhood": "CITY OF MCKEESPORT",
@@ -389862,50 +389907,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/mckeesport/807-leech-st/pid_75182533/",
-"broker_checked": "2026-12-22",
-"broker_mls": "1786952",
-"broker_status": "Active",
-"broker_list_date": "2026-12-22",
-"broker_original_price": 114900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 20,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1786952/E3919631DE5d459/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/53128f39fffb486/full.webp",
-"https://m.cbhomes.com/p/716/1786952/FaE537D5E6194f5/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/4345Ba5F85c7498/full.webp",
-"https://m.cbhomes.com/p/716/1786952/7b435fb121354d1/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/7Ba2131159844db/full.webp",
-"https://m.cbhomes.com/p/716/1786952/04fceacAd35c49F/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/1ea74de83e5B432/full.webp",
-"https://m.cbhomes.com/p/716/1786952/6e1793b8b3c94B5/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/3EC9b6C66F924b7/full.webp",
-"https://m.cbhomes.com/p/716/1786952/27702E0f9a95482/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/ca97a59dEA2B492/full.webp",
-"https://m.cbhomes.com/p/716/1786952/b6E44Ace62B0468/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/d682e172EEE54AC/full.webp",
-"https://m.cbhomes.com/p/716/1786952/B40A27fde95f49e/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/f4a4b55E1A35498/full.webp",
-"https://m.cbhomes.com/p/716/1786952/1d9C53428a4C402/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/A36E13d85E8243C/full.webp",
-"https://m.cbhomes.com/p/716/1786952/C1bDa8134Fe041A/full.webp",
-"https://m1.cbhomes.com/p/716/1786952/d1499eb885E143d/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-22",
-"event": "Listed",
-"price": 114900.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Two-story frame Colonial in McKeesport's Orbin Plan with 3 bedrooms, 1 full bath and 1,088 sq ft. The main level has a living room, dining room and kitchen, with all three bedrooms upstairs. Gas forced-air heat, asphalt roof, full basement, public water and sewer, and on-street parking. Vacant and easy to show.",
-"broker_last_sale_date": "2024-07-03",
-"broker_last_sale_price": 25000.0,
 "motivation_score": 16,
 "motivation_points": {
 "words": 4,
