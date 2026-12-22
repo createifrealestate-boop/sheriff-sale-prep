@@ -1,0 +1,10 @@
+ExtractFile/ListPCCDExtractFiles 200 text/html; charset=utf-8 35383 None 35383
+[('-1', 'All'), ('1', 'January'), ('2', 'February'), ('3', 'March'), ('4', 'April'), ('5', 'May'), ('6', 'June'), ('7', 'July'), ('8', 'August'), ('9', 'September'), ('10', 'October'), ('11', 'November'), ('12', 'December'), ('-1', 'All'), ('2026', '2026'), ('2025', '2025'), ('2024', '2024'), ('2023', '2023'), ('2022', '2022'), ('2021', '2021'), ('2020', '2020'), ('2019', '2019'), ('2018', '2018'), ('2017', '2017'), ('-1', 'All'), ('101', 'PCCD NIBRS Flat File'), ('104', 'PCCD Hate Crime'), ('105', 'PCCD SRS')]
+ExtractFile/ListCustomExtractFilesPaging?jtStartIndex=0&jtPageSize=100&jtSorting=ExtractFileID%20DESC&MonthOfSubmission=-1&YearOfSubmission=-1&FileTyp 200 application/json; charset=utf-8 104445 None 104445
+ExtractFile/ExtractFile?ExtractFileID=655 200 text/csv 7466590 attachment; filename=PAUCR0001_20261215_PCCD_SRS_034.txt 2000
+ExtractFile/ExtractFile?ExtractFileID=654 200 text/csv 76076 attachment; filename=PAUCR0001_20261215_PCCD_HateCrime_022.txt 2000
+ExtractFile/ExtractFile?ExtractFileID=653 200 text/csv 26791970 attachment; filename=PAUCR0001_20261215_PCCD_NIBRS_023.txt 2000
+ExtractFile/ExtractFile?ExtractFileID=648 200 text/csv 2723834 attachment; filename=PAUCR0001_20261201_PCCD_SRS_033.txt 2000
+Report/AgencySummaryReport 200 text/html; charset=utf-8 34595 None 34595
+AppScripts/Reports/ReportValidationHelper.js 200 application/x-javascript 47617 None 47617
+['/paucrspublic/AppScripts/Reports/ReportValidationHelper.js']
