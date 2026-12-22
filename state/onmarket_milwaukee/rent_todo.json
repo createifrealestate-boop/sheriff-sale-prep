@@ -1,0 +1,602 @@
+[
+{
+"zpid": "40420489",
+"query": "4143 N 26th STREET, Milwaukee, WI 53209",
+"flip_profit": 22563
+},
+{
+"zpid": "40405913",
+"query": "5233 N 38th STREET, Milwaukee, WI 53209",
+"flip_profit": 18448
+},
+{
+"zpid": "40399601",
+"query": "5657 N 58th STREET, Milwaukee, WI 53218",
+"flip_profit": 15657
+},
+{
+"zpid": "40400683",
+"query": "7320 W Silver Spring DRIVE, Milwaukee, WI 53218",
+"flip_profit": 12651
+},
+{
+"zpid": "40406337",
+"query": "5243 N Teutonia AVENUE, Milwaukee, WI 53209",
+"flip_profit": 7395
+},
+{
+"zpid": "40437076",
+"query": "1306 W Keefe AVENUE, Milwaukee, WI 53206",
+"flip_profit": 7089
+},
+{
+"zpid": "40403955",
+"query": "5335 N 68th STREET, Milwaukee, WI 53218",
+"flip_profit": 3508
+},
+{
+"zpid": "40430988",
+"query": "3544 N 23rd STREET, Milwaukee, WI 53206",
+"flip_profit": 2877
+},
+{
+"zpid": "40398271",
+"query": "6042 N 35th STREET, Milwaukee, WI 53209",
+"flip_profit": 1593
+},
+{
+"zpid": "40418131",
+"query": "4730 N 29th STREET, Milwaukee, WI 53209",
+"flip_profit": 1545
+},
+{
+"zpid": "40428871",
+"query": "3936 N 44th STREET, Milwaukee, WI 53216",
+"flip_profit": 1528
+},
+{
+"zpid": "40429146",
+"query": "3724 N 49th STREET, Milwaukee, WI 53216",
+"flip_profit": 754
+},
+{
+"zpid": "466878933",
+"query": "3825 W Hampton AVENUE #2847, Milwaukee, WI 53209",
+"flip_profit": -1208
+},
+{
+"zpid": "40431880",
+"query": "1982 W Melvina STREET, Milwaukee, WI 53206",
+"flip_profit": -1378
+},
+{
+"zpid": "40397519",
+"query": "8832 W Lynx AVENUE, Milwaukee, WI 53225",
+"flip_profit": -1856
+},
+{
+"zpid": "40418298",
+"query": "4657 N 29th STREET, Milwaukee, WI 53209",
+"flip_profit": -1910
+},
+{
+"zpid": "40461478",
+"query": "1929 N 49th STREET, Milwaukee, WI 53208",
+"flip_profit": -2160
+},
+{
+"zpid": "40429117",
+"query": "4729 W Medford AVENUE, Milwaukee, WI 53216",
+"flip_profit": -2922
+},
+{
+"zpid": "40398461",
+"query": "5791 N Teutonia AVENUE, Milwaukee, WI 53209",
+"flip_profit": -3980
+},
+{
+"zpid": "40399491",
+"query": "5800 W Carmen AVENUE, Milwaukee, WI 53218",
+"flip_profit": -3981
+},
+{
+"zpid": "40418466",
+"query": "4449 N Teutonia AVENUE, Milwaukee, WI 53209",
+"flip_profit": -4719
+},
+{
+"zpid": "443292556",
+"query": "3331 N 44th STREET #3331A, Milwaukee, WI 53216",
+"flip_profit": -5083
+},
+{
+"zpid": "40409419",
+"query": "5069 N 57th STREET, Milwaukee, WI 53218",
+"flip_profit": -5132
+},
+{
+"zpid": "40408030",
+"query": "2714 W Stark STREET, Milwaukee, WI 53209",
+"flip_profit": -5756
+},
+{
+"zpid": "40408432",
+"query": "5062 N 39th STREET, Milwaukee, WI 53209",
+"flip_profit": -5817
+},
+{
+"zpid": "40449024",
+"query": "2966 N 23rd STREET, Milwaukee, WI 53206",
+"flip_profit": -6644
+},
+{
+"zpid": "40418207",
+"query": "4754 N 31st STREET, Milwaukee, WI 53209",
+"flip_profit": -7706
+},
+{
+"zpid": "40411042",
+"query": "4858 N 71st STREET, Milwaukee, WI 53218",
+"flip_profit": -7851
+},
+{
+"zpid": "40495021",
+"query": "1507 W Dakota STREET, Milwaukee, WI 53215",
+"flip_profit": -8322
+},
+{
+"zpid": "40432450",
+"query": "620 W Melvina STREET, Milwaukee, WI 53212",
+"flip_profit": -9075
+},
+{
+"zpid": "40477465",
+"query": "1324 S 24th STREET, Milwaukee, WI 53204",
+"flip_profit": -9345
+},
+{
+"zpid": "40401557",
+"query": "5765 N 89th STREET, Milwaukee, WI 53225",
+"flip_profit": -9579
+},
+{
+"zpid": "40436455",
+"query": "3239 N 10th STREET, Milwaukee, WI 53206",
+"flip_profit": -10064
+},
+{
+"zpid": "40397566",
+"query": "8805 W Bender AVENUE, Milwaukee, WI 53225",
+"flip_profit": -10449
+},
+{
+"zpid": "40457820",
+"query": "2638 N 34th STREET, Milwaukee, WI 53210",
+"flip_profit": -10626
+},
+{
+"zpid": "40426913",
+"query": "3523 N 76th STREET, Milwaukee, WI 53222",
+"flip_profit": -11055
+},
+{
+"zpid": "40399323",
+"query": "5641 N 38th STREET, Milwaukee, WI 53209",
+"flip_profit": -11649
+},
+{
+"zpid": "40446382",
+"query": "2845 N 57th STREET, Milwaukee, WI 53210",
+"flip_profit": -12747
+},
+{
+"zpid": "40427504",
+"query": "7209 W Vienna COURT, Milwaukee, WI 53216",
+"flip_profit": -12868
+},
+{
+"zpid": "40399821",
+"query": "5800 N 63rd STREET, Milwaukee, WI 53218",
+"flip_profit": -13160
+},
+{
+"zpid": "40417970",
+"query": "4530 N 42nd STREET, Milwaukee, WI 53209",
+"flip_profit": -13215
+},
+{
+"zpid": "40430530",
+"query": "3930 N 24th PLACE, Milwaukee, WI 53206",
+"flip_profit": -15087
+},
+{
+"zpid": "40415844",
+"query": "4320 N 66th STREET, Milwaukee, WI 53216",
+"flip_profit": -15363
+},
+{
+"zpid": "464290979",
+"query": "5286 N 28th STREET #5288, Milwaukee, WI 53209",
+"flip_profit": -15370
+},
+{
+"zpid": "40435853",
+"query": "3111 N Julia STREET, Milwaukee, WI 53212",
+"flip_profit": -15716
+},
+{
+"zpid": "40431522",
+"query": "3749 N 14th STREET, Milwaukee, WI 53206",
+"flip_profit": -16311
+},
+{
+"zpid": "40404124",
+"query": "5229 N 64th STREET, Milwaukee, WI 53218",
+"flip_profit": -16563
+},
+{
+"zpid": "40415222",
+"query": "4519 N 66th STREET, Milwaukee, WI 53218",
+"flip_profit": -16935
+},
+{
+"zpid": "40437577",
+"query": "3226 N 27th STREET, Milwaukee, WI 53216",
+"flip_profit": -16948
+},
+{
+"zpid": "40467471",
+"query": "1239 N 32nd STREET, Milwaukee, WI 53208",
+"flip_profit": -16986
+},
+{
+"zpid": "40490067",
+"query": "2602 S 3rd STREET, Milwaukee, WI 53207",
+"flip_profit": -17441
+},
+{
+"zpid": "40411224",
+"query": "7722 W Kathryn AVENUE, Milwaukee, WI 53218",
+"flip_profit": -17469
+},
+{
+"zpid": "40456274",
+"query": "2338 N 7th STREET, Milwaukee, WI 53212",
+"flip_profit": -18021
+},
+{
+"zpid": "40403641",
+"query": "7519 W Sheridan AVENUE, Milwaukee, WI 53218",
+"flip_profit": -18114
+},
+{
+"zpid": "40409700",
+"query": "5062 N 54th STREET, Milwaukee, WI 53218",
+"flip_profit": -18147
+},
+{
+"zpid": "40404771",
+"query": "5426 N 60th STREET, Milwaukee, WI 53218",
+"flip_profit": -18327
+},
+{
+"zpid": "40438607",
+"query": "3210 N 41st STREET, Milwaukee, WI 53216",
+"flip_profit": -18403
+},
+{
+"zpid": "40435854",
+"query": "3115 N Julia STREET, Milwaukee, WI 53212",
+"flip_profit": -18740
+},
+{
+"zpid": "40435474",
+"query": "208 E Townsend STREET, Milwaukee, WI 53212",
+"flip_profit": -19046
+},
+{
+"zpid": "40421588",
+"query": "4244 N 42nd PLACE, Milwaukee, WI 53216",
+"flip_profit": -19569
+},
+{
+"zpid": "40490126",
+"query": "2479 S 5th PLACE, Milwaukee, WI 53207",
+"flip_profit": -20361
+},
+{
+"zpid": "40485174",
+"query": "2512 W Rogers STREET, Milwaukee, WI 53204",
+"flip_profit": -20433
+},
+{
+"zpid": "40449207",
+"query": "2311 W Burleigh STREET, Milwaukee, WI 53206",
+"flip_profit": -20937
+},
+{
+"zpid": "40427741",
+"query": "3733 N 60th STREET, Milwaukee, WI 53216",
+"flip_profit": -21055
+},
+{
+"zpid": "40405870",
+"query": "5326 N 38th STREET, Milwaukee, WI 53209",
+"flip_profit": -21207
+},
+{
+"zpid": "40408581",
+"query": "4202 W Hampton AVENUE, Milwaukee, WI 53209",
+"flip_profit": -22700
+},
+{
+"zpid": "40407044",
+"query": "4822 N 18th STREET, Milwaukee, WI 53209",
+"flip_profit": -22718
+},
+{
+"zpid": "40405815",
+"query": "5515 N 35th STREET, Milwaukee, WI 53209",
+"flip_profit": -23139
+},
+{
+"zpid": "2072190145",
+"query": "2649 N 47th STREET #2651, Milwaukee, WI 53210",
+"flip_profit": -23366
+},
+{
+"zpid": "40409521",
+"query": "5525 W Villard AVENUE, Milwaukee, WI 53218",
+"flip_profit": -23475
+},
+{
+"zpid": "40422533",
+"query": "4363 N 55th STREET, Milwaukee, WI 53216",
+"flip_profit": -23601
+},
+{
+"zpid": "40405685",
+"query": "5330 N 34th STREET, Milwaukee, WI 53209",
+"flip_profit": -24172
+},
+{
+"zpid": "467049297",
+"query": "3042 N Dr Lester Carter DRIVE, Milwaukee, WI 53206",
+"flip_profit": -24241
+},
+{
+"zpid": "40407886",
+"query": "5037 N 32nd STREET, Milwaukee, WI 53209",
+"flip_profit": -24284
+},
+{
+"zpid": "40429467",
+"query": "3956 N 41st STREET, Milwaukee, WI 53216",
+"flip_profit": -24374
+},
+{
+"zpid": "40408406",
+"query": "5062 N 38th STREET, Milwaukee, WI 53209",
+"flip_profit": -24482
+},
+{
+"zpid": "40416646",
+"query": "4702 N 49th STREET, Milwaukee, WI 53218",
+"flip_profit": -25220
+},
+{
+"zpid": "40405946",
+"query": "5368 N 39th STREET, Milwaukee, WI 53209",
+"flip_profit": -25581
+},
+{
+"zpid": "40416679",
+"query": "4560 N 49th STREET, Milwaukee, WI 53218",
+"flip_profit": -25995
+},
+{
+"zpid": "452852445",
+"query": "3646 N 20th STREET #3646A, Milwaukee, WI 53206",
+"flip_profit": -26373
+},
+{
+"zpid": "40435958",
+"query": "3257 N Richards STREET, Milwaukee, WI 53212",
+"flip_profit": -26637
+},
+{
+"zpid": "40450980",
+"query": "3046 N 2nd STREET, Milwaukee, WI 53212",
+"flip_profit": -26697
+},
+{
+"zpid": "40451749",
+"query": "3011 N Holton STREET, Milwaukee, WI 53212",
+"flip_profit": -27652
+},
+{
+"zpid": "40450862",
+"query": "1215 W Hadley STREET, Milwaukee, WI 53206",
+"flip_profit": -28028
+},
+{
+"zpid": "40406712",
+"query": "2038 W Neil Pl, Milwaukee, WI 53209",
+"flip_profit": -28194
+},
+{
+"zpid": "40473322",
+"query": "515 S 93rd STREET, Milwaukee, WI 53214",
+"flip_profit": -28334
+},
+{
+"zpid": "40436811",
+"query": "1326 W Burleigh STREET, Milwaukee, WI 53206",
+"flip_profit": -29944
+},
+{
+"zpid": "40438838",
+"query": "3451 N 36th STREET, Milwaukee, WI 53216",
+"flip_profit": -30619
+},
+{
+"zpid": "40408997",
+"query": "5076 N 47th STREET, Milwaukee, WI 53218",
+"flip_profit": -31250
+},
+{
+"zpid": "40399308",
+"query": "5681 N 42nd STREET, Milwaukee, WI 53209",
+"flip_profit": -31251
+},
+{
+"zpid": "40438699",
+"query": "4200 W Bonny PLACE, Milwaukee, WI 53216",
+"flip_profit": -31560
+},
+{
+"zpid": "40409965",
+"query": "5169 N 63rd STREET, Milwaukee, WI 53218",
+"flip_profit": -32835
+},
+{
+"zpid": "40405384",
+"query": "5238 N 49th STREET, Milwaukee, WI 53218",
+"flip_profit": -33032
+},
+{
+"zpid": "40418937",
+"query": "4557 N 26th STREET, Milwaukee, WI 53209",
+"flip_profit": -33123
+},
+{
+"zpid": "40512689",
+"query": "3708 S 89th STREET, Milwaukee, WI 53228",
+"flip_profit": -33212
+},
+{
+"zpid": "40455869",
+"query": "2563 N Hubbard STREET, Milwaukee, WI 53212",
+"flip_profit": -33753
+},
+{
+"zpid": "40408253",
+"query": "4852 N 37th STREET, Milwaukee, WI 53209",
+"flip_profit": -33789
+},
+{
+"zpid": "40421968",
+"query": "4276 N 48th STREET, Milwaukee, WI 53216",
+"flip_profit": -34005
+},
+{
+"zpid": "40399624",
+"query": "5625 N 57th STREET, Milwaukee, WI 53218",
+"flip_profit": -34239
+},
+{
+"zpid": "40422749",
+"query": "4100 N 62nd STREET, Milwaukee, WI 53216",
+"flip_profit": -34317
+},
+{
+"zpid": "40457695",
+"query": "2534 N 29th STREET, Milwaukee, WI 53210",
+"flip_profit": -35228
+},
+{
+"zpid": "40409386",
+"query": "4830 N 58th STREET, Milwaukee, WI 53218",
+"flip_profit": -35264
+},
+{
+"zpid": "40417281",
+"query": "4542 N 37th STREET, Milwaukee, WI 53209",
+"flip_profit": -35451
+},
+{
+"zpid": "40397951",
+"query": "3525 W Douglas AVENUE, Milwaukee, WI 53209",
+"flip_profit": -36308
+},
+{
+"zpid": "40451145",
+"query": "212 W Center STREET, Milwaukee, WI 53212",
+"flip_profit": -36614
+},
+{
+"zpid": "40451352",
+"query": "140 W Hadley STREET, Milwaukee, WI 53212",
+"flip_profit": -36993
+},
+{
+"zpid": "40462637",
+"query": "2048 N 35th STREET, Milwaukee, WI 53208",
+"flip_profit": -37002
+},
+{
+"zpid": "40406322",
+"query": "5175 N 27th STREET, Milwaukee, WI 53209",
+"flip_profit": -37845
+},
+{
+"zpid": "40416725",
+"query": "4661 N 49th STREET, Milwaukee, WI 53218",
+"flip_profit": -37893
+},
+{
+"zpid": "40447983",
+"query": "2873 N 41st STREET, Milwaukee, WI 53210",
+"flip_profit": -38025
+},
+{
+"zpid": "40490248",
+"query": "2328 S 6th STREET, Milwaukee, WI 53215",
+"flip_profit": -38307
+},
+{
+"zpid": "40422086",
+"query": "4113 N 47th STREET, Milwaukee, WI 53216",
+"flip_profit": -38919
+},
+{
+"zpid": "40398214",
+"query": "6184 N 39th STREET, Milwaukee, WI 53209",
+"flip_profit": -39044
+},
+{
+"zpid": "40432591",
+"query": "1225 W Capitol DRIVE, Milwaukee, WI 53206",
+"flip_profit": -39242
+},
+{
+"zpid": "40422959",
+"query": "4246 N 61st STREET, Milwaukee, WI 53216",
+"flip_profit": -39242
+},
+{
+"zpid": "467099144",
+"query": "1328 N 22nd STREET #1330, Milwaukee, WI 53205",
+"flip_profit": -39555
+},
+{
+"zpid": "40446898",
+"query": "2903 N 46th STREET, Milwaukee, WI 53210",
+"flip_profit": -39628
+},
+{
+"zpid": "2070402955",
+"query": "3113 N Palmer STREET #3115, Milwaukee, WI 53212",
+"flip_profit": -39641
+},
+{
+"zpid": "40420503",
+"query": "4064 N 24th STREET, Milwaukee, WI 53209",
+"flip_profit": -39926
+},
+{
+"zpid": "462628754",
+"query": "2754 N 49th STREET #2756, Milwaukee, WI 53210",
+"flip_profit": -39968
+}
+]
