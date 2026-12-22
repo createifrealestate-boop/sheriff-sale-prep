@@ -229,20 +229,20 @@
   {
    "class": "B",
    "order": 2,
-   "sales": 25,
-   "typical_sale_pct": 95.2,
-   "share_le90_pct": 28.0,
-   "share_le80_pct": 16.0,
-   "sale_pct_first_ask": 92.0
+   "sales": 34,
+   "typical_sale_pct": 96.9,
+   "share_le90_pct": 23.5,
+   "share_le80_pct": 14.7,
+   "sale_pct_first_ask": 92.2
   },
   {
    "class": "B-",
    "order": 3,
-   "sales": 60,
-   "typical_sale_pct": 98.3,
-   "share_le90_pct": 35.0,
-   "share_le80_pct": 18.3,
-   "sale_pct_first_ask": 93.4
+   "sales": 51,
+   "typical_sale_pct": 96.6,
+   "share_le90_pct": 39.2,
+   "share_le80_pct": 19.6,
+   "sale_pct_first_ask": 92.1
   },
   {
    "class": "C+",
@@ -265,20 +265,20 @@
   {
    "class": "C-",
    "order": 6,
-   "sales": 266,
-   "typical_sale_pct": 95.4,
-   "share_le90_pct": 30.8,
-   "share_le80_pct": 10.2,
-   "sale_pct_first_ask": 89.6
+   "sales": 265,
+   "typical_sale_pct": 95.5,
+   "share_le90_pct": 30.2,
+   "share_le80_pct": 9.8,
+   "sale_pct_first_ask": 90.0
   },
   {
    "class": "D",
    "order": 7,
-   "sales": 361,
-   "typical_sale_pct": 94.1,
-   "share_le90_pct": 34.6,
-   "share_le80_pct": 18.0,
-   "sale_pct_first_ask": 88.2
+   "sales": 362,
+   "typical_sale_pct": 94.0,
+   "share_le90_pct": 35.1,
+   "share_le80_pct": 18.2,
+   "sale_pct_first_ask": 88.0
   }
  ]
 }
