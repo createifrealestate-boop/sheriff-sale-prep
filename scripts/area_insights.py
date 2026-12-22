@@ -23,8 +23,8 @@ import county as CO, deal as D, broker_sweep as B, area_lookup as AL
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "state" / "areas"
-sys.path.insert(0, str(ROOT / "analysis" / "areas"))
-from crm_scores import SCHOOL  # noqa: E402
+# School scores 0-100 (scripts/school_scores.py, state test results) with the Niche grade
+SCHOOL = {r["name"]: (r["score"], r["niche_grade"]) for r in json.load(open(ROOT / "state/schools/scores.json"))["rows"]}
 
 # Safety scores: state/crime/scores.json (scripts/crime_scores.py, every 3 months; same numbers as the CRM's crime map)
 _crime = [r for r in json.load(open(ROOT / "state/crime/scores.json"))["rows"] if r["score"] is not None]

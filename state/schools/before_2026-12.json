@@ -1,0 +1,563 @@
+{
+ "note": "SchoolDistrictRanking in the CRM before the Dec 2026 rebuild: SchoolDigger 2025 rank score, 0-1 (score_is_estimated = guessed from the Niche grade).",
+ "rows": [
+  {
+   "school_district_name": "Greensburg Salem",
+   "ranking_score": 0.527,
+   "schooldigger_score": 0.527,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Peters Township",
+   "ranking_score": 0.987,
+   "schooldigger_score": 0.987,
+   "niche_grade": "A+",
+   "us_news_score": 100.0,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Norwin",
+   "ranking_score": 0.932,
+   "schooldigger_score": 0.932,
+   "niche_grade": "A-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "New Kensington-Arnold",
+   "ranking_score": 0.122,
+   "schooldigger_score": 0.122,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "South Side Area",
+   "ranking_score": 0.67,
+   "schooldigger_score": 0.67,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Yough",
+   "ranking_score": 0.605,
+   "schooldigger_score": 0.605,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Ambridge Area",
+   "ranking_score": 0.357,
+   "schooldigger_score": 0.357,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Aliquippa",
+   "ranking_score": 0.037,
+   "schooldigger_score": 0.037,
+   "niche_grade": "C-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Burrell",
+   "ranking_score": 0.336,
+   "schooldigger_score": 0.336,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Burgettstown Area",
+   "ranking_score": 0.491,
+   "schooldigger_score": 0.491,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Apollo-Ridge",
+   "ranking_score": 0.493,
+   "schooldigger_score": 0.493,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Franklin Regional",
+   "ranking_score": 0.898,
+   "schooldigger_score": 0.898,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Hempfield Area",
+   "ranking_score": 0.825,
+   "schooldigger_score": 0.825,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Jeannette City",
+   "ranking_score": 0.25,
+   "schooldigger_score": 0.25,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Hopewell Area",
+   "ranking_score": 0.573,
+   "schooldigger_score": 0.573,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Leechburg Area",
+   "ranking_score": 0.657,
+   "schooldigger_score": 0.657,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Kiski Area",
+   "ranking_score": 0.562,
+   "schooldigger_score": 0.562,
+   "niche_grade": "A-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Avella Area",
+   "ranking_score": 0.488,
+   "schooldigger_score": 0.488,
+   "niche_grade": "C+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Woodland Hills",
+   "ranking_score": 0.181,
+   "schooldigger_score": 0.181,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Wilkinsburg Borough",
+   "ranking_score": 0.293,
+   "schooldigger_score": 0.293,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "West Mifflin Area",
+   "ranking_score": 0.281,
+   "schooldigger_score": 0.281,
+   "niche_grade": "C+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "West Jefferson Hill",
+   "ranking_score": 0.918,
+   "schooldigger_score": 0.918,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "West Allegheny",
+   "ranking_score": 0.937,
+   "schooldigger_score": 0.937,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Upper St. Clair",
+   "ranking_score": 0.989,
+   "schooldigger_score": 0.989,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Sto-Rox",
+   "ranking_score": 0.194,
+   "schooldigger_score": 0.194,
+   "niche_grade": "C-",
+   "us_news_score": null,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "Steel Valley",
+   "ranking_score": 0.312,
+   "schooldigger_score": 0.312,
+   "niche_grade": "C+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "South Park",
+   "ranking_score": 0.671,
+   "schooldigger_score": 0.671,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "South Fayette Township",
+   "ranking_score": 0.973,
+   "schooldigger_score": 0.973,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "South Allegheny",
+   "ranking_score": 0.247,
+   "schooldigger_score": 0.247,
+   "niche_grade": "D+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Shaler Area",
+   "ranking_score": 0.693,
+   "schooldigger_score": 0.693,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "Riverview",
+   "ranking_score": 0.759,
+   "schooldigger_score": 0.759,
+   "niche_grade": "A-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Quaker Valley",
+   "ranking_score": 0.93,
+   "schooldigger_score": 0.93,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Plum Borough",
+   "ranking_score": 0.692,
+   "schooldigger_score": 0.692,
+   "niche_grade": "A-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Pine-Richland",
+   "ranking_score": 0.972,
+   "schooldigger_score": 0.972,
+   "niche_grade": null,
+   "us_news_score": 100.0,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "Penn Hills",
+   "ranking_score": 0.176,
+   "schooldigger_score": 0.176,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Penn-Trafford",
+   "ranking_score": 0.948,
+   "schooldigger_score": 0.948,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Northgate",
+   "ranking_score": 0.431,
+   "schooldigger_score": 0.431,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "North Hills",
+   "ranking_score": 0.812,
+   "schooldigger_score": 0.812,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "North Allegheny",
+   "ranking_score": 0.97,
+   "schooldigger_score": 0.97,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Mt. Lebanon",
+   "ranking_score": 0.956,
+   "schooldigger_score": 0.956,
+   "niche_grade": "A+",
+   "us_news_score": 100.0,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Moon Area",
+   "ranking_score": 0.877,
+   "schooldigger_score": 0.877,
+   "niche_grade": "A",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Montour",
+   "ranking_score": 0.904,
+   "schooldigger_score": 0.904,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "McKeesport Area",
+   "ranking_score": 0.129,
+   "schooldigger_score": 0.129,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Keystone Oaks",
+   "ranking_score": 0.827,
+   "schooldigger_score": 0.827,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Highlands",
+   "ranking_score": 0.427,
+   "schooldigger_score": 0.427,
+   "niche_grade": "C-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Hampton Township",
+   "ranking_score": 0.976,
+   "schooldigger_score": 0.976,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Gateway",
+   "ranking_score": 0.652,
+   "schooldigger_score": 0.652,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Fox Chapel Area",
+   "ranking_score": 0.977,
+   "schooldigger_score": 0.977,
+   "niche_grade": "A+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Fort Cherry",
+   "ranking_score": 0.695,
+   "schooldigger_score": 0.695,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Elizabeth Forward",
+   "ranking_score": 0.746,
+   "schooldigger_score": 0.746,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "East Allegheny",
+   "ranking_score": 0.247,
+   "schooldigger_score": 0.247,
+   "niche_grade": "D+",
+   "us_news_score": null,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "Deer Lakes",
+   "ranking_score": 0.622,
+   "schooldigger_score": 0.622,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Cornell",
+   "ranking_score": 0.261,
+   "schooldigger_score": 0.261,
+   "niche_grade": "C+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Clairton City",
+   "ranking_score": 0.117,
+   "schooldigger_score": 0.117,
+   "niche_grade": "C-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Pittsburgh Public Schools",
+   "ranking_score": 0.316,
+   "schooldigger_score": 0.316,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Chartiers Valley",
+   "ranking_score": 0.641,
+   "schooldigger_score": 0.641,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Carlynton",
+   "ranking_score": 0.487,
+   "schooldigger_score": 0.487,
+   "niche_grade": "B-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Brentwood Borough",
+   "ranking_score": 0.44,
+   "schooldigger_score": 0.44,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Bethel Park",
+   "ranking_score": 0.88,
+   "schooldigger_score": 0.88,
+   "niche_grade": "A-",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Baldwin-Whitehall",
+   "ranking_score": 0.551,
+   "schooldigger_score": 0.551,
+   "niche_grade": "B",
+   "us_news_score": null,
+   "score_is_estimated": true,
+   "notes": null
+  },
+  {
+   "school_district_name": "Avonworth",
+   "ranking_score": 0.843,
+   "schooldigger_score": 0.843,
+   "niche_grade": "B+",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  },
+  {
+   "school_district_name": "Allegheny Valley",
+   "ranking_score": 0.485,
+   "schooldigger_score": 0.485,
+   "niche_grade": "C",
+   "us_news_score": null,
+   "score_is_estimated": false,
+   "notes": null
+  }
+ ]
+}

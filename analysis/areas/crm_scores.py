@@ -1,4 +1,4 @@
-# CRIME_* below are the OLD safety scores (replaced Dec 22 2026 by state/crime/scores.json); only SCHOOL is still used by scripts/area_insights.py.
+# OLD scores, kept for reference: replaced Dec 22 2026 by state/crime/scores.json and state/schools/scores.json.
 # Copied from the CRM (Base44 NeighborhoodCrimeRanking / SchoolDistrictRanking), Dec 3 2026.
 # Crime: the user's safety score (100 - 0.8 person - 0.3 property - 0.2 society, per 1,000 people); Pittsburgh
 # neighborhoods from the 2024-25 police blotter, municipalities from PA UCR 2024 (est = Niche-grade fallback).
