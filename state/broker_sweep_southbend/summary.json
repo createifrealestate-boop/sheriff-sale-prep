@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-22",
+ "listings_tracked": 2205,
+ "active": 738,
+ "active_pending": 211,
+ "active_with_cuts": 0,
+ "active_read": 0,
+ "back_on_market_seen": 0,
+ "off_market": 0,
+ "sold_tracked": 1467,
+ "sold_with_history": 0,
+ "sold_all": {
+  "n": 0
+ },
+ "sold_by_price": {
+  "under $50k": {
+   "n": 0
+  },
+  "$50-100k": {
+   "n": 0
+  },
+  "$100-200k": {
+   "n": 0
+  },
+  "$200-350k": {
+   "n": 0
+  },
+  "$350k+": {
+   "n": 0
+  }
+ },
+ "sold_by_days": {
+  "under 30 days": {
+   "n": 0
+  },
+  "30-90 days": {
+   "n": 0
+  },
+  "90-180 days": {
+   "n": 0
+  },
+  "180+ days": {
+   "n": 0
+  }
+ },
+ "sold_by_cuts": {
+  "no cuts": {
+   "n": 0
+  },
+  "1 cut": {
+   "n": 0
+  },
+  "2+ cuts": {
+   "n": 0
+  }
+ }
+}
