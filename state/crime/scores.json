@@ -1,0 +1,2199 @@
+{
+ "end": "2026-09-30",
+ "windows": [
+  [
+   "2025-10-01",
+   "2026-09-30"
+  ],
+  [
+   "2024-10-01",
+   "2025-09-30"
+  ],
+  [
+   "2024-01-01",
+   "2024-09-30"
+  ]
+ ],
+ "weights": [
+  0.5,
+  0.3,
+  0.2
+ ],
+ "built": "2026-12-22",
+ "big_moves": [],
+ "rows": [
+  {
+   "name": "Fineview",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1140,
+   "estimated": false,
+   "windows": [
+    63.6,
+    55.61,
+    59.18
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 60.32,
+   "rank": 50
+  },
+  {
+   "name": "South Side Flats",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 7467,
+   "estimated": false,
+   "windows": [
+    7.62,
+    15.03,
+    17.88
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 11.89,
+   "rank": 79
+  },
+  {
+   "name": "Elliott",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2193,
+   "estimated": false,
+   "windows": [
+    65.89,
+    51.3,
+    62.37
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 60.81,
+   "rank": 48
+  },
+  {
+   "name": "Terrace Village",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2320,
+   "estimated": false,
+   "windows": [
+    58.45,
+    55.0,
+    52.53
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 56.23,
+   "rank": 54
+  },
+  {
+   "name": "Regent Square",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 971,
+   "estimated": false,
+   "windows": [
+    86.2,
+    85.79,
+    86.41
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 86.12,
+   "rank": 11
+  },
+  {
+   "name": "Upper Lawrenceville",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2394,
+   "estimated": false,
+   "windows": [
+    78.78,
+    79.24,
+    80.4
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 79.24,
+   "rank": 25
+  },
+  {
+   "name": "Perry South",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3765,
+   "estimated": false,
+   "windows": [
+    56.84,
+    50.57,
+    62.89
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 56.17,
+   "rank": 55
+  },
+  {
+   "name": "Swisshelm Park",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1339,
+   "estimated": false,
+   "windows": [
+    93.65,
+    95.07,
+    89.44
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 93.24,
+   "rank": 2
+  },
+  {
+   "name": "Strip District",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1845,
+   "estimated": false,
+   "windows": [
+    25.53,
+    41.68,
+    52.38
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 35.74,
+   "rank": 71
+  },
+  {
+   "name": "Squirrel Hill South",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 15317,
+   "estimated": false,
+   "windows": [
+    87.02,
+    86.6,
+    83.52
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 86.2,
+   "rank": 10
+  },
+  {
+   "name": "Spring Garden",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 786,
+   "estimated": false,
+   "windows": [
+    50.25,
+    53.44,
+    74.55
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 56.07,
+   "rank": 57
+  },
+  {
+   "name": "Windgap",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1344,
+   "estimated": false,
+   "windows": [
+    87.35,
+    76.79,
+    77.38
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 82.19,
+   "rank": 19
+  },
+  {
+   "name": "West Oakland",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2534,
+   "estimated": false,
+   "windows": [
+    75.45,
+    76.6,
+    80.43
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 76.79,
+   "rank": 33
+  },
+  {
+   "name": "Summer Hill",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 998,
+   "estimated": false,
+   "windows": [
+    90.08,
+    85.27,
+    87.71
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 88.16,
+   "rank": 8
+  },
+  {
+   "name": "Shadyside",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 15317,
+   "estimated": false,
+   "windows": [
+    77.03,
+    77.55,
+    78.4
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 77.46,
+   "rank": 31
+  },
+  {
+   "name": "Chateau",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 19,
+   "estimated": false,
+   "windows": [
+    -4652.63,
+    -4605.26,
+    -3759.65
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Not scored: only 19 residents, so a per-person rate means nothing.",
+   "score": null
+  },
+  {
+   "name": "St. Clair",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 183,
+   "estimated": false,
+   "windows": [
+    59.02,
+    83.06,
+    54.1
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (183 residents): a few incidents move this score a lot.",
+   "score": 65.25,
+   "rank": 44
+  },
+  {
+   "name": "Beechview",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 7596,
+   "estimated": false,
+   "windows": [
+    78.37,
+    78.99,
+    78.43
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 78.57,
+   "rank": 28
+  },
+  {
+   "name": "Stanton Heights",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 4427,
+   "estimated": false,
+   "windows": [
+    92.05,
+    90.02,
+    89.85
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 91.0,
+   "rank": 4
+  },
+  {
+   "name": "Sheraden",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 5147,
+   "estimated": false,
+   "windows": [
+    57.59,
+    53.35,
+    58.09
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 56.42,
+   "rank": 53
+  },
+  {
+   "name": "Spring Hill-City View",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2364,
+   "estimated": false,
+   "windows": [
+    49.45,
+    51.78,
+    55.39
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 51.34,
+   "rank": 58
+  },
+  {
+   "name": "California-Kirkbride",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 709,
+   "estimated": false,
+   "windows": [
+    -2.26,
+    -33.43,
+    -7.76
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": -12.71,
+   "rank": 83
+  },
+  {
+   "name": "Mt. Oliver",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 443,
+   "estimated": false,
+   "windows": [
+    42.44,
+    49.66,
+    51.54
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (443 residents): a few incidents move this score a lot.",
+   "score": 46.43,
+   "rank": 62
+  },
+  {
+   "name": "South Shore",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 29,
+   "estimated": false,
+   "windows": [
+    -817.24,
+    -796.55,
+    -796.55
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Not scored: only 29 residents, so a per-person rate means nothing.",
+   "score": null
+  },
+  {
+   "name": "Troy Hill",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2645,
+   "estimated": false,
+   "windows": [
+    62.19,
+    63.82,
+    71.57
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 64.56,
+   "rank": 46
+  },
+  {
+   "name": "Ridgemont",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 390,
+   "estimated": false,
+   "windows": [
+    94.62,
+    87.95,
+    87.69
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (390 residents): a few incidents move this score a lot.",
+   "score": 91.23,
+   "rank": 3
+  },
+  {
+   "name": "Upper Hill",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1723,
+   "estimated": false,
+   "windows": [
+    73.53,
+    69.59,
+    69.97
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 71.64,
+   "rank": 38
+  },
+  {
+   "name": "South Oakland",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3329,
+   "estimated": false,
+   "windows": [
+    69.66,
+    71.07,
+    74.05
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 70.96,
+   "rank": 39
+  },
+  {
+   "name": "Crawford-Roberts",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2293,
+   "estimated": false,
+   "windows": [
+    19.32,
+    18.05,
+    27.32
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 20.54,
+   "rank": 75
+  },
+  {
+   "name": "Hazelwood",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3889,
+   "estimated": false,
+   "windows": [
+    33.04,
+    43.89,
+    57.69
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 41.23,
+   "rank": 68
+  },
+  {
+   "name": "Point Breeze",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 5348,
+   "estimated": false,
+   "windows": [
+    86.03,
+    86.14,
+    84.99
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 85.86,
+   "rank": 12
+  },
+  {
+   "name": "Esplen",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 322,
+   "estimated": false,
+   "windows": [
+    10.56,
+    54.66,
+    56.94
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (322 residents): a few incidents move this score a lot.",
+   "score": 33.06,
+   "rank": 72
+  },
+  {
+   "name": "West End",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 205,
+   "estimated": false,
+   "windows": [
+    -77.07,
+    -52.68,
+    31.71
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (205 residents): a few incidents move this score a lot.",
+   "score": -48.0,
+   "rank": 85
+  },
+  {
+   "name": "Central Lawrenceville",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 4720,
+   "estimated": false,
+   "windows": [
+    80.02,
+    75.74,
+    77.68
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 78.27,
+   "rank": 29
+  },
+  {
+   "name": "East Hills",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2892,
+   "estimated": false,
+   "windows": [
+    48.24,
+    35.44,
+    44.58
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 43.67,
+   "rank": 65
+  },
+  {
+   "name": "Mount Washington",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 8710,
+   "estimated": false,
+   "windows": [
+    72.37,
+    74.91,
+    71.76
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 73.01,
+   "rank": 36
+  },
+  {
+   "name": "Banksville",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 4127,
+   "estimated": false,
+   "windows": [
+    87.86,
+    83.79,
+    82.81
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 85.63,
+   "rank": 13
+  },
+  {
+   "name": "Bloomfield",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 8665,
+   "estimated": false,
+   "windows": [
+    73.34,
+    71.66,
+    70.38
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 72.24,
+   "rank": 37
+  },
+  {
+   "name": "Carrick",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 10290,
+   "estimated": false,
+   "windows": [
+    59.42,
+    57.75,
+    58.19
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 58.67,
+   "rank": 51
+  },
+  {
+   "name": "Chartiers City",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 492,
+   "estimated": false,
+   "windows": [
+    72.97,
+    88.82,
+    75.34
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (492 residents): a few incidents move this score a lot.",
+   "score": 78.2,
+   "rank": 30
+  },
+  {
+   "name": "Arlington",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2040,
+   "estimated": false,
+   "windows": [
+    34.17,
+    52.89,
+    58.04
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Includes Arlington Heights (the census reports them together).",
+   "score": 44.56,
+   "rank": 64
+  },
+  {
+   "name": "South Side Slopes",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 4327,
+   "estimated": false,
+   "windows": [
+    62.77,
+    69.01,
+    74.24
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 66.93,
+   "rank": 43
+  },
+  {
+   "name": "Brighton Heights",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 7105,
+   "estimated": false,
+   "windows": [
+    80.28,
+    81.08,
+    75.29
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 79.52,
+   "rank": 24
+  },
+  {
+   "name": "Central Oakland",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 5835,
+   "estimated": false,
+   "windows": [
+    76.32,
+    76.11,
+    75.8
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 76.15,
+   "rank": 34
+  },
+  {
+   "name": "Allegheny Center",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1419,
+   "estimated": false,
+   "windows": [
+    47.5,
+    42.28,
+    51.7
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 46.77,
+   "rank": 61
+  },
+  {
+   "name": "East Allegheny",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1903,
+   "estimated": false,
+   "windows": [
+    -28.64,
+    -48.66,
+    -29.83
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": -34.88,
+   "rank": 84
+  },
+  {
+   "name": "Central Business District",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 5477,
+   "estimated": false,
+   "windows": [
+    -137.48,
+    -101.33,
+    -84.8
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": -116.1,
+   "rank": 86
+  },
+  {
+   "name": "Homewood West",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 642,
+   "estimated": false,
+   "windows": [
+    -10.28,
+    25.08,
+    9.45
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 4.27,
+   "rank": 82
+  },
+  {
+   "name": "Friendship",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1963,
+   "estimated": false,
+   "windows": [
+    82.99,
+    78.3,
+    79.83
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 80.95,
+   "rank": 21
+  },
+  {
+   "name": "Overbrook",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3483,
+   "estimated": false,
+   "windows": [
+    78.01,
+    83.06,
+    79.56
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 79.83,
+   "rank": 23
+  },
+  {
+   "name": "Polish Hill",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1201,
+   "estimated": false,
+   "windows": [
+    69.19,
+    78.27,
+    79.13
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 73.9,
+   "rank": 35
+  },
+  {
+   "name": "Central Northside",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2972,
+   "estimated": false,
+   "windows": [
+    59.72,
+    57.37,
+    52.62
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 57.6,
+   "rank": 52
+  },
+  {
+   "name": "New Homestead",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 917,
+   "estimated": false,
+   "windows": [
+    92.04,
+    91.49,
+    86.33
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 90.73,
+   "rank": 5
+  },
+  {
+   "name": "Highland Park",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 6235,
+   "estimated": false,
+   "windows": [
+    81.32,
+    86.22,
+    85.24
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 83.57,
+   "rank": 17
+  },
+  {
+   "name": "Marshall-Shadeland",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 4046,
+   "estimated": false,
+   "windows": [
+    52.08,
+    48.2,
+    53.17
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 51.13,
+   "rank": 59
+  },
+  {
+   "name": "Manchester",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2031,
+   "estimated": false,
+   "windows": [
+    64.06,
+    62.04,
+    65.93
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 63.83,
+   "rank": 47
+  },
+  {
+   "name": "Crafton Heights",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3999,
+   "estimated": false,
+   "windows": [
+    70.82,
+    69.47,
+    71.76
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 70.6,
+   "rank": 40
+  },
+  {
+   "name": "Allegheny West",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 540,
+   "estimated": false,
+   "windows": [
+    54.81,
+    61.3,
+    74.81
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 60.76,
+   "rank": 49
+  },
+  {
+   "name": "Bon Air",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 759,
+   "estimated": false,
+   "windows": [
+    60.87,
+    76.42,
+    56.08
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 64.58,
+   "rank": 45
+  },
+  {
+   "name": "Allentown",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2305,
+   "estimated": false,
+   "windows": [
+    10.76,
+    16.62,
+    17.34
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 13.83,
+   "rank": 77
+  },
+  {
+   "name": "North Shore",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 301,
+   "estimated": false,
+   "windows": [
+    -515.28,
+    -521.59,
+    -414.29
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (301 residents): a few incidents move this score a lot.",
+   "score": -496.98,
+   "rank": 87
+  },
+  {
+   "name": "East Carnegie",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 491,
+   "estimated": false,
+   "windows": [
+    85.34,
+    63.54,
+    76.37
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (491 residents): a few incidents move this score a lot.",
+   "score": 77.01,
+   "rank": 32
+  },
+  {
+   "name": "Greenfield",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 7261,
+   "estimated": false,
+   "windows": [
+    85.92,
+    83.5,
+    86.21
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 85.25,
+   "rank": 15
+  },
+  {
+   "name": "Beltzhoover",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1604,
+   "estimated": false,
+   "windows": [
+    46.45,
+    55.8,
+    51.54
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 50.27,
+   "rank": 60
+  },
+  {
+   "name": "Hays",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 321,
+   "estimated": false,
+   "windows": [
+    31.15,
+    47.04,
+    36.03
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": "Small area (321 residents): a few incidents move this score a lot.",
+   "score": 36.9,
+   "rank": 70
+  },
+  {
+   "name": "Brookline",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 13063,
+   "estimated": false,
+   "windows": [
+    81.01,
+    83.46,
+    82.06
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 81.95,
+   "rank": 20
+  },
+  {
+   "name": "Fairywood",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1092,
+   "estimated": false,
+   "windows": [
+    88.0,
+    76.37,
+    76.92
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 82.3,
+   "rank": 18
+  },
+  {
+   "name": "Bluff",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 5882,
+   "estimated": false,
+   "windows": [
+    63.84,
+    69.69,
+    73.03
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 67.43,
+   "rank": 41
+  },
+  {
+   "name": "Lincoln-Lemington-Belmar",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3636,
+   "estimated": false,
+   "windows": [
+    41.17,
+    45.79,
+    42.06
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 42.74,
+   "rank": 66
+  },
+  {
+   "name": "Larimer",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1545,
+   "estimated": false,
+   "windows": [
+    14.43,
+    31.39,
+    9.56
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 18.55,
+   "rank": 76
+  },
+  {
+   "name": "Lower Lawrenceville",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2641,
+   "estimated": false,
+   "windows": [
+    77.39,
+    80.99,
+    78.95
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 78.78,
+   "rank": 27
+  },
+  {
+   "name": "Homewood North",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2617,
+   "estimated": false,
+   "windows": [
+    31.1,
+    26.86,
+    27.96
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 29.2,
+   "rank": 73
+  },
+  {
+   "name": "Northview Heights",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1769,
+   "estimated": false,
+   "windows": [
+    47.88,
+    38.61,
+    46.34
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 44.79,
+   "rank": 63
+  },
+  {
+   "name": "Perry North",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3758,
+   "estimated": false,
+   "windows": [
+    80.55,
+    79.4,
+    73.92
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 78.88,
+   "rank": 26
+  },
+  {
+   "name": "Lincoln Place",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3155,
+   "estimated": false,
+   "windows": [
+    85.67,
+    83.8,
+    87.32
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 85.44,
+   "rank": 14
+  },
+  {
+   "name": "Morningside",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3252,
+   "estimated": false,
+   "windows": [
+    89.61,
+    90.04,
+    87.25
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 89.26,
+   "rank": 6
+  },
+  {
+   "name": "Westwood",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3332,
+   "estimated": false,
+   "windows": [
+    89.29,
+    88.51,
+    86.79
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 88.55,
+   "rank": 7
+  },
+  {
+   "name": "East Liberty",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 6187,
+   "estimated": false,
+   "windows": [
+    38.97,
+    40.92,
+    49.83
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 41.73,
+   "rank": 67
+  },
+  {
+   "name": "Glen Hazel",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 659,
+   "estimated": false,
+   "windows": [
+    25.8,
+    56.75,
+    50.23
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 39.97,
+   "rank": 69
+  },
+  {
+   "name": "Duquesne Heights",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2397,
+   "estimated": false,
+   "windows": [
+    81.85,
+    89.19,
+    84.04
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 84.49,
+   "rank": 16
+  },
+  {
+   "name": "North Oakland",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 10691,
+   "estimated": false,
+   "windows": [
+    84.0,
+    89.11,
+    89.22
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 86.58,
+   "rank": 9
+  },
+  {
+   "name": "Oakwood",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1025,
+   "estimated": false,
+   "windows": [
+    77.37,
+    80.88,
+    85.95
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 80.14,
+   "rank": 22
+  },
+  {
+   "name": "Middle Hill",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1757,
+   "estimated": false,
+   "windows": [
+    -2.45,
+    12.07,
+    18.88
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 6.17,
+   "rank": 81
+  },
+  {
+   "name": "Homewood South",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 2260,
+   "estimated": false,
+   "windows": [
+    16.19,
+    9.51,
+    1.3
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 11.21,
+   "rank": 80
+  },
+  {
+   "name": "Knoxville",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3493,
+   "estimated": false,
+   "windows": [
+    26.74,
+    24.05,
+    21.25
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 24.83,
+   "rank": 74
+  },
+  {
+   "name": "Bedford Dwellings",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1386,
+   "estimated": false,
+   "windows": [
+    15.66,
+    4.76,
+    18.81
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 13.02,
+   "rank": 78
+  },
+  {
+   "name": "Garfield",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 3643,
+   "estimated": false,
+   "windows": [
+    66.46,
+    69.31,
+    65.78
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 67.18,
+   "rank": 42
+  },
+  {
+   "name": "Squirrel Hill North",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 11879,
+   "estimated": false,
+   "windows": [
+    93.93,
+    93.36,
+    92.85
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 93.54,
+   "rank": 1
+  },
+  {
+   "name": "Point Breeze North",
+   "location_type": "Pittsburgh Neighborhood",
+   "population": 1988,
+   "estimated": false,
+   "windows": [
+    53.37,
+    61.47,
+    54.93
+   ],
+   "source": "Pittsburgh police incidents (WPRDC), Jan 2024 - Sep 2026, newest 12 months count half",
+   "notes": null,
+   "score": 56.11,
+   "rank": 56
+  },
+  {
+   "name": "Mount Oliver",
+   "location_type": "Municipality",
+   "population": 3221,
+   "windows": [
+    46.08,
+    55.06,
+    30.75
+   ],
+   "months_reported": [
+    11,
+    11,
+    8
+   ],
+   "in_crm": true,
+   "score": 45.71,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 11 of 12, 11 of 12, 8 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Glassport",
+   "location_type": "Municipality",
+   "population": 4248,
+   "windows": [
+    70.41,
+    74.93,
+    67.98
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 71.28,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "White Oak",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 80,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "North Versailles",
+   "location_type": "Municipality",
+   "population": 9587,
+   "windows": [
+    80.52,
+    80.71,
+    85.93
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 81.66,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Wilkins Township",
+   "location_type": "Municipality",
+   "population": 6050,
+   "windows": [
+    81.88,
+    76.74,
+    null
+   ],
+   "months_reported": [
+    12,
+    7,
+    0
+   ],
+   "in_crm": true,
+   "score": 79.95,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 7 of 12, 0 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Churchill",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 83,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Forest Hills",
+   "location_type": "Municipality",
+   "population": 6825,
+   "windows": [
+    86.33,
+    86.93,
+    88.81
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 87.01,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Braddock Hills",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Millvale",
+   "location_type": "Municipality",
+   "population": 3212,
+   "windows": [
+    85.31,
+    89.49,
+    null
+   ],
+   "months_reported": [
+    12,
+    7,
+    1
+   ],
+   "in_crm": true,
+   "score": 86.87,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 7 of 12, 1 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "McKees Rocks",
+   "location_type": "Municipality",
+   "population": 5626,
+   "windows": [
+    55.12,
+    50.57,
+    44.71
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 51.67,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Ingram",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 83,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Crafton",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 83,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Green Tree",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 83,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Pleasant Hills",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 90,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Baldwin Township",
+   "location_type": "Municipality",
+   "population": 1896,
+   "windows": [
+    88.13,
+    86.92,
+    null
+   ],
+   "months_reported": [
+    12,
+    12,
+    2
+   ],
+   "in_crm": true,
+   "score": 87.68,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 12 of 12, 2 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Baldwin Borough",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Brentwood",
+   "location_type": "Municipality",
+   "population": 9588,
+   "windows": [
+    83.68,
+    84.34,
+    82.37
+   ],
+   "months_reported": [
+    12,
+    9,
+    9
+   ],
+   "in_crm": true,
+   "score": 83.61,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 9 of 12, 9 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Duquesne",
+   "location_type": "Municipality",
+   "population": 5016,
+   "windows": [
+    57.56,
+    62.12,
+    56.88
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 58.79,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Munhall",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 80,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Braddock",
+   "location_type": "Municipality",
+   "population": 7732,
+   "windows": [
+    74.17,
+    60.98,
+    null
+   ],
+   "months_reported": [
+    10,
+    12,
+    1
+   ],
+   "in_crm": true,
+   "score": 69.23,
+   "estimated": false,
+   "notes": "Eastern Regional Mon Valley Police reports its towns together, so they share this score. Months reported, newest 12 first: 10 of 12, 12 of 12, 1 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Wilkinsburg",
+   "location_type": "Municipality",
+   "population": 13646,
+   "windows": [
+    70.06,
+    69.67,
+    70.02
+   ],
+   "months_reported": [
+    11,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 69.94,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 11 of 12, 12 of 12, 9 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Swissvale",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 70,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade, converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Homestead",
+   "location_type": "Municipality",
+   "population": 2844,
+   "windows": [
+    26.41,
+    23.63,
+    25.79
+   ],
+   "months_reported": [
+    12,
+    12,
+    8
+   ],
+   "in_crm": true,
+   "score": 25.45,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 12 of 12, 8 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "West Mifflin",
+   "location_type": "Municipality",
+   "population": 18705,
+   "windows": [
+    73.41,
+    70.86,
+    66.93
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 71.35,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Monroeville",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 77.0,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade (C+), converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Penn Hills",
+   "location_type": "Municipality",
+   "population": 39203,
+   "windows": [
+    80.38,
+    80.49,
+    77.57
+   ],
+   "months_reported": [
+    12,
+    11,
+    9
+   ],
+   "in_crm": true,
+   "score": 79.85,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 11 of 12, 9 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Avalon",
+   "location_type": "Municipality",
+   "population": 4532,
+   "windows": [
+    85.03,
+    77.41,
+    null
+   ],
+   "months_reported": [
+    11,
+    9,
+    0
+   ],
+   "in_crm": true,
+   "score": 82.17,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 11 of 12, 9 of 12, 0 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Bethel Park",
+   "location_type": "Municipality",
+   "population": 32034,
+   "windows": [
+    94.05,
+    null,
+    null
+   ],
+   "months_reported": [
+    12,
+    2,
+    0
+   ],
+   "in_crm": true,
+   "score": 94.05,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 2 of 12, 0 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Bellevue",
+   "location_type": "Municipality",
+   "population": 7902,
+   "windows": [
+    85.84,
+    88.03,
+    87.45
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 86.82,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Whitaker",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": true,
+   "score": 90.0,
+   "estimated": true,
+   "source": "Niche.com Crime & Safety grade (A-), converted to approximate score",
+   "notes": "Police department doesn't report to the state system; estimate kept."
+  },
+  {
+   "name": "Mount Lebanon",
+   "location_type": "Municipality",
+   "population": 32585,
+   "windows": [
+    92.23,
+    91.88,
+    92.92
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": true,
+   "score": 92.26,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Whitehall",
+   "location_type": "Municipality",
+   "population": 14475,
+   "windows": [
+    95.18,
+    93.54,
+    91.27
+   ],
+   "months_reported": [
+    12,
+    12,
+    7
+   ],
+   "in_crm": true,
+   "score": 93.91,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 12 of 12, 7 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "McKeesport",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Pitcairn",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Turtle Creek",
+   "location_type": "Municipality",
+   "population": 4870,
+   "windows": [
+    81.33,
+    78.11,
+    null
+   ],
+   "months_reported": [
+    12,
+    7,
+    0
+   ],
+   "in_crm": false,
+   "score": 80.12,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 12 of 12, 7 of 12, 0 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Edgewood",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Castle Shannon",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Dormont",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Verona",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  },
+  {
+   "name": "Aspinwall",
+   "location_type": "Municipality",
+   "population": 2772,
+   "windows": [
+    95.2,
+    95.38,
+    93.03
+   ],
+   "months_reported": [
+    12,
+    12,
+    9
+   ],
+   "in_crm": false,
+   "score": 94.82,
+   "estimated": false,
+   "notes": null,
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "Sharpsburg",
+   "location_type": "Municipality",
+   "population": 3025,
+   "windows": [
+    85.19,
+    76.76,
+    82.2
+   ],
+   "months_reported": [
+    9,
+    12,
+    8
+   ],
+   "in_crm": false,
+   "score": 82.06,
+   "estimated": false,
+   "notes": "Months reported, newest 12 first: 9 of 12, 12 of 12, 8 of 9; yearly rates use only those months.",
+   "source": "PA UCR Offense and Arrest Summary Report, Jan 2024 - Sep 2026, newest 12 months count half"
+  },
+  {
+   "name": "West Homestead",
+   "location_type": "Municipality",
+   "population": null,
+   "windows": [
+    null,
+    null,
+    null
+   ],
+   "months_reported": [
+    0,
+    0,
+    0
+   ],
+   "in_crm": false,
+   "score": null,
+   "estimated": false,
+   "source": "No data",
+   "notes": "Police department doesn't report to the state system."
+  }
+ ]
+}

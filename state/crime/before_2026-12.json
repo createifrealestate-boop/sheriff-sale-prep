@@ -1,0 +1,973 @@
+{
+ "note": "Safety scores in the CRM before the Dec 2026 rebuild (NeighborhoodCrimeRanking). City scores counted Jan 2024-Apr 2026 (28 months) as one year; suburbs = PA UCR 2024 or a Niche grade.",
+ "rows": [
+  {
+   "neighborhood_name": "Mount Oliver",
+   "crime_ranking_score": 46.69,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Glassport",
+   "crime_ranking_score": 71.33,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "White Oak",
+   "crime_ranking_score": 80,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "North Versailles",
+   "crime_ranking_score": 84.67,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Wilkins Township",
+   "crime_ranking_score": 83,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Churchill",
+   "crime_ranking_score": 83,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Forest Hills",
+   "crime_ranking_score": 87.06,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Braddock Hills",
+   "crime_ranking_score": null,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "Pending"
+  },
+  {
+   "neighborhood_name": "Millvale",
+   "crime_ranking_score": 87,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "McKees Rocks",
+   "crime_ranking_score": 46.18,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Ingram",
+   "crime_ranking_score": 83,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Crafton",
+   "crime_ranking_score": 83,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Green Tree",
+   "crime_ranking_score": 83,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Pleasant Hills",
+   "crime_ranking_score": 90,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Baldwin Township",
+   "crime_ranking_score": 97.31,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Baldwin Borough",
+   "crime_ranking_score": null,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "Pending"
+  },
+  {
+   "neighborhood_name": "Brentwood",
+   "crime_ranking_score": 82.51,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Duquesne",
+   "crime_ranking_score": 59.75,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Munhall",
+   "crime_ranking_score": 80,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Braddock",
+   "crime_ranking_score": 77,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Wilkinsburg",
+   "crime_ranking_score": 70.92,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Swissvale",
+   "crime_ranking_score": 70,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade, converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Homestead",
+   "crime_ranking_score": 15.75,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "West Mifflin",
+   "crime_ranking_score": 66.14,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Monroeville",
+   "crime_ranking_score": 77.0,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade (C+), converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Penn Hills",
+   "crime_ranking_score": 78.89,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Avalon",
+   "crime_ranking_score": 83.0,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade (B), converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Bethel Park",
+   "crime_ranking_score": 83.0,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade (B), converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Bellevue",
+   "crime_ranking_score": 88.36,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Whitaker",
+   "crime_ranking_score": 90.0,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": true,
+   "data_source": "Niche.com Crime & Safety grade (A-), converted to approximate score"
+  },
+  {
+   "neighborhood_name": "Mount Lebanon",
+   "crime_ranking_score": 93.02,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Whitehall",
+   "crime_ranking_score": 93.22,
+   "rank": null,
+   "location_type": "Municipality",
+   "score_is_estimated": false,
+   "data_source": "PA UCR Offense and Arrest Summary Report, 2024"
+  },
+  {
+   "neighborhood_name": "Fineview",
+   "crime_ranking_score": 5.96,
+   "rank": 51.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "South Side Flats",
+   "crime_ranking_score": -98.71,
+   "rank": 79.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Elliott",
+   "crime_ranking_score": 8.25,
+   "rank": 50.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Terrace Village",
+   "crime_ranking_score": -3.32,
+   "rank": 57.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Regent Square",
+   "crime_ranking_score": 70.44,
+   "rank": 9.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Upper Lawrenceville",
+   "crime_ranking_score": 54.43,
+   "rank": 22.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Perry South",
+   "crime_ranking_score": -3.13,
+   "rank": 56.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Swisshelm Park",
+   "crime_ranking_score": 82.6,
+   "rank": 2.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Strip District",
+   "crime_ranking_score": -37.72,
+   "rank": 71.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Squirrel Hill South",
+   "crime_ranking_score": 68.35,
+   "rank": 13.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Spring Garden",
+   "crime_ranking_score": 18.07,
+   "rank": 47.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Windgap",
+   "crime_ranking_score": 52.9,
+   "rank": 25.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "West Oakland",
+   "crime_ranking_score": 44.04,
+   "rank": 34.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Summer Hill",
+   "crime_ranking_score": 70.24,
+   "rank": 10.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Shadyside",
+   "crime_ranking_score": 49.21,
+   "rank": 30.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Chateau",
+   "crime_ranking_score": -10578.95,
+   "rank": 89.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "St. Clair",
+   "crime_ranking_score": 21.86,
+   "rank": 45.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Beechview",
+   "crime_ranking_score": 50.49,
+   "rank": 29.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Stanton Heights",
+   "crime_ranking_score": 77.34,
+   "rank": 3.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Sheraden",
+   "crime_ranking_score": -0.72,
+   "rank": 54.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Spring Hill-City View",
+   "crime_ranking_score": -13.03,
+   "rank": 61.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "California-Kirkbride",
+   "crime_ranking_score": -162.62,
+   "rank": 83.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Mt. Oliver",
+   "crime_ranking_score": -28.44,
+   "rank": 66.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "South Shore",
+   "crime_ranking_score": -1872.41,
+   "rank": 88.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Troy Hill",
+   "crime_ranking_score": 21.78,
+   "rank": 46.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Ridgemont",
+   "crime_ranking_score": 77.18,
+   "rank": 4.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Upper Hill",
+   "crime_ranking_score": 32.97,
+   "rank": 39.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "South Oakland",
+   "crime_ranking_score": 35.18,
+   "rank": 37.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Crawford-Roberts",
+   "crime_ranking_score": -80.9,
+   "rank": 75.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Hazelwood",
+   "crime_ranking_score": -23.76,
+   "rank": 65.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Point Breeze",
+   "crime_ranking_score": 68.44,
+   "rank": 12.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Esplen",
+   "crime_ranking_score": -20.19,
+   "rank": 63.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "West End",
+   "crime_ranking_score": -184.39,
+   "rank": 84.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Central Lawrenceville",
+   "crime_ranking_score": 48.79,
+   "rank": 31.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "East Hills",
+   "crime_ranking_score": -31.12,
+   "rank": 69.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Mount Washington",
+   "crime_ranking_score": 37.13,
+   "rank": 35.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Banksville",
+   "crime_ranking_score": 66.83,
+   "rank": 15.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Bloomfield",
+   "crime_ranking_score": 36.69,
+   "rank": 36.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Carrick",
+   "crime_ranking_score": 2.82,
+   "rank": 52.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Chartiers City",
+   "crime_ranking_score": 52.24,
+   "rank": 26.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Arlington",
+   "crime_ranking_score": -12.89,
+   "rank": 60.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "South Side Slopes",
+   "crime_ranking_score": 29.49,
+   "rank": 42.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Brighton Heights",
+   "crime_ranking_score": 51.4,
+   "rank": 27.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Central Oakland",
+   "crime_ranking_score": 45.24,
+   "rank": 33.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Allegheny Center",
+   "crime_ranking_score": -22.2,
+   "rank": 64.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "East Allegheny",
+   "crime_ranking_score": -214.56,
+   "rank": 85.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Central Business District",
+   "crime_ranking_score": -371.94,
+   "rank": 86.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Homewood West",
+   "crime_ranking_score": -88.79,
+   "rank": 77.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Friendship",
+   "crime_ranking_score": 54.41,
+   "rank": 23.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Overbrook",
+   "crime_ranking_score": 54.58,
+   "rank": 21.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Polish Hill",
+   "crime_ranking_score": 46.96,
+   "rank": 32.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Central Northside",
+   "crime_ranking_score": -1.35,
+   "rank": 55.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "New Homestead",
+   "crime_ranking_score": 75.9,
+   "rank": 5.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Highland Park",
+   "crime_ranking_score": 65.53,
+   "rank": 17.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Marshall-Shadeland",
+   "crime_ranking_score": -13.22,
+   "rank": 62.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Manchester",
+   "crime_ranking_score": 17.48,
+   "rank": 48.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Crafton Heights",
+   "crime_ranking_score": 32.73,
+   "rank": 40.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Allegheny West",
+   "crime_ranking_score": 9.81,
+   "rank": 49.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Bon Air",
+   "crime_ranking_score": 23.85,
+   "rank": 44.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Allentown",
+   "crime_ranking_score": -97.09,
+   "rank": 78.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "North Shore",
+   "crime_ranking_score": -1258.8,
+   "rank": 87.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "East Carnegie",
+   "crime_ranking_score": 33.4,
+   "rank": 38.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Greenfield",
+   "crime_ranking_score": 66.55,
+   "rank": 16.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Beltzhoover",
+   "crime_ranking_score": -7.17,
+   "rank": 58.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Hays",
+   "crime_ranking_score": -41.43,
+   "rank": 72.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Brookline",
+   "crime_ranking_score": 58.63,
+   "rank": 18.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Fairywood",
+   "crime_ranking_score": 54.67,
+   "rank": 20.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Bluff",
+   "crime_ranking_score": 32.0,
+   "rank": 41.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Lincoln-Lemington-Belmar",
+   "crime_ranking_score": -30.996,
+   "rank": 68.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Larimer",
+   "crime_ranking_score": -85.89,
+   "rank": 76.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Lower Lawrenceville",
+   "crime_ranking_score": 54.18,
+   "rank": 24.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Homewood North",
+   "crime_ranking_score": -67.06,
+   "rank": 73.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Northview Heights",
+   "crime_ranking_score": -34.43,
+   "rank": 70.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Perry North",
+   "crime_ranking_score": 50.59,
+   "rank": 28.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Lincoln Place",
+   "crime_ranking_score": 67.04,
+   "rank": 14.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Morningside",
+   "crime_ranking_score": 74.26,
+   "rank": 6.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Westwood",
+   "crime_ranking_score": 72.48,
+   "rank": 7.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "East Liberty",
+   "crime_ranking_score": -30.16,
+   "rank": 67.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Glen Hazel",
+   "crime_ranking_score": -11.38,
+   "rank": 59.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Duquesne Heights",
+   "crime_ranking_score": 69.67,
+   "rank": 11.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "North Oakland",
+   "crime_ranking_score": 71.85,
+   "rank": 8.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Oakwood",
+   "crime_ranking_score": 57.27,
+   "rank": 19.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Middle Hill",
+   "crime_ranking_score": -107.57,
+   "rank": 81.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Homewood South",
+   "crime_ranking_score": -109.87,
+   "rank": 82.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Knoxville",
+   "crime_ranking_score": -75.35,
+   "rank": 74.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Bedford Dwellings",
+   "crime_ranking_score": -107.07,
+   "rank": 80.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Garfield",
+   "crime_ranking_score": 27.75,
+   "rank": 43.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Squirrel Hill North",
+   "crime_ranking_score": 84.88,
+   "rank": 1.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  },
+  {
+   "neighborhood_name": "Point Breeze North",
+   "crime_ranking_score": 1.31,
+   "rank": 53.0,
+   "location_type": null,
+   "score_is_estimated": null,
+   "data_source": null
+  }
+ ]
+}

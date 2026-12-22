@@ -1,0 +1,68 @@
+{
+  "note": "Safety scores (scripts/crime_scores.py). Score = 100 - 0.8 person - 0.3 property - 0.2 society, each a yearly rate per 1,000 people, averaged over three 12-month windows ending at the last complete quarter. newest_first: weight of the newest 12 months, the 12 before, the 12 before that.",
+  "weights": {
+    "Person": 0.8,
+    "Property": 0.3,
+    "Society": 0.2
+  },
+  "newest_first": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "min_population": 100,
+  "min_months": 6,
+  "agencies": {
+    "Mount Oliver": "PA0027900",
+    "Glassport": "PA0023200",
+    "White Oak": "PA0020K00",
+    "North Versailles": "PA0023900",
+    "Wilkins Township": "PA0020L00",
+    "Churchill": "PA0026000",
+    "Forest Hills": "PA0021000",
+    "Braddock Hills": "PA002C200",
+    "Millvale": "PA0021500",
+    "McKees Rocks": "PA0021400",
+    "Ingram": "PA0027400",
+    "Crafton": "PA0026100",
+    "Green Tree": "PA0021100",
+    "Pleasant Hills": "PA0022100",
+    "Baldwin Township": "PA0020A00",
+    "Baldwin Borough": "PA0020100",
+    "Brentwood": "PA0020400",
+    "Duquesne": "PA0020900",
+    "Munhall": "PA0023600",
+    "Braddock": "PA002B800",
+    "Wilkinsburg": "PA0022700",
+    "Swissvale": "PA002C200",
+    "Homestead": "PA0021200",
+    "West Mifflin": "PA0024700",
+    "Monroeville": "PA0021600",
+    "Penn Hills": "PA0021900",
+    "Avalon": "PA0022900",
+    "Bethel Park": "PA0020300",
+    "Bellevue": "PA0020200",
+    "Whitaker": "PA0029900",
+    "Mount Lebanon": "PA0021700",
+    "Whitehall": "PA0022600"
+  },
+  "not_in_crm_yet": {
+    "McKeesport": "PA0021300",
+    "Pitcairn": "PA0028300",
+    "Turtle Creek": "PA0024500",
+    "Edgewood": "PA0023100",
+    "Castle Shannon": "PA0025700",
+    "Dormont": "PA0020800",
+    "Verona": "PA0029400",
+    "Aspinwall": "PA0024800",
+    "Sharpsburg": "PA0029000",
+    "West Homestead": "PA0024600"
+  },
+  "shared_departments": {
+    "PA002C200": "Swissvale-Braddock Hills Regional Police",
+    "PA002B800": "Eastern Regional Mon Valley Police"
+  },
+  "data_from": "2024-01-01",
+  "small_population": 500,
+  "pgh_aliases": {}
+}
