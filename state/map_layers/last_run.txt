@@ -1,0 +1,11 @@
+== pittsburgh
+  osm 2026-12-21 20298
+    retry 1: <urlopen error [Errno 104] Connection reset by peer>
+    retry 1: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 1: <urlopen error [Errno 104] Connection reset by peer>
+    retry 1: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 3: <urlopen error [Errno 104] Connection reset by peer>
+    retry 4: <urlopen error [Errno 104] Connection reset by peer>
+::error::source failed: https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query?where=SFHA_TF%3D%27T%27+OR+ZONE_SUBTY+LIKE+%270.2+PCT%25%27&geometry=-80.25200%2C40.17000%2C-80.10400%2
