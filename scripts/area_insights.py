@@ -24,7 +24,13 @@ import county as CO, deal as D, broker_sweep as B, area_lookup as AL
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "state" / "areas"
 sys.path.insert(0, str(ROOT / "analysis" / "areas"))
-from crm_scores import CRIME_MUNI, CRIME_EST, CRIME_PGH, SCHOOL  # noqa: E402
+from crm_scores import SCHOOL  # noqa: E402
+
+# Safety scores: state/crime/scores.json (scripts/crime_scores.py, every 3 months; same numbers as the CRM's crime map)
+_crime = [r for r in json.load(open(ROOT / "state/crime/scores.json"))["rows"] if r["score"] is not None]
+CRIME_PGH = {r["name"]: r["score"] for r in _crime if r["location_type"] != "Municipality"}
+CRIME_MUNI = {r["name"]: r["score"] for r in _crime if r["location_type"] == "Municipality"}
+CRIME_EST = {r["name"] for r in _crime if r["location_type"] == "Municipality" and r["estimated"]}
 
 TODAY = dt.date.fromisoformat(sys.argv[sys.argv.index("--today") + 1]) if "--today" in sys.argv else dt.date.today()
 
