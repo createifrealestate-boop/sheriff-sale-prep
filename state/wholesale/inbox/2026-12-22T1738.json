@@ -1,0 +1,51 @@
+{
+ "read_at": "2026-12-22T17:38:00Z",
+ "since": "2026-12-22T16:11:00Z",
+ "emails": [
+  {
+   "message_id": "1a29e987ccaefefb",
+   "thread_id": "1a29e987ccaefefb",
+   "date": "2026-12-22T16:31:54Z",
+   "sender": "logan@logankochpgh.com",
+   "wholesaler": "Logan Koch",
+   "subject": "Rochester BRRRR",
+   "kind": "deal",
+   "deals": [
+    {
+     "deal_name": "Rochester BRRRR",
+     "address": null,
+     "city": "Rochester Township",
+     "state": "PA",
+     "zip": null,
+     "county": "Beaver",
+     "asking_price": 69900,
+     "price_type": "asking",
+     "buy_now_price": null,
+     "beds": 3,
+     "baths": 1.5,
+     "sqft": 1283,
+     "year_built": null,
+     "units": 1,
+     "wholesaler_arv": 145000,
+     "wholesaler_rehab": 30000,
+     "wholesaler_rent": 1400,
+     "assignment_fee": null,
+     "deadline": null,
+     "access": null,
+     "occupancy": null,
+     "package": false,
+     "status": "coming_soon",
+     "deal_url": "https://www.reiagenthq.com/api/l/c1ba24b9-fa96-4964-a974-6116a8f49668",
+     "comps_url": "https://portal.onehome.com/en-US/share/1152145D06120",
+     "video_urls": [],
+     "photo_urls": [],
+     "condition_words": [
+      "pretty simple renovation",
+      "keep the bones of the kitchen and baths"
+     ],
+     "description": "Fannie Mae foreclosure, sold as is; only owner-occupants can offer until 1/21/2027, investors starting that day. Level fenced double lot with 2 car detached garage, forced air and central air."
+    }
+   ]
+  }
+ ]
+}
