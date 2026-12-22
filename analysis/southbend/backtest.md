@@ -19,7 +19,7 @@ size exponent 0.378; 1126 flips since 2023
 
 **Listings**: 64 active, 60 matched to a parcel, 59 scored; ARV confidence Counter({'medium': 35, 'high': 24, None: 5}); CHECK flags 2
 Zillow size / county size: median 1.00, within 10% on 44 of 60
-Rehab level Counter({'Cosmetic': 29, 'Medium': 26, 'Heavy': 4}); refi passes 0; HUD rent on 0; Coldwell Banker page on 36
+Rehab level Counter({'Cosmetic': 29, 'Medium': 26, 'Heavy': 4}); refi passes 1; HUD rent on 0; Coldwell Banker page on 36
 Max offer (flip $30k or $0-left BRRRR) as share of asking: 90%+: 1, 80%+: 2, 70%+: 3, 60%+: 4
 
 | listing | ask | ARV | conf | flips | rehab | max offer | why ARV |
