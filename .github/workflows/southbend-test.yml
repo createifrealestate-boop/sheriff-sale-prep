@@ -24,10 +24,10 @@ jobs:
           key: sbtest-${{ hashFiles('scripts/county_southbend.py') }}
           restore-keys: sbtest-
       - run: |
-          python3 scripts/county_southbend.py build /tmp/southbend --report=analysis/southbend/build.md 2>&1 | tail -40 | tee /tmp/build.log
+          python3 scripts/county_southbend.py build /tmp/southbend --report=analysis/southbend/build.md | tee /tmp/build.log
           mkdir -p analysis/southbend; cp /tmp/build.log analysis/southbend/build.log
       - run: python3 scripts/onmarket_update.py 2>&1 | tee analysis/southbend/update.log
-      - run: python3 scripts/broker_cb.py --minutes 9 2>&1 | tee analysis/southbend/broker.log
+      - run: python3 scripts/_probe_cb.py 2>&1 | tee analysis/southbend/probe.log
       - run: python3 scripts/southbend_backtest.py
       - if: always()
         run: |
