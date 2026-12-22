@@ -1,11 +1,13 @@
 == pittsburgh
-  osm 2026-12-21 20298
-    retry 1: <urlopen error [Errno 104] Connection reset by peer>
-    retry 1: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 1: <urlopen error [Errno 104] Connection reset by peer>
-    retry 1: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 3: <urlopen error [Errno 104] Connection reset by peer>
-    retry 4: <urlopen error [Errno 104] Connection reset by peer>
-::error::source failed: https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query?where=SFHA_TF%3D%27T%27+OR+ZONE_SUBTY+LIKE+%270.2+PCT%25%27&geometry=-80.25200%2C40.17000%2C-80.10400%2
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1016 ms: Could not connect to server
+Traceback (most recent call last):
+  File "/home/runner/work/sheriff-sale-prep/sheriff-sale-prep/scripts/map_layers.py", line 389, in <module>
+    main()
+  File "/home/runner/work/sheriff-sale-prep/sheriff-sale-prep/scripts/map_layers.py", line 374, in main
+    feats, when = osm(cfg["osm"], cfg["bbox"], work)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sheriff-sale-prep/sheriff-sale-prep/scripts/map_layers.py", line 135, in osm
+    subprocess.run(["curl", "-sSfL", "--retry", "4", "-o", str(pbf), f"https://download.geofabrik.de/north-america/us/{state}-latest.osm.pbf"], check=True)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '-sSfL', '--retry', '4', '-o', '/tmp/layers/pennsylvania.osm.pbf', 'https://download.geofabrik.de/north-america/us/pennsylvania-latest.osm.pbf']' returned non-zero exit status 7.
