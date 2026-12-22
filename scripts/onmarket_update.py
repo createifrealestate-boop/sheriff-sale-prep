@@ -344,7 +344,7 @@ def main():
     json.dump(state, open(ST / "listings.json", "w"), indent=0, default=str)
 
     # rent to-do for the next Claude run
-    R = CFG["rent"]
+    R = {**CFG["rent"], **MK.get("rent", {})}  # a city without HUD ZIP rents looks up every scored house
     todo = []
     for z, r in L.items():
         if r.get("status") != "active" or r.get("flip_profit") is None or r["flip_profit"] < R["todo_min_flip_profit"]:

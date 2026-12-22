@@ -8,7 +8,9 @@
  },
  "milwaukee": {
   "label": "Milwaukee", "state": "WI", "folder": "onmarket_milwaukee", "scope": "milwaukee", "region": "Milwaukee, WI",
-  "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "hud_min_zips": 5, "broker_state": "wi",
+  "miles_per_deg_lon": 50.5, "hud_metro": "milwaukee-waukesha", "hud_min_zips": 5,
+  "rent": {"todo_min_flip_profit": -10000000, "todo_max_per_run": 250},
+  "_rent_note": "HUD has no ZIP rents here to fall back on, so every scored house gets a Rent Zestimate (user 2026-12-23), not only the promising ones.", "broker_state": "wi",
   "sweep": {"path": "wi/milwaukee", "folder": "broker_sweep_milwaukee", "place": "City of Milwaukee"},
   "property_tax": {"per_1000": 20.80, "note": "City of Milwaukee net combined rate on the December 2025 bills ($20.80 per $1,000), on the 2026 assessment. Update when the December 2026 rate is published."},
   "transfer_tax_rate": 0,
@@ -20,7 +22,9 @@
  },
  "southbend": {
   "label": "South Bend", "state": "IN", "folder": "onmarket_southbend", "scope": "southbend", "region": "South Bend, IN",
-  "miles_per_deg_lon": 51.7, "hud_metro": "south bend-mishawaka", "hud_min_zips": 5, "broker_state": "in",
+  "miles_per_deg_lon": 51.7, "hud_metro": "south bend-mishawaka", "hud_min_zips": 5,
+  "rent": {"todo_min_flip_profit": -10000000, "todo_max_per_run": 250},
+  "_rent_note": "HUD has no ZIP rents here to fall back on, so every scored house gets a Rent Zestimate (user 2026-12-23), not only the promising ones.", "broker_state": "in",
   "sweep": {"path": "in/saint-joseph-county", "folder": "broker_sweep_southbend", "place": "St. Joseph County"},
   "max_price": 125000,
   "_max_price_note": "Lower than the shared $200k buy box: renovated houses here typically resell around $170k, so nothing much above $125k can work (test 2026-12-22). Raise it here and in scripts/SOUTHBEND_RUN.md together.",

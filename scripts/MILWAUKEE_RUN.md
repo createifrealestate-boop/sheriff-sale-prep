@@ -16,6 +16,7 @@ questions) are the same. State: `state/onmarket_milwaukee/`. Workflow: "Milwauke
     the whole box (no `daysOnZillow`, price 0-200000; split if capped).
 - Save: `python3 -I scripts/onmarket_extract.py --since "$TM" --kind daily|sweep --market milwaukee`, then commit
   `state/onmarket_milwaukee/raw` ("Milwaukee pull <date> (<kind>)") and push.
-- Rents: as in section 3 of the Pittsburgh run, with workflow `milwaukee.yml`, `state/onmarket_milwaukee/rent_todo.json`
+- Rents: look up **every** entry in the city's `rent_todo.json` (up to 250; HUD has no ZIP rents here, so all scored houses
+  need one). Otherwise as in section 3 of the Pittsburgh run, with workflow `milwaukee.yml`, `state/onmarket_milwaukee/rent_todo.json`
   and `--market milwaukee` on the extract.
 - Report in one line: listings found, active, scored, rents added.

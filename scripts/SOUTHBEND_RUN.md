@@ -15,6 +15,7 @@ ask questions) are the same. State: `state/onmarket_southbend/`. Workflow: "Sout
     `meta.words_backfill` is missing, also run every listing word over the whole box (no `daysOnZillow`, price 0-125000).
 - Save: `python3 -I scripts/onmarket_extract.py --since "$TS" --kind daily|sweep --market southbend`, then commit
   `state/onmarket_southbend/raw` ("South Bend pull <date> (<kind>)") and push.
-- Rents: as in section 3 of the Pittsburgh run, with workflow `southbend.yml`, `state/onmarket_southbend/rent_todo.json`
+- Rents: look up **every** entry in the city's `rent_todo.json` (up to 250; HUD has no ZIP rents here, so all scored houses
+  need one). Otherwise as in section 3 of the Pittsburgh run, with workflow `southbend.yml`, `state/onmarket_southbend/rent_todo.json`
   and `--market southbend` on the extract.
 - Report in one line: listings found, active, scored, rents added.
