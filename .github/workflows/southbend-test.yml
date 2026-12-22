@@ -1,0 +1,35 @@
+name: South Bend build test
+on:
+  push:
+    branches: [southbend-build]
+permissions:
+  contents: write
+concurrency: { group: southbend-test, cancel-in-progress: true }
+env:
+  MARKET: southbend
+  COUNTY_CACHE: cache_southbend/county.pkl.gz
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            cache_southbend
+            /tmp/southbend
+          key: sbtest-${{ hashFiles('scripts/county_southbend.py') }}
+          restore-keys: sbtest-
+      - run: |
+          python3 scripts/county_southbend.py build /tmp/southbend --report=analysis/southbend/build.md 2>&1 | tail -40 | tee /tmp/build.log
+          mkdir -p analysis/southbend; cp /tmp/build.log analysis/southbend/build.log
+      - run: python3 scripts/onmarket_update.py 2>&1 | tee analysis/southbend/update.log
+      - run: python3 scripts/broker_cb.py --minutes 9 2>&1 | tee analysis/southbend/broker.log
+      - run: python3 scripts/southbend_backtest.py
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis/southbend state/onmarket_southbend; git commit -qm "South Bend test output [skip ci]" && git push -q || true
