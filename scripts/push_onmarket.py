@@ -15,6 +15,9 @@ SCOPE = sys.argv[sys.argv.index("--scope") + 1] if "--scope" in sys.argv else ma
 ST = ROOT / "state" / "wholesale" if SCOPE == "wholesale" else market.STATE_DIR
 GUARD = {"wholesale": "wholesale scope", "milwaukee": "market scope"}.get(SCOPE)  # the CRM function must know this scope
 URL = os.environ.get("CRM_ONMARKET_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/ingestMarketListings"
+if SCOPE != "wholesale" and not market.M.get("crm_live", True):
+    print(f"::notice::{market.M['label']} is not switched on in the CRM yet (reference/markets.json crm_live); nothing sent")
+    sys.exit(0)
 key = os.environ.get("CRM_API_KEY", "").strip()
 if not key:
     print("::notice::CRM_API_KEY secret not set; skipping the CRM update.")
