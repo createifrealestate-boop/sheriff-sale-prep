@@ -15,5 +15,17 @@
   "_crm_live_note": "On since 2026-12-22. scripts/push_onmarket.py still sends nothing until the live CRM function answers with the market scope, which arrives with the same publish as the city switch. Set false to stop sending.",
   "auction": false, "areas": false, "area_risk": false, "alerts": false,
   "_off_note": "auction: Milwaukee County sheriff sales are not collected yet. areas: no Market insights areas yet. area_risk: the city publishes arm's-length sales only, so 'cheap buys rarely flipped here' would be undercounted. alerts: no email (the team doesn't read them)."
+ },
+ "southbend": {
+  "label": "South Bend", "state": "IN", "folder": "onmarket_southbend", "scope": "southbend", "region": "South Bend, IN",
+  "miles_per_deg_lon": 51.7, "hud_metro": "south bend-mishawaka", "hud_min_zips": 5, "broker_state": "in",
+  "max_price": 125000,
+  "_max_price_note": "Lower than the shared $200k buy box: renovated houses here typically resell around $170k, so nothing much above $125k can work (test 2026-12-22). Raise it here and in scripts/SOUTHBEND_RUN.md together.",
+  "property_tax": {"per_1000": 23.46, "note": "Checked against the 2026 bills of 10,875 non-owner houses in the city: median $23.25. Indiana caps tax on a rental house at 2% of the assessment; voter-approved school rates come on top ($0.3087 + $0.0373 per $100 for South Bend schools, state 2026 budget order). Update from the next budget order (January)."},
+  "transfer_tax_rate": 0,
+  "_transfer_tax_note": "Indiana has no real-estate transfer tax.",
+  "crm_live": true,
+  "auction": false, "areas": false, "area_risk": false, "alerts": false,
+  "_off_note": "auction: sheriff sales not collected yet. areas: no Market insights areas. area_risk: the 1.5% / 8% cut-offs were set on Allegheny County buys and are not checked here. alerts: no email (the team doesn't read them)."
  }
 }

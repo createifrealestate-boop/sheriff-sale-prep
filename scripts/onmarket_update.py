@@ -13,8 +13,8 @@ State (state/onmarket/):
   alert_email.json  alert email (only when something new reaches the threshold)
 
 Settings: reference/onmarket_config.json; underwriting: reference/deal_model.json (on_market) and scripts/deal.py.
-Other cities: MARKET=milwaukee (scripts/market.py, reference/markets.json) keeps its own state folder and city records
-(COUNTY_CACHE, built by scripts/county_milwaukee.py); the parameters are the same.
+Other cities: MARKET=milwaukee or southbend (scripts/market.py, reference/markets.json) keeps its own state folder and city records
+(COUNTY_CACHE, built by scripts/county_milwaukee.py / county_southbend.py); the parameters are the same.
 Usage: python3 scripts/onmarket_update.py
 """
 import datetime as dt, glob, json, os, sys
@@ -59,6 +59,9 @@ def hud_rent(r, p):
     if not HUD:
         return None, "No HUD rent file yet (scripts/hud_safmr.py)."
     t = HUD["zips"].get(str(r.get("zip") or "").zfill(5))
+    area = f"Small Area FMR, ZIP {str(r.get('zip')).zfill(5)}"
+    if not t and not HUD["zips"] and HUD.get("metro"):  # HUD gives this metro one rent table, not one per ZIP
+        t, area = HUD["metro"], f"Fair Market Rent, {MK['label']} metro"
     if not t:
         return None, f"ZIP {r.get('zip')} is not in HUD's {MK['label']}-area Small Area FMR list."
     units = (p or {}).get("units") or 0
@@ -71,7 +74,7 @@ def hud_rent(r, p):
         return None, "No bedroom count, so no HUD rent."
     b = max(0, round(beds / units))
     per = t[b] if b <= 4 else round(t[4] * (1 + 0.15 * (b - 4)))  # HUD: +15% of the 4BR rent per bedroom over 4
-    note = (f"HUD FY{HUD['fy']} Small Area FMR, ZIP {str(r.get('zip')).zfill(5)}, {b}BR ${per:,}"
+    note = (f"HUD FY{HUD['fy']} {area}, {b}BR ${per:,}"
             + (f" x {units} units ({beds:g} beds total{', 2 units assumed' if guessed else ''})" if units > 1 else "")
             + ". Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.")
     return per * units, note
@@ -109,7 +112,7 @@ def sold_match(r, C):
 
 def in_box(x):
     B = CFG["buy_box"]
-    return (x.get("price") or 0) <= B["max_price"] and x.get("home_type") in B["home_types"]
+    return (x.get("price") or 0) <= MK.get("max_price", B["max_price"]) and x.get("home_type") in B["home_types"]
 
 
 def apply_raw(L, meta):

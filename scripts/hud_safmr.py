@@ -41,7 +41,10 @@ def main():
         print(f"::warning::HUD rents: asked for {METRO!r}, got {d.get('area_name')!r}; keeping FY{have.get('fy', 'none')}")
         return
     zips = {z: v for z, v in (d.get("zips") or {}).items() if len(v) == 5 and all(v)}
-    if len(zips) < 30:
+    metro = d.get("metro") if len(d.get("metro") or []) == 5 and all(d["metro"]) else None
+    if len(zips) < market.M.get("hud_min_zips", 30) and "hud_min_zips" in market.M and metro and str(d.get("smallarea_status")) != "1":
+        zips = {}  # HUD publishes this metro as one table (no ZIP rents): keep the metro rents
+    elif len(zips) < market.M.get("hud_min_zips", 30):
         print(f"::warning::HUD returned {len(zips)} ZIP rents (smallarea_status {d.get('smallarea_status')}, metro {d.get('metro')}); "
               f"keeping FY{have.get('fy', 'none')}")
         return
