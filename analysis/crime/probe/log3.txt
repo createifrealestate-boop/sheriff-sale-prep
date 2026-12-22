@@ -1,5 +1,0 @@
-Report/AgencySummaryReport 200 text/html; charset=utf-8 https://www.ucr.pa.gov/paucrspublic/Report/AgencySummaryReport 34595
-Report/GetReportByValues?ReportType=Agency 200 application/json; charset=utf-8 https://www.ucr.pa.gov/paucrspublic/Report/GetReportByValues?ReportType=Agency 222552
-2581 [{'Value': '130', 'Description': 'PA0021900 - PENN HILLS TOWNSHIP'}]
-Report/AgencySummaryReport 200 text/html; charset=utf-8 https://www.ucr.pa.gov/paucrspublic/Report/AgencySummaryReport 34878
-Report/AgencyMonthlyTracker 200 text/html; charset=utf-8 https://www.ucr.pa.gov/paucrspublic/Report/AgencyMonthlyTracker 154889
