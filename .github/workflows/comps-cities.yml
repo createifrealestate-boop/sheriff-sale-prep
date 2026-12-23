@@ -1,0 +1,59 @@
+name: Comps data (Milwaukee, South Bend)
+# scripts/comps.py on each city's own records (COUNTY_CACHE from milwaukee.yml / southbend.yml) and broker sweep ->
+# state/comps_<city>/ (sales rows + adjustment model). Not sent to the CRM: its CompSale table doesn't keep cities apart yet.
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # weekly, Monday
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: comps-cities
+  cancel-in-progress: false
+jobs:
+  comps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        city: [milwaukee, southbend]
+    env:
+      MARKET: ${{ matrix.city }}
+      COUNTY_CACHE: cache_${{ matrix.city }}/county.pkl.gz
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: wk
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore city records
+        uses: actions/cache/restore@v4
+        with:
+          path: cache_${{ matrix.city }}
+          key: ${{ matrix.city }}-${{ steps.wk.outputs.week }}
+          restore-keys: ${{ matrix.city }}-
+      - name: Build city records if missing
+        run: |
+          if [ ! -f "$COUNTY_CACHE" ]; then
+            pip install -q pyshp pyproj
+            python3 scripts/county_${MARKET}.py build /tmp/${MARKET}
+          fi
+          ls -la cache_${MARKET}
+      - name: Comps data
+        run: |
+          pip install -q numpy
+          python3 scripts/comps.py
+          gzip -f state/comps_${MARKET}/comps.jsonl
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/comps_${MARKET} 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Comps data ${MARKET} $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

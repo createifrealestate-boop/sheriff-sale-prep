@@ -34,12 +34,15 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import county  # noqa: E402
+import market  # noqa: E402
 from area_lookup import area_of  # noqa: E402
 from broker_sweep import facts, short_url  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "state" / "comps"
-SWEEP = ROOT / "state" / "broker_sweep"
+# Pittsburgh: state/comps and the Allegheny sweep. Another market (MARKET=milwaukee|southbend, COUNTY_CACHE = its city
+# records): state/comps_<market> and that market's own sweep folder, so the cities never mix with Pittsburgh's files.
+OUT = ROOT / "state" / ("comps" if market.DEFAULT else f"comps_{market.KEY}")
+SWEEP = ROOT / "state" / (market.M.get("sweep") or {}).get("folder", "broker_sweep")
 MONTHS = 36
 ACTIVE_DAYS = 10          # an active/pending listing must have been seen in the last N days
 VALID = {"VALID SALE", "TIME ON MARKET (INSUFF/EXCESS)"}
@@ -64,7 +67,7 @@ def sale_type(desc):
 
 
 def zillow_url(addr, city, zip5):
-    s = re.sub(r"[^A-Za-z0-9]+", "-", f"{addr} {city} PA {zip5 or ''}".strip()).strip("-")
+    s = re.sub(r"[^A-Za-z0-9]+", "-", f"{addr} {city} {market.M['state']} {zip5 or ''}".strip()).strip("-")
     return f"https://www.zillow.com/homes/{s}_rb/"
 
 
@@ -386,7 +389,8 @@ def broker_rows(C, today, rows):
     for k, r in rows.items():
         by_parcel[r["parid"]].append(k)
     stats = defaultdict(int)
-    for line in open(SWEEP / "listings.jsonl"):
+    lf = SWEEP / "listings.jsonl"
+    for line in (open(lf) if lf.exists() else []):  # a new market's sweep may not have saved anything yet
         r = json.loads(line)
         log = r.get("log") or []
         s = (log[-1]["s"] if log else "") or ""
