@@ -1,5 +1,5 @@
 name: Wholesale city scoring test (one-off)
-on: { workflow_dispatch: }
+on: { push: { branches: [ws-city-test] } }
 jobs:
   t:
     runs-on: ubuntu-latest
