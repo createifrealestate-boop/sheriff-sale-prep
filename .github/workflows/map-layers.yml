@@ -23,6 +23,10 @@ jobs:
   layers:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        city: ${{ fromJSON(inputs.city && format('["{0}"]', inputs.city) || '["pittsburgh", "milwaukee", "southbend"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,15 +36,15 @@ jobs:
       - uses: actions/cache@v4   # the OpenStreetMap files, so a rerun in the same month doesn't download them again
         with:
           path: /tmp/layers/*.osm.pbf
-          key: osm-${{ steps.mo.outputs.m }}-${{ inputs.city || 'all' }}
+          key: osm-${{ steps.mo.outputs.m }}-${{ matrix.city }}
       - run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool && pip install -q shapely
       - name: Build
-        env: { CITY: "${{ inputs.city }}" }
+        env: { CITY: "${{ matrix.city }}" }
         shell: bash
         run: |
-          mkdir -p state/map_layers
+          mkdir -p state/map_layers/logs
           set -o pipefail
-          python3 -u scripts/map_layers.py /tmp/layers $CITY 2>&1 | tee state/map_layers/last_run.txt
+          python3 -u scripts/map_layers.py /tmp/layers "$CITY" 2>&1 | tee "state/map_layers/logs/$CITY.txt"
       - name: Save
         if: always()
         run: |
@@ -48,6 +52,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A state/map_layers
           git diff --cached --quiet && exit 0
-          git commit -q -m "Map layers $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          git commit -q -m "Map layers ${{ matrix.city }} $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1

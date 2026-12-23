@@ -6,7 +6,7 @@ Sources (all free and public, no key):
     stations, cemeteries; schools, hospitals, places of worship, parks, pools, golf / country clubs, supermarkets, transit
   FEMA National Flood Hazard Layer: 1% (100-year) flood zone and floodway, 0.2% (500-year) zone
   EPA Facility Registry Service: Superfund National Priorities List sites, Toxics Release Inventory facilities
-  Allegheny only: landslide-prone ground (county / Pomeroy study), old coal mines (PA DEP digitized mine maps + the city's)
+  Allegheny only: landslide ground (the county's Pomeroy study + the city's map), old coal mines (PA DEP digitized mine maps + the city's)
 
 Places of worship are one neutral layer: no religion or denomination is stored (fair housing). Shelters, group homes, public
 housing and other people-related places are left out on purpose. Private back-yard pools are left out.
@@ -52,7 +52,7 @@ def get(url, tries=4, timeout=180):
                 raise OSError(str(d["error"])[:300])
             return d
         except (OSError, ValueError) as e:
-            print(f"    retry {i + 1}: {str(e)[:200]}")
+            print(f"    retry {i + 1}: {str(e)[:200]}") if i else None
             time.sleep(8 * (i + 1))
     raise SystemExit(f"::error::source failed: {url[:180]}")
 
@@ -224,9 +224,7 @@ def classify(t, g):
 NFHL = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28"
 FRS = "https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer"
 DEP = "https://gis.dep.pa.gov/depgisprd/rest/services/DigitizedMinedArea/MapServer/0"
-PASDA_SLIDE = "https://maps.pasda.psu.edu/ArcGIS/rest/services/pasda/AlleghenyCounty/MapServer/37"
 POMEROY = "https://services1.arcgis.com/vdNDkVykv9vEWFX4/arcgis/rest/services/Landslide_Pomeroy/FeatureServer/0"
-CITY_MINES = "https://data.wprdc.org/api/3/action/package_show?id=undermined-areas"
 
 
 def flood(bbox):
@@ -251,37 +249,43 @@ def epa(bbox):
         act = Counter(str(a.get("ACTIVE_STATUS")) for a, _ in fs)
         print("   status", dict(act))
         for a, g in fs:
-            if kind == "tri" and re.search("inactive|closed|not", str(a.get("ACTIVE_STATUS") or ""), re.I):
+            st = str(a.get("ACTIVE_STATUS") or "")
+            if (kind == "tri" and st not in ("ACTIVE", "OPEN")) or (kind == "superfund" and "DELETED" in st):  # closed, or cleaned up
                 continue
             out.append((kind, str(a.get("PRIMARY_NAME") or "").title()[:60], "", g))
     return out
 
 
+def wprdc(pkg):
+    """Every polygon of a city dataset on the county's open data portal."""
+    res = [r["url"] for r in get(f"https://data.wprdc.org/api/3/action/package_show?id={pkg}")["result"]["resources"] if r["format"] == "GeoJSON"]
+    return unary_union([make_valid(shape(f["geometry"])) for f in get(res[0])["features"] if f.get("geometry")])
+
+
 def pittsburgh_ground(bbox):
     out = []
-    P = arcgis(PASDA_SLIDE, bbox, "OBJECTID")
-    M = arcgis(POMEROY, bbox, "*", cells=3, page=1000)
-    pu = unary_union([g for _, g in P])
-    print("  landslide prone (PASDA):", len(P), pu.bounds, "area sq mi", round(pu.area * 69 * 52.6, 1))
-    flags = Counter()
-    for a, _ in M:
-        for k in ("RECLAN", "PREHIS", "CREEP", "REDBED", "MANFILL", "VSLOPE", "ROCKFALL", "DEBRIS", "RILLS"):
-            if str(a.get(k)) not in ("0", "None", "", " "):
-                flags[f"{k}={a.get(k)}"] += 1
-    mu = unary_union([g for _, g in M])
-    print("  Pomeroy study:", len(M), mu.bounds, "area sq mi", round(mu.area * 69 * 52.6, 1), flags.most_common(25), Counter(str(a.get("Pomeroy")) for a, _ in M).most_common(20))
-    out.append(("landslide", "", "", pu))
-    # recent and very old slides from the study, where the ground has already moved
-    slid = [g for a, g in M if any(str(a.get(k)) not in ("0", "None", "", " ") for k in ("RECLAN", "PREHIS"))]
-    if slid:
-        out.append(("landslide", "", "slid", unary_union(slid)))
+    sq = lambda g: round(g.area * 69 * 52.6, 1)
+    # county-wide study (Pomeroy, USGS) kept by the county: old and recent slides, creeping slopes, "red bed" slopes, fill
+    M = arcgis(POMEROY, bbox, "OBJECTID,Pomeroy", cells=3, page=1000)
+    by = {}
+    for a, g in M:
+        by.setdefault(str(a.get("Pomeroy") or "").strip(), []).append(g)
+    by = {k: unary_union(v) for k, v in by.items()}
+    print("  landslide study, sq mi:", {k: sq(g) for k, g in by.items()})
+    slid = unary_union([g for k, g in by.items() if "Landslide" in k])
+    fill = unary_union([g for k, g in by.items() if "Fill" in k])
+    prone = unary_union([g for k, g in by.items() if re.search("Red Bed|Creep|Rockfall", k)] + [wprdc("landslide-prone-areas")])
+    if slid.is_empty or prone.is_empty:
+        raise SystemExit("::error::the landslide study's categories changed")
+    prone = prone.difference(slid)
+    fill = fill.difference(unary_union([slid, prone]))
+    print("  landslide used, sq mi: slid", sq(slid), "prone", sq(prone), "fill", sq(fill))
+    out += [("landslide", "", "slid", slid), ("landslide", "", "", prone), ("landslide", "", "fill", fill)]
     D = arcgis(DEP, bbox, "OBJECTID,COAL_SEAM,OPERATION", cells=3, page=200, offset=0.00002)
     du = unary_union([g for _, g in D])
     print("  DEP mined areas:", len(D), "area sq mi", round(du.area * 69 * 52.6, 1), Counter(a.get("COAL_SEAM") for a, _ in D).most_common(6))
-    res = [r["url"] for r in get(CITY_MINES)["result"]["resources"] if r["format"] == "GeoJSON"]
-    c = [make_valid(shape(f["geometry"])) for f in get(res[0])["features"] if f.get("geometry")]
-    cu = unary_union(c)
-    print("  city undermined:", len(c), "area sq mi", round(cu.area * 69 * 52.6, 1), "covered by DEP:", round(cu.intersection(du).area / cu.area, 2))
+    cu = wprdc("undermined-areas")
+    print("  city undermined, sq mi", sq(cu), "covered by DEP:", round(cu.intersection(du).area / cu.area, 2))
     out.append(("mine", "", "", unary_union([du, cu])))
     return out
 
@@ -373,9 +377,9 @@ def main():
         print(f"== {m}", flush=True)
         feats, when = osm(cfg["osm"], cfg["bbox"], work)
         print("  osm", when, len(feats), flush=True)
-        feats += flood(cfg["bbox"]) + epa(cfg["bbox"])
         if m == "pittsburgh":
             feats += pittsburgh_ground(cfg["bbox"])
+        feats += epa(cfg["bbox"]) + flood(cfg["bbox"])
         n = Counter()
         for k, _, _, g in feats:
             n[k] += len(areas(g)) or 1
