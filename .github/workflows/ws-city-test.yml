@@ -1,0 +1,12 @@
+name: Wholesale city scoring test (one-off)
+on: { workflow_dispatch: }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache/restore@v4
+        with: { path: cache_milwaukee, key: milwaukee-none, restore-keys: milwaukee- }
+      - run: MARKET=milwaukee COUNTY_CACHE=cache_milwaukee/county.pkl.gz python3 scripts/wholesale_city.py ws_test_in.json /tmp/o.json && python3 -c "import json;d=json.load(open('/tmp/o.json'));[print(k,{x:v.get(x) for x in ('priority_score','arv','county_arv','rent_est','hud_rent','mao_flip_30k','score_notes')}) for k,v in d.items()]"
