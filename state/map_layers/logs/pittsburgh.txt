@@ -1,5 +1,5 @@
 == pittsburgh
-  osm 2026-12-21 20298
+  osm 2026-12-21 20275
   landslide study, sq mi: {'Prehistoric Landslide': 32.9, 'Manmade Fill': 6.5, 'Slopes with Conspicuous Soil Creep': 36.0, 'Recent Landslide': 1.2, "Outcrop Area of Thick 'Red Bed' and Associated Rock": 77.5, 'Relatively Stable Ground': 12.6, '': 0.2, 'Ground with Highly Variable Slope Conditions': 0.0, 'Steep Slopes Susceptible to Rockfall': 0.6}
   landslide used, sq mi: slid 34.1 prone 115.5 fill 6.5
   DEP mined areas: 1072 area sq mi 523.7 [('Pittsburgh', 889), ('Unknown', 89), ('Upper Freeport', 64), ('Redstone', 21), ('Clay', 7), ('Undetermined', 1)]
@@ -10,19 +10,11 @@
    status {'ACTIVE': 232, 'CLOSED': 30, '***UNCHANGED***': 18, 'None': 58, 'OPEN': 36, 'INACTIVE': 2}
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 3: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 3: <urlopen error [Errno 104] Connection reset by peer>
-    retry 4: <urlopen error [Errno 104] Connection reset by peer>
-    retry 5: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
     retry 3: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 3: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
   flood: 11727 polygons {'way': 221, '100': 6316, '500': 5190}
   165 cells, 8.4 MB, biggest [(156169, '-1603_807.json'), (124176, '-1601_808.json'), (113744, '-1597_812.json')]
-  counts {'airport': 4, 'busy': 1444, 'cemetery': 384, 'flood': 6281, 'gas': 418, 'golf': 86, 'grocery': 213, 'highway': 351, 'hospital': 31, 'industrial': 620, 'landfill': 16, 'landslide': 4891, 'mine': 363, 'park': 986, 'playground': 758, 'pool': 100, 'power': 872, 'prison': 3, 'quarry': 6, 'rail': 131, 'railyard': 668, 'school': 686, 'scrap': 10, 'sewage': 66, 'substation': 184, 'superfund': 3, 'transit': 54, 'tri': 268, 'worship': 1324}
+  counts {'airport': 4, 'busy': 1444, 'cemetery': 384, 'flood': 6281, 'gas': 418, 'golf': 86, 'grocery': 213, 'highway': 351, 'hospital': 31, 'industrial': 620, 'landfill': 16, 'landslide': 4891, 'mine': 363, 'park': 986, 'playground': 758, 'pool': 100, 'power': 872, 'prison': 3, 'quarry': 6, 'rail': 131, 'railyard': 668, 'school': 686, 'scrap': 10, 'sewage': 47, 'substation': 184, 'superfund': 3, 'transit': 54, 'tri': 268, 'worship': 1324}
