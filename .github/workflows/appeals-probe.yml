@@ -1,6 +1,8 @@
 name: Appeals probe (one-off)
 on:
   workflow_dispatch:
+  push:
+    branches: [appeals-probe]
 jobs:
   probe:
     runs-on: ubuntu-latest
