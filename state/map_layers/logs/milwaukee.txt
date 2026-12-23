@@ -1,0 +1,15 @@
+== milwaukee
+  osm 2026-12-21 15243
+  epa superfund: 4 {'OBJECTID': 253, 'REGISTRY_ID': '110009319674', 'PRIMARY_NAME': 'MOSS-AMERICAN CO., INC. (KERR-MCGEE OIL CO.)', 'LOCATION_ADDRESS': '8716 N GRANVILLE ROAD', 'CITY_NAME': 'MILWAUKEE', 'COUNTY_NAME': 'MILWAUKEE', 'FIPS_CODE': '55079', 'STATE_CODE': 'WI', 'POSTAL_CODE': '53224-2310', 'LATITUDE83': 43.1772, 'LONGITUDE83': -88.0417, 'HUC8_CODE': '04040003', 'CREATE_DATE': 1635206400000, 'UPDATE_DATE': 1637761734000, 'FAC_URL': 'https://ofmpub.epa.gov/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110009319674', 'PGM_SYS_ID': 'WID039052626', 'PGM_SYS_ACRNM': 'SEMS', 'INTEREST_TYPE': 'SUPERFUND NPL', 'PROGRAM_URL': 'http://www.epa.gov/superfund/action/law/cercla.htm', 'PUBLIC_IND': 'Y', 'ACTIVE_STATUS': 'CURRENTLY ON THE FINAL NPL', 'PGM_REPORT_URL': 'no data yet', 'EPA_REGION_CODE': '05', 'KEY_FIELD': 'SEMSWID039052626'} ['OBJECTID', 'Shape', 'REGISTRY_ID']
+   status {'CURRENTLY ON THE FINAL NPL': 2, 'DELETED FROM THE FINAL NPL': 2}
+  epa tri: 400 {'OBJECTID': 380, 'REGISTRY_ID': '110002121043', 'PRIMARY_NAME': 'BEELINE DISPOSAL INC', 'LOCATION_ADDRESS': '1623 S 38TH ST', 'CITY_NAME': 'MILWAUKEE', 'COUNTY_NAME': 'MILWAUKEE', 'FIPS_CODE': '55079', 'STATE_CODE': 'WI', 'POSTAL_CODE': '53215', 'LATITUDE83': 43.01356, 'LONGITUDE83': -87.96202, 'HUC8_CODE': '04040003', 'ACCURACY_VALUE': 30, 'COLLECT_MTH_DESC': 'ADDRESS MATCHING-HOUSE NUMBER', 'REF_POINT_DESC': 'CENTER OF A FACILITY OR STATION', 'CREATE_DATE': 982924256000, 'UPDATE_DATE': 1451572646000, 'FAC_URL': 'https://ofmpub.epa.gov/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110002121043', 'PGM_SYS_ID': '53215LNDGS1623S', 'PGM_SYS_ACRNM': 'TRIS', 'INTEREST_TYPE': 'TRI REPORTER', 'PROGRAM_URL': 'http://www.epa.gov/tri/', 'PUBLIC_IND': 'Y', 'ACTIVE_STATUS': 'ACTIVE', 'PGM_REPORT_URL': 'no data yet', 'EPA_REGION_CODE': '05', 'KEY_FIELD': 'TRIS53215LNDGS1623S'} ['OBJECTID', 'Shape', 'REGISTRY_ID']
+   status {'ACTIVE': 282, 'CLOSED': 29, 'OPEN': 22, '***UNCHANGED***': 28, 'None': 39}
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 3: <urlopen error [Errno 104] Connection reset by peer>
+    retry 4: <urlopen error [Errno 104] Connection reset by peer>
+  flood: 3238 polygons {'way': 249, '100': 1788, '500': 1201}
+  43 cells, 1.4 MB, biggest [(96263, '-1760_863.json'), (81639, '-1759_862.json'), (75251, '-1759_860.json')]
+  counts {'airport': 2, 'busy': 875, 'cemetery': 72, 'flood': 2540, 'gas': 265, 'golf': 28, 'grocery': 135, 'highway': 103, 'hospital': 20, 'industrial': 541, 'landfill': 2, 'park': 618, 'playground': 517, 'pool': 57, 'power': 294, 'prison': 5, 'quarry': 2, 'rail': 55, 'railyard': 190, 'school': 452, 'scrap': 5, 'sewage': 3, 'substation': 65, 'superfund': 2, 'transit': 15, 'tri': 300, 'worship': 472}
