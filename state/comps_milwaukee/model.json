@@ -2871,12 +2871,15 @@
   "renovated": 1.0
  },
  "counts": {
-  "active": 0,
+  "active": 1043,
   "county_deeds": 12287,
-  "pending": 0,
-  "rows": 12287,
-  "sold": 12287,
-  "with_photos": 0
+  "no_parcel": 785,
+  "pending": 212,
+  "rows": 15310,
+  "sold": 14055,
+  "sold_matched": 843,
+  "sold_mls_only": 1774,
+  "with_photos": 3853
  },
  "county": {
   "bath": 20000,
