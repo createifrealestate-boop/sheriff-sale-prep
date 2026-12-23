@@ -159,7 +159,7 @@ def wrong(kind, name):
     if kind == "prison":
         return bool(re.search(r"re-?entry", name, re.I))
     if kind == "hospital":
-        return not re.search(r"hospital|medic|health|upmc|center|sewickley|mon valley|rosie place", name, re.I)
+        return not re.search(r"hospital|medic|health|upmc|center|sewickley|mon valley|rosie place|ascension|aurora", name, re.I)
     return False
 
 
