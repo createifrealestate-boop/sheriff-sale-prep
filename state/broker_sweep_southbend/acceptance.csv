@@ -1,4 +1,9 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
+72695669,"19132 S Edinburgh Dr Dr, South Bend 46614",46614,SingleFamilyResidence,0,Sold,2026-07-24,220000.0,220000.0,0,0.0,2026-12-22,False,151,,191000,0.8682,0.8682
+73160584,"2121 Homewood Ave, Mishawaka 46544",46544,SingleFamilyResidence,0,Sold,2026-08-20,240000.0,230000.0,1,0.0417,2026-12-22,False,124,,230000,1.0,0.9583
+74204807,"630 Northwood Dr, South Bend 46617",46617,SingleFamilyResidence,0,Sold,2026-10-09,360000.0,349900.0,1,0.0281,2026-12-22,False,74,,330000,0.9431,0.9167
+74732878,"2422 N Main St, Mishawaka 46545",46545,SingleFamilyResidence,0,Sold,2026-11-12,219900.0,219900.0,0,0.0,2026-12-22,False,40,,215000,0.9777,0.9777
+74962959,"507 E Broadway St, Mishawaka 46545",46545,SingleFamilyResidence,0,Sold,2026-12-02,137500.0,137500.0,0,0.0,2026-12-22,False,20,,115000,0.8364,0.8364
 67042930,"22377 Madison Rd, South Bend 46614",46614,SingleFamilyResidence,0,Sold,2025-08-21,649000.0,599000.0,2,0.077,,False,305,2026-06-22,565000.0,0.9432,0.8706
 70587798,"55584 Apple Rd, Osceola 46561",46561,SingleFamilyResidence,0,Sold,2026-04-09,250000.0,250000.0,0,0.0,,False,74,2026-06-22,195000.0,0.78,0.78
 70756312,"51522 Bridgewater Ct, South Bend 46637",46637,SingleFamilyResidence,0,Sold,2026-04-17,300000.0,289000.0,1,0.0367,,False,66,2026-06-22,255000.0,0.8824,0.85
@@ -1448,6 +1453,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74432761,"54658 Oak Leaf Ct, Mishawaka 46545",46545,SingleFamilyResidence,0,Sold,2026-11-12,359900.0,359900.0,0,0.0,,False,36,2026-12-18,370000.0,1.0281,1.0281
 74507979,"202 Timber Ln, South Bend 46615",46615,SingleFamilyResidence,0,Sold,2026-10-29,315000.0,315000.0,0,0.0,,False,50,2026-12-18,315000.0,1.0,1.0
 74535881,"11693 Vistula Rd, Osceola 46561",46561,SingleFamilyResidence,0,Sold,2026-10-31,200000.0,195000.0,1,0.025,,False,48,2026-12-18,195000.0,1.0,0.975
+74604896,"62435 Elm Rd, Mishawaka 46544",46544,SingleFamilyResidence,0,Sold,2026-11-04,425000.0,425000.0,0,0.0,2026-12-22,False,44,2026-12-18,420000.0,0.9882,0.9882
 74665730,"1114 E Bowman St, South Bend 46613",46613,SingleFamilyResidence,0,Sold,2026-11-08,179900.0,179900.0,0,0.0,,False,40,2026-12-18,179900.0,1.0,1.0
 74728372,"713 Bugle Ln, Mishawaka 46544",46544,SingleFamilyResidence,0,Sold,2026-11-12,265000.0,265000.0,0,0.0,,False,36,2026-12-18,275500.0,1.0396,1.0396
 74846988,"1124 Diamond Dr, Mishawaka 46544",46544,SingleFamilyResidence,1,Sold,2026-11-20,175000.0,175000.0,0,0.0,,False,28,2026-12-18,187500.0,1.0714,1.0714
