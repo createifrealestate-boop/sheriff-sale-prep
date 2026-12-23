@@ -6,9 +6,6 @@
    status {'***UNCHANGED***': 13, 'ACTIVE': 113, 'CLOSED': 9, 'None': 20, 'OPEN': 6}
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
     retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 3: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
-    retry 2: <urlopen error [Errno 104] Connection reset by peer>
   flood: 754 polygons {'way': 26, '100': 420, '500': 308}
   95 cells, 0.7 MB, biggest [(33314, '-1726_833.json'), (31232, '-1726_834.json'), (29576, '-1724_833.json')]
   counts {'airport': 2, 'busy': 344, 'cemetery': 61, 'flood': 550, 'gas': 117, 'golf': 31, 'grocery': 40, 'highway': 31, 'hospital': 10, 'industrial': 555, 'landfill': 1, 'park': 117, 'playground': 150, 'pool': 10, 'power': 376, 'prison': 2, 'quarry': 5, 'rail': 14, 'railyard': 237, 'school': 92, 'scrap': 10, 'sewage': 7, 'substation': 77, 'superfund': 4, 'transit': 3, 'tri': 119, 'worship': 264}
