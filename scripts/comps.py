@@ -194,6 +194,9 @@ def hedonic(C, idx, idx_last):
         return X, Y
 
     allrows = [r for rs in rows.values() for r in rs]
+    if len(allrows) < 30:  # records without bedrooms/baths (St. Joseph County): nothing to measure, leave the values blank
+        return {"n": len(allrows), "median_price": None, **{k: None for k in COEF}, "coef": {},
+                "note": "Not measured: these records have no bedroom or bath counts."}, {}
     X, Y = demean(allrows)
     g = fit(X, Y)
     county_coef = dict(zip(FEATS, g))
