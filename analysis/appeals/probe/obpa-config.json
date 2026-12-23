@@ -1,0 +1,39 @@
+{
+    "api": {
+        "url": "https://documents.alleghenycounty.us/PAVNextGen/api",
+        "queryLimit": 0
+    },
+    "searchPanel": {
+        "selectedQueryId": null,
+        "selectedQueryIdQSField": null,
+        "showSingleQuery": false,
+        "keywordList": [
+            
+        ],
+        "useQueryStringKeywords": false,
+        
+        "ftSearchText": null,
+        "ftSearchTextQSField": null,
+        "showDocTypes": false,
+        "selectedDocTypeId": null,
+
+        "folderId": null,
+        "folderIdQSField": null,
+
+        "defaultStartDate": null,
+        "defaultEndDate": null,
+        
+        "operatorConstraints": [
+            
+        ]
+    },
+    "docHitList": {
+        "autoDisplaySingleDoc": true,
+        "viewerMode": null,
+        "overlayMode": null
+    },
+    "language": {
+        "default": "en",
+        "rememberUserPreference": true
+    }
+}
