@@ -490,9 +490,12 @@ def job_extras():
     extras_southbend()
 
 
-def mke_file(cat, name, slug, exts, note, date_hint=None):
+def mke_file(cat, name, slug, exts, note, date_hint=None, direct=None):
     try:
-        links, title = mke_resources(slug)
+        if direct:  # the file's published download link (the dataset pages refuse requests from GitHub Actions)
+            links, title = [direct], (cat.d.get(name) or {}).get("source") or slug
+        else:
+            links, title = mke_resources(slug)
         files = [l for l in links if l.lower().endswith(exts)]
         if not files:
             raise RuntimeError(f"no {exts} file on the dataset page")
@@ -518,10 +521,12 @@ def mke_file(cat, name, slug, exts, note, date_hint=None):
 
 def extras_milwaukee():
     cat = Catalog("milwaukee")
-    mke_file(cat, "vacant_buildings", "a9d52246-c06e-4ec2-a58e-a53ea0a72ded", (".csv",), "Vacant building registry (city, Accela).")
+    mke_file(cat, "vacant_buildings", "a9d52246-c06e-4ec2-a58e-a53ea0a72ded", (".csv",), "Vacant building registry (city, Accela).",
+             direct="https://data.milwaukee.gov/dataset/a9d52246-c06e-4ec2-a58e-a53ea0a72ded/resource/46dca88b-fec0-48f1-bda6-7296249ea61f/download/accelavacantbuilding.csv")
     mke_file(cat, "building_permits", "buildingpermits", (".csv",), "Building permits issued by the city.")
     mke_file(cat, "delinquent_taxes", "f376a61a-b279-4ff5-b6da-776a3df14ca0", (".xlsx", ".csv"),
-             "Delinquent real estate taxes by tax key and levy year (owner name and mailing address dropped).", date_hint=r"levy|year|date")
+             "Delinquent real estate taxes by tax key and levy year (owner name and mailing address dropped).", date_hint=r"levy|year|date",
+             direct="https://data.milwaukee.gov/dataset/f376a61a-b279-4ff5-b6da-776a3df14ca0/resource/8f1367e1-6f8f-44cc-8ed6-2eecd8267ec7/download/delqreweb.xlsx")
 
 
 def extras_southbend():
