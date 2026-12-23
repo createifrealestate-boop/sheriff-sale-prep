@@ -1,0 +1,1344 @@
+{
+ "market": "milwaukee",
+ "records_built": "2026-12-22",
+ "window": [
+  "2023-01-01",
+  "2025-06-22"
+ ],
+ "buys": 2916,
+ "flipped": 362,
+ "cutoffs": {
+  "min_buys": 30,
+  "rare_rate": 0.015,
+  "good_rate": 0.08
+ },
+ "rate": 0.1241,
+ "muni": {
+  "areas_by_grade": {
+   "too few": 76,
+   "good": 19,
+   "middle": 11
+  },
+  "split_check": {
+   "too few": {
+    "later_buys": 243,
+    "later_flipped": 42,
+    "later_rate": 0.1728
+   },
+   "good": {
+    "later_buys": 691,
+    "later_flipped": 73,
+    "later_rate": 0.1056
+   },
+   "middle": {
+    "later_buys": 236,
+    "later_flipped": 12,
+    "later_rate": 0.0508
+   },
+   "rare": {
+    "later_buys": 21,
+    "later_flipped": 2,
+    "later_rate": 0.0952
+   }
+  },
+  "areas": {
+   "Old North Milwaukee": {
+    "n": 229,
+    "flipped": 21,
+    "rate": 0.0917,
+    "grade": "good"
+   },
+   "Franklin Heights": {
+    "n": 142,
+    "flipped": 12,
+    "rate": 0.0845,
+    "grade": "good"
+   },
+   "Harambee": {
+    "n": 129,
+    "flipped": 11,
+    "rate": 0.0853,
+    "grade": "good"
+   },
+   "Lincoln Creek": {
+    "n": 114,
+    "flipped": 37,
+    "rate": 0.3246,
+    "grade": "good"
+   },
+   "Amani": {
+    "n": 111,
+    "flipped": 3,
+    "rate": 0.027,
+    "grade": "middle"
+   },
+   "Silver Spring": {
+    "n": 108,
+    "flipped": 18,
+    "rate": 0.1667,
+    "grade": "good"
+   },
+   "Sherman Park": {
+    "n": 107,
+    "flipped": 6,
+    "rate": 0.0561,
+    "grade": "middle"
+   },
+   "North Division": {
+    "n": 103,
+    "flipped": 8,
+    "rate": 0.0777,
+    "grade": "middle"
+   },
+   "Hampton Heights": {
+    "n": 94,
+    "flipped": 11,
+    "rate": 0.117,
+    "grade": "good"
+   },
+   "Lincoln Park": {
+    "n": 91,
+    "flipped": 19,
+    "rate": 0.2088,
+    "grade": "good"
+   },
+   "Arlington Heights": {
+    "n": 83,
+    "flipped": 8,
+    "rate": 0.0964,
+    "grade": "good"
+   },
+   "Saint Joseph": {
+    "n": 82,
+    "flipped": 4,
+    "rate": 0.0488,
+    "grade": "middle"
+   },
+   "Uptown": {
+    "n": 80,
+    "flipped": 7,
+    "rate": 0.0875,
+    "grade": "good"
+   },
+   "Roosevelt Grove": {
+    "n": 77,
+    "flipped": 9,
+    "rate": 0.1169,
+    "grade": "good"
+   },
+   "Lincoln Village": {
+    "n": 75,
+    "flipped": 7,
+    "rate": 0.0933,
+    "grade": "good"
+   },
+   "Borchert Field": {
+    "n": 72,
+    "flipped": 5,
+    "rate": 0.0694,
+    "grade": "middle"
+   },
+   "Washington Park": {
+    "n": 69,
+    "flipped": 3,
+    "rate": 0.0435,
+    "grade": "middle"
+   },
+   "Rufus King": {
+    "n": 59,
+    "flipped": 11,
+    "rate": 0.1864,
+    "grade": "good"
+   },
+   "Midtown": {
+    "n": 59,
+    "flipped": 2,
+    "rate": 0.0339,
+    "grade": "middle"
+   },
+   "Thurston Woods": {
+    "n": 55,
+    "flipped": 9,
+    "rate": 0.1636,
+    "grade": "good"
+   },
+   "Muskego Way": {
+    "n": 55,
+    "flipped": 2,
+    "rate": 0.0364,
+    "grade": "middle"
+   },
+   "Garden Homes": {
+    "n": 51,
+    "flipped": 8,
+    "rate": 0.1569,
+    "grade": "good"
+   },
+   "Mc Govern Park": {
+    "n": 50,
+    "flipped": 8,
+    "rate": 0.16,
+    "grade": "good"
+   },
+   "Historic Mitchell Street": {
+    "n": 50,
+    "flipped": 1,
+    "rate": 0.02,
+    "grade": "middle"
+   },
+   "Capitol Heights": {
+    "n": 49,
+    "flipped": 13,
+    "rate": 0.2653,
+    "grade": "good"
+   },
+   "Williamsburg": {
+    "n": 43,
+    "flipped": 2,
+    "rate": 0.0465,
+    "grade": "middle"
+   },
+   "Metcalfe Park": {
+    "n": 41,
+    "flipped": 3,
+    "rate": 0.0732,
+    "grade": "middle"
+   },
+   "Grasslyn Manor": {
+    "n": 37,
+    "flipped": 9,
+    "rate": 0.2432,
+    "grade": "good"
+   },
+   "Wahl Park": {
+    "n": 34,
+    "flipped": 5,
+    "rate": 0.1471,
+    "grade": "good"
+   },
+   "Long View": {
+    "n": 32,
+    "flipped": 10,
+    "rate": 0.3125,
+    "grade": "good"
+   },
+   "Clarke Square": {
+    "n": 29,
+    "flipped": 2,
+    "rate": 0.069,
+    "grade": "too few"
+   },
+   "Forest Home Hills": {
+    "n": 26,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Dineen Park": {
+    "n": 22,
+    "flipped": 4,
+    "rate": 0.1818,
+    "grade": "too few"
+   },
+   "Walnut Hill": {
+    "n": 22,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Burnham Park": {
+    "n": 22,
+    "flipped": 2,
+    "rate": 0.0909,
+    "grade": "too few"
+   },
+   "Sunset Heights": {
+    "n": 21,
+    "flipped": 4,
+    "rate": 0.1905,
+    "grade": "too few"
+   },
+   "Layton Park": {
+    "n": 21,
+    "flipped": 3,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "Columbus Park": {
+    "n": 19,
+    "flipped": 8,
+    "rate": 0.4211,
+    "grade": "too few"
+   },
+   "Walker'S Point": {
+    "n": 19,
+    "flipped": 2,
+    "rate": 0.1053,
+    "grade": "too few"
+   },
+   "Silver City": {
+    "n": 19,
+    "flipped": 3,
+    "rate": 0.1579,
+    "grade": "too few"
+   },
+   "Fairfield": {
+    "n": 18,
+    "flipped": 2,
+    "rate": 0.1111,
+    "grade": "too few"
+   },
+   "Graceland": {
+    "n": 17,
+    "flipped": 4,
+    "rate": 0.2353,
+    "grade": "too few"
+   },
+   "Havenwoods": {
+    "n": 17,
+    "flipped": 2,
+    "rate": 0.1176,
+    "grade": "too few"
+   },
+   "Valhalla": {
+    "n": 16,
+    "flipped": 4,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "Menomonee River Hills": {
+    "n": 12,
+    "flipped": 3,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "Lindsay Park": {
+    "n": 12,
+    "flipped": 5,
+    "rate": 0.4167,
+    "grade": "too few"
+   },
+   "Merrill Park": {
+    "n": 12,
+    "flipped": 1,
+    "rate": 0.0833,
+    "grade": "too few"
+   },
+   "Riverwest": {
+    "n": 11,
+    "flipped": 1,
+    "rate": 0.0909,
+    "grade": "too few"
+   },
+   "Silver Swan": {
+    "n": 9,
+    "flipped": 3,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "Cold Spring Park": {
+    "n": 9,
+    "flipped": 1,
+    "rate": 0.1111,
+    "grade": "too few"
+   },
+   "Timmerman West": {
+    "n": 8,
+    "flipped": 5,
+    "rate": 0.625,
+    "grade": "too few"
+   },
+   "Johnson'S Woods": {
+    "n": 8,
+    "flipped": 1,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "Fair Park": {
+    "n": 8,
+    "flipped": 1,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "Town & Country Manor": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "Vogel Park": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "Washington Heights": {
+    "n": 7,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Triangle": {
+    "n": 7,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Martin Drive": {
+    "n": 7,
+    "flipped": 1,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "Polonia": {
+    "n": 7,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Grover Heights": {
+    "n": 6,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Nash Park": {
+    "n": 6,
+    "flipped": 3,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "Lenox Heights": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "Triangle North": {
+    "n": 6,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Avenues West": {
+    "n": 6,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Little Menomonee Parkway": {
+    "n": 5,
+    "flipped": 1,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "Kops Park": {
+    "n": 5,
+    "flipped": 1,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "Morgandale": {
+    "n": 5,
+    "flipped": 1,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "King Park": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Bluemound Heights": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "National Park": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "Timmerman Airport": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "Arlington Gardens": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "Enderis Park": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "Hillside": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Park View": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "Bay View": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "Tippecanoe": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Maple Tree": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "Milwaukee River Parkway": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "St. Amelian'S": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Brewer'S Hill": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Miller Valley": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Concordia": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Clock Tower Acres": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "Jackson Park": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "Southgate": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "North Granville": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Dretzka Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Granville Station": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Whispering Hills": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "Tripoli Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Bradley Estates": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "Menomonee River Hills East": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Parkway Hills": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "Estabrook Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Cooper Park": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "Riverside Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Cannon Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Honey Creek Parkway": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Fairview": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "West View": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Saveland Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Fernwood": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Honey Creek Manor": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Copernicus Park": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Goldman Park": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   }
+  }
+ },
+ "nb": {
+  "areas_by_grade": {
+   "too few": 68,
+   "good": 21,
+   "middle": 16
+  },
+  "split_check": {
+   "too few": {
+    "later_buys": 477,
+    "later_flipped": 67,
+    "later_rate": 0.1405
+   },
+   "good": {
+    "later_buys": 413,
+    "later_flipped": 42,
+    "later_rate": 0.1017
+   },
+   "middle": {
+    "later_buys": 273,
+    "later_flipped": 17,
+    "later_rate": 0.0623
+   },
+   "rare": {
+    "later_buys": 28,
+    "later_flipped": 3,
+    "later_rate": 0.1071
+   }
+  },
+  "areas": {
+   "1140": {
+    "n": 118,
+    "flipped": 17,
+    "rate": 0.1441,
+    "grade": "good"
+   },
+   "2380": {
+    "n": 115,
+    "flipped": 3,
+    "rate": 0.0261,
+    "grade": "middle"
+   },
+   "2950": {
+    "n": 114,
+    "flipped": 4,
+    "rate": 0.0351,
+    "grade": "middle"
+   },
+   "4120": {
+    "n": 102,
+    "flipped": 4,
+    "rate": 0.0392,
+    "grade": "middle"
+   },
+   "1440": {
+    "n": 101,
+    "flipped": 13,
+    "rate": 0.1287,
+    "grade": "good"
+   },
+   "1340": {
+    "n": 91,
+    "flipped": 18,
+    "rate": 0.1978,
+    "grade": "good"
+   },
+   "2960": {
+    "n": 90,
+    "flipped": 8,
+    "rate": 0.0889,
+    "grade": "good"
+   },
+   "1680": {
+    "n": 87,
+    "flipped": 30,
+    "rate": 0.3448,
+    "grade": "good"
+   },
+   "1160": {
+    "n": 80,
+    "flipped": 6,
+    "rate": 0.075,
+    "grade": "middle"
+   },
+   "1500": {
+    "n": 80,
+    "flipped": 8,
+    "rate": 0.1,
+    "grade": "good"
+   },
+   "2860": {
+    "n": 78,
+    "flipped": 8,
+    "rate": 0.1026,
+    "grade": "good"
+   },
+   "0900": {
+    "n": 73,
+    "flipped": 11,
+    "rate": 0.1507,
+    "grade": "good"
+   },
+   "2850": {
+    "n": 70,
+    "flipped": 5,
+    "rate": 0.0714,
+    "grade": "middle"
+   },
+   "1150": {
+    "n": 68,
+    "flipped": 6,
+    "rate": 0.0882,
+    "grade": "good"
+   },
+   "2940": {
+    "n": 68,
+    "flipped": 3,
+    "rate": 0.0441,
+    "grade": "middle"
+   },
+   "1780": {
+    "n": 67,
+    "flipped": 4,
+    "rate": 0.0597,
+    "grade": "middle"
+   },
+   "1620": {
+    "n": 66,
+    "flipped": 11,
+    "rate": 0.1667,
+    "grade": "good"
+   },
+   "2900": {
+    "n": 65,
+    "flipped": 5,
+    "rate": 0.0769,
+    "grade": "middle"
+   },
+   "1740": {
+    "n": 62,
+    "flipped": 7,
+    "rate": 0.1129,
+    "grade": "good"
+   },
+   "2840": {
+    "n": 60,
+    "flipped": 5,
+    "rate": 0.0833,
+    "grade": "good"
+   },
+   "4100": {
+    "n": 59,
+    "flipped": 2,
+    "rate": 0.0339,
+    "grade": "middle"
+   },
+   "2520": {
+    "n": 58,
+    "flipped": 5,
+    "rate": 0.0862,
+    "grade": "good"
+   },
+   "4160": {
+    "n": 55,
+    "flipped": 6,
+    "rate": 0.1091,
+    "grade": "good"
+   },
+   "2930": {
+    "n": 54,
+    "flipped": 4,
+    "rate": 0.0741,
+    "grade": "middle"
+   },
+   "2870": {
+    "n": 53,
+    "flipped": 4,
+    "rate": 0.0755,
+    "grade": "middle"
+   },
+   "0960": {
+    "n": 49,
+    "flipped": 7,
+    "rate": 0.1429,
+    "grade": "good"
+   },
+   "2820": {
+    "n": 43,
+    "flipped": 2,
+    "rate": 0.0465,
+    "grade": "middle"
+   },
+   "1400": {
+    "n": 42,
+    "flipped": 12,
+    "rate": 0.2857,
+    "grade": "good"
+   },
+   "1490": {
+    "n": 42,
+    "flipped": 10,
+    "rate": 0.2381,
+    "grade": "good"
+   },
+   "2510": {
+    "n": 42,
+    "flipped": 2,
+    "rate": 0.0476,
+    "grade": "middle"
+   },
+   "1380": {
+    "n": 40,
+    "flipped": 11,
+    "rate": 0.275,
+    "grade": "good"
+   },
+   "1860": {
+    "n": 40,
+    "flipped": 2,
+    "rate": 0.05,
+    "grade": "middle"
+   },
+   "3000": {
+    "n": 40,
+    "flipped": 2,
+    "rate": 0.05,
+    "grade": "middle"
+   },
+   "4060": {
+    "n": 39,
+    "flipped": 5,
+    "rate": 0.1282,
+    "grade": "good"
+   },
+   "1480": {
+    "n": 38,
+    "flipped": 16,
+    "rate": 0.4211,
+    "grade": "good"
+   },
+   "2400": {
+    "n": 37,
+    "flipped": 1,
+    "rate": 0.027,
+    "grade": "middle"
+   },
+   "2420": {
+    "n": 32,
+    "flipped": 3,
+    "rate": 0.0938,
+    "grade": "good"
+   },
+   "0980": {
+    "n": 29,
+    "flipped": 3,
+    "rate": 0.1034,
+    "grade": "too few"
+   },
+   "4050": {
+    "n": 26,
+    "flipped": 2,
+    "rate": 0.0769,
+    "grade": "too few"
+   },
+   "1560": {
+    "n": 22,
+    "flipped": 6,
+    "rate": 0.2727,
+    "grade": "too few"
+   },
+   "1940": {
+    "n": 22,
+    "flipped": 4,
+    "rate": 0.1818,
+    "grade": "too few"
+   },
+   "4000": {
+    "n": 22,
+    "flipped": 2,
+    "rate": 0.0909,
+    "grade": "too few"
+   },
+   "1200": {
+    "n": 21,
+    "flipped": 3,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "1820": {
+    "n": 21,
+    "flipped": 6,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "3040": {
+    "n": 20,
+    "flipped": 1,
+    "rate": 0.05,
+    "grade": "too few"
+   },
+   "2920": {
+    "n": 19,
+    "flipped": 3,
+    "rate": 0.1579,
+    "grade": "too few"
+   },
+   "4040": {
+    "n": 19,
+    "flipped": 2,
+    "rate": 0.1053,
+    "grade": "too few"
+   },
+   "1880": {
+    "n": 18,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "0560": {
+    "n": 17,
+    "flipped": 4,
+    "rate": 0.2353,
+    "grade": "too few"
+   },
+   "1840": {
+    "n": 16,
+    "flipped": 3,
+    "rate": 0.1875,
+    "grade": "too few"
+   },
+   "2710": {
+    "n": 16,
+    "flipped": 2,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "1830": {
+    "n": 14,
+    "flipped": 2,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "1460": {
+    "n": 12,
+    "flipped": 5,
+    "rate": 0.4167,
+    "grade": "too few"
+   },
+   "1040": {
+    "n": 11,
+    "flipped": 6,
+    "rate": 0.5455,
+    "grade": "too few"
+   },
+   "1850": {
+    "n": 11,
+    "flipped": 4,
+    "rate": 0.3636,
+    "grade": "too few"
+   },
+   "2300": {
+    "n": 11,
+    "flipped": 1,
+    "rate": 0.0909,
+    "grade": "too few"
+   },
+   "1890": {
+    "n": 10,
+    "flipped": 2,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "2160": {
+    "n": 10,
+    "flipped": 1,
+    "rate": 0.1,
+    "grade": "too few"
+   },
+   "1020": {
+    "n": 9,
+    "flipped": 3,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "0480": {
+    "n": 8,
+    "flipped": 3,
+    "rate": 0.375,
+    "grade": "too few"
+   },
+   "2040": {
+    "n": 8,
+    "flipped": 3,
+    "rate": 0.375,
+    "grade": "too few"
+   },
+   "0600": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "1470": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "0820": {
+    "n": 6,
+    "flipped": 2,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "1870": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "2100": {
+    "n": 5,
+    "flipped": 1,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "4520": {
+    "n": 5,
+    "flipped": 1,
+    "rate": 0.2,
+    "grade": "too few"
+   },
+   "0700": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2610": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "2180": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2720": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4180": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4580": {
+    "n": 4,
+    "flipped": 2,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "2080": {
+    "n": 3,
+    "flipped": 3,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "2970": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4020": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "0040": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "0240": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2500": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2910": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4240": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4360": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4620": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4860": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "0380": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "0360": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "0660": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "0800": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "0050": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "?": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "1980": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2880": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "3190": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2890": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "6999": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2540": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "6740": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2600": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2700": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "2760": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4320": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "4350": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4610": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4420": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "4700": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   }
+  }
+ }
+}
