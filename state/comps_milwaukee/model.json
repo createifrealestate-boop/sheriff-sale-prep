@@ -1,0 +1,2994 @@
+{
+ "areas": {
+  "Alcott Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 340000.0,
+   "n": 37
+  },
+  "Alverno": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 442000.0,
+   "n": 7
+  },
+  "Amani": {
+   "bath": 7500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 3500,
+   "median_price": 93000.0,
+   "n": 36
+  },
+  "Arlington Gardens": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1532,
+    "beds": -0.0176,
+    "fb": 0.0762,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0353,
+    "lsqft": 0.4649
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 241000.0,
+   "n": 42
+  },
+  "Arlington Heights": {
+   "bath": 10500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1538,
+    "beds": -0.0229,
+    "fb": 0.098,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0264,
+    "lsqft": 0.525
+   },
+   "garage": 0,
+   "half_bath": 3500,
+   "median_price": 130000.0,
+   "n": 51
+  },
+  "Avenues West": {
+   "bath": 15000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 7000,
+   "median_price": 186000.0,
+   "n": 4
+  },
+  "Baran Park": {
+   "bath": 15000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 7500,
+   "median_price": 190000.0,
+   "n": 5
+  },
+  "Bay View": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.0841,
+    "beds": 0.0005,
+    "fb": 0.0907,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0521,
+    "lsqft": 0.5119
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 377000.0,
+   "n": 258
+  },
+  "Bluemound Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.162,
+    "beds": -0.0097,
+    "fb": 0.0777,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0434,
+    "lsqft": 0.5055
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 270000.0,
+   "n": 57
+  },
+  "Borchert Field": {
+   "bath": 6500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 3000,
+   "median_price": 81000.0,
+   "n": 25
+  },
+  "Bradley Estates": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 277000.0,
+   "n": 38
+  },
+  "Brewer'S Hill": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 437000.0,
+   "n": 14
+  },
+  "Buchel Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 295000.0,
+   "n": 1
+  },
+  "Burnham Park": {
+   "bath": 19500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1699,
+    "beds": -0.0115,
+    "fb": 0.09,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0404,
+    "lsqft": 0.4695
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 244000.0,
+   "n": 40
+  },
+  "Calumet Farms": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 402000.0,
+   "n": 17
+  },
+  "Cambridge Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 369000.0,
+   "n": 28
+  },
+  "Cannon Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 310000.0,
+   "n": 28
+  },
+  "Capitol Heights": {
+   "bath": 13500,
+   "bed": 2000,
+   "coef": {
+    "age": -0.2133,
+    "beds": 0.0097,
+    "fb": 0.062,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0183,
+    "lsqft": 0.5015
+   },
+   "garage": 0,
+   "half_bath": 4000,
+   "median_price": 209000.0,
+   "n": 93
+  },
+  "Castle Manor": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 308000.0,
+   "n": 37
+  },
+  "Clarke Square": {
+   "bath": 14000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 7000,
+   "median_price": 177000.0,
+   "n": 14
+  },
+  "Clayton Crest": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 418000.0,
+   "n": 16
+  },
+  "Clock Tower Acres": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 207000.0,
+   "n": 11
+  },
+  "Cold Spring Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 248000.0,
+   "n": 10
+  },
+  "College Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 295000.0,
+   "n": 15
+  },
+  "Columbus Park": {
+   "bath": 18000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1611,
+    "beds": -0.0087,
+    "fb": 0.0795,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0388,
+    "lsqft": 0.4687
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 222000.0,
+   "n": 56
+  },
+  "Concordia": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 255000.0,
+   "n": 12
+  },
+  "Cooper Park": {
+   "bath": 20000,
+   "bed": 500,
+   "coef": {
+    "age": -0.1354,
+    "beds": 0.0021,
+    "fb": 0.0697,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0477,
+    "lsqft": 0.4625
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 294000.0,
+   "n": 120
+  },
+  "Copernicus Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 354000.0,
+   "n": 22
+  },
+  "Dineen Park": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 204000.0,
+   "n": 36
+  },
+  "Downer Woods": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 632000.0,
+   "n": 27
+  },
+  "Dretzka Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 420000.0,
+   "n": 2
+  },
+  "Enderis Park": {
+   "bath": 20000,
+   "bed": 500,
+   "coef": {
+    "age": -0.1538,
+    "beds": 0.0009,
+    "fb": 0.0834,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.048,
+    "lsqft": 0.4983
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 350000.0,
+   "n": 72
+  },
+  "Euclid Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 329000.0,
+   "n": 35
+  },
+  "Fair Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 250000.0,
+   "n": 31
+  },
+  "Fairfield": {
+   "bath": 11000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 5500,
+   "median_price": 138000.0,
+   "n": 21
+  },
+  "Fairview": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1715,
+    "beds": -0.001,
+    "fb": 0.0789,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0407,
+    "lsqft": 0.4218
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 277000.0,
+   "n": 96
+  },
+  "Fernwood": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1666,
+    "beds": -0.0059,
+    "fb": 0.101,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0524,
+    "lsqft": 0.4779
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 416000.0,
+   "n": 44
+  },
+  "Florist Highlands": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 321000.0,
+   "n": 13
+  },
+  "Forest Home Hills": {
+   "bath": 17500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 216000.0,
+   "n": 12
+  },
+  "Franklin Heights": {
+   "bath": 9500,
+   "bed": 0,
+   "coef": {
+    "age": -0.17,
+    "beds": -0.0099,
+    "fb": 0.1045,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0362,
+    "lsqft": 0.4936
+   },
+   "garage": 0,
+   "half_bath": 4500,
+   "median_price": 120000.0,
+   "n": 67
+  },
+  "Freedom Village": {
+   "bath": 17000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 210000.0,
+   "n": 1
+  },
+  "Garden Homes": {
+   "bath": 13000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6000,
+   "median_price": 161000.0,
+   "n": 36
+  },
+  "Golden Gate": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 350000.0,
+   "n": 19
+  },
+  "Golden Valley": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1347,
+    "beds": -0.0142,
+    "fb": 0.0848,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0449,
+    "lsqft": 0.478
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 274000.0,
+   "n": 84
+  },
+  "Goldman Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 328000.0,
+   "n": 26
+  },
+  "Gra-Ram": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 321000.0,
+   "n": 29
+  },
+  "Graceland": {
+   "bath": 16500,
+   "bed": 2500,
+   "coef": {
+    "age": -0.1578,
+    "beds": 0.0111,
+    "fb": 0.0724,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.04,
+    "lsqft": 0.468
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 222000.0,
+   "n": 41
+  },
+  "Grantosa": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 285000.0,
+   "n": 10
+  },
+  "Granville Station": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 505000.0,
+   "n": 8
+  },
+  "Grasslyn Manor": {
+   "bath": 17500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1602,
+    "beds": -0.0072,
+    "fb": 0.1069,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0499,
+    "lsqft": 0.496
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 219000.0,
+   "n": 72
+  },
+  "Green Moor": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 325000.0,
+   "n": 9
+  },
+  "Grover Heights": {
+   "bath": 7500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 3500,
+   "median_price": 94000.0,
+   "n": 4
+  },
+  "Halyard Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 580000.0,
+   "n": 2
+  },
+  "Hampton Heights": {
+   "bath": 13000,
+   "bed": 0,
+   "coef": {
+    "age": -0.2611,
+    "beds": -0.0122,
+    "fb": 0.102,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0447,
+    "lsqft": 0.4875
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 165000.0,
+   "n": 118
+  },
+  "Harambee": {
+   "bath": 14500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1582,
+    "beds": -0.0195,
+    "fb": 0.139,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0629,
+    "lsqft": 0.514
+   },
+   "garage": 0,
+   "half_bath": 7500,
+   "median_price": 182000.0,
+   "n": 56
+  },
+  "Harder'S Oaks": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 352000.0,
+   "n": 9
+  },
+  "Havenwoods": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 169000.0,
+   "n": 16
+  },
+  "Hawley Farms": {
+   "bath": 18500,
+   "bed": 500,
+   "coef": {
+    "age": -0.1421,
+    "beds": 0.0023,
+    "fb": 0.0708,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0406,
+    "lsqft": 0.4554
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 254000.0,
+   "n": 48
+  },
+  "Hawthorne Glen": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 326000.0,
+   "n": 5
+  },
+  "Heritage Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 465000.0,
+   "n": 9
+  },
+  "Highwood Estates": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 338000.0,
+   "n": 25
+  },
+  "Hillside": {
+   "bath": 5000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 2500,
+   "median_price": 65000.0,
+   "n": 1
+  },
+  "Historic Mitchell Street": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 168000.0,
+   "n": 29
+  },
+  "Holler Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 302000.0,
+   "n": 6
+  },
+  "Honey Creek Manor": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1558,
+    "beds": -0.0072,
+    "fb": 0.0758,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0407,
+    "lsqft": 0.4783
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 295000.0,
+   "n": 44
+  },
+  "Honey Creek Parkway": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 312000.0,
+   "n": 28
+  },
+  "Jackson Park": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1699,
+    "beds": 0.0002,
+    "fb": 0.0566,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0258,
+    "lsqft": 0.46
+   },
+   "garage": 0,
+   "half_bath": 7500,
+   "median_price": 285000.0,
+   "n": 145
+  },
+  "Johnson'S Woods": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1496,
+    "beds": -0.0061,
+    "fb": 0.0803,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0446,
+    "lsqft": 0.465
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 237000.0,
+   "n": 45
+  },
+  "King Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 318000.0,
+   "n": 1
+  },
+  "Kops Park": {
+   "bath": 20000,
+   "bed": 1500,
+   "coef": {
+    "age": -0.1351,
+    "beds": 0.0055,
+    "fb": 0.0839,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0434,
+    "lsqft": 0.4785
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 269000.0,
+   "n": 108
+  },
+  "Land Bank": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 444000.0,
+   "n": 1
+  },
+  "Layton Park": {
+   "bath": 18500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 230000.0,
+   "n": 34
+  },
+  "Lenox Heights": {
+   "bath": 18000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 226000.0,
+   "n": 21
+  },
+  "Lincoln Creek": {
+   "bath": 14500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1595,
+    "beds": -0.0092,
+    "fb": 0.0779,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0134,
+    "lsqft": 0.5782
+   },
+   "garage": 0,
+   "half_bath": 2500,
+   "median_price": 181000.0,
+   "n": 109
+  },
+  "Lincoln Park": {
+   "bath": 6500,
+   "bed": 0,
+   "coef": {
+    "age": -0.205,
+    "beds": 0.0015,
+    "fb": 0.0409,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0258,
+    "lsqft": 0.466
+   },
+   "garage": 0,
+   "half_bath": 4000,
+   "median_price": 160000.0,
+   "n": 74
+  },
+  "Lincoln Village": {
+   "bath": 15500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 7500,
+   "median_price": 194000.0,
+   "n": 26
+  },
+  "Lindsay Park": {
+   "bath": 19500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1796,
+    "beds": -0.0102,
+    "fb": 0.0974,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0287,
+    "lsqft": 0.4731
+   },
+   "garage": 0,
+   "half_bath": 7000,
+   "median_price": 244000.0,
+   "n": 51
+  },
+  "Little Menomonee Parkway": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 259000.0,
+   "n": 16
+  },
+  "Long View": {
+   "bath": 13000,
+   "bed": 1500,
+   "coef": {
+    "age": -0.1388,
+    "beds": 0.0066,
+    "fb": 0.0613,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.039,
+    "lsqft": 0.4553
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 204000.0,
+   "n": 68
+  },
+  "Lower East Side": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 366000.0,
+   "n": 31
+  },
+  "Lyons Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 293000.0,
+   "n": 30
+  },
+  "Mack Acres": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 307000.0,
+   "n": 9
+  },
+  "Maitland Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 314000.0,
+   "n": 24
+  },
+  "Maple Tree": {
+   "bath": 18500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 231000.0,
+   "n": 2
+  },
+  "Martin Drive": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 237000.0,
+   "n": 12
+  },
+  "Mc Govern Park": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1538,
+    "beds": -0.0095,
+    "fb": 0.0992,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0387,
+    "lsqft": 0.4978
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 168000.0,
+   "n": 67
+  },
+  "Melody View": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 325000.0,
+   "n": 6
+  },
+  "Menomonee River Hills": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.0144,
+    "fb": 0.0982,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0433,
+    "lsqft": 0.4784
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 250000.0,
+   "n": 105
+  },
+  "Menomonee River Hills East": {
+   "bath": 18000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 225000.0,
+   "n": 33
+  },
+  "Merrill Park": {
+   "bath": 17000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 215000.0,
+   "n": 12
+  },
+  "Metcalfe Park": {
+   "bath": 11500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 5500,
+   "median_price": 146000.0,
+   "n": 9
+  },
+  "Midtown": {
+   "bath": 13000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 164000.0,
+   "n": 31
+  },
+  "Mill Valley": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 464000.0,
+   "n": 5
+  },
+  "Miller Valley": {
+   "bath": 18500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 230000.0,
+   "n": 2
+  },
+  "Milwaukee River Parkway": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 272000.0,
+   "n": 15
+  },
+  "Mitchell Field": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 416000.0,
+   "n": 1
+  },
+  "Mitchell West": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 310000.0,
+   "n": 23
+  },
+  "Morgan Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 299000.0,
+   "n": 37
+  },
+  "Morgandale": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1603,
+    "beds": -0.0129,
+    "fb": 0.0906,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0304,
+    "lsqft": 0.4499
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 262000.0,
+   "n": 94
+  },
+  "Mount Mary": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1525,
+    "beds": -0.0123,
+    "fb": 0.0783,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0325,
+    "lsqft": 0.4804
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 369000.0,
+   "n": 59
+  },
+  "Mount Olivet": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 292000.0,
+   "n": 3
+  },
+  "Murray Hill": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 420000.0,
+   "n": 21
+  },
+  "Muskego Way": {
+   "bath": 13000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 165000.0,
+   "n": 32
+  },
+  "Nash Park": {
+   "bath": 17500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1511,
+    "beds": -0.0023,
+    "fb": 0.0695,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0339,
+    "lsqft": 0.4779
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 244000.0,
+   "n": 50
+  },
+  "National Park": {
+   "bath": 19500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 245000.0,
+   "n": 12
+  },
+  "New Coeln": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 336000.0,
+   "n": 11
+  },
+  "North Division": {
+   "bath": 6000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 3000,
+   "median_price": 73000.0,
+   "n": 30
+  },
+  "North Granville": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 527000.0,
+   "n": 3
+  },
+  "Northpoint": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 845000.0,
+   "n": 12
+  },
+  "Northridge": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 272000.0,
+   "n": 8
+  },
+  "Northridge Lakes": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 277000.0,
+   "n": 4
+  },
+  "Old North Milwaukee": {
+   "bath": 12000,
+   "bed": 0,
+   "coef": {
+    "age": -0.2083,
+    "beds": -0.0018,
+    "fb": 0.0953,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0607,
+    "lsqft": 0.4782
+   },
+   "garage": 0,
+   "half_bath": 6000,
+   "median_price": 147000.0,
+   "n": 135
+  },
+  "Park Knoll": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 329000.0,
+   "n": 24
+  },
+  "Park Place": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 507000.0,
+   "n": 9
+  },
+  "Park View": {
+   "bath": 12000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6000,
+   "median_price": 153000.0,
+   "n": 3
+  },
+  "Parkway Hills": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 264000.0,
+   "n": 12
+  },
+  "Pheasant Run": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 299000.0,
+   "n": 31
+  },
+  "Pollber Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 287000.0,
+   "n": 2
+  },
+  "Polonia": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 237000.0,
+   "n": 24
+  },
+  "Red Oak Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 376000.0,
+   "n": 13
+  },
+  "Ridgeview": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 282000.0,
+   "n": 5
+  },
+  "River Bend": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1507,
+    "beds": -0.0054,
+    "fb": 0.0738,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0347,
+    "lsqft": 0.4612
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 310000.0,
+   "n": 53
+  },
+  "Riverside Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 310000.0,
+   "n": 6
+  },
+  "Riverton Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 328000.0,
+   "n": 11
+  },
+  "Riverwest": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1677,
+    "beds": -0.0039,
+    "fb": 0.1272,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0683,
+    "lsqft": 0.4302
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 314000.0,
+   "n": 80
+  },
+  "Rolling Green": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 315000.0,
+   "n": 28
+  },
+  "Roosevelt Grove": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 170000.0,
+   "n": 37
+  },
+  "Root Creek": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 303000.0,
+   "n": 18
+  },
+  "Rufus King": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1188,
+    "beds": -0.0099,
+    "fb": 0.0897,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0376,
+    "lsqft": 0.4855
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 203000.0,
+   "n": 60
+  },
+  "Saint Joseph": {
+   "bath": 15500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1582,
+    "beds": -0.0044,
+    "fb": 0.0974,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0506,
+    "lsqft": 0.5099
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 196000.0,
+   "n": 47
+  },
+  "Saveland Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 271000.0,
+   "n": 39
+  },
+  "Sherman Park": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1719,
+    "beds": -0.0016,
+    "fb": 0.0992,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0578,
+    "lsqft": 0.4815
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 169000.0,
+   "n": 49
+  },
+  "Silver City": {
+   "bath": 18500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 231000.0,
+   "n": 14
+  },
+  "Silver Spring": {
+   "bath": 14500,
+   "bed": 0,
+   "coef": {
+    "age": -0.2277,
+    "beds": -0.0161,
+    "fb": 0.0984,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.044,
+    "lsqft": 0.4412
+   },
+   "garage": 0,
+   "half_bath": 7000,
+   "median_price": 179000.0,
+   "n": 127
+  },
+  "Silver Swan": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 208000.0,
+   "n": 23
+  },
+  "Southgate": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 255000.0,
+   "n": 24
+  },
+  "Southpoint": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 274000.0,
+   "n": 37
+  },
+  "St. Amelian'S": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 278000.0,
+   "n": 20
+  },
+  "Story Hill": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 398000.0,
+   "n": 29
+  },
+  "Sunset Heights": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 238000.0,
+   "n": 37
+  },
+  "The Valley/Pigsville": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 303000.0,
+   "n": 3
+  },
+  "Thurston Woods": {
+   "bath": 13500,
+   "bed": 0,
+   "coef": {
+    "age": -0.175,
+    "beds": -0.0011,
+    "fb": 0.0828,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.036,
+    "lsqft": 0.4759
+   },
+   "garage": 0,
+   "half_bath": 6000,
+   "median_price": 169000.0,
+   "n": 53
+  },
+  "Timmerman Airport": {
+   "bath": 17000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 212000.0,
+   "n": 3
+  },
+  "Timmerman West": {
+   "bath": 20000,
+   "bed": 500,
+   "coef": {
+    "age": -0.164,
+    "beds": 0.0028,
+    "fb": 0.0858,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0327,
+    "lsqft": 0.4646
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 255000.0,
+   "n": 53
+  },
+  "Tippecanoe": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1695,
+    "beds": -0.0155,
+    "fb": 0.1078,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0442,
+    "lsqft": 0.4676
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 318000.0,
+   "n": 103
+  },
+  "Town & Country Manor": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 237000.0,
+   "n": 29
+  },
+  "Town Of Lake": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1646,
+    "beds": -0.0138,
+    "fb": 0.0856,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0433,
+    "lsqft": 0.4475
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 295000.0,
+   "n": 97
+  },
+  "Triangle": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 302000.0,
+   "n": 3
+  },
+  "Triangle North": {
+   "bath": 11000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 5000,
+   "median_price": 136000.0,
+   "n": 4
+  },
+  "Tripoli Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 267000.0,
+   "n": 14
+  },
+  "Upper East Side": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1642,
+    "beds": -0.015,
+    "fb": 0.0934,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0407,
+    "lsqft": 0.496
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 606000.0,
+   "n": 44
+  },
+  "Uptown": {
+   "bath": 15000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1505,
+    "beds": -0.0061,
+    "fb": 0.1005,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.029,
+    "lsqft": 0.4766
+   },
+   "garage": 0,
+   "half_bath": 5500,
+   "median_price": 190000.0,
+   "n": 56
+  },
+  "Valhalla": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 209000.0,
+   "n": 30
+  },
+  "Valley Forge": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 462000.0,
+   "n": 4
+  },
+  "Vogel Park": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 235000.0,
+   "n": 14
+  },
+  "Wahl Park": {
+   "bath": 13000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6500,
+   "median_price": 162000.0,
+   "n": 34
+  },
+  "Walker'S Point": {
+   "bath": 17000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 216000.0,
+   "n": 17
+  },
+  "Walnut Hill": {
+   "bath": 9500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 4500,
+   "median_price": 117000.0,
+   "n": 6
+  },
+  "Washington Heights": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1366,
+    "beds": -0.0039,
+    "fb": 0.0723,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0488,
+    "lsqft": 0.5148
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 363000.0,
+   "n": 79
+  },
+  "Washington Park": {
+   "bath": 12500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 6000,
+   "median_price": 158000.0,
+   "n": 8
+  },
+  "Wedgewood": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 328000.0,
+   "n": 31
+  },
+  "West View": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 330000.0,
+   "n": 20
+  },
+  "White Manor": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 271000.0,
+   "n": 37
+  },
+  "Wick Field": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 287000.0,
+   "n": 11
+  },
+  "Williamsburg": {
+   "bath": 9000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 4500,
+   "median_price": 114000.0,
+   "n": 13
+  },
+  "Wilson Park": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 311000.0,
+   "n": 29
+  },
+  "Woodland Court": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 312000.0,
+   "n": 8
+  },
+  "Wyrick Park": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1725,
+    "beds": -0.013,
+    "fb": 0.0849,
+    "garage": 0.0,
+    "grade": 0.0,
+    "hb": 0.0379,
+    "lsqft": 0.5113
+   },
+   "garage": 0,
+   "half_bath": 8000,
+   "median_price": 205000.0,
+   "n": 4
+  }
+ },
+ "condition": {
+  "average": 0.884,
+  "distressed": 0.543,
+  "high_end": null,
+  "high_end_measured": null,
+  "n_asis": 498,
+  "n_high_end": 0,
+  "n_high_end_vs": 0,
+  "n_needs_work": 0,
+  "n_reno": 498,
+  "needs_work": null,
+  "renovated": 1.0
+ },
+ "counts": {
+  "active": 0,
+  "county_deeds": 12287,
+  "pending": 0,
+  "rows": 12287,
+  "sold": 12287,
+  "with_photos": 0
+ },
+ "county": {
+  "bath": 20000,
+  "bed": 0,
+  "coef": {
+   "age": -0.1725,
+   "beds": -0.013,
+   "fb": 0.0849,
+   "garage": 0.0,
+   "grade": 0.0,
+   "hb": 0.0379,
+   "lsqft": 0.5113
+  },
+  "garage": 0,
+  "half_bath": 8000,
+  "median_price": 258000.0,
+  "n": 5581
+ },
+ "county_data": "2026-12-22",
+ "run_date": "2026-12-23",
+ "size_exp": 0.566,
+ "time_index": {
+  "2023-01": 0.7368,
+  "2023-02": 0.744,
+  "2023-03": 0.7647,
+  "2023-04": 0.79,
+  "2023-05": 0.802,
+  "2023-06": 0.8077,
+  "2023-07": 0.8027,
+  "2023-08": 0.8026,
+  "2023-09": 0.7918,
+  "2023-10": 0.791,
+  "2023-11": 0.786,
+  "2023-12": 0.7917,
+  "2024-01": 0.7915,
+  "2024-02": 0.813,
+  "2024-03": 0.8343,
+  "2024-04": 0.857,
+  "2024-05": 0.8663,
+  "2024-06": 0.8767,
+  "2024-07": 0.8772,
+  "2024-08": 0.8786,
+  "2024-09": 0.8721,
+  "2024-10": 0.866,
+  "2024-11": 0.8627,
+  "2024-12": 0.8655,
+  "2025-01": 0.8794,
+  "2025-02": 0.8953,
+  "2025-03": 0.912,
+  "2025-04": 0.9217,
+  "2025-05": 0.9262,
+  "2025-06": 0.9229,
+  "2025-07": 0.9218,
+  "2025-08": 0.9168,
+  "2025-09": 0.9139,
+  "2025-10": 0.913,
+  "2025-11": 0.9189,
+  "2025-12": 0.9398,
+  "2026-01": 0.9585,
+  "2026-02": 0.9936,
+  "2026-03": 1.0175,
+  "2026-04": 1.0361,
+  "2026-05": 1.0384,
+  "2026-06": 1.0281,
+  "2026-07": 1.0143,
+  "2026-08": 1.0
+ },
+ "time_index_month": "2026-08",
+ "time_index_n": {
+  "2023-01": 197,
+  "2023-02": 212,
+  "2023-03": 245,
+  "2023-04": 281,
+  "2023-05": 285,
+  "2023-06": 339,
+  "2023-07": 276,
+  "2023-08": 366,
+  "2023-09": 297,
+  "2023-10": 318,
+  "2023-11": 290,
+  "2023-12": 245,
+  "2024-01": 194,
+  "2024-02": 214,
+  "2024-03": 243,
+  "2024-04": 310,
+  "2024-05": 311,
+  "2024-06": 323,
+  "2024-07": 296,
+  "2024-08": 320,
+  "2024-09": 292,
+  "2024-10": 280,
+  "2024-11": 216,
+  "2024-12": 252,
+  "2025-01": 190,
+  "2025-02": 176,
+  "2025-03": 238,
+  "2025-04": 283,
+  "2025-05": 340,
+  "2025-06": 335,
+  "2025-07": 310,
+  "2025-08": 288,
+  "2025-09": 276,
+  "2025-10": 278,
+  "2025-11": 221,
+  "2025-12": 237,
+  "2026-01": 153,
+  "2026-02": 182,
+  "2026-03": 260,
+  "2026-04": 301,
+  "2026-05": 332,
+  "2026-06": 362,
+  "2026-07": 324,
+  "2026-08": 189
+ }
+}
