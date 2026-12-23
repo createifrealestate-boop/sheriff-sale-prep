@@ -1,14 +1,321 @@
 {
- "areas": {},
+ "areas": {
+  "Centre Township": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 235000.0,
+   "n": 20
+  },
+  "Clay Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.19,
+    "beds": -0.0183,
+    "fb": 0.2616,
+    "garage": 0.3419,
+    "grade": 0.0,
+    "hb": 0.1588,
+    "lsqft": 0.2834
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 316000.0,
+   "n": 100
+  },
+  "German Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 291000.0,
+   "n": 19
+  },
+  "Greene Township": {
+   "bath": 19000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 14000,
+   "half_bath": 8000,
+   "median_price": 235000.0,
+   "n": 8
+  },
+  "Harris Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1791,
+    "beds": -0.008,
+    "fb": 0.2448,
+    "garage": 0.2476,
+    "grade": 0.0,
+    "hb": 0.1401,
+    "lsqft": 0.2788
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 392000.0,
+   "n": 85
+  },
+  "Liberty Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 585000.0,
+   "n": 1
+  },
+  "Madison Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 260000.0,
+   "n": 1
+  },
+  "Mishawaka": {
+   "bath": 16000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1804,
+    "beds": -0.0246,
+    "fb": 0.278,
+    "garage": 0.2603,
+    "grade": 0.0,
+    "hb": 0.1382,
+    "lsqft": 0.2763
+   },
+   "garage": 12000,
+   "half_bath": 8000,
+   "median_price": 199000.0,
+   "n": 121
+  },
+  "New Carlisle": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 270000.0,
+   "n": 4
+  },
+  "Olive Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 362000.0,
+   "n": 4
+  },
+  "Osceola": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 279000.0,
+   "n": 4
+  },
+  "Penn Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1768,
+    "beds": -0.0044,
+    "fb": 0.2802,
+    "garage": 0.2654,
+    "grade": 0.0,
+    "hb": 0.1502,
+    "lsqft": 0.2784
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 322000.0,
+   "n": 63
+  },
+  "Portage Township": {
+   "bath": 9500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 7000,
+   "half_bath": 4500,
+   "median_price": 118000.0,
+   "n": 8
+  },
+  "Roseland": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 255000.0,
+   "n": 3
+  },
+  "South Bend": {
+   "bath": 14500,
+   "bed": 0,
+   "coef": {
+    "age": -0.181,
+    "beds": -0.0102,
+    "fb": 0.3187,
+    "garage": 0.2638,
+    "grade": 0.0,
+    "hb": 0.1868,
+    "lsqft": 0.2649
+   },
+   "garage": 11000,
+   "half_bath": 7500,
+   "median_price": 182000.0,
+   "n": 379
+  },
+  "Union Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 417000.0,
+   "n": 1
+  },
+  "Walkerton": {
+   "bath": 16500,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 12500,
+   "half_bath": 8000,
+   "median_price": 209000.0,
+   "n": 4
+  },
+  "Warren Township": {
+   "bath": 20000,
+   "bed": 0,
+   "coef": {
+    "age": -0.1792,
+    "beds": -0.0121,
+    "fb": 0.2855,
+    "garage": 0.2693,
+    "grade": 0.0,
+    "hb": 0.1623,
+    "lsqft": 0.2845
+   },
+   "garage": 15000,
+   "half_bath": 8000,
+   "median_price": 330000.0,
+   "n": 25
+  }
+ },
  "condition": {
   "average": 0.848,
   "distressed": 0.445,
   "high_end": null,
   "high_end_measured": null,
   "n_asis": 1070,
-  "n_high_end": 0,
-  "n_high_end_vs": 0,
-  "n_needs_work": 0,
+  "n_high_end": 7,
+  "n_high_end_vs": 76,
+  "n_needs_work": 24,
   "n_reno": 1022,
   "needs_work": null,
   "renovated": 1.0
@@ -18,21 +325,28 @@
   "county_deeds": 12566,
   "no_parcel": 511,
   "pending": 209,
-  "rows": 14661,
-  "sold": 13923,
-  "sold_matched": 110,
-  "sold_mls_only": 1357,
-  "with_photos": 0
+  "rows": 13732,
+  "sold": 12994,
+  "sold_matched": 1039,
+  "sold_mls_only": 428,
+  "with_photos": 2185
  },
  "county": {
-  "bath": null,
-  "bed": null,
-  "coef": {},
-  "garage": null,
-  "half_bath": null,
-  "median_price": null,
-  "n": 0,
-  "note": "Not measured: these records have no bedroom or bath counts."
+  "bath": 18000,
+  "bed": 0,
+  "coef": {
+   "age": -0.1792,
+   "beds": -0.0121,
+   "fb": 0.2855,
+   "garage": 0.2693,
+   "grade": 0.0,
+   "hb": 0.1623,
+   "lsqft": 0.2845
+  },
+  "garage": 13500,
+  "half_bath": 8000,
+  "median_price": 227000.0,
+  "n": 850
  },
  "county_data": "2026-12-22",
  "run_date": "2026-12-23",
