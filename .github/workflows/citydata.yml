@@ -1,0 +1,40 @@
+name: City data (Milwaukee, South Bend)
+# Census, crime, schools, neighborhoods and extras for the two new markets -> state/citydata/<city>/ (never Pittsburgh's
+# files). scripts/citydata.py; every data set is listed with source, date and coverage in state/citydata/<city>/catalog.json.
+on:
+  schedule:
+    - cron: "41 8 4 * *"
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Jobs: all, or any of acs crime schools hoods extras"
+        type: string
+        default: "all"
+permissions:
+  contents: write
+concurrency:
+  group: citydata
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q openpyxl pyproj
+      - name: Download
+        env: { JOBS: "${{ inputs.jobs || 'all' }}" }
+        run: python3 scripts/citydata.py $JOBS
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/citydata
+          git diff --cached --quiet && { echo "nothing to save"; exit 0; }
+          git commit -q -m "City data (Milwaukee, South Bend) $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
