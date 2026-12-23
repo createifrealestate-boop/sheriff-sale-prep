@@ -1,0 +1,78 @@
+{
+ "_readme": "Each data set is saved under state/citydata/<city>/ and never touches Pittsburgh's files. Every data set gets a line in state/citydata/<city>/catalog.json with its source URL, the date it was downloaded, how many rows, the latest date in it and what it covers. A data set that can't be downloaded keeps its last good copy and gets an \"error\" note instead. Gaps stay blank: nothing is guessed.",
+ "building_permits": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/buildingpermits"
+ },
+ "census_acs": {
+  "coverage": "302 tracts in the county, 211 listed inside the city, plus city-wide",
+  "fetched": "2026-12-23",
+  "file": "acs.json",
+  "latest": "ACS 2024 5-year",
+  "rows": 302,
+  "source": "US Census ACS 2024 5-year (5-year) via Census Reporter",
+  "url": "https://api.censusreporter.org"
+ },
+ "crime": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/wibr"
+ },
+ "delinquent_taxes": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/f376a61a-b279-4ff5-b6da-776a3df14ca0"
+ },
+ "neighborhoods": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/neighborhoods"
+ },
+ "school_locations": {
+  "fetched": "2026-12-23",
+  "fields": [
+   "OBJECTID",
+   "Shape",
+   "NCESSCH",
+   "LEAID",
+   "OPSTFIPS",
+   "STREET",
+   "CITY",
+   "STATE",
+   "ZIP",
+   "STFIP",
+   "CNTY",
+   "NMCNTY",
+   "LOCALE",
+   "LAT",
+   "LON",
+   "CBSA",
+   "NMCBSA",
+   "CBSATYPE",
+   "CSA",
+   "NMCSA",
+   "CD",
+   "SLDL",
+   "SLDU",
+   "SCHOOLYEAR"
+  ],
+  "file": "school_locations.geojson",
+  "latest": null,
+  "layer_last_edited": null,
+  "note": "NCES EDGE public school locations 2024-25 (federal), whole county.",
+  "rows": 280,
+  "source": "Public School Locations 2024-25",
+  "url": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0"
+ },
+ "schools": {
+  "coverage": "2025-26 school: 189 of 2648; 2025-26 district: 3 of 421; 2024-25 school: 190 of 2640; 2024-25 district: 3 of 421; 2023-24 school: 193 of 2646; 2023-24 district: 3 of 421",
+  "fetched": "2026-12-23",
+  "file": "schools_report_cards.json",
+  "latest": "2025-26",
+  "note": "Milwaukee County schools and districts. Wisconsin's 0-100 report card score is not comparable with Pennsylvania's or Indiana's test results without a common scale.",
+  "rows": 581,
+  "source": "Wisconsin DPI school report cards (overall score 0-100 and rating)",
+  "url": "https://apps6.dpi.wi.gov/reportcards/HistoricalReports"
+ },
+ "vacant_buildings": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/a9d52246-c06e-4ec2-a58e-a53ea0a72ded"
+ }
+}
