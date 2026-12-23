@@ -1,0 +1,54 @@
+name: Map layers (every 3 months)
+# Hazards and amenities around a house for the comps page (scripts/map_layers.py) -> state/map_layers/<city>/.
+# The app keeps a copy in src/data/layers/: after a run that changed something, run tools/pull_map_layers.mjs in the
+# Base44 sandbox and publish. If a source fails, the last good files stay.
+on:
+  schedule:
+    - cron: "17 14 9 1,4,7,10 *"   # Jan / Apr / Jul / Oct 9, 14:17 UTC
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "pittsburgh, milwaukee or southbend (empty = all)"
+        type: string
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: map-layers
+  cancel-in-progress: false
+jobs:
+  layers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        city: ${{ fromJSON(inputs.city && format('["{0}"]', inputs.city) || '["pittsburgh", "milwaukee", "southbend"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: mo
+        run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4   # the OpenStreetMap files, so a rerun in the same month doesn't download them again
+        with:
+          path: /tmp/layers/*.osm.pbf
+          key: osm-${{ steps.mo.outputs.m }}-${{ matrix.city }}
+      - run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool && pip install -q shapely
+      - name: Build
+        env: { CITY: "${{ matrix.city }}" }
+        shell: bash
+        run: |
+          mkdir -p state/map_layers/logs
+          set -o pipefail
+          python3 -u scripts/map_layers.py /tmp/layers "$CITY" 2>&1 | tee "state/map_layers/logs/$CITY.txt"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/map_layers
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Map layers ${{ matrix.city }} $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

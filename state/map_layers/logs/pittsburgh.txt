@@ -1,0 +1,20 @@
+== pittsburgh
+  osm 2026-12-21 20275
+  landslide study, sq mi: {'Prehistoric Landslide': 32.9, 'Manmade Fill': 6.5, 'Slopes with Conspicuous Soil Creep': 36.0, 'Recent Landslide': 1.2, "Outcrop Area of Thick 'Red Bed' and Associated Rock": 77.5, 'Relatively Stable Ground': 12.6, '': 0.2, 'Ground with Highly Variable Slope Conditions': 0.0, 'Steep Slopes Susceptible to Rockfall': 0.6}
+  landslide used, sq mi: slid 34.1 prone 115.5 fill 6.5
+  DEP mined areas: 1072 area sq mi 523.7 [('Pittsburgh', 889), ('Unknown', 89), ('Upper Freeport', 64), ('Redstone', 21), ('Clay', 7), ('Undetermined', 1)]
+  city undermined, sq mi 15.2 covered by DEP: 0.18
+  epa superfund: 5 {'OBJECTID': 488, 'REGISTRY_ID': '110009307561', 'PRIMARY_NAME': 'RESIN DISPOSAL', 'LOCATION_ADDRESS': 'TOP OF STILLEY AVENUE', 'CITY_NAME': 'JEFFERSON HILLS', 'COUNTY_NAME': 'ALLEGHENY', 'FIPS_CODE': '42003', 'STATE_CODE': 'PA', 'POSTAL_CODE': '15025', 'LATITUDE83': 40.2705, 'LONGITUDE83': -79.9124, 'HUC8_CODE': '05020005', 'CREATE_DATE': 1635206400000, 'UPDATE_DATE': 1637761731000, 'FAC_URL': 'https://ofmpub.epa.gov/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110009307561', 'PGM_SYS_ID': 'PAD063766828', 'PGM_SYS_ACRNM': 'SEMS', 'INTEREST_TYPE': 'SUPERFUND NPL', 'PROGRAM_URL': 'http://www.epa.gov/superfund/action/law/cercla.htm', 'PUBLIC_IND': 'Y', 'ACTIVE_STATUS': 'DELETED FROM THE FINAL NPL', 'PGM_REPORT_URL': 'no data yet', 'EPA_REGION_CODE': '03', 'KEY_FIELD': 'SEMSPAD063766828'} ['OBJECTID', 'Shape', 'REGISTRY_ID']
+   status {'DELETED FROM THE FINAL NPL': 2, 'CURRENTLY ON THE FINAL NPL': 3}
+  epa tri: 376 {'OBJECTID': 21, 'REGISTRY_ID': '110067123071', 'PRIMARY_NAME': 'PITTSBURGH INTERNATIONAL AIRPORT', 'LOCATION_ADDRESS': '2475 DEFENSE AVE', 'CITY_NAME': 'CORAOPOLIS', 'COUNTY_NAME': 'ALLEGHENY COUNTY', 'FIPS_CODE': '42003', 'STATE_CODE': 'PA', 'POSTAL_CODE': '15108', 'LATITUDE83': 40.492936, 'LONGITUDE83': -80.209672, 'HUC8_CODE': '05030101', 'ACCURACY_VALUE': 50, 'COLLECT_MTH_DESC': 'ADDRESS MATCHING-HOUSE NUMBER', 'REF_POINT_DESC': 'ENTRANCE POINT OF A FACILITY OR STATION', 'CREATE_DATE': 1451572454000, 'UPDATE_DATE': 1461755138000, 'LAST_REPORTED_DATE': 1461755138000, 'FAC_URL': 'https://ofmpub.epa.gov/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110067123071', 'PGM_SYS_ID': '1510WSDDSF316DE', 'PGM_SYS_ACRNM': 'TRIS', 'INTEREST_TYPE': 'TRI REPORTER', 'PROGRAM_URL': 'http://www.epa.gov/tri/', 'PUBLIC_IND': 'Y', 'ACTIVE_STATUS': 'ACTIVE', 'PGM_REPORT_URL': 'no data yet', 'FEDERAL_AGENCY_NAME': 'Defense: Air Force', 'FED_FACILITY_CODE': 'Y', 'EPA_REGION_CODE': '03', 'KEY_FIELD': 'TRIS1510WSDDSF316DE'} ['OBJECTID', 'Shape', 'REGISTRY_ID']
+   status {'ACTIVE': 232, 'CLOSED': 30, '***UNCHANGED***': 18, 'None': 58, 'OPEN': 36, 'INACTIVE': 2}
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 3: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+    retry 2: <urlopen error [Errno 104] Connection reset by peer>
+  flood: 11727 polygons {'way': 221, '100': 6316, '500': 5190}
+  165 cells, 8.4 MB, biggest [(156169, '-1603_807.json'), (124176, '-1601_808.json'), (113744, '-1597_812.json')]
+  counts {'airport': 4, 'busy': 1444, 'cemetery': 384, 'flood': 6281, 'gas': 418, 'golf': 86, 'grocery': 213, 'highway': 351, 'hospital': 31, 'industrial': 620, 'landfill': 16, 'landslide': 4891, 'mine': 363, 'park': 986, 'playground': 758, 'pool': 100, 'power': 872, 'prison': 3, 'quarry': 6, 'rail': 131, 'railyard': 668, 'school': 686, 'scrap': 10, 'sewage': 47, 'substation': 184, 'superfund': 3, 'transit': 54, 'tri': 268, 'worship': 1324}
