@@ -194,7 +194,7 @@ def classify(t, g):
         if le == "golf_course":
             out.append(("golf", name or "Golf course", ""))
     if pt or area:
-        if t.get("man_made") == "wastewater_plant":
+        if t.get("man_made") == "wastewater_plant" and g.area > 5e-7:  # about an acre and up: not the tiny package plants
             out.append(("sewage", name, ""))
         if am == "prison":
             out.append(("prison", name, ""))
