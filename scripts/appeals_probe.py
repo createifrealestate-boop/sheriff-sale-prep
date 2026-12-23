@@ -1,7 +1,9 @@
-"""One-off probe (Dec 23), round 6: portal search by case number; WPRDC appeals dataset."""
-import json, re, time, urllib.request, urllib.error, urllib.parse, os
+"""One-off probe (Dec 23), round 7: the portal's normal search (case number and parcel, both required, as its own
+form asks) for one known appeal, and how a listed document downloads."""
+import json, time, urllib.request, urllib.error, urllib.parse
 BR = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 API = "https://documents.alleghenycounty.us/PAVNextGen/api"
+ASSESS = "9a1c60bd-f9f7-4aba-aeb7-af8c3aaa44e5"
 def req(url, data=None, pause=1.0, accept="application/json, text/plain, */*"):
     time.sleep(pause)
     h = {"User-Agent": BR, "Accept": accept}
@@ -13,40 +15,26 @@ def req(url, data=None, pause=1.0, accept="application/json, text/plain, */*"):
         return e.code, e.headers.get("Content-Type", ""), dict(e.headers), e.read()[:1500]
     except Exception as e:
         return type(e).__name__ + ":" + str(e)[:200], "", {}, b""
-st, ct, _, b = req("https://documents.alleghenycounty.us/PAVClient/obpa/obpa_app.js"); t = b.decode("utf-8", "replace")
-for pat in [r"keywordResponses", r"KeywordID|KeywordId", r"toRequest\(|toJSON"]:
-    for m in list(re.finditer(pat, t))[:4]:
-        print(f"[{pat}]", t[max(0, m.start()-300):m.end()+300].replace("\n", " ")); print("---")
-def show(label, body):
-    st, ct, _, b = req(API + "/CustomQuery/KeywordSearch", body)
-    print(label, st, len(b), b[:200] if st != 200 else "")
-    if st == 200:
-        d = json.loads(b); cols = [c.get("Heading") or c.get("Name") for c in d.get("DisplayColumns") or []]
-        print("  columns:", json.dumps(d.get("DisplayColumns"))[:800]); print("  n:", len(d.get("Data", [])), "trunc", d.get("Truncated"))
-        for x in d.get("Data", [])[:8]:
-            vals = [v.get("Value") if isinstance(v, dict) else v for v in (x.get("DisplayColumnValues") or [])]
-            print("   ", x.get("ID"), "|", x.get("Name"), "|", x.get("DisplayType"), "|", vals)
-        return d
-for fmt in [lambda v: [{"ID": "2298", "Value": v}], lambda v: [{"KeywordID": 2298, "Value": v}],
-            lambda v: [{"ID": 2298, "Value": v, "Operator": 0}]]:
-    d = show("case 282938 fmt", {"QueryID": 139, "Keywords": fmt("282938"), "QueryLimit": 0})
-    if d and d.get("Data"): break
-show("case padded", {"QueryID": 139, "Keywords": [{"ID": "2298", "Value": "0000282938"}], "QueryLimit": 0})
-show("case wildcard 28293*", {"QueryID": 139, "Keywords": [{"ID": "2298", "Value": "28293*"}], "QueryLimit": 0})
-show("case range >=283800", {"QueryID": 139, "Keywords": [{"ID": "2298", "Value": "283800", "Operator": 3}], "QueryLimit": 0})
-# WPRDC
-st, ct, _, b = req("https://data.wprdc.org/api/3/action/package_search?q=assessment%20appeals&rows=5")
-if st == 200:
-    for p in json.loads(b)["result"]["results"]:
-        print("WPRDC", p["title"], p["name"], p["metadata_modified"][:10])
-        for r in p["resources"]:
-            print("   ", r["name"][:70], r["id"], r.get("datastore_active"), r.get("last_modified"), r.get("format"))
-            if r.get("datastore_active"):
-                st2, _, _, b2 = req(f"https://data.wprdc.org/api/3/action/datastore_search?resource_id={r['id']}&limit=3&sort=_id%20desc")
-                if st2 == 200:
-                    res = json.loads(b2)["result"]; print("     fields:", [f["id"] for f in res["fields"]]); print("     total:", res.get("total"))
-                    for rec in res["records"]: print("     ", {k: v for k, v in rec.items() if not re.search("name|owner", k, re.I)})
-                st3, _, _, b3 = req(f"https://data.wprdc.org/api/3/action/datastore_search?resource_id={r['id']}&q=282938&limit=3")
-                print("     q=282938:", b3[:600] if st3 == 200 else st3)
-else:
-    print("WPRDC", st, b[:300])
+sql = (f"SELECT \"PARID\",\"MUNIDESC\" FROM \"{ASSESS}\" WHERE \"PROPERTYHOUSENUM\"='76' "
+       f"AND \"PROPERTYADDRESS\" LIKE '%SELDOM SEEN%'")
+st, _, _, b = req("https://data.wprdc.org/api/3/action/datastore_search_sql?sql=" + urllib.parse.quote(sql))
+recs = json.loads(b)["result"]["records"] if st == 200 else []
+print("parcel lookup", st, recs[:5])
+for r in recs[:3]:
+    pid = r["PARID"]
+    st, ct, _, b = req(API + "/CustomQuery/KeywordSearch", {"QueryID": 139, "QueryLimit": 0,
+                       "Keywords": [{"ID": 2298, "Value": "282938"}, {"ID": 191, "Value": pid}]})
+    print("search", pid, st, b[:300] if st != 200 else "")
+    if st != 200: continue
+    d = json.loads(b)
+    print("  columns:", json.dumps(d.get("DisplayColumns"))[:600], "n:", len(d.get("Data", [])))
+    for x in d.get("Data", [])[:10]:
+        print("   ", x.get("ID"), "|", x.get("Name"), "|", x.get("DisplayType"), "|",
+              [v.get("Value") if isinstance(v, dict) else v for v in (x.get("DisplayColumnValues") or [])])
+    if d.get("Data"):
+        did = d["Data"][0]["ID"]
+        st, ct, hd, b = req(f"{API}/Document/{urllib.parse.quote(str(did), safe='')}/", {}, accept="*/*")
+        print("DOC POST", st, ct, len(b), b[:300])
+        st, ct, hd, b = req(f"{API}/Document/{urllib.parse.quote(str(did), safe='')}/", None, accept="*/*")
+        print("DOC GET", st, ct, len(b), b[:80])
+        break
