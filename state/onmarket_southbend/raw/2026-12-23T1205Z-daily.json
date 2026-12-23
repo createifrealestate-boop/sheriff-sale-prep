@@ -1,0 +1,646 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-23T12:05:29+00:00",
+"since": "2026-12-23T12:00:58Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-23T12:01:35.809+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"kw": null,
+"price": {
+"min": 0,
+"max": 160000
+},
+"dom": {
+"max": 7
+},
+"total": 11,
+"shown": 11,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"recentlySold"
+]
+},
+{
+"at": "2026-12-23T12:01:38.658+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:40.158+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:41.808+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:43.309+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:44.958+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:46.458+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:48.108+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:49.608+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:51.259+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:52.758+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:54.409+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:55.908+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:57.408+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:01:59.059+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:02:00.558+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-23T12:02:01.993+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "77036862",
+"line1": "1709 Swygart Ave",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.655933,
+"lng": -86.27002,
+"beds": 4,
+"baths": 2,
+"sqft": 1848,
+"lot_sqft": 6534,
+"home_type": "singleFamily",
+"price": 109900,
+"url": "https://www.zillow.com/homedetails/1709-Swygart-Ave-South-Bend-IN-46613/77036862_zpid",
+"seen_at": "2026-12-23T12:01:35.809+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": []
+},
+{
+"zpid": "77021063",
+"line1": "1212 California Ave",
+"city": "South Bend",
+"zip": "46628",
+"lat": 41.687675,
+"lng": -86.26796,
+"beds": 2,
+"baths": 1,
+"sqft": 1056,
+"lot_sqft": 1742,
+"home_type": "singleFamily",
+"price": 75000,
+"url": "https://www.zillow.com/homedetails/1212-California-Ave-South-Bend-IN-46628/77021063_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77019630",
+"line1": "55104 Sundown Rd",
+"city": "South Bend",
+"zip": "46628",
+"lat": 41.69195,
+"lng": -86.33884,
+"beds": 3,
+"baths": 1,
+"sqft": 988,
+"lot_sqft": 26572,
+"home_type": "singleFamily",
+"price": 149000,
+"url": "https://www.zillow.com/homedetails/55104-Sundown-Rd-South-Bend-IN-46628/77019630_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77027113",
+"line1": "760 S Edison Ave",
+"city": "South Bend",
+"zip": "46619",
+"lat": 41.66646,
+"lng": -86.305336,
+"beds": 4,
+"baths": 1,
+"sqft": 1440,
+"lot_sqft": 6534,
+"home_type": "singleFamily",
+"price": 73000,
+"url": "https://www.zillow.com/homedetails/760-S-Edison-Ave-South-Bend-IN-46619/77027113_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "94562259",
+"line1": "1241 Diamond Ave",
+"city": "South Bend",
+"zip": "46628",
+"lat": 41.691998,
+"lng": -86.26859,
+"beds": 2,
+"baths": 1,
+"sqft": 1216,
+"lot_sqft": 4356,
+"home_type": "singleFamily",
+"price": 148000,
+"url": "https://www.zillow.com/homedetails/1241-Diamond-Ave-South-Bend-IN-46628/94562259_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "94569237",
+"line1": "531 S Logan St",
+"city": "South Bend",
+"zip": "46615",
+"lat": 41.67035,
+"lng": -86.1968,
+"beds": 2,
+"baths": 1,
+"sqft": 752,
+"lot_sqft": 6098,
+"home_type": "singleFamily",
+"price": 99500,
+"url": "https://www.zillow.com/homedetails/531-S-Logan-St-South-Bend-IN-46615/94569237_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "99219324",
+"line1": "518 Johnson St",
+"city": "South Bend",
+"zip": "46628",
+"lat": 41.681915,
+"lng": -86.27851,
+"beds": 1,
+"baths": 1,
+"sqft": 1580,
+"lot_sqft": 4356,
+"home_type": "singleFamily",
+"price": 25000,
+"url": "https://www.zillow.com/homedetails/518-Johnson-St-South-Bend-IN-46628/99219324_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "99221321",
+"line1": "521 S 27th St",
+"city": "South Bend",
+"zip": "46615",
+"lat": 41.670734,
+"lng": -86.20946,
+"beds": 2,
+"baths": 1,
+"sqft": 1406,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 139000,
+"url": "https://www.zillow.com/homedetails/521-S-27th-St-South-Bend-IN-46615/99221321_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77033361",
+"line1": "814 E Eckman St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.64629,
+"lng": -86.23859,
+"beds": 3,
+"baths": 1,
+"sqft": 1324,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 155000,
+"url": "https://www.zillow.com/homedetails/814-E-Eckman-St-South-Bend-IN-46614/77033361_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77022158",
+"line1": "822 Roosevelt St",
+"city": "South Bend",
+"zip": "46616",
+"lat": 41.69879,
+"lng": -86.26255,
+"beds": 3,
+"baths": 1,
+"sqft": 1008,
+"lot_sqft": 6098,
+"home_type": "singleFamily",
+"price": 55000,
+"url": "https://www.zillow.com/homedetails/822-Roosevelt-St-South-Bend-IN-46616/77022158_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77047733",
+"line1": "3803 Miami St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.636337,
+"lng": -86.23519,
+"beds": 3,
+"baths": 1,
+"sqft": 864,
+"lot_sqft": 7405,
+"home_type": "singleFamily",
+"price": 96000,
+"url": "https://www.zillow.com/homedetails/3803-Miami-St-South-Bend-IN-46614/77047733_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "94572597",
+"line1": "1717 Robinson St",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.65649,
+"lng": -86.2224,
+"beds": 2,
+"baths": 1,
+"sqft": 1540,
+"lot_sqft": 5489,
+"home_type": "singleFamily",
+"price": 42000,
+"url": "https://www.zillow.com/homedetails/1717-Robinson-St-South-Bend-IN-46613/94572597_zpid",
+"seen_at": "2026-12-23T12:01:37.158+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+}
+],
+"rents": {}
+}
