@@ -1,10 +1,19 @@
 name: Comps data (Milwaukee, South Bend)
 # scripts/comps.py on each city's own records (COUNTY_CACHE from milwaukee.yml / southbend.yml) and broker sweep ->
-# state/comps_<city>/ (sales rows + adjustment model). Not sent to the CRM: its CompSale table doesn't keep cities apart yet.
+# state/comps_<city>/model.json -> CRM CompSale / CompModel rows of that city (scripts/push_comps.py; it sends nothing until the
+# live CRM function knows the city). Runs after each cities' broker sweep, and on Mondays with the area model and tests.
 on:
   schedule:
     - cron: "17 11 * * 1"   # weekly, Monday
+  workflow_run:
+    workflows: ["Broker sweep (Milwaukee, South Bend)"]
+    types: [completed]
   workflow_dispatch:
+    inputs:
+      all:
+        description: "Resend every row (wipes that city's rows first)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -46,11 +55,16 @@ jobs:
         run: |
           pip install -q numpy
           python3 scripts/comps.py
-          gzip -f state/comps_${MARKET}/comps.jsonl
+      - name: Send to the CRM
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+        run: python3 scripts/push_comps.py --minutes 40 ${{ inputs.all && '--all' || '' }}
       - name: Rarely-flipped cut-offs test
+        if: github.event_name != 'workflow_run'
         continue-on-error: true
         run: python3 scripts/flip_cutoffs_test.py
       - name: Area model (first version)
+        if: github.event_name != 'workflow_run'
         continue-on-error: true
         run: |
           pip install -q shapely
@@ -60,7 +74,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/comps_${MARKET} state/citydata/${MARKET}/flip_cutoffs.json state/areas_${MARKET} 2>/dev/null || true
+          for f in state/comps_${MARKET}/model.json state/comps_${MARKET}/pushed.json state/citydata/${MARKET}/flip_cutoffs.json state/areas_${MARKET}; do
+            [ -e "$f" ] && git add "$f"
+          done
           git diff --cached --quiet && exit 0
           git commit -q -m "Comps data ${MARKET} $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done

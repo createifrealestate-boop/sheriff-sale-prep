@@ -44,6 +44,12 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "state" / ("comps" if market.DEFAULT else f"comps_{market.KEY}")
 SWEEP = ROOT / "state" / (market.M.get("sweep") or {}).get("folder", "broker_sweep")
 MONTHS = 36
+# Milwaukee's building-type codes -> house styles (matched on 2024-25 sales, where the city spells the style out)
+MKE_STYLE = {"01": "Ranch", "02": "Bi-Level", "03": "Split Level", "04": "Cape Cod", "05": "Colonial", "06": "Tudor", "07": "Townhouse",
+             "08": "Old Style 2 Story", "09": "Mansion", "10": "Cottage", "11": "Duplex Old Style", "12": "Duplex New Style",
+             "13": "Duplex-Cottage", "15": "Triplex", "16": "Contemporary", "17": "Old Style 1 Story", "18": "Milwaukee Bungalow",
+             "19": "Old Style 1.5 Story", "20": "Modern 1 Story", "21": "Modern 2 Story", "22": "Duplex Bungalow"}
+UNIT_USE = {1: "Single Family", 2: "Two Family", 3: "Three Family", 4: "Four Family"}
 ACTIVE_DAYS = 10          # an active/pending listing must have been seen in the last N days
 VALID = {"VALID SALE", "TIME ON MARKET (INSUFF/EXCESS)"}
 SHERIFF = {"SHERIFF SALE", "CITY TREASURER SALE", "COURT ORDERED SALE"}
@@ -77,6 +83,43 @@ def nz(x, nd=None):
     return round(x, nd) if nd is not None else x
 
 
+def tidy_records(C):
+    """Other cities' records in Pittsburgh's words: Milwaukee's type codes as house styles, basement Y/N as Yes/No,
+    South Bend's class codes as Single Family / Two Family. Condos in Milwaukee keep the word Condo."""
+    for p in C.P.values():
+        code = p["use"]
+        if market.KEY == "milwaukee":
+            p["style"] = MKE_STYLE.get(code, "") or p.get("style") or ""
+            p["bsmt"] = {"Y": "Yes", "N": "None"}.get(p.get("bsmt"), "")
+        p["use"] = "Condo" if market.KEY == "milwaukee" and not code else UNIT_USE.get(p["units"], "")
+
+
+def apply_listing_facts(C):
+    """A city whose records have no rooms and unreliable sizes (sweep.facts in markets.json; South Bend, where the county
+    counts some houses two or three times over): details from the house's own MLS listing replace the county's.
+    Returns how many parcels got them; those are marked, so the CRM can say where a size comes from."""
+    lf, n = SWEEP / "listings.jsonl", 0
+    if not (market.M.get("sweep") or {}).get("facts") or not lf.exists():
+        return 0
+    for line in open(lf):
+        r = json.loads(line)
+        f = (r.get("detail") or {}).get("facts")
+        pid = C.match(r.get("line1"), (r.get("zip") or "")[:5]) if f else None
+        if not pid:
+            continue
+        p = C.P[pid]
+        n += 1
+        p["_mls"] = True
+        if p["units"] == 1 and f.get("units", 1) == 1 and f.get("sqft"):
+            p["sqft"] = f["sqft"]
+        for a, b in (("yr", "yr"), ("fb", "fb"), ("hb", "hb"), ("beds", "beds"), ("style", "style"), ("garage", "garage")):
+            if f.get(a) is not None:
+                p[b] = f[a]
+        if f.get("fb") is not None:
+            p["baths"] = f["fb"] + 0.5 * (f.get("hb") or 0)
+    return n
+
+
 def house(C, pid):
     """House details from the county assessment."""
     p = C.P.get(pid)
@@ -92,6 +135,7 @@ def house(C, pid):
         "grade": p["grade"] or None, "county_cond": p["cond"] or None, "fmv": nz(p["fmv"]), "area_key": ak,
         "school": p["school"] or None, "muni": county_muni(muni), "nbhd": (p["nbname"].title() or None) if not p["nbname"].strip().isdigit() else None,
         "lat": round(xy[0], 6) if xy else None, "lon": round(xy[1], 6) if xy else None,
+        "sqft_source": ("MLS" if p.get("_mls") else "county") if (market.M.get("sweep") or {}).get("facts") else None,
         "_addr": p["addr"], "_city": (p.get("city") or "").title(), "_zip": p["zip"],
     }
 
@@ -455,8 +499,11 @@ def broker_rows(C, today, rows):
             stats[status] += 1
         key = f"cb:{r['pid']}"
         addr = h.get("_addr") or (r.get("line1") or "").upper()
-        base = h or {"parid": None, "sqft": None, "beds": r.get("beds") or None, "baths": r.get("baths") or None,
-                     "units": 1, "lat": r.get("lat"), "lon": r.get("lng"),
+        mf = d.get("facts") or {}  # house details off the listing page (South Bend; its card's bedroom field is junk)
+        base = h or {"parid": None, "sqft": mf.get("sqft"), "beds": mf.get("beds") if "facts" in d else r.get("beds") or None,
+                     "baths": r.get("baths") or None, "fb": mf.get("fb"), "hb": mf.get("hb"), "year": mf.get("yr"),
+                     "style": mf.get("style"), "garage": mf.get("garage"), "sqft_source": "MLS" if mf.get("sqft") else None,
+                     "units": mf.get("units") or 1, "lat": r.get("lat"), "lon": r.get("lng"),
                      "area_key": area_of((r.get("city") or "").upper(), r.get("lat"), r.get("lng"))[0]}
         if not h:
             stats["no_parcel"] += 1
@@ -491,9 +538,16 @@ def main():
     if getattr(C, "version", 1) < 2:
         sys.exit("county cache is version 1 (no comp details): run python3 scripts/county.py build first")
     today = dt.date.today()
+    if not market.DEFAULT:
+        county.MI_LON = market.M["miles_per_deg_lon"]
+        tidy_records(C)
+        print("houses with details from their own listing:", apply_listing_facts(C))
     rows = county_rows(C, today)
     n_county = len(rows)
     stats = broker_rows(C, today, rows)
+    if not market.DEFAULT:
+        for r in rows.values():
+            r["market"] = market.KEY
     out = [finish(r) for r in rows.values() if r.get("lat") and r.get("lon")]
     out.sort(key=lambda r: r["key"])
     idx, idx_last, idx_n = time_index(C)

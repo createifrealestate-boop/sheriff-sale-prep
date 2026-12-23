@@ -14,8 +14,10 @@ import datetime as dt, hashlib, json, os, sys, time, urllib.error, urllib.reques
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
-ST = ROOT / "state" / "comps"
+ST = ROOT / "state" / ("comps" if market.DEFAULT else f"comps_{market.KEY}")
+SCOPE = {} if market.DEFAULT else {"market": market.KEY}  # sent with every call: the CRM keeps each city's rows and model apart
 URL = os.environ.get("CRM_COMPS_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/ingestComps"
 CHUNK = 400
 key = os.environ.get("CRM_API_KEY", "").strip()
@@ -26,7 +28,7 @@ def arg(name, default):
 
 
 def post(body, tries=8):
-    data = json.dumps(body, default=str).encode()
+    data = json.dumps({**SCOPE, **body}, default=str).encode()
     for i in range(tries):
         req = urllib.request.Request(URL, data=data, method="POST", headers={"content-type": "application/json", "x-api-key": key})
         try:
@@ -74,6 +76,10 @@ def main():
         print("::notice::CRM_API_KEY secret not set; skipping the CRM update.")
         return
     budget = time.time() + 60 * arg("--minutes", 240)
+    if not market.DEFAULT and market.KEY not in (post({}).get("markets") or []):
+        # an older live function would write this city's model over Pittsburgh's: send nothing until it answers with the city
+        print(f"::warning::the CRM's comps are not ready for {market.KEY} yet (publish in the Base44 editor); nothing sent")
+        return
     rows = [json.loads(l) for l in open(ST / "comps.jsonl") if l.strip()]
     model = json.load(open(ST / "model.json"))
     pf = ST / "pushed.json"
