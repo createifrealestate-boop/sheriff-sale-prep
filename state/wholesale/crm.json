@@ -3300,6 +3300,100 @@
 "broker_remarks": "Fannie Mae foreclosure, sold as is; only owner-occupants can offer until 1/21/2027, investors starting that day. Level fenced double lot with 2 car detached garage, forced air and central air.",
 "needs_arv": true,
 "score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
+},
+{
+"zpid": "ws:housecashin-real-estate-bees:15208:x:x",
+"source": "wholesale",
+"status": "active",
+"address": "Pittsburgh 15208 FSBO Duplex",
+"city": "Pittsburgh",
+"zip": "15208",
+"sqft": 3158.0,
+"units": 2.0,
+"list_price": 125000.0,
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-23",
+"ws_wholesaler": "HouseCashin / Real Estate Bees",
+"ws_wholesalers": [
+"HouseCashin / Real Estate Bees"
+],
+"ws_deal_name": "Pittsburgh 15208 FSBO Duplex",
+"ws_price_type": "asking",
+"ws_deal_url": "https://rebclick.com/ZPeR0o0JNY?a=b&b=c",
+"ws_description": "For sale FSBO duplex, Pittsburgh PA 15208, 3,158 sqft on a 4,795 sqft lot, $125,000.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-23",
+"ws_sources": [
+{
+"wholesaler": "HouseCashin / Real Estate Bees",
+"date": "2026-12-23",
+"status": "available",
+"price": 125000.0,
+"price_type": "asking",
+"arv": null,
+"subject": "12/22/2026 Property Alert Summary [2 new properties match your buying criteria]",
+"deal_url": "https://rebclick.com/ZPeR0o0JNY?a=b&b=c"
+}
+],
+"ws_condition_words": [],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "For sale FSBO duplex, Pittsburgh PA 15208, 3,158 sqft on a 4,795 sqft lot, $125,000.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:housecashin-real-estate-bees:80537:4:x",
+"source": "wholesale",
+"status": "active",
+"address": "W 11th St Foreclosure, Loveland",
+"city": "Loveland",
+"zip": "80537",
+"beds": 4.0,
+"baths": 3.0,
+"sqft": 2062.0,
+"units": 1.0,
+"list_price": 439900.0,
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-23",
+"ws_wholesaler": "HouseCashin / Real Estate Bees",
+"ws_wholesalers": [
+"HouseCashin / Real Estate Bees"
+],
+"ws_deal_name": "W 11th St Foreclosure, Loveland",
+"ws_price_type": "asking",
+"ws_deal_url": "https://www.foreclosure.com/address/W-11th-St-Loveland-CO-80537/66637690_lid?rsp=3673&a=b&b=c",
+"ws_description": "For sale foreclosure single-family, W 11th St, Loveland CO 80537, 4 bed 3 bath 2,062 sqft, $439,900.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": true,
+"ws_stale": false,
+"ws_last_news": "2026-12-23",
+"ws_sources": [
+{
+"wholesaler": "HouseCashin / Real Estate Bees",
+"date": "2026-12-23",
+"status": "available",
+"price": 439900.0,
+"price_type": "asking",
+"arv": null,
+"subject": "12/22/2026 Property Alert Summary [2 new properties match your buying criteria]",
+"deal_url": "https://www.foreclosure.com/address/W-11th-St-Loveland-CO-80537/66637690_lid?rsp=3673&a=b&b=c"
+}
+],
+"ws_condition_words": [],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "For sale foreclosure single-family, W 11th St, Loveland CO 80537, 4 bed 3 bath 2,062 sqft, $439,900.",
+"needs_arv": true,
+"score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
 }
 ]
 }

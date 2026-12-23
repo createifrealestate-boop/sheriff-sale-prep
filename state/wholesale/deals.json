@@ -71,9 +71,10 @@
 "2026-12-22T1738.json",
 "2026-12-22T1912.json",
 "2026-12-22T2037.json",
-"2026-12-22T2211.json"
+"2026-12-22T2211.json",
+"2026-12-23T1312.json"
 ],
-"updated_at": "2026-12-23T00:21:12+00:00",
+"updated_at": "2026-12-23T13:12:35+00:00",
 "county_data": "2026-12-21"
 },
 "deals": {
@@ -2876,6 +2877,80 @@
 "video_urls": [],
 "photo_urls": [],
 "last_news": "2026-12-22"
+},
+"ws:housecashin-real-estate-bees:15208:x:x": {
+"key": "ws:housecashin-real-estate-bees:15208:x:x",
+"first_seen": "2026-12-23",
+"sources": [
+{
+"wholesaler": "HouseCashin / Real Estate Bees",
+"sender": "alerts@deals.realestatebees.com",
+"date": "2026-12-23",
+"subject": "12/22/2026 Property Alert Summary [2 new properties match your buying criteria]",
+"message_id": "1a2a0722e5a1bc93",
+"status": "available",
+"price": 125000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://rebclick.com/ZPeR0o0JNY?a=b&b=c",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Pittsburgh",
+"state": "PA",
+"zip": "15208",
+"sqft": 3158,
+"units": 2,
+"description": "For sale FSBO duplex, Pittsburgh PA 15208, 3,158 sqft on a 4,795 sqft lot, $125,000.",
+"deal_name": "Pittsburgh 15208 FSBO Duplex",
+"package": false,
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-23"
+},
+"ws:housecashin-real-estate-bees:80537:4:x": {
+"key": "ws:housecashin-real-estate-bees:80537:4:x",
+"first_seen": "2026-12-23",
+"sources": [
+{
+"wholesaler": "HouseCashin / Real Estate Bees",
+"sender": "alerts@deals.realestatebees.com",
+"date": "2026-12-23",
+"subject": "12/22/2026 Property Alert Summary [2 new properties match your buying criteria]",
+"message_id": "1a2a0722e5a1bc93",
+"status": "available",
+"price": 439900.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://www.foreclosure.com/address/W-11th-St-Loveland-CO-80537/66637690_lid?rsp=3673&a=b&b=c",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Loveland",
+"state": "CO",
+"zip": "80537",
+"beds": 4,
+"baths": 3,
+"sqft": 2062,
+"units": 1,
+"description": "For sale foreclosure single-family, W 11th St, Loveland CO 80537, 4 bed 3 bath 2,062 sqft, $439,900.",
+"deal_name": "W 11th St Foreclosure, Loveland",
+"package": false,
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-23"
 }
 }
 }
