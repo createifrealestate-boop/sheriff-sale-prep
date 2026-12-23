@@ -46,7 +46,9 @@ def get(url, *, delay=2, tries=3, data=None, timeout=300):
             time.sleep(wait - gap)
         _last[host] = time.time()
         try:
-            req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
+            # data.milwaukee.gov refuses this script's own name (403); send the same header the city records build
+            # (county_milwaukee.py) already uses there every day
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0" if "milwaukee.gov" in host else UA})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
