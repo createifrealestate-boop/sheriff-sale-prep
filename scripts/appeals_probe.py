@@ -1,4 +1,4 @@
-"""One-off probe (Dec 23), round 3: the Document Portal's API (Hyland OnBase Public Access)."""
+"""One-off probe (Dec 23), round 4: Document Portal config, queries and a test search by appeal case number."""
 import json, re, time, urllib.request, urllib.error, urllib.parse, os
 BR = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 OUT = "analysis/appeals/probe"; os.makedirs(OUT, exist_ok=True)
@@ -13,23 +13,16 @@ def get(url, data=None, headers=None, pause=1.0):
         return e.code, e.headers.get("Content-Type", ""), e.read()[:1500]
     except Exception as e:
         return type(e).__name__ + ":" + str(e)[:200], "", b""
-D = "https://documents.alleghenycounty.us/PAVClient/"
-st, ct, b = get(D + "obpa/obpa_app.js"); t = b.decode("utf-8", "replace")
-for m in sorted(set(re.findall(r'this\.URI\+"([^"]+)"', t))): print("API path:", m)
-for pat in [r'\.json"', r"config\.get\(", r"loadConfig|ConfigService|APP_INITIALIZER", r'"\.\./[^"]+"', r'"assets/[^"]+"']:
-    for m in list(re.finditer(pat, t))[:5]:
-        print(f"[{pat}]", t[max(0, m.start()-200):m.end()+200].replace("\n", " ")); print("---")
-roots = ["https://documents.alleghenycounty.us/api", "https://documents.alleghenycounty.us/PAVClient/api",
-         "https://documents.alleghenycounty.us/PublicAccessProvider/api", "https://documents.alleghenycounty.us/PAVAPI/api"]
-found = None
-for r0 in roots:
-    for p in ["/CustomQuery", "/CustomQueries", "/DocumentTypes", "/Config"]:
-        st, ct, b = get(r0 + p, pause=0.5)
-        print("TRY", r0 + p, st, ct, b[:400])
-        if st == 200 and "json" in ct and not found: found = r0
-if found:
-    st, ct, b = get(found + "/CustomQuery")
-    open(f"{OUT}/custom_queries.json", "wb").write(b)
-    try:
-        q = json.loads(b); print(json.dumps(q, indent=1)[:6000])
-    except Exception as e: print("parse", e, b[:500])
+P = "https://documents.alleghenycounty.us/PAVClient/PublicAccess/"
+st, ct, b = get(P + "obpa-config.json"); print("CONFIG", st, ct); print(b.decode("utf-8", "replace")[:5000])
+open(f"{OUT}/obpa-config.json", "wb").write(b)
+cfg = json.loads(b.decode("utf-8-sig")) if st == 200 else {}
+api = (cfg.get("api") or {}).get("url") or "/api"
+API = urllib.parse.urljoin(P, api); print("API root", API)
+st, ct, b = get(P + "../obpa/obpa_app.js"); t = b.decode("utf-8", "replace")
+for pat in [r'"/CustomQuery/KeywordSearch"', r'"/Document/"', r"parseKeyword=", r"parseDocumentList=", r"toRequest|KeywordResponse", r'"/Keywords"']:
+    for m in list(re.finditer(pat, t))[:3]:
+        print(f"[{pat}]", t[max(0, m.start()-400):m.end()+600].replace("\n", " ")); print("---")
+for p in ["/CustomQuery", "/DocumentType"]:
+    st, ct, b = get(API.rstrip("/") + p); print("GET", p, st, ct); print(b.decode("utf-8", "replace")[:4000])
+    open(f"{OUT}/api{p.replace('/', '_')}.json", "wb").write(b)
