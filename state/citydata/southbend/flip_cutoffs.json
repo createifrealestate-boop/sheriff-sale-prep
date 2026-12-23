@@ -1,0 +1,1190 @@
+{
+ "market": "southbend",
+ "records_built": "2026-12-22",
+ "window": [
+  "2023-01-01",
+  "2025-06-22"
+ ],
+ "buys": 4088,
+ "flipped": 625,
+ "cutoffs": {
+  "min_buys": 30,
+  "rare_rate": 0.015,
+  "good_rate": 0.08
+ },
+ "rate": 0.1529,
+ "muni": {
+  "areas_by_grade": {
+   "too few": 13,
+   "good": 8
+  },
+  "split_check": {
+   "too few": {
+    "later_buys": 161,
+    "later_flipped": 36,
+    "later_rate": 0.2236
+   },
+   "good": {
+    "later_buys": 1654,
+    "later_flipped": 292,
+    "later_rate": 0.1765
+   }
+  },
+  "areas": {
+   "South Bend": {
+    "n": 2676,
+    "flipped": 356,
+    "rate": 0.133,
+    "grade": "good"
+   },
+   "Mishawaka": {
+    "n": 782,
+    "flipped": 136,
+    "rate": 0.1739,
+    "grade": "good"
+   },
+   "Clay Township": {
+    "n": 166,
+    "flipped": 37,
+    "rate": 0.2229,
+    "grade": "good"
+   },
+   "Penn Township": {
+    "n": 85,
+    "flipped": 21,
+    "rate": 0.2471,
+    "grade": "good"
+   },
+   "Portage Township": {
+    "n": 60,
+    "flipped": 9,
+    "rate": 0.15,
+    "grade": "good"
+   },
+   "Centre Township": {
+    "n": 60,
+    "flipped": 17,
+    "rate": 0.2833,
+    "grade": "good"
+   },
+   "Osceola": {
+    "n": 46,
+    "flipped": 10,
+    "rate": 0.2174,
+    "grade": "good"
+   },
+   "Warren Township": {
+    "n": 39,
+    "flipped": 8,
+    "rate": 0.2051,
+    "grade": "good"
+   },
+   "North Liberty": {
+    "n": 23,
+    "flipped": 5,
+    "rate": 0.2174,
+    "grade": "too few"
+   },
+   "Walkerton": {
+    "n": 22,
+    "flipped": 4,
+    "rate": 0.1818,
+    "grade": "too few"
+   },
+   "New Carlisle": {
+    "n": 19,
+    "flipped": 3,
+    "rate": 0.1579,
+    "grade": "too few"
+   },
+   "Harris Township": {
+    "n": 18,
+    "flipped": 5,
+    "rate": 0.2778,
+    "grade": "too few"
+   },
+   "Greene Township": {
+    "n": 17,
+    "flipped": 3,
+    "rate": 0.1765,
+    "grade": "too few"
+   },
+   "German Township": {
+    "n": 16,
+    "flipped": 2,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "Lakeville": {
+    "n": 13,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Union Township": {
+    "n": 12,
+    "flipped": 3,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "Roseland": {
+    "n": 11,
+    "flipped": 4,
+    "rate": 0.3636,
+    "grade": "too few"
+   },
+   "Madison Township": {
+    "n": 11,
+    "flipped": 1,
+    "rate": 0.0909,
+    "grade": "too few"
+   },
+   "Olive Township": {
+    "n": 7,
+    "flipped": 1,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "Liberty Township": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "Lincoln Township": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   }
+  }
+ },
+ "nb": {
+  "areas_by_grade": {
+   "too few": 152,
+   "good": 16
+  },
+  "split_check": {
+   "too few": {
+    "later_buys": 532,
+    "later_flipped": 128,
+    "later_rate": 0.2406
+   },
+   "good": {
+    "later_buys": 1283,
+    "later_flipped": 200,
+    "later_rate": 0.1559
+   }
+  },
+  "areas": {
+   "265001": {
+    "n": 925,
+    "flipped": 121,
+    "rate": 0.1308,
+    "grade": "good"
+   },
+   "265002": {
+    "n": 919,
+    "flipped": 112,
+    "rate": 0.1219,
+    "grade": "good"
+   },
+   "265000": {
+    "n": 579,
+    "flipped": 74,
+    "rate": 0.1278,
+    "grade": "good"
+   },
+   "265003": {
+    "n": 174,
+    "flipped": 23,
+    "rate": 0.1322,
+    "grade": "good"
+   },
+   "7123055": {
+    "n": 151,
+    "flipped": 16,
+    "rate": 0.106,
+    "grade": "good"
+   },
+   "7123066": {
+    "n": 127,
+    "flipped": 24,
+    "rate": 0.189,
+    "grade": "good"
+   },
+   "7123060": {
+    "n": 93,
+    "flipped": 20,
+    "rate": 0.2151,
+    "grade": "good"
+   },
+   "7123071": {
+    "n": 54,
+    "flipped": 8,
+    "rate": 0.1481,
+    "grade": "good"
+   },
+   "7123045": {
+    "n": 51,
+    "flipped": 10,
+    "rate": 0.1961,
+    "grade": "good"
+   },
+   "7123051": {
+    "n": 45,
+    "flipped": 4,
+    "rate": 0.0889,
+    "grade": "good"
+   },
+   "7130010": {
+    "n": 39,
+    "flipped": 8,
+    "rate": 0.2051,
+    "grade": "good"
+   },
+   "7101013": {
+    "n": 37,
+    "flipped": 10,
+    "rate": 0.2703,
+    "grade": "good"
+   },
+   "7103034": {
+    "n": 32,
+    "flipped": 6,
+    "rate": 0.1875,
+    "grade": "good"
+   },
+   "7125034": {
+    "n": 32,
+    "flipped": 7,
+    "rate": 0.2188,
+    "grade": "good"
+   },
+   "7123046": {
+    "n": 32,
+    "flipped": 3,
+    "rate": 0.0938,
+    "grade": "good"
+   },
+   "7123049": {
+    "n": 30,
+    "flipped": 7,
+    "rate": 0.2333,
+    "grade": "good"
+   },
+   "7102018": {
+    "n": 27,
+    "flipped": 5,
+    "rate": 0.1852,
+    "grade": "too few"
+   },
+   "7131056": {
+    "n": 25,
+    "flipped": 6,
+    "rate": 0.24,
+    "grade": "too few"
+   },
+   "7103064": {
+    "n": 23,
+    "flipped": 4,
+    "rate": 0.1739,
+    "grade": "too few"
+   },
+   "7123054": {
+    "n": 23,
+    "flipped": 8,
+    "rate": 0.3478,
+    "grade": "too few"
+   },
+   "7135020": {
+    "n": 22,
+    "flipped": 4,
+    "rate": 0.1818,
+    "grade": "too few"
+   },
+   "7123090": {
+    "n": 21,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7125041": {
+    "n": 20,
+    "flipped": 1,
+    "rate": 0.05,
+    "grade": "too few"
+   },
+   "7123065": {
+    "n": 20,
+    "flipped": 5,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7123072": {
+    "n": 20,
+    "flipped": 3,
+    "rate": 0.15,
+    "grade": "too few"
+   },
+   "185000": {
+    "n": 19,
+    "flipped": 3,
+    "rate": 0.1579,
+    "grade": "too few"
+   },
+   "7115010": {
+    "n": 19,
+    "flipped": 3,
+    "rate": 0.1579,
+    "grade": "too few"
+   },
+   "7123064": {
+    "n": 18,
+    "flipped": 5,
+    "rate": 0.2778,
+    "grade": "too few"
+   },
+   "7103065": {
+    "n": 17,
+    "flipped": 2,
+    "rate": 0.1176,
+    "grade": "too few"
+   },
+   "7103112": {
+    "n": 16,
+    "flipped": 3,
+    "rate": 0.1875,
+    "grade": "too few"
+   },
+   "7103035": {
+    "n": 14,
+    "flipped": 2,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "7123052": {
+    "n": 14,
+    "flipped": 2,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "7103130": {
+    "n": 13,
+    "flipped": 2,
+    "rate": 0.1538,
+    "grade": "too few"
+   },
+   "7131045": {
+    "n": 13,
+    "flipped": 2,
+    "rate": 0.1538,
+    "grade": "too few"
+   },
+   "7128011": {
+    "n": 13,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7107013": {
+    "n": 11,
+    "flipped": 4,
+    "rate": 0.3636,
+    "grade": "too few"
+   },
+   "7102021": {
+    "n": 11,
+    "flipped": 8,
+    "rate": 0.7273,
+    "grade": "too few"
+   },
+   "7109030": {
+    "n": 10,
+    "flipped": 4,
+    "rate": 0.4,
+    "grade": "too few"
+   },
+   "7101014": {
+    "n": 10,
+    "flipped": 3,
+    "rate": 0.3,
+    "grade": "too few"
+   },
+   "7103066": {
+    "n": 9,
+    "flipped": 3,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "7129018": {
+    "n": 8,
+    "flipped": 1,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "7103082": {
+    "n": 8,
+    "flipped": 2,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7122058": {
+    "n": 8,
+    "flipped": 1,
+    "rate": 0.125,
+    "grade": "too few"
+   },
+   "7123073": {
+    "n": 8,
+    "flipped": 2,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "175000": {
+    "n": 7,
+    "flipped": 1,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "7111121": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "7110023": {
+    "n": 7,
+    "flipped": 1,
+    "rate": 0.1429,
+    "grade": "too few"
+   },
+   "7122054": {
+    "n": 7,
+    "flipped": 2,
+    "rate": 0.2857,
+    "grade": "too few"
+   },
+   "7123070": {
+    "n": 7,
+    "flipped": 4,
+    "rate": 0.5714,
+    "grade": "too few"
+   },
+   "7116005": {
+    "n": 7,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7103037": {
+    "n": 6,
+    "flipped": 4,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "7103074": {
+    "n": 6,
+    "flipped": 3,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7129023": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "7123091": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "7123068": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "7130009": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "7127009": {
+    "n": 6,
+    "flipped": 1,
+    "rate": 0.1667,
+    "grade": "too few"
+   },
+   "7129045": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7102020": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7101015": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7110012": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7122094": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131038": {
+    "n": 5,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108050": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7103072": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7111043": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7129019": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7110021": {
+    "n": 4,
+    "flipped": 2,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7125069": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7123048": {
+    "n": 4,
+    "flipped": 2,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7123061": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123056": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123010": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7131040": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7131044": {
+    "n": 4,
+    "flipped": 2,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7134005": {
+    "n": 4,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7127015": {
+    "n": 4,
+    "flipped": 2,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7116006": {
+    "n": 4,
+    "flipped": 1,
+    "rate": 0.25,
+    "grade": "too few"
+   },
+   "7103063": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "7108042": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108073": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7103060": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "7103058": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "7103075": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131037": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7111101": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131030": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "7129035": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7125071": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7101017": {
+    "n": 3,
+    "flipped": 3,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7132003": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123059": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7122064": {
+    "n": 3,
+    "flipped": 2,
+    "rate": 0.6667,
+    "grade": "too few"
+   },
+   "7131063": {
+    "n": 3,
+    "flipped": 1,
+    "rate": 0.3333,
+    "grade": "too few"
+   },
+   "7131046": {
+    "n": 3,
+    "flipped": 3,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7101031": {
+    "n": 3,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7129020": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7103131": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "95000": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7108057": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7103062": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7104022": {
+    "n": 2,
+    "flipped": 2,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7131074": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7129024": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7129029": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7129036": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "264001": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7102044": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7102016": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131041": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7122055": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123053": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7123062": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7122071": {
+    "n": 2,
+    "flipped": 2,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7131054": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131050": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7131048": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123074": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131062": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7101027": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7101034": {
+    "n": 2,
+    "flipped": 1,
+    "rate": 0.5,
+    "grade": "too few"
+   },
+   "7102014": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7101036": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7127011": {
+    "n": 2,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7129047": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7129026": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108027": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108020": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108033": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7109023": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7109027": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7109032": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7108047": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7111051": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7103051": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7103077": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7131027": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7111110": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7111094": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7111114": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7131028": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131033": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7129022": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7129031": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7129037": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7125050": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7102048": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7101021": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7123069": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "264002": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7122067": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7122068": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7131061": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131067": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131068": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7102022": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7102030": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7102028": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7102036": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7131053": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "225500": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7123080": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7110022": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7135023": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7115021": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7115012": {
+    "n": 1,
+    "flipped": 1,
+    "rate": 1.0,
+    "grade": "too few"
+   },
+   "7115016": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   },
+   "7114003": {
+    "n": 1,
+    "flipped": 0,
+    "rate": 0.0,
+    "grade": "too few"
+   }
+  }
+ }
+}
