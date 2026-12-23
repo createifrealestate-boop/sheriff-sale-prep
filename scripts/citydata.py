@@ -534,7 +534,50 @@ def extras_southbend():
                note="Code enforcement cases; the open layer only covers 2018-2020. Newer cases are only in the city's Accela portal.")
 
 
-JOBS = {"acs": job_acs, "crime": job_crime, "schools": job_schools, "hoods": job_hoods, "extras": job_extras}
+def job_deeds():
+    """Milwaukee non-market deeds (item 17, partial): the city's sales file lists arm's-length sales only. MPROP keeps each
+    parcel's LAST deed type (CONVEY_TYPE) and date, so foreclosure, sheriff, tax and other non-market deeds show up there
+    when they were the last transfer. Earlier ones (a sheriff deed followed by a resale) are missed. Owner fields dropped."""
+    cat = Catalog("milwaukee")
+    try:
+        links, title = mke_resources("mprop")
+        u = next(l for l in links if l.lower().endswith(".csv"))
+        data = read_csv_blob(get(u, timeout=900))
+        head = list(data[0].keys())
+        log(f"  MPROP {len(data)} rows; deed columns {[h for h in head if 'CONVEY' in h.upper()]}")
+        keep = ["TAXKEY", "HOUSE_NR_LO", "SDIR", "STREET", "STTYPE", "GEO_ZIP_CODE", "LAND_USE_GP", "NR_UNITS", "CONVEY_DATE",
+                "CONVEY_TYPE", "CONVEY_FEE", "C_A_TOTAL", "YR_BUILT"]
+        keep = [k for k in keep if k in head]
+        types = Counter((r.get("CONVEY_TYPE") or "").strip() for r in data)
+        log(f"  CONVEY_TYPE counts: {types.most_common(40)}")
+        market_like = {"WD", "LC", "W", ""}  # warranty deed / land contract / blank: treat as possibly arm's-length
+        rows = [{k: r.get(k) for k in keep} for r in data if (r.get("CONVEY_TYPE") or "").strip() not in market_like
+                and (r.get("LAND_USE_GP") or "").strip() in ("1", "2", "3", "4")]
+        write_csv_gz(cat.dir / "deeds_last_nonmarket.csv.gz", rows, keep)
+        cat.ok("nonmarket_deeds", source=f"{title}: last deed per parcel (CONVEY_TYPE)", url="https://data.milwaukee.gov/dataset/mprop",
+               file_url=u, rows=len(rows), latest=latest_date(r.get("CONVEY_DATE") for r in rows),
+               coverage=f"1-4 unit parcels whose last deed is not a warranty deed or land contract; deed types {dict(types.most_common(25))}",
+               file="deeds_last_nonmarket.csv.gz",
+               note="Partial: only the most recent deed per parcel. The state transfer returns (full history) need an account "
+                    "or a request to the Wisconsin Department of Revenue.")
+    except Exception as e:  # noqa: BLE001
+        cat.fail("nonmarket_deeds", e, "https://data.milwaukee.gov/dataset/mprop")
+
+
+def job_probe():
+    """robots.txt of the auction sites, saved as-is so a person can read them before any automated access."""
+    for city, url in (("milwaukee", "https://www.bid4assets.com/robots.txt"), ("southbend", "https://www.sriservices.com/robots.txt")):
+        cat = Catalog(city)
+        try:
+            txt = get(url).decode("utf-8", "replace")
+            (cat.dir / f"robots_{urllib.parse.urlsplit(url).netloc}.txt").write_text(txt[:20000])
+            cat.ok(f"robots_{urllib.parse.urlsplit(url).netloc}", source="robots.txt", url=url, rows=txt.count("\n"),
+                   note="Saved for review only; no listings were downloaded.")
+        except Exception as e:  # noqa: BLE001
+            cat.fail(f"robots_{urllib.parse.urlsplit(url).netloc}", e, url)
+
+
+JOBS = {"deeds": job_deeds, "probe": job_probe, "acs": job_acs, "crime": job_crime, "schools": job_schools, "hoods": job_hoods, "extras": job_extras}
 
 if __name__ == "__main__":
     want = sys.argv[1:] or ["all"]

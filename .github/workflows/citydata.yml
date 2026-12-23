@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       jobs:
-        description: "Jobs: all, or any of acs crime schools hoods extras"
+        description: "Jobs: all, or any of acs crime schools hoods extras deeds probe"
         type: string
         default: "all"
 permissions:
