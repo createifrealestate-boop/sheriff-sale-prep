@@ -147,8 +147,20 @@ def osm(state, bbox, work):
             g = shape(f["geometry"])
         except Exception:
             continue
-        out += [(k, n, sub, g) for k, n, sub in classify(t, g)]
+        out += [(k, n, sub, g) for k, n, sub in classify(t, g) if not wrong(k, n)]
     return out, when
+
+
+def wrong(kind, name):
+    """Mislabelled entries: drinking-water and mine-water plants tagged as sewage plants, re-entry houses tagged as prisons,
+    nursing homes and stray names tagged as hospitals."""
+    if kind == "sewage":
+        return bool(re.search(r"\bmine\b|(?<!waste)\bwater treatment", name, re.I))
+    if kind == "prison":
+        return bool(re.search(r"re-?entry", name, re.I))
+    if kind == "hospital":
+        return not re.search(r"hospital|medic|health|upmc|center|sewickley|mon valley|rosie place", name, re.I)
+    return False
 
 
 def classify(t, g):

@@ -62,7 +62,7 @@
   "golf": 28,
   "grocery": 135,
   "highway": 103,
-  "hospital": 20,
+  "hospital": 16,
   "industrial": 541,
   "landfill": 2,
   "park": 618,
@@ -75,13 +75,13 @@
   "railyard": 190,
   "school": 452,
   "scrap": 5,
-  "sewage": 3,
+  "sewage": 2,
   "substation": 65,
   "superfund": 2,
   "transit": 15,
   "tri": 300,
   "worship": 472
  },
- "bytes": 1385581,
+ "bytes": 1385158,
  "step": 0.05
 }
