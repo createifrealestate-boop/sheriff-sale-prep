@@ -1,6 +1,6 @@
 # Broker sweep, St. Joseph County (Coldwell Banker) — 2026-12-23
 
-- Listings tracked: 2,205; active now 738 (pending/contingent 211, with price cuts 302 of 738 read)
+- Listings tracked: 2,205; active now 738 (pending/contingent 211, with price cuts 302 of 737 read)
 - Back on market after pending (seen so far): 0; went off market unsold: 0
 - Sold tracked: 1,467; with full MLS history: 1,444
 
