@@ -245,11 +245,53 @@ def queue(L, today, P=None):
             out.append((3, pid))
         elif s not in ("Sold", "Off market") and (t - dt.date.fromisoformat(last)).days >= REFRESH_DAYS:
             out.append((4, pid))
+        elif SWEEP.get("facts") and "facts" not in d:
+            out.append((4.5, pid))  # read before house details were kept
         elif P is not None and pid not in P and photo_group(s) is not None:
             out.append((photo_group(s), pid))  # photo backfill: pending first (they sell soonest), then active, then sold
     # Within a group, a fixed pseudo-random order (not newest first), so a partly read backlog is a fair sample:
     # newest-first read mostly quick, pricey sales on the first night (no sale over 90 days among 2,037).
     return [p for _, p in sorted(out, key=lambda x: (x[0], zlib.crc32(x[1].encode())))]
+
+
+BED_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
+_BEDS = re.compile(r"\b(\d|one|two|three|four|five|six)[\s-]*(?:\(\d\)\s*)?(?:spacious |large |generous |nice |good[- ]sized? |big |true |full )?"
+                   r"(?:bed(?:room)?s?|br|bdrms?|bds?)\b(?!\s*(?:on|up|down|upstairs|downstairs|unit|apartment|each|per))", re.I)
+
+
+def beds_in_text(t):
+    """Bedrooms from the description, only when it gives one number (tested Dec 23 2026: right on 92% of 7,423 Pittsburgh
+    and 96% of 575 Milwaukee listings)."""
+    v = {BED_WORDS.get(x.lower()) or int(x) for x in _BEDS.findall(t or "")} - {0, 9}
+    return v.pop() if len(v) == 1 else None
+
+
+def listing_facts(h, description=None):
+    """House details off the listing page, for a city whose public records lack them (markets.json sweep.facts).
+    South Bend's MLS feed puts nonsense in the bedroom field, so bedrooms come from the description only."""
+    f = {}
+    for ld in _lds(h or ""):
+        for g in ld.get("@graph") or []:
+            for o in (g, g.get("mainEntity"), g.get("itemOffered")):
+                for x in (o.get("amenityFeature") or []) if isinstance(o, dict) else []:
+                    if isinstance(x, dict) and x.get("name") and x["name"] not in f:  # the first value; later repeats are per-unit rows
+                        f[x["name"]] = str(x.get("value") or "").strip()
+
+    def n(k, lo, hi):
+        m = re.search(r"\d[\d, ]*", f.get(k) or "")
+        v = int(re.sub(r"\D", "", m.group(0))) if m else None
+        return v if v is not None and lo <= v <= hi else None
+    half = n("Half Bathrooms", 0, 9)
+    if half is None:
+        half = n("Partial Bathrooms", 0, 9)
+    fb, tot = n("Full Bathrooms", 0, 12), n("Total Bathrooms", 0, 15)
+    if half is None and fb is not None and tot is not None and tot >= fb:
+        half = tot - fb
+    gar = (f.get("Garage") or f.get("Attached garage") or "").lower()
+    out = {"sqft": n("Finished Above Grnd", 300, 15000), "below": n("Finished Below Grnd", 1, 9000), "yr": n("Year Built", 1800, 2035),
+           "fb": fb, "hb": half, "beds": beds_in_text(description), "style": (f.get("Architectural Style") or "")[:40] or None,
+           "garage": 1 if gar.startswith("y") else None, "units": n("Units in Building", 1, 50)}
+    return {k: v for k, v in out.items() if v is not None}
 
 
 def slim(d):
@@ -274,6 +316,8 @@ def read_details(F, L, today, P=None):
             r["url"] = final or r["url"]
             full = parse_detail(h)
             r["detail"] = slim(full)
+            if SWEEP.get("facts"):
+                r["detail"]["facts"] = listing_facts(h, full.get("description"))
             if P is not None:
                 keep_photos(P, pid, full, today, (r.get("log") or [{}])[-1].get("s"))
         done += 1

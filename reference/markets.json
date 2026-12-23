@@ -25,7 +25,7 @@
   "miles_per_deg_lon": 51.7, "hud_metro": "south bend-mishawaka", "hud_min_zips": 5,
   "rent": {"todo_min_flip_profit": -10000000, "todo_max_per_run": 250},
   "_rent_note": "Every scored house gets a Rent Zestimate (user 2026-12-23), not only the promising ones; HUD ZIP rents only fill gaps.", "broker_state": "in",
-  "sweep": {"path": "in/saint-joseph-county", "folder": "broker_sweep_southbend", "place": "St. Joseph County"},
+  "sweep": {"path": "in/saint-joseph-county", "folder": "broker_sweep_southbend", "place": "St. Joseph County", "facts": true},
   "max_price": 125000,
   "_max_price_note": "Lower than the shared $200k buy box: renovated houses here typically resell around $170k, so nothing much above $125k can work (test 2026-12-22). Raise it here and in scripts/SOUTHBEND_RUN.md together.",
   "property_tax": {"per_1000": 23.46, "note": "Checked against the 2026 bills of 10,875 non-owner houses in the city: median $23.25. Indiana caps tax on a rental house at 2% of the assessment; voter-approved school rates come on top ($0.3087 + $0.0373 per $100 for South Bend schools, state 2026 budget order). Update from the next budget order (January)."},
