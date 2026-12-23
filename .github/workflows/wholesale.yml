@@ -38,6 +38,12 @@ jobs:
       - name: Build county data if missing
         run: |
           if [ ! -f cache/county.pkl.gz ]; then python3 scripts/county.py build /tmp/county; else echo "county data $(cat cache/county.built 2>/dev/null)"; fi
+      - name: Restore Milwaukee records (for deals there)
+        uses: actions/cache/restore@v4
+        with: { path: cache_milwaukee, key: milwaukee-none, restore-keys: milwaukee- }
+      - name: Restore South Bend records (for deals there)
+        uses: actions/cache/restore@v4
+        with: { path: cache_southbend, key: southbend-none, restore-keys: southbend- }
       - name: Score wholesale deals
         env:
           CRM_API_KEY: ${{ secrets.CRM_API_KEY }}

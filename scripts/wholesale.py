@@ -19,7 +19,7 @@ is used for scoring; the key never changes.
 
 Usage: python3 scripts/wholesale.py [--no-crm]   (--no-crm: don't read address fixes from the CRM, for local tests)
 """
-import datetime as dt, glob, json, os, re, sys, urllib.request
+import datetime as dt, glob, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,6 +33,34 @@ TODAY = dt.date.today()
 W = CFG.get("wholesale") or {}
 STALE_DAYS = W.get("stale_days", 21)
 ALERT_PCT = W.get("alert_max_offer_pct_of_asking", 0.9)
+# Deals in the other markets are scored with that city's own records (scripts/wholesale_city.py), when the workflow has
+# restored them. City of Milwaukee ZIPs start 532; St. Joseph County IN ZIPs are 465xx-466xx.
+CITY_CACHE = {"milwaukee": ROOT / "cache_milwaukee" / "county.pkl.gz", "southbend": ROOT / "cache_southbend" / "county.pkl.gz"}
+
+
+def ws_city(state, zip5):
+    st_ = str(state or "").upper()
+    if st_ in ("WI", "WISCONSIN") and zip5.startswith("532"):
+        return "milwaukee"
+    if st_ in ("IN", "INDIANA") and zip5[:3] in ("465", "466"):
+        return "southbend"
+    return None
+
+
+def score_city(city, items):
+    """{key: score fields} for [(key, listing)] in one city, or {} if its records aren't here or the run fails."""
+    if not items or not CITY_CACHE[city].exists():
+        return {}
+    with tempfile.TemporaryDirectory() as td:
+        i, o = Path(td) / "in.json", Path(td) / "out.json"
+        json.dump(items, open(i, "w"), default=str)
+        env = {**os.environ, "MARKET": city, "COUNTY_CACHE": str(CITY_CACHE[city])}
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "wholesale_city.py"), str(i), str(o)], env=env,
+                           capture_output=True, text=True)
+        print(r.stdout.strip(), r.stderr.strip()[-500:])
+        return json.load(open(o)) if r.returncode == 0 and o.exists() else {}
+
+
 FIX_URL = os.environ.get("CRM_WS_FIX_URL") or "https://create-if-crm.base44.app/api/apps/6a672f8ccee4376a8dfd5387/functions/wholesaleAddressFixes"
 GONE_STATUSES = {"under_contract", "sold"}
 FACTS = ["address", "city", "state", "zip", "county", "beds", "baths", "sqft", "year_built", "units", "occupancy", "access",
@@ -171,7 +199,7 @@ def main():
     fixes = address_fixes("--no-crm" not in sys.argv)
     C = County()
     alg_zips = {p["zip"] for p in C.P.values() if p.get("zip")}
-    rows, hits = [], []
+    rows, hits, city_items = [], [], {}
     for k, r in D.items():
         cur = current(r)
         fix = fixes.get(k) or {}
@@ -179,6 +207,7 @@ def main():
         zip5 = str(fix.get("zip") or r.get("zip") or "")[:5]
         county_word = str(r.get("county") or "").lower()
         out_county = bool(county_word and "allegheny" not in county_word) or (zip5 and zip5 not in alg_zips)
+        city = ws_city(r.get("state"), zip5) if out_county else None
         needs_addr = not norm_line1(line1)
         stale = cur["status"] == "active" and (TODAY - dt.date.fromisoformat(r["last_news"])).days > STALE_DAYS
         row = {"zpid": k, "source": "wholesale", "status": cur["status"], "gone_reason": cur.get("gone_reason"),
@@ -201,7 +230,13 @@ def main():
                "ws_video_urls": r.get("video_urls") or [],  # links only; no video files are stored
                "broker_photo_urls": r.get("photo_urls") or [], "broker_remarks": r.get("description")}
         scorable = cur["status"] == "active" and cur["price"] and not needs_addr and not out_county and not r.get("package")
-        if scorable:
+        if city and cur["status"] == "active" and cur["price"] and not needs_addr and not r.get("package") and CITY_CACHE[city].exists():
+            lr = {"zpid": k, "line1": line1, "city": r.get("city"), "zip": zip5, "price": cur["price"], "beds": row["beds"],
+                  "sqft": row["sqft"], "listing_words": wholesale_words(r.get("condition_words")), "words_from_email": True,
+                  "parid": None}
+            city_items.setdefault(city, []).append((k, lr))
+            row["_city"] = city
+        elif scorable:
             lr = {"zpid": k, "line1": line1, "city": r.get("city"), "zip": zip5, "price": cur["price"], "beds": row["beds"],
                   "sqft": row["sqft"], "listing_words": wholesale_words(r.get("condition_words")), "words_from_email": True,
                   "parid": r.get("parid") if not fix else None}
@@ -221,12 +256,31 @@ def main():
                 hits.append(row)
                 r["alerted_price"] = cur["price"]
         else:
-            why = ("an outside-county deal: our county ARV only covers Allegheny County" if out_county else
+            why = (f"a {city.title()} deal, but that city's records weren't loaded on this run" if city else
+                   "an outside-county deal: our county ARV only covers Allegheny County" if out_county else
                    "no street address in the wholesaler's email: add it on the page and it is scored on the next run" if needs_addr else
                    "a package of several houses: score each house on its own" if r.get("package") else
                    "gone" if cur["status"] != "active" else "no asking price in the email")
             row.update({"priority_score": None, "needs_arv": True, "score_notes": f"Not scored: {why}."})
-        rows.append({k2: v for k2, v in row.items() if v is not None})
+        rows.append(row if row.get("_city") else {k2: v for k2, v in row.items() if v is not None})
+    for city, items in city_items.items():  # Milwaukee / South Bend deals, scored with that city's records
+        got = score_city(city, items)
+        for i, row in enumerate(rows):
+            if row.get("_city") != city:
+                continue
+            sc = got.get(row["zpid"])
+            if sc:
+                row.update(sc)
+                mx = max([v for v in (sc.get("mao_flip_30k"), sc.get("mao_brrrr_0k")) if v is not None] or [None]) \
+                    if sc.get("priority_score") is not None else None
+                row["ws_max_offer"] = mx
+                row["ws_max_offer_pct"] = round(mx / row["list_price"], 3) if mx and row.get("list_price") else None
+                row["ws_out_of_county"] = False
+                row["score_notes"] = f"Scored with {city.title()} records. " + (row.get("score_notes") or "")
+            else:
+                row.update({"priority_score": None, "needs_arv": True, "score_notes": f"Not scored: {city.title()} scoring failed on this run."})
+            row.pop("_city", None)
+            rows[i] = {k2: v for k2, v in row.items() if v is not None}
     meta.update({"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "county_data": C.built})
     json.dump(state, open(ST / "deals.json", "w"), indent=0, default=str)
     active = [x for x in rows if x["status"] == "active"]
