@@ -25,6 +25,14 @@
   "error": "2026-12-23: HTTP Error 403: Forbidden",
   "url": "https://data.milwaukee.gov/dataset/neighborhoods"
  },
+ "nonmarket_deeds": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://data.milwaukee.gov/dataset/mprop"
+ },
+ "robots_www.bid4assets.com": {
+  "error": "2026-12-23: HTTP Error 403: Forbidden",
+  "url": "https://www.bid4assets.com/robots.txt"
+ },
  "school_locations": {
   "fetched": "2026-12-23",
   "fields": [
