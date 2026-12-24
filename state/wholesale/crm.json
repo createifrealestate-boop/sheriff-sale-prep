@@ -450,7 +450,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": true,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-02",
 "ws_county": "Butler",
 "ws_sources": [
@@ -505,7 +505,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-02",
 "ws_sources": [
 {
@@ -555,7 +555,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-02",
 "ws_county": "Allegheny",
 "ws_sources": [
@@ -745,13 +745,13 @@
 "mao_flip_30k": -8594,
 "mao_flip_45k": -22268,
 "mao_flip_60k": -35942,
-"property_tax": 1091,
-"property_tax_note": "City of Pittsburgh, 26.56 mills (2026) on $41,100 assessed",
+"property_tax": 1122,
+"property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $41,100 assessed",
 "brrrr_cash_left": 73109,
 "brrrr_score": 3,
 "refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
-"refi_cash_flow": 215,
-"refi_dscr": 1.82,
+"refi_cash_flow": 213,
+"refi_dscr": 1.81,
 "refi_ok": true,
 "mao_brrrr_0k": -6644,
 "mao_brrrr_15k": 7029,
@@ -768,7 +768,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $215/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $213/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
 "ws_max_offer": -6644,
 "ws_max_offer_pct": -0.111,
 "ws_strong": false
@@ -1578,7 +1578,7 @@
 "score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
 "needs_arv": true,
 "property_tax": 3068,
-"property_tax_note": "Wilkinsburg Borough, 49.33 mills (2026) on $62,200 assessed",
+"property_tax_note": "Wilkinsburg Borough, Wilkinsburg schools, 49.33 mills (2026) on $62,200 assessed",
 "ws_strong": false
 },
 {
@@ -2130,7 +2130,7 @@
 "mao_flip_45k": 23910,
 "mao_flip_60k": 10110,
 "property_tax": 2299,
-"property_tax_note": "Penn Hills Township, 45.97 mills (2026) on $50,000 assessed",
+"property_tax_note": "Penn Hills Township, Penn Hills schools, 45.97 mills (2026) on $50,000 assessed",
 "brrrr_cash_left": 175697,
 "brrrr_score": 0,
 "refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
@@ -2893,7 +2893,7 @@
 "mao_flip_45k": -3510,
 "mao_flip_60k": -17373,
 "property_tax": 1297,
-"property_tax_note": "Verona Borough, 43.96 mills (2026) on $29,500 assessed",
+"property_tax_note": "Verona Borough, Riverview schools, 43.96 mills (2026) on $29,500 assessed",
 "brrrr_score": 0,
 "refi_terms": "no rent estimate",
 "offer_price": 70000.0,
