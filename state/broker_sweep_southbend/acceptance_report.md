@@ -1,17 +1,17 @@
-# Acceptance model (first version) — 2026-12-23
+# Acceptance model (first version) — 2026-12-24
 
-1,447 St. Joseph County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
+1,448 St. Joseph County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
 
 ## All sales
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
-| all sales | 1447 | 100% | 97%–100% | 2% | 4% | 6% | 16% |
+| all sales | 1448 | 100% | 97%–100% | 2% | 4% | 6% | 16% |
 
 ## By asking price
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
 | under $50k | 15 | 100% | 90%–100% | 20% | 20% | 33% | 33% |
-| $50-100k | 68 | 94% | 88%–100% | 13% | 22% | 37% | 56% |
+| $50-100k | 69 | 94% | 88%–100% | 13% | 22% | 36% | 55% |
 | $100-200k | 375 | 100% | 97%–102% | 3% | 4% | 8% | 18% |
 | $200-350k | 547 | 100% | 97%–101% | 1% | 2% | 3% | 11% |
 | $350k+ | 442 | 99% | 96%–100% | 1% | 2% | 4% | 14% |
@@ -20,7 +20,7 @@
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
 | under $50k / under 30 days | 14 | 100% | 90%–101% | 14% | 14% | 29% | 29% |
-| $50-100k / under 30 days | 35 | 95% | 88%–100% | 11% | 23% | 34% | 51% |
+| $50-100k / under 30 days | 36 | 95% | 88%–104% | 11% | 22% | 33% | 50% |
 | $50-100k / 30-90 days | 19 | 93% | 87%–100% | 16% | 21% | 42% | 63% |
 | $100-200k / under 30 days | 272 | 100% | 98%–103% | 2% | 3% | 5% | 14% |
 | $100-200k / 30-90 days | 87 | 99% | 94%–101% | 2% | 6% | 12% | 29% |
@@ -46,7 +46,7 @@
 | $100-200k / 30-90 days / 1 cut | 29 | 98% | 95%–101% | 0% | 0% | 3% | 24% |
 | $350k+ / 30-90 days / no cuts | 74 | 98% | 95%–100% | 1% | 3% | 4% | 22% |
 | $200-350k / under 30 days / 1 cut | 45 | 98% | 96%–100% | 0% | 0% | 0% | 13% |
-| $50-100k / under 30 days / no cuts | 28 | 97% | 90%–105% | 4% | 14% | 25% | 43% |
+| $50-100k / under 30 days / no cuts | 29 | 97% | 90%–106% | 3% | 14% | 24% | 41% |
 | $200-350k / 30-90 days / 2+ cuts | 43 | 98% | 96%–100% | 0% | 2% | 5% | 21% |
 | $350k+ / 30-90 days / 2+ cuts | 35 | 98% | 96%–99% | 0% | 0% | 6% | 14% |
 | $350k+ / under 30 days / 1 cut | 25 | 99% | 96%–100% | 4% | 8% | 8% | 12% |
@@ -56,18 +56,18 @@
 ## On-Market listings where sellers have taken the deepest discounts (64 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
-| 51583 Kenilworth Rd, 46637 | $65,000 | 30 | 1 | 94% | $56,875–$65,000 | $50-100k (68) |
-| 55452 Mayflower Rd, 46628 | $89,995 | 121 | None | 94% | $78,746–$89,995 | $50-100k (68) |
-| 529 Euclid Ave, 46628 | $50,000 | 31 | None | 94% | $43,750–$50,000 | $50-100k (68) |
-| 522 S 26th St, 46615 | $99,900 | 31 | None | 94% | $87,412–$99,900 | $50-100k (68) |
-| 822 E Bowman St, 46613 | $79,900 | 72 | 2 | 94% | $69,912–$79,900 | $50-100k (68) |
-| 816 Allen St, 46616 | $50,000 | 151 | None | 94% | $43,750–$50,000 | $50-100k (68) |
-| 52758 Lynnwood Ave, 46628 | $79,500 | 31 | None | 94% | $69,562–$79,500 | $50-100k (68) |
-| 3617 W Washington St, 46619 | $75,000 | 42 | 0 | 94% | $65,625–$75,000 | $50-100k (68) |
-| 1109 Diamond Ave, 46628 | $84,900 | 48 | 0 | 94% | $74,288–$84,900 | $50-100k (68) |
-| 1910 Johnson St, 46628 | $64,900 | 181 | None | 94% | $56,788–$64,900 | $50-100k (68) |
-| 819 Pulaski St, 46619 | $85,000 | 159 | 0 | 94% | $74,375–$85,000 | $50-100k (68) |
-| 1861 N Olive St, 46628 | $75,000 | 31 | None | 94% | $65,625–$75,000 | $50-100k (68) |
-| 753 Cleveland Ave, 46628 | $76,500 | 208 | 1 | 94% | $66,938–$76,500 | $50-100k (68) |
-| 26408 Tyris Ave, 46619 | $84,900 | 151 | None | 94% | $74,288–$84,900 | $50-100k (68) |
-| 1534 Dunham St, 46619 | $95,000 | 30 | 0 | 94% | $83,125–$95,000 | $50-100k (68) |
+| 51583 Kenilworth Rd, 46637 | $65,000 | 31 | 1 | 94% | $56,940–$65,000 | $50-100k (69) |
+| 55452 Mayflower Rd, 46628 | $89,995 | 122 | None | 94% | $78,836–$89,995 | $50-100k (69) |
+| 529 Euclid Ave, 46628 | $50,000 | 32 | None | 94% | $43,800–$50,000 | $50-100k (69) |
+| 522 S 26th St, 46615 | $99,900 | 32 | None | 94% | $87,512–$99,900 | $50-100k (69) |
+| 822 E Bowman St, 46613 | $79,900 | 73 | 2 | 94% | $69,992–$79,900 | $50-100k (69) |
+| 816 Allen St, 46616 | $50,000 | 152 | None | 94% | $43,800–$50,000 | $50-100k (69) |
+| 52758 Lynnwood Ave, 46628 | $79,500 | 32 | None | 94% | $69,642–$79,500 | $50-100k (69) |
+| 3617 W Washington St, 46619 | $75,000 | 43 | 0 | 94% | $65,700–$75,000 | $50-100k (69) |
+| 1109 Diamond Ave, 46628 | $84,900 | 49 | 0 | 94% | $74,372–$84,900 | $50-100k (69) |
+| 1910 Johnson St, 46628 | $64,900 | 182 | None | 94% | $56,852–$64,900 | $50-100k (69) |
+| 819 Pulaski St, 46619 | $85,000 | 160 | 0 | 94% | $74,460–$85,000 | $50-100k (69) |
+| 1861 N Olive St, 46628 | $75,000 | 32 | None | 94% | $65,700–$75,000 | $50-100k (69) |
+| 753 Cleveland Ave, 46628 | $76,500 | 209 | 1 | 94% | $67,014–$76,500 | $50-100k (69) |
+| 26408 Tyris Ave, 46619 | $84,900 | 152 | None | 94% | $74,372–$84,900 | $50-100k (69) |
+| 1534 Dunham St, 46619 | $95,000 | 31 | 0 | 94% | $83,220–$95,000 | $50-100k (69) |
