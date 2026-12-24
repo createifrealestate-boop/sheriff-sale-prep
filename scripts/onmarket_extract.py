@@ -8,6 +8,9 @@ Every zillow_property_search call made after --since is parsed together with the
 get_rent_zestimate call after --since becomes a rent for the matching listing (by address, via
 state/onmarket/rent_todo.json or the listings already known).
 
+South Bend only: searches with a yearBuilt range are year lookups (scripts/SOUTHBEND_RUN.md), not listing searches. A house
+found with yearBuilt min = max gets that year in "years"; scripts/house_details.py reads it.
+
 Usage: python3 -I scripts/onmarket_extract.py --since 2026-11-20T20:00:00Z --kind daily|sweep [--out state/onmarket/raw]
   --kind sweep : a full pass over the buy box. Listings missing from a complete sweep are marked gone by the update.
   --complete   : with sweep, after any capped search was redone in narrower price bands.
@@ -80,7 +83,7 @@ def main():
                                 pass
                     results[b["tool_use_id"]] = txt
 
-    listings, searches, rents, capped = {}, [], {}, []
+    listings, searches, rents, capped, years = {}, [], {}, [], {}
     for uid, (name, inp, ts) in sorted(uses.items(), key=lambda kv: kv[1][2]):
         res = results.get(uid)
         if res is None:
@@ -113,6 +116,14 @@ def main():
         try:
             data = json.loads(jm.group(0))
         except ValueError:
+            continue
+        yb = pf.get("yearBuilt")
+        if yb and a.market == "southbend":
+            if yb.get("min") and yb.get("min") == yb.get("max"):
+                for r in data.get("results") or []:
+                    zm = re.search(r"/(\d+)_zpid", (r.get("result") or {}).get("homeDetailsPageUrl") or "")
+                    if zm:
+                        years[zm.group(1)] = {"year": yb["min"], "date": ts[:10]}
             continue
         cnt = data.get("resultCounts") or {}
         total, shown = cnt.get("totalMatchingCount"), cnt.get("displayResultsCount")
@@ -157,13 +168,13 @@ def main():
         raise SystemExit("refusing to save a sweep with no for-sale listings (it would mark every listing gone)")
     out = {"kind": a.kind, "taken_at": now.isoformat(timespec="seconds"), "since": a.since,
            "complete": a.kind == "sweep" and (not capped or a.complete), "searches": searches,
-           "listings": list(listings.values()), "rents": rents}
+           "listings": list(listings.values()), "rents": rents, **({"years": years} if years else {})}
     Path(a.out).mkdir(parents=True, exist_ok=True)
     path = Path(a.out) / f"{now:%Y-%m-%dT%H%MZ}-{a.kind}.json"
     json.dump(out, open(path, "w"), indent=0)
     n_sale = sum(1 for k in listings if not k[1])
     print(json.dumps({"file": str(path), "searches": len(searches), "for_sale": n_sale, "sold": len(listings) - n_sale,
-                      "rents": len(rents), "capped_searches": [{"price": c["price"], "dom": c["dom"], "total": c["total"]} for c in capped],
+                      "rents": len(rents), **({"years": len(years)} if years else {}), "capped_searches": [{"price": c["price"], "dom": c["dom"], "total": c["total"]} for c in capped],
                       "capped_word_searches": word_capped}))
 
 

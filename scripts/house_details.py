@@ -5,12 +5,15 @@ every run and uses a value only where the county record (and, for beds and baths
 
 Order per field:
   year_built, beds, baths  1. the listing's own page in the broker sweep (state/broker_sweep_southbend/listings.jsonl, detail.facts)
-                           2. what is already in the file from Zillow. Years come from a Claude session: the connector's property
-                              details refuse houses that are for sale, so the year is read by searching with yearBuilt min = max.
+                           2. what is already in the file from Zillow. Years come from the daily Claude session: the connector's
+                              property details refuse houses that are for sale, so the year is read by searching with yearBuilt
+                              min = max (SOUTHBEND_RUN.md; "years" in raw/*.json). house_todo.json lists the houses to look up:
+                              active, no year yet, first seen in the last TODO_DAYS days.
                            3. beds and baths: the Zillow listing itself (state/onmarket_southbend/listings.json)
   neighborhood             the neighborhood association around the house (state/citydata/southbend/neighborhoods.geojson); outside
                            them the township or city. The county parcel's location is used first: some Zillow points are miles off.
 """
+import datetime as dt
 import json
 import sys
 from pathlib import Path
@@ -23,6 +26,10 @@ MARKET = "southbend"
 FILE = ROOT / "state" / "onmarket_southbend" / "house_details.json"
 SWEEP = ROOT / "state" / "broker_sweep_southbend" / "listings.jsonl"
 HOODS = ROOT / "state" / "citydata" / "southbend" / "neighborhoods.geojson"
+RAW = FILE.parent / "raw"
+TODO = FILE.parent / "house_todo.json"
+TODO_DAYS = 7
+S_YEAR = "Zillow (connector search by year built)"
 S_SWEEP, S_LISTING = "Coldwell Banker listing page", "Zillow listing"
 
 
@@ -65,11 +72,20 @@ def sweep_facts(r, items):
     return {k: v for k, v in out.items() if v}, m.get("detail_checked")
 
 
+def zillow_years():
+    """Years read by the daily session's Zillow searches, newest last: {zpid: {year, date}}."""
+    out = {}
+    for f in sorted(RAW.glob("*.json")):
+        out.update(json.load(open(f)).get("years") or {})
+    return out
+
+
 def refresh(L, C, today):
     """Update the file for every active listing and return it. L: listings by zpid. C: county records, or None."""
     D = load()
     items = [json.loads(x) for x in open(SWEEP)] if SWEEP.exists() else []
     hoods = json.load(open(HOODS))["features"] if HOODS.exists() else []
+    years, todo = zillow_years(), []
     for z, r in L.items():
         if r.get("status") != "active":
             continue
@@ -81,6 +97,10 @@ def refresh(L, C, today):
         facts, read = sweep_facts(r, items)
         for k, v in facts.items():
             put(k, v, S_SWEEP, read)
+        if z in years and (d.get("year_built") or {}).get("source") != S_SWEEP:
+            put("year_built", years[z]["year"], S_YEAR, years[z]["date"])
+        if not d.get("year_built") and (dt.date.fromisoformat(today) - dt.date.fromisoformat(r["first_seen"])).days <= TODO_DAYS:
+            todo.append({"zpid": z, "line1": r.get("line1"), "price": r.get("price")})
         for k in ("beds", "baths"):
             if k not in facts and r.get(k):
                 if (d.get(k) or {}).get("source") in (None, S_LISTING):
@@ -98,4 +118,5 @@ def refresh(L, C, today):
             put("neighborhood", (p or {}).get("muni") or r.get("municipality") or r["city"],
                 f"township or city: outside the neighborhood associations ({where})", today)
     json.dump(D, open(FILE, "w"), indent=1, sort_keys=True)
+    json.dump(todo, open(TODO, "w"), indent=0)
     return D
