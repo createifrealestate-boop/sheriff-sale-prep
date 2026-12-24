@@ -1,0 +1,82 @@
+name: Sheriff sale results
+# After each sale: looks every day for the Sheriff's results PDF (posted about a day after the sale) and stops looking once it has it.
+# Every Wednesday: rereads the county deeds, so wins get confirmed, resales show up, and the research summary moves.
+# scripts/sheriff_results.py -> analysis/results/, state/sheriff_results/ -> scripts/push_sheriff_results.py -> CRM page Sheriff results.
+on:
+  schedule:
+    - cron: "23 19 * * *"
+  workflow_dispatch:
+    inputs:
+      push_all:
+        description: "Send every row again"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: sheriff-results
+  cancel-in-progress: false
+jobs:
+  results:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pdfplumber openpyxl
+      - name: Anything to do today?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "3" ] || python3 scripts/sheriff_results.py due; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: New results PDFs
+        if: steps.due.outputs.go == 'true'
+        id: fetch
+        run: |
+          python3 scripts/sheriff_results.py fetch | tee /tmp/fetch.txt
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "3" ] || ! grep -q '"new_results": \[\]' /tmp/fetch.txt; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Week
+        id: wk
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore county data
+        if: steps.fetch.outputs.build == 'true'
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: county-${{ steps.wk.outputs.week }}
+          restore-keys: county-
+      - name: County data
+        if: steps.fetch.outputs.build == 'true'
+        run: |
+          built=$(cat cache/county.built 2>/dev/null || echo 2000-01-01)
+          age=$(( ( $(date -u +%s) - $(date -u -d "$built" +%s) ) / 86400 ))
+          if [ ! -f cache/county.pkl.gz ] || [ "$age" -ge 7 ]; then
+            python3 scripts/county.py build /tmp/county && date -u +%F > cache/county.built
+          elif [ ! -f cache/county_xy.pkl.gz ]; then
+            python3 scripts/county.py xy /tmp/county
+          fi
+      - name: Compare with our numbers
+        if: steps.fetch.outputs.build == 'true'
+        run: python3 scripts/sheriff_results.py rows
+      - name: Send to the CRM
+        if: steps.fetch.outputs.build == 'true'
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+        run: python3 scripts/push_sheriff_results.py ${{ inputs.push_all && '--all' || '' }}
+      - name: Save
+        if: always() && steps.fetch.outputs.build == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis/results state/sheriff_results
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Sheriff sale results $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

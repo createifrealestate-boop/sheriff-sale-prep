@@ -1,0 +1,2756 @@
+{
+"year": 2026,
+"corporations": {
+"0015": {
+"name": "Adams Central Community Schools",
+"ela_tested": 582,
+"ela_proficient": 258,
+"math_tested": 582,
+"math_proficient": 332
+},
+"0025": {
+"name": "North Adams Community Schools",
+"ela_tested": 562,
+"ela_proficient": 228,
+"math_tested": 562,
+"math_proficient": 234
+},
+"0035": {
+"name": "South Adams Schools",
+"ela_tested": 576,
+"ela_proficient": 245,
+"math_tested": 576,
+"math_proficient": 338
+},
+"0125": {
+"name": "MSD Southwest Allen County Schls",
+"ela_tested": 3356,
+"ela_proficient": 1981,
+"math_tested": 3351,
+"math_proficient": 1989
+},
+"0225": {
+"name": "Northwest Allen County Schools",
+"ela_tested": 3910,
+"ela_proficient": 1989,
+"math_tested": 3910,
+"math_proficient": 1956
+},
+"0235": {
+"name": "Fort Wayne Community Schools",
+"ela_tested": 11950,
+"ela_proficient": 3580,
+"math_tested": 11925,
+"math_proficient": 3510
+},
+"0255": {
+"name": "East Allen County Schools",
+"ela_tested": 4324,
+"ela_proficient": 1540,
+"math_tested": 4319,
+"math_proficient": 1496
+},
+"0365": {
+"name": "Bartholomew Con School Corp",
+"ela_tested": 4943,
+"ela_proficient": 2064,
+"math_tested": 4940,
+"math_proficient": 2123
+},
+"0370": {
+"name": "Flat Rock-Hawcreek School Corp",
+"ela_tested": 457,
+"ela_proficient": 180,
+"math_tested": 457,
+"math_proficient": 200
+},
+"0395": {
+"name": "Benton Community School Corp",
+"ela_tested": 699,
+"ela_proficient": 206,
+"math_tested": 699,
+"math_proficient": 274
+},
+"0515": {
+"name": "Blackford County Schools",
+"ela_tested": 616,
+"ela_proficient": 199,
+"math_tested": 616,
+"math_proficient": 280
+},
+"0615": {
+"name": "Western Boone Co Com Sch Dist",
+"ela_tested": 697,
+"ela_proficient": 423,
+"math_tested": 698,
+"math_proficient": 413
+},
+"0630": {
+"name": "Zionsville Community Schools",
+"ela_tested": 3727,
+"ela_proficient": 2441,
+"math_tested": 3726,
+"math_proficient": 2526
+},
+"0665": {
+"name": "Lebanon Community School Corp",
+"ela_tested": 1728,
+"ela_proficient": 638,
+"math_tested": 1727,
+"math_proficient": 713
+},
+"0670": {
+"name": "Brown County School Corporation",
+"ela_tested": 661,
+"ela_proficient": 318,
+"math_tested": 660,
+"math_proficient": 275
+},
+"0750": {
+"name": "Carroll Consolidated School Corp",
+"ela_tested": 451,
+"ela_proficient": 132,
+"math_tested": 451,
+"math_proficient": 149
+},
+"0755": {
+"name": "Delphi Community School Corp",
+"ela_tested": 578,
+"ela_proficient": 176,
+"math_tested": 576,
+"math_proficient": 198
+},
+"0775": {
+"name": "Pioneer Regional School Corp",
+"ela_tested": 394,
+"ela_proficient": 127,
+"math_tested": 394,
+"math_proficient": 198
+},
+"0815": {
+"name": "Lewis Cass Schools",
+"ela_tested": 598,
+"ela_proficient": 191,
+"math_tested": 597,
+"math_proficient": 205
+},
+"0875": {
+"name": "Logansport Community Sch Corp",
+"ela_tested": 1886,
+"ela_proficient": 432,
+"math_tested": 1888,
+"math_proficient": 411
+},
+"0935": {
+"name": "Borden-Henryville School Corporation",
+"ela_tested": 806,
+"ela_proficient": 287,
+"math_tested": 805,
+"math_proficient": 324
+},
+"0945": {
+"name": "Silver Creek School Corporation",
+"ela_tested": 1415,
+"ela_proficient": 724,
+"math_tested": 1416,
+"math_proficient": 714
+},
+"1000": {
+"name": "Clarksville Community School Corp",
+"ela_tested": 2645,
+"ela_proficient": 426,
+"math_tested": 2631,
+"math_proficient": 328
+},
+"1010": {
+"name": "Greater Clark County Schools",
+"ela_tested": 4660,
+"ela_proficient": 1749,
+"math_tested": 4658,
+"math_proficient": 1810
+},
+"1125": {
+"name": "Clay Community Schools",
+"ela_tested": 1806,
+"ela_proficient": 961,
+"math_tested": 1802,
+"math_proficient": 881
+},
+"1150": {
+"name": "Clinton Central School Corporation",
+"ela_tested": 390,
+"ela_proficient": 183,
+"math_tested": 390,
+"math_proficient": 170
+},
+"1160": {
+"name": "Clinton Prairie School Corporation",
+"ela_tested": 533,
+"ela_proficient": 203,
+"math_tested": 533,
+"math_proficient": 237
+},
+"1170": {
+"name": "Community Schools of Frankfort",
+"ela_tested": 1215,
+"ela_proficient": 484,
+"math_tested": 1212,
+"math_proficient": 403
+},
+"1180": {
+"name": "Rossville Con School District",
+"ela_tested": 445,
+"ela_proficient": 222,
+"math_tested": 445,
+"math_proficient": 218
+},
+"1300": {
+"name": "Crawford County Community Sch Corp",
+"ela_tested": 525,
+"ela_proficient": 210,
+"math_tested": 525,
+"math_proficient": 272
+},
+"1315": {
+"name": "Barr-Reeve Community Schools Inc",
+"ela_tested": 502,
+"ela_proficient": 269,
+"math_tested": 502,
+"math_proficient": 316
+},
+"1375": {
+"name": "North Daviess Com Schools",
+"ela_tested": 483,
+"ela_proficient": 239,
+"math_tested": 483,
+"math_proficient": 179
+},
+"1405": {
+"name": "Washington Community Schools",
+"ela_tested": 1067,
+"ela_proficient": 228,
+"math_tested": 1065,
+"math_proficient": 303
+},
+"1560": {
+"name": "Sunman-Dearborn Com Sch Corp",
+"ela_tested": 1638,
+"ela_proficient": 837,
+"math_tested": 1639,
+"math_proficient": 918
+},
+"1600": {
+"name": "South Dearborn Community Sch Corp",
+"ela_tested": 760,
+"ela_proficient": 272,
+"math_tested": 760,
+"math_proficient": 249
+},
+"1620": {
+"name": "Lawrenceburg Community School Corp",
+"ela_tested": 867,
+"ela_proficient": 344,
+"math_tested": 867,
+"math_proficient": 338
+},
+"1655": {
+"name": "Decatur County Community Schools",
+"ela_tested": 798,
+"ela_proficient": 398,
+"math_tested": 798,
+"math_proficient": 372
+},
+"1730": {
+"name": "Greensburg Community Schools",
+"ela_tested": 847,
+"ela_proficient": 321,
+"math_tested": 847,
+"math_proficient": 398
+},
+"1805": {
+"name": "DeKalb Co Eastern Com Sch Dist",
+"ela_tested": 578,
+"ela_proficient": 195,
+"math_tested": 579,
+"math_proficient": 221
+},
+"1820": {
+"name": "Garrett-Keyser-Butler Com Sch Corp",
+"ela_tested": 721,
+"ela_proficient": 218,
+"math_tested": 721,
+"math_proficient": 206
+},
+"1835": {
+"name": "DeKalb Co Ctl United Sch Dist",
+"ela_tested": 1491,
+"ela_proficient": 606,
+"math_tested": 1491,
+"math_proficient": 594
+},
+"1875": {
+"name": "Delaware Community School Corp",
+"ela_tested": 1184,
+"ela_proficient": 536,
+"math_tested": 1184,
+"math_proficient": 607
+},
+"1885": {
+"name": "Wes-Del Community Schools",
+"ela_tested": 407,
+"ela_proficient": 135,
+"math_tested": 406,
+"math_proficient": 158
+},
+"1895": {
+"name": "Liberty-Perry Community Sch Corp",
+"ela_tested": 551,
+"ela_proficient": 253,
+"math_tested": 551,
+"math_proficient": 321
+},
+"1900": {
+"name": "Cowan Community School Corp",
+"ela_tested": 357,
+"ela_proficient": 125,
+"math_tested": 358,
+"math_proficient": 154
+},
+"1910": {
+"name": "Yorktown Community Schools",
+"ela_tested": 1291,
+"ela_proficient": 588,
+"math_tested": 1292,
+"math_proficient": 680
+},
+"1940": {
+"name": "Daleville Community Schools",
+"ela_tested": 480,
+"ela_proficient": 163,
+"math_tested": 480,
+"math_proficient": 220
+},
+"1970": {
+"name": "Muncie Community Schools",
+"ela_tested": 2186,
+"ela_proficient": 502,
+"math_tested": 2182,
+"math_proficient": 573
+},
+"2040": {
+"name": "Northeast Dubois Co Sch Corp",
+"ela_tested": 339,
+"ela_proficient": 138,
+"math_tested": 339,
+"math_proficient": 202
+},
+"2100": {
+"name": "Southeast Dubois Co Sch Corp",
+"ela_tested": 584,
+"ela_proficient": 329,
+"math_tested": 584,
+"math_proficient": 348
+},
+"2110": {
+"name": "Southwest Dubois Co Sch Corp",
+"ela_tested": 931,
+"ela_proficient": 423,
+"math_tested": 931,
+"math_proficient": 507
+},
+"2120": {
+"name": "Greater Jasper Consolidated Schs",
+"ela_tested": 1495,
+"ela_proficient": 792,
+"math_tested": 1495,
+"math_proficient": 848
+},
+"2155": {
+"name": "Fairfield Community Schools",
+"ela_tested": 1054,
+"ela_proficient": 485,
+"math_tested": 1054,
+"math_proficient": 603
+},
+"2260": {
+"name": "Baugo Community Schools",
+"ela_tested": 864,
+"ela_proficient": 414,
+"math_tested": 864,
+"math_proficient": 533
+},
+"2270": {
+"name": "Concord Community Schools",
+"ela_tested": 2267,
+"ela_proficient": 904,
+"math_tested": 2271,
+"math_proficient": 942
+},
+"2275": {
+"name": "Middlebury Community Schools",
+"ela_tested": 1838,
+"ela_proficient": 984,
+"math_tested": 1838,
+"math_proficient": 1097
+},
+"2285": {
+"name": "Wa-Nee Community Schools",
+"ela_tested": 1327,
+"ela_proficient": 826,
+"math_tested": 1328,
+"math_proficient": 926
+},
+"2305": {
+"name": "Elkhart Community Schools",
+"ela_tested": 4481,
+"ela_proficient": 924,
+"math_tested": 4461,
+"math_proficient": 1103
+},
+"2315": {
+"name": "Goshen Community Schools",
+"ela_tested": 2575,
+"ela_proficient": 911,
+"math_tested": 2575,
+"math_proficient": 1031
+},
+"2395": {
+"name": "Fayette County School Corporation",
+"ela_tested": 1231,
+"ela_proficient": 472,
+"math_tested": 1231,
+"math_proficient": 533
+},
+"2400": {
+"name": "New Albany-Floyd Co Con Sch",
+"ela_tested": 4977,
+"ela_proficient": 2574,
+"math_tested": 4975,
+"math_proficient": 2490
+},
+"2435": {
+"name": "Attica Consolidated School Corp",
+"ela_tested": 232,
+"ela_proficient": 46,
+"math_tested": 230,
+"math_proficient": 70
+},
+"2440": {
+"name": "Covington Community School Corp",
+"ela_tested": 375,
+"ela_proficient": 165,
+"math_tested": 374,
+"math_proficient": 201
+},
+"2455": {
+"name": "Southeast Fountain School Corp",
+"ela_tested": 453,
+"ela_proficient": 159,
+"math_tested": 453,
+"math_proficient": 155
+},
+"2475": {
+"name": "Franklin County Community Sch Corp",
+"ela_tested": 825,
+"ela_proficient": 310,
+"math_tested": 826,
+"math_proficient": 297
+},
+"2645": {
+"name": "Rochester Community School Corp",
+"ela_tested": 673,
+"ela_proficient": 301,
+"math_tested": 672,
+"math_proficient": 320
+},
+"2650": {
+"name": "Caston School Corporation",
+"ela_tested": 395,
+"ela_proficient": 138,
+"math_tested": 393,
+"math_proficient": 157
+},
+"2725": {
+"name": "East Gibson School Corporation",
+"ela_tested": 290,
+"ela_proficient": 113,
+"math_tested": 289,
+"math_proficient": 113
+},
+"2735": {
+"name": "North Gibson School Corporation",
+"ela_tested": 804,
+"ela_proficient": 250,
+"math_tested": 803,
+"math_proficient": 249
+},
+"2765": {
+"name": "South Gibson School Corporation",
+"ela_tested": 961,
+"ela_proficient": 503,
+"math_tested": 961,
+"math_proficient": 574
+},
+"2815": {
+"name": "Eastbrook Community Sch Corp",
+"ela_tested": 653,
+"ela_proficient": 285,
+"math_tested": 653,
+"math_proficient": 289
+},
+"2825": {
+"name": "Madison-Grant United School Corp",
+"ela_tested": 820,
+"ela_proficient": 175,
+"math_tested": 818,
+"math_proficient": 202
+},
+"2855": {
+"name": "Mississinewa Community School Corp",
+"ela_tested": 964,
+"ela_proficient": 327,
+"math_tested": 963,
+"math_proficient": 329
+},
+"2865": {
+"name": "Marion Community Schools",
+"ela_tested": 1403,
+"ela_proficient": 308,
+"math_tested": 1402,
+"math_proficient": 359
+},
+"2920": {
+"name": "Bloomfield School District",
+"ela_tested": 402,
+"ela_proficient": 129,
+"math_tested": 402,
+"math_proficient": 144
+},
+"2940": {
+"name": "Eastern Greene Schools",
+"ela_tested": 476,
+"ela_proficient": 174,
+"math_tested": 476,
+"math_proficient": 200
+},
+"2950": {
+"name": "Linton-Stockton School Corporation",
+"ela_tested": 600,
+"ela_proficient": 309,
+"math_tested": 600,
+"math_proficient": 303
+},
+"2960": {
+"name": "MSD Shakamak Schools",
+"ela_tested": 285,
+"ela_proficient": 65,
+"math_tested": 286,
+"math_proficient": 88
+},
+"2980": {
+"name": "White River Valley School District",
+"ela_tested": 295,
+"ela_proficient": 108,
+"math_tested": 294,
+"math_proficient": 129
+},
+"3005": {
+"name": "Hamilton Southeastern Schools",
+"ela_tested": 9312,
+"ela_proficient": 6186,
+"math_tested": 9305,
+"math_proficient": 6334
+},
+"3025": {
+"name": "Hamilton Heights School Corp",
+"ela_tested": 1035,
+"ela_proficient": 537,
+"math_tested": 1031,
+"math_proficient": 476
+},
+"3030": {
+"name": "Westfield-Washington Schools",
+"ela_tested": 4850,
+"ela_proficient": 2967,
+"math_tested": 4847,
+"math_proficient": 3161
+},
+"3055": {
+"name": "Sheridan Community Schools",
+"ela_tested": 541,
+"ela_proficient": 226,
+"math_tested": 541,
+"math_proficient": 192
+},
+"3060": {
+"name": "Carmel Clay Schools",
+"ela_tested": 7465,
+"ela_proficient": 5282,
+"math_tested": 7464,
+"math_proficient": 5360
+},
+"3070": {
+"name": "Noblesville Schools",
+"ela_tested": 4764,
+"ela_proficient": 2840,
+"math_tested": 4762,
+"math_proficient": 2698
+},
+"3115": {
+"name": "New Palestine Community Schools",
+"ela_tested": 1790,
+"ela_proficient": 942,
+"math_tested": 1791,
+"math_proficient": 967
+},
+"3125": {
+"name": "Greenfield-Central Com Schools",
+"ela_tested": 1895,
+"ela_proficient": 729,
+"math_tested": 1894,
+"math_proficient": 811
+},
+"3135": {
+"name": "Mt Vernon Community School Corp",
+"ela_tested": 2412,
+"ela_proficient": 1056,
+"math_tested": 2412,
+"math_proficient": 1242
+},
+"3145": {
+"name": "Eastern Hancock Co Com Sch Corp",
+"ela_tested": 542,
+"ela_proficient": 224,
+"math_tested": 542,
+"math_proficient": 261
+},
+"3160": {
+"name": "Lanesville Community School Corp",
+"ela_tested": 376,
+"ela_proficient": 220,
+"math_tested": 377,
+"math_proficient": 236
+},
+"3180": {
+"name": "North Harrison Com School Corp",
+"ela_tested": 955,
+"ela_proficient": 317,
+"math_tested": 954,
+"math_proficient": 352
+},
+"3190": {
+"name": "South Harrison Com Schools",
+"ela_tested": 1426,
+"ela_proficient": 740,
+"math_tested": 1423,
+"math_proficient": 641
+},
+"3295": {
+"name": "North West Hendricks Schools",
+"ela_tested": 915,
+"ela_proficient": 636,
+"math_tested": 915,
+"math_proficient": 593
+},
+"3305": {
+"name": "Brownsburg Community School Corp",
+"ela_tested": 4812,
+"ela_proficient": 3381,
+"math_tested": 4812,
+"math_proficient": 3417
+},
+"3315": {
+"name": "Avon Community School Corp",
+"ela_tested": 4812,
+"ela_proficient": 2813,
+"math_tested": 4810,
+"math_proficient": 3012
+},
+"3325": {
+"name": "Danville Community School Corp",
+"ela_tested": 1342,
+"ela_proficient": 713,
+"math_tested": 1341,
+"math_proficient": 755
+},
+"3330": {
+"name": "Plainfield Community School Corp",
+"ela_tested": 2551,
+"ela_proficient": 1573,
+"math_tested": 2551,
+"math_proficient": 1495
+},
+"3335": {
+"name": "Mill Creek Community Sch Corp",
+"ela_tested": 715,
+"ela_proficient": 385,
+"math_tested": 715,
+"math_proficient": 434
+},
+"3405": {
+"name": "Blue River Valley Schools",
+"ela_tested": 241,
+"ela_proficient": 72,
+"math_tested": 241,
+"math_proficient": 104
+},
+"3415": {
+"name": "South Henry School Corp",
+"ela_tested": 355,
+"ela_proficient": 82,
+"math_tested": 354,
+"math_proficient": 114
+},
+"3435": {
+"name": "Shenandoah School Corporation",
+"ela_tested": 705,
+"ela_proficient": 299,
+"math_tested": 705,
+"math_proficient": 333
+},
+"3445": {
+"name": "New Castle Community School Corp",
+"ela_tested": 1184,
+"ela_proficient": 372,
+"math_tested": 1183,
+"math_proficient": 378
+},
+"3455": {
+"name": "C A Beard Memorial School Corp",
+"ela_tested": 456,
+"ela_proficient": 180,
+"math_tested": 455,
+"math_proficient": 175
+},
+"3460": {
+"name": "Taylor Community School Corp",
+"ela_tested": 500,
+"ela_proficient": 123,
+"math_tested": 499,
+"math_proficient": 92
+},
+"3470": {
+"name": "Northwestern School Corp",
+"ela_tested": 840,
+"ela_proficient": 407,
+"math_tested": 840,
+"math_proficient": 402
+},
+"3480": {
+"name": "Eastern Howard School Corporation",
+"ela_tested": 754,
+"ela_proficient": 291,
+"math_tested": 754,
+"math_proficient": 343
+},
+"3490": {
+"name": "Western School Corporation",
+"ela_tested": 1211,
+"ela_proficient": 535,
+"math_tested": 1211,
+"math_proficient": 558
+},
+"3500": {
+"name": "Kokomo School Corporation",
+"ela_tested": 2132,
+"ela_proficient": 523,
+"math_tested": 2134,
+"math_proficient": 536
+},
+"3625": {
+"name": "Huntington Co Com Sch Corp",
+"ela_tested": 2214,
+"ela_proficient": 783,
+"math_tested": 2212,
+"math_proficient": 873
+},
+"3640": {
+"name": "Medora Community School Corp",
+"ela_tested": 80,
+"ela_proficient": 15,
+"math_tested": 80,
+"math_proficient": 13
+},
+"3675": {
+"name": "Seymour Community School Corporation",
+"ela_tested": 2311,
+"ela_proficient": 576,
+"math_tested": 2311,
+"math_proficient": 650
+},
+"3695": {
+"name": "Brownstown Cnt Com Sch Corp",
+"ela_tested": 618,
+"ela_proficient": 258,
+"math_tested": 618,
+"math_proficient": 233
+},
+"3710": {
+"name": "Crothersville Community Schools",
+"ela_tested": 180,
+"ela_proficient": 43,
+"math_tested": 180,
+"math_proficient": 39
+},
+"3785": {
+"name": "Kankakee Valley School Corp",
+"ela_tested": 1358,
+"ela_proficient": 616,
+"math_tested": 1359,
+"math_proficient": 642
+},
+"3815": {
+"name": "Rensselaer Central School Corp",
+"ela_tested": 661,
+"ela_proficient": 351,
+"math_tested": 659,
+"math_proficient": 341
+},
+"3945": {
+"name": "Jay School Corporation",
+"ela_tested": 1314,
+"ela_proficient": 523,
+"math_tested": 1316,
+"math_proficient": 566
+},
+"3995": {
+"name": "Madison Consolidated Schools",
+"ela_tested": 1137,
+"ela_proficient": 399,
+"math_tested": 1141,
+"math_proficient": 371
+},
+"4000": {
+"name": "Southwestern-Jefferson Co Con",
+"ela_tested": 530,
+"ela_proficient": 200,
+"math_tested": 530,
+"math_proficient": 194
+},
+"4015": {
+"name": "Jennings County School Corporation",
+"ela_tested": 1577,
+"ela_proficient": 540,
+"math_tested": 1578,
+"math_proficient": 667
+},
+"4145": {
+"name": "Clark-Pleasant Community Sch Corp",
+"ela_tested": 3186,
+"ela_proficient": 1695,
+"math_tested": 3187,
+"math_proficient": 1585
+},
+"4205": {
+"name": "Center Grove Community School Corp",
+"ela_tested": 4602,
+"ela_proficient": 2958,
+"math_tested": 4599,
+"math_proficient": 2870
+},
+"4215": {
+"name": "Edinburgh Community School Corp",
+"ela_tested": 342,
+"ela_proficient": 90,
+"math_tested": 342,
+"math_proficient": 103
+},
+"4225": {
+"name": "Franklin Community School Corp",
+"ela_tested": 2182,
+"ela_proficient": 1042,
+"math_tested": 2181,
+"math_proficient": 910
+},
+"4245": {
+"name": "Greenwood Community Sch Corp",
+"ela_tested": 1826,
+"ela_proficient": 917,
+"math_tested": 1825,
+"math_proficient": 839
+},
+"4255": {
+"name": "Nineveh-Hensley-Jackson United",
+"ela_tested": 1015,
+"ela_proficient": 441,
+"math_tested": 1015,
+"math_proficient": 521
+},
+"4315": {
+"name": "North Knox School Corp",
+"ela_tested": 546,
+"ela_proficient": 199,
+"math_tested": 545,
+"math_proficient": 158
+},
+"4325": {
+"name": "South Knox School Corp",
+"ela_tested": 551,
+"ela_proficient": 215,
+"math_tested": 551,
+"math_proficient": 229
+},
+"4335": {
+"name": "Vincennes Community School Corp",
+"ela_tested": 1207,
+"ela_proficient": 355,
+"math_tested": 1203,
+"math_proficient": 436
+},
+"4345": {
+"name": "Wawasee Community School Corp",
+"ela_tested": 1150,
+"ela_proficient": 402,
+"math_tested": 1150,
+"math_proficient": 421
+},
+"4415": {
+"name": "Warsaw Community Schools",
+"ela_tested": 3130,
+"ela_proficient": 1440,
+"math_tested": 3129,
+"math_proficient": 1387
+},
+"4445": {
+"name": "Tippecanoe Valley School Corp",
+"ela_tested": 763,
+"ela_proficient": 303,
+"math_tested": 763,
+"math_proficient": 302
+},
+"4455": {
+"name": "Whitko Community School Corp",
+"ela_tested": 495,
+"ela_proficient": 195,
+"math_tested": 492,
+"math_proficient": 215
+},
+"4515": {
+"name": "Prairie Heights Community Sch Corp",
+"ela_tested": 639,
+"ela_proficient": 299,
+"math_tested": 636,
+"math_proficient": 225
+},
+"4525": {
+"name": "Westview School Corporation",
+"ela_tested": 978,
+"ela_proficient": 566,
+"math_tested": 978,
+"math_proficient": 664
+},
+"4535": {
+"name": "Lakeland School Corporation",
+"ela_tested": 600,
+"ela_proficient": 154,
+"math_tested": 601,
+"math_proficient": 197
+},
+"4570": {
+"name": "NW Indiana Special Education Coop",
+"ela_tested": 15,
+"ela_proficient": 2,
+"math_tested": 15,
+"math_proficient": 0
+},
+"4580": {
+"name": "Hanover Community School Corp",
+"ela_tested": 1279,
+"ela_proficient": 685,
+"math_tested": 1278,
+"math_proficient": 773
+},
+"4590": {
+"name": "River Forest Community Sch Corp",
+"ela_tested": 684,
+"ela_proficient": 158,
+"math_tested": 684,
+"math_proficient": 132
+},
+"4600": {
+"name": "Merrillville Community School Corp",
+"ela_tested": 2392,
+"ela_proficient": 750,
+"math_tested": 2387,
+"math_proficient": 750
+},
+"4615": {
+"name": "Lake Central School Corporation",
+"ela_tested": 3871,
+"ela_proficient": 2220,
+"math_tested": 3870,
+"math_proficient": 2187
+},
+"4645": {
+"name": "Tri-Creek School Corporation",
+"ela_tested": 1524,
+"ela_proficient": 793,
+"math_tested": 1524,
+"math_proficient": 918
+},
+"4650": {
+"name": "Lake Ridge New Tech Schools",
+"ela_tested": 611,
+"ela_proficient": 89,
+"math_tested": 606,
+"math_proficient": 55
+},
+"4660": {
+"name": "Crown Point Community School Corp",
+"ela_tested": 4098,
+"ela_proficient": 2573,
+"math_tested": 4094,
+"math_proficient": 2672
+},
+"4670": {
+"name": "School City of East Chicago",
+"ela_tested": 1309,
+"ela_proficient": 186,
+"math_tested": 1309,
+"math_proficient": 231
+},
+"4680": {
+"name": "Lake Station Community Schools",
+"ela_tested": 431,
+"ela_proficient": 76,
+"math_tested": 432,
+"math_proficient": 91
+},
+"4690": {
+"name": "Gary Community School Corp",
+"ela_tested": 1797,
+"ela_proficient": 152,
+"math_tested": 1800,
+"math_proficient": 136
+},
+"4700": {
+"name": "Griffith Public Schools",
+"ela_tested": 843,
+"ela_proficient": 315,
+"math_tested": 844,
+"math_proficient": 333
+},
+"4710": {
+"name": "School City of Hammond",
+"ela_tested": 4000,
+"ela_proficient": 593,
+"math_tested": 4004,
+"math_proficient": 527
+},
+"4720": {
+"name": "School Town of Highland",
+"ela_tested": 1428,
+"ela_proficient": 688,
+"math_tested": 1424,
+"math_proficient": 656
+},
+"4730": {
+"name": "School City of Hobart",
+"ela_tested": 1786,
+"ela_proficient": 826,
+"math_tested": 1783,
+"math_proficient": 771
+},
+"4740": {
+"name": "School Town of Munster",
+"ela_tested": 1846,
+"ela_proficient": 1277,
+"math_tested": 1847,
+"math_proficient": 1213
+},
+"4760": {
+"name": "School City of Whiting",
+"ela_tested": 440,
+"ela_proficient": 199,
+"math_tested": 440,
+"math_proficient": 147
+},
+"4805": {
+"name": "New Prairie United School Corp",
+"ela_tested": 1311,
+"ela_proficient": 646,
+"math_tested": 1309,
+"math_proficient": 699
+},
+"4860": {
+"name": "MSD of New Durham Township",
+"ela_tested": 453,
+"ela_proficient": 162,
+"math_tested": 453,
+"math_proficient": 148
+},
+"4915": {
+"name": "Tri-Township Cons School Corp",
+"ela_tested": 114,
+"ela_proficient": 47,
+"math_tested": 113,
+"math_proficient": 43
+},
+"4925": {
+"name": "Michigan City Area Schools",
+"ela_tested": 2098,
+"ela_proficient": 579,
+"math_tested": 2099,
+"math_proficient": 648
+},
+"4940": {
+"name": "South Central Com School Corp",
+"ela_tested": 455,
+"ela_proficient": 226,
+"math_tested": 455,
+"math_proficient": 252
+},
+"4945": {
+"name": "La Porte Community School Corp",
+"ela_tested": 2560,
+"ela_proficient": 1040,
+"math_tested": 2554,
+"math_proficient": 1255
+},
+"5075": {
+"name": "North Lawrence Com Schools",
+"ela_tested": 1505,
+"ela_proficient": 501,
+"math_tested": 1504,
+"math_proficient": 613
+},
+"5085": {
+"name": "Mitchell Community Schools",
+"ela_tested": 657,
+"ela_proficient": 176,
+"math_tested": 656,
+"math_proficient": 175
+},
+"5245": {
+"name": "Frankton-Lapel Community Schools",
+"ela_tested": 1350,
+"ela_proficient": 532,
+"math_tested": 1349,
+"math_proficient": 594
+},
+"5255": {
+"name": "South Madison Com Sch Corp",
+"ela_tested": 2082,
+"ela_proficient": 1068,
+"math_tested": 2082,
+"math_proficient": 1151
+},
+"5265": {
+"name": "Alexandria Community School Corp",
+"ela_tested": 594,
+"ela_proficient": 255,
+"math_tested": 594,
+"math_proficient": 229
+},
+"5275": {
+"name": "Anderson Community School Corp",
+"ela_tested": 2580,
+"ela_proficient": 440,
+"math_tested": 2578,
+"math_proficient": 439
+},
+"5280": {
+"name": "Elwood Community School Corp",
+"ela_tested": 591,
+"ela_proficient": 110,
+"math_tested": 590,
+"math_proficient": 138
+},
+"5300": {
+"name": "MSD Decatur Township",
+"ela_tested": 2932,
+"ela_proficient": 789,
+"math_tested": 2924,
+"math_proficient": 774
+},
+"5310": {
+"name": "Franklin Township Com Sch Corp",
+"ela_tested": 5288,
+"ela_proficient": 2161,
+"math_tested": 5284,
+"math_proficient": 2234
+},
+"5330": {
+"name": "MSD Lawrence Township",
+"ela_tested": 7177,
+"ela_proficient": 2281,
+"math_tested": 7175,
+"math_proficient": 2296
+},
+"5340": {
+"name": "Perry Township Schools",
+"ela_tested": 7181,
+"ela_proficient": 2471,
+"math_tested": 7190,
+"math_proficient": 2473
+},
+"5350": {
+"name": "MSD Pike Township",
+"ela_tested": 4595,
+"ela_proficient": 1298,
+"math_tested": 4587,
+"math_proficient": 1055
+},
+"5360": {
+"name": "MSD Warren Township",
+"ela_tested": 4740,
+"ela_proficient": 1168,
+"math_tested": 4731,
+"math_proficient": 1025
+},
+"5370": {
+"name": "MSD Washington Township",
+"ela_tested": 4870,
+"ela_proficient": 2050,
+"math_tested": 4871,
+"math_proficient": 2098
+},
+"5375": {
+"name": "MSD Wayne Township",
+"ela_tested": 6417,
+"ela_proficient": 1475,
+"math_tested": 6404,
+"math_proficient": 1264
+},
+"5380": {
+"name": "Beech Grove City Schools",
+"ela_tested": 2522,
+"ela_proficient": 447,
+"math_tested": 2519,
+"math_proficient": 445
+},
+"5385": {
+"name": "Indianapolis Public Schools",
+"ela_tested": 8370,
+"ela_proficient": 1765,
+"math_tested": 8353,
+"math_proficient": 1770
+},
+"5390": {
+"name": "Southside Sp Srvs Of Marion Co",
+"ela_tested": 52,
+"ela_proficient": 0,
+"math_tested": 53,
+"math_proficient": 2
+},
+"5400": {
+"name": "School Town of Speedway",
+"ela_tested": 689,
+"ela_proficient": 433,
+"math_tested": 688,
+"math_proficient": 428
+},
+"5455": {
+"name": "Culver Community Schools Corp",
+"ela_tested": 352,
+"ela_proficient": 155,
+"math_tested": 353,
+"math_proficient": 170
+},
+"5470": {
+"name": "Argos Community Schools",
+"ela_tested": 289,
+"ela_proficient": 77,
+"math_tested": 288,
+"math_proficient": 105
+},
+"5480": {
+"name": "Bremen Public Schools",
+"ela_tested": 655,
+"ela_proficient": 247,
+"math_tested": 654,
+"math_proficient": 300
+},
+"5485": {
+"name": "Plymouth Community School Corp",
+"ela_tested": 1381,
+"ela_proficient": 483,
+"math_tested": 1379,
+"math_proficient": 563
+},
+"5495": {
+"name": "Triton School Corporation",
+"ela_tested": 430,
+"ela_proficient": 230,
+"math_tested": 430,
+"math_proficient": 186
+},
+"5520": {
+"name": "Shoals Community School Corp",
+"ela_tested": 257,
+"ela_proficient": 62,
+"math_tested": 256,
+"math_proficient": 63
+},
+"5525": {
+"name": "Loogootee Community Sch Corp",
+"ela_tested": 339,
+"ela_proficient": 174,
+"math_tested": 339,
+"math_proficient": 177
+},
+"5615": {
+"name": "Maconaquah School Corp",
+"ela_tested": 803,
+"ela_proficient": 211,
+"math_tested": 802,
+"math_proficient": 251
+},
+"5620": {
+"name": "North Miami Community Schools",
+"ela_tested": 318,
+"ela_proficient": 125,
+"math_tested": 318,
+"math_proficient": 136
+},
+"5625": {
+"name": "Oak Hill United School Corp",
+"ela_tested": 677,
+"ela_proficient": 297,
+"math_tested": 676,
+"math_proficient": 354
+},
+"5635": {
+"name": "Peru Community Schools",
+"ela_tested": 790,
+"ela_proficient": 239,
+"math_tested": 790,
+"math_proficient": 262
+},
+"5705": {
+"name": "Richland-Bean Blossom C S C",
+"ela_tested": 1248,
+"ela_proficient": 517,
+"math_tested": 1247,
+"math_proficient": 612
+},
+"5740": {
+"name": "Monroe County Community Sch Corp",
+"ela_tested": 4466,
+"ela_proficient": 2074,
+"math_tested": 4465,
+"math_proficient": 2217
+},
+"5835": {
+"name": "North Montgomery Com Sch Corp",
+"ela_tested": 800,
+"ela_proficient": 423,
+"math_tested": 800,
+"math_proficient": 465
+},
+"5845": {
+"name": "South Montgomery Com Sch Corp",
+"ela_tested": 752,
+"ela_proficient": 415,
+"math_tested": 752,
+"math_proficient": 425
+},
+"5855": {
+"name": "Crawfordsville Community Schools",
+"ela_tested": 1098,
+"ela_proficient": 395,
+"math_tested": 1097,
+"math_proficient": 405
+},
+"5900": {
+"name": "Monroe-Gregg School District",
+"ela_tested": 691,
+"ela_proficient": 177,
+"math_tested": 691,
+"math_proficient": 203
+},
+"5910": {
+"name": "Eminence Community School Corp",
+"ela_tested": 135,
+"ela_proficient": 34,
+"math_tested": 135,
+"math_proficient": 39
+},
+"5925": {
+"name": "MSD Martinsville Schools",
+"ela_tested": 1637,
+"ela_proficient": 504,
+"math_tested": 1637,
+"math_proficient": 634
+},
+"5930": {
+"name": "Mooresville Con School Corp",
+"ela_tested": 1863,
+"ela_proficient": 853,
+"math_tested": 1861,
+"math_proficient": 990
+},
+"5945": {
+"name": "North Newton School Corp",
+"ela_tested": 439,
+"ela_proficient": 146,
+"math_tested": 439,
+"math_proficient": 136
+},
+"5995": {
+"name": "South Newton School Corp",
+"ela_tested": 356,
+"ela_proficient": 154,
+"math_tested": 356,
+"math_proficient": 148
+},
+"6055": {
+"name": "Central Noble Com School Corp",
+"ela_tested": 498,
+"ela_proficient": 144,
+"math_tested": 499,
+"math_proficient": 185
+},
+"6060": {
+"name": "East Noble School Corporation",
+"ela_tested": 1443,
+"ela_proficient": 472,
+"math_tested": 1441,
+"math_proficient": 539
+},
+"6065": {
+"name": "West Noble School Corporation",
+"ela_tested": 931,
+"ela_proficient": 307,
+"math_tested": 931,
+"math_proficient": 375
+},
+"6080": {
+"name": "Rising Sun-Ohio Co Com",
+"ela_tested": 316,
+"ela_proficient": 121,
+"math_tested": 316,
+"math_proficient": 110
+},
+"6145": {
+"name": "Orleans Community Schools",
+"ela_tested": 387,
+"ela_proficient": 110,
+"math_tested": 387,
+"math_proficient": 107
+},
+"6155": {
+"name": "Paoli Community School Corp",
+"ela_tested": 528,
+"ela_proficient": 191,
+"math_tested": 528,
+"math_proficient": 195
+},
+"6160": {
+"name": "Springs Valley Com School Corp",
+"ela_tested": 364,
+"ela_proficient": 134,
+"math_tested": 365,
+"math_proficient": 135
+},
+"6195": {
+"name": "Spencer-Owen Community Schools",
+"ela_tested": 918,
+"ela_proficient": 416,
+"math_tested": 918,
+"math_proficient": 377
+},
+"6260": {
+"name": "Southwest Parke Com Sch Corp",
+"ela_tested": 427,
+"ela_proficient": 119,
+"math_tested": 427,
+"math_proficient": 166
+},
+"6325": {
+"name": "Perry Central Com Schools Corp",
+"ela_tested": 546,
+"ela_proficient": 269,
+"math_tested": 546,
+"math_proficient": 281
+},
+"6340": {
+"name": "Cannelton City Schools",
+"ela_tested": 73,
+"ela_proficient": 11,
+"math_tested": 73,
+"math_proficient": 10
+},
+"6350": {
+"name": "Tell City-Troy Twp School Corp",
+"ela_tested": 616,
+"ela_proficient": 251,
+"math_tested": 615,
+"math_proficient": 241
+},
+"6375": {
+"name": "North Central Parke Comm Schl Corp",
+"ela_tested": 513,
+"ela_proficient": 195,
+"math_tested": 513,
+"math_proficient": 204
+},
+"6445": {
+"name": "Pike County School Corp",
+"ela_tested": 679,
+"ela_proficient": 198,
+"math_tested": 680,
+"math_proficient": 252
+},
+"6455": {
+"name": "Porter County Education Services",
+"ela_tested": 22,
+"ela_proficient": 0,
+"math_tested": 22,
+"math_proficient": 0
+},
+"6460": {
+"name": "MSD Boone Township",
+"ela_tested": 432,
+"ela_proficient": 166,
+"math_tested": 432,
+"math_proficient": 171
+},
+"6470": {
+"name": "Duneland School Corporation",
+"ela_tested": 2584,
+"ela_proficient": 1743,
+"math_tested": 2583,
+"math_proficient": 1695
+},
+"6510": {
+"name": "East Porter County School Corp",
+"ela_tested": 1061,
+"ela_proficient": 645,
+"math_tested": 1060,
+"math_proficient": 609
+},
+"6520": {
+"name": "Porter Township School Corp",
+"ela_tested": 591,
+"ela_proficient": 315,
+"math_tested": 591,
+"math_proficient": 304
+},
+"6530": {
+"name": "Union Township School Corp",
+"ela_tested": 698,
+"ela_proficient": 456,
+"math_tested": 698,
+"math_proficient": 426
+},
+"6550": {
+"name": "Portage Township Schools",
+"ela_tested": 2875,
+"ela_proficient": 968,
+"math_tested": 2873,
+"math_proficient": 866
+},
+"6560": {
+"name": "Valparaiso Community Schools",
+"ela_tested": 2830,
+"ela_proficient": 1861,
+"math_tested": 2828,
+"math_proficient": 1865
+},
+"6590": {
+"name": "MSD Mount Vernon",
+"ela_tested": 892,
+"ela_proficient": 460,
+"math_tested": 891,
+"math_proficient": 490
+},
+"6600": {
+"name": "MSD North Posey Co Schools",
+"ela_tested": 654,
+"ela_proficient": 426,
+"math_tested": 654,
+"math_proficient": 389
+},
+"6620": {
+"name": "Eastern Pulaski Community Sch Corp",
+"ela_tested": 488,
+"ela_proficient": 237,
+"math_tested": 488,
+"math_proficient": 222
+},
+"6630": {
+"name": "West Central School Corp",
+"ela_tested": 267,
+"ela_proficient": 71,
+"math_tested": 267,
+"math_proficient": 102
+},
+"6705": {
+"name": "South Putnam Community Schools",
+"ela_tested": 468,
+"ela_proficient": 218,
+"math_tested": 468,
+"math_proficient": 254
+},
+"6715": {
+"name": "North Putnam Community Schools",
+"ela_tested": 588,
+"ela_proficient": 247,
+"math_tested": 588,
+"math_proficient": 255
+},
+"6750": {
+"name": "Cloverdale Community Schools",
+"ela_tested": 1534,
+"ela_proficient": 434,
+"math_tested": 1533,
+"math_proficient": 530
+},
+"6755": {
+"name": "Greencastle Community School Corp",
+"ela_tested": 757,
+"ela_proficient": 283,
+"math_tested": 756,
+"math_proficient": 304
+},
+"6795": {
+"name": "Union School Corporation",
+"ela_tested": 1906,
+"ela_proficient": 174,
+"math_tested": 1903,
+"math_proficient": 131
+},
+"6805": {
+"name": "Randolph Southern School Corp",
+"ela_tested": 195,
+"ela_proficient": 79,
+"math_tested": 195,
+"math_proficient": 89
+},
+"6820": {
+"name": "Monroe Central School Corp",
+"ela_tested": 480,
+"ela_proficient": 162,
+"math_tested": 480,
+"math_proficient": 191
+},
+"6825": {
+"name": "Randolph Central School Corp",
+"ela_tested": 623,
+"ela_proficient": 212,
+"math_tested": 623,
+"math_proficient": 234
+},
+"6835": {
+"name": "Randolph Eastern School Corp",
+"ela_tested": 420,
+"ela_proficient": 73,
+"math_tested": 420,
+"math_proficient": 87
+},
+"6865": {
+"name": "South Ripley Com Sch Corp",
+"ela_tested": 441,
+"ela_proficient": 259,
+"math_tested": 441,
+"math_proficient": 248
+},
+"6895": {
+"name": "Batesville Community School Corp",
+"ela_tested": 987,
+"ela_proficient": 461,
+"math_tested": 988,
+"math_proficient": 463
+},
+"6900": {
+"name": "Jac-Cen-Del Community Sch Corp",
+"ela_tested": 303,
+"ela_proficient": 112,
+"math_tested": 303,
+"math_proficient": 122
+},
+"6910": {
+"name": "Milan Community Schools",
+"ela_tested": 454,
+"ela_proficient": 142,
+"math_tested": 454,
+"math_proficient": 194
+},
+"6995": {
+"name": "Rush County Schools",
+"ela_tested": 771,
+"ela_proficient": 236,
+"math_tested": 772,
+"math_proficient": 264
+},
+"7150": {
+"name": "John Glenn School Corporation",
+"ela_tested": 890,
+"ela_proficient": 460,
+"math_tested": 890,
+"math_proficient": 417
+},
+"7175": {
+"name": "Penn-Harris-Madison School Corp",
+"ela_tested": 5036,
+"ela_proficient": 3197,
+"math_tested": 5034,
+"math_proficient": 3068
+},
+"7200": {
+"name": "School City of Mishawaka",
+"ela_tested": 2254,
+"ela_proficient": 624,
+"math_tested": 2254,
+"math_proficient": 658
+},
+"7205": {
+"name": "South Bend Community School Corp",
+"ela_tested": 5166,
+"ela_proficient": 1032,
+"math_tested": 5153,
+"math_proficient": 951
+},
+"7215": {
+"name": "LaVille Community Schools",
+"ela_tested": 557,
+"ela_proficient": 142,
+"math_tested": 557,
+"math_proficient": 177
+},
+"7230": {
+"name": "Scott County School District 1",
+"ela_tested": 543,
+"ela_proficient": 135,
+"math_tested": 543,
+"math_proficient": 104
+},
+"7255": {
+"name": "Scott County School District 2",
+"ela_tested": 1168,
+"ela_proficient": 444,
+"math_tested": 1167,
+"math_proficient": 489
+},
+"7285": {
+"name": "Shelby Eastern Schools",
+"ela_tested": 590,
+"ela_proficient": 192,
+"math_tested": 588,
+"math_proficient": 235
+},
+"7350": {
+"name": "Triton Central Schools",
+"ela_tested": 569,
+"ela_proficient": 286,
+"math_tested": 569,
+"math_proficient": 274
+},
+"7360": {
+"name": "Southwestern Con Sch Shelby Co",
+"ela_tested": 276,
+"ela_proficient": 129,
+"math_tested": 275,
+"math_proficient": 128
+},
+"7365": {
+"name": "Shelbyville Central Schools",
+"ela_tested": 1624,
+"ela_proficient": 548,
+"math_tested": 1625,
+"math_proficient": 618
+},
+"7385": {
+"name": "North Spencer County Sch Corp",
+"ela_tested": 899,
+"ela_proficient": 572,
+"math_tested": 899,
+"math_proficient": 606
+},
+"7445": {
+"name": "South Spencer County Sch Corp",
+"ela_tested": 446,
+"ela_proficient": 229,
+"math_tested": 445,
+"math_proficient": 203
+},
+"7495": {
+"name": "Oregon-Davis School Corp",
+"ela_tested": 203,
+"ela_proficient": 87,
+"math_tested": 203,
+"math_proficient": 76
+},
+"7515": {
+"name": "North Judson-San Pierre Sch Corp",
+"ela_tested": 384,
+"ela_proficient": 129,
+"math_tested": 384,
+"math_proficient": 121
+},
+"7525": {
+"name": "Knox Community School Corp",
+"ela_tested": 728,
+"ela_proficient": 231,
+"math_tested": 728,
+"math_proficient": 279
+},
+"7605": {
+"name": "Fremont Community Schools",
+"ela_tested": 453,
+"ela_proficient": 200,
+"math_tested": 453,
+"math_proficient": 220
+},
+"7610": {
+"name": "Hamilton Community Schools",
+"ela_tested": 207,
+"ela_proficient": 73,
+"math_tested": 207,
+"math_proficient": 81
+},
+"7615": {
+"name": "MSD Steuben County",
+"ela_tested": 1064,
+"ela_proficient": 406,
+"math_tested": 1063,
+"math_proficient": 423
+},
+"7645": {
+"name": "Northeast School Corp",
+"ela_tested": 330,
+"ela_proficient": 104,
+"math_tested": 330,
+"math_proficient": 110
+},
+"7715": {
+"name": "Southwest School Corporation",
+"ela_tested": 816,
+"ela_proficient": 238,
+"math_tested": 815,
+"math_proficient": 242
+},
+"7775": {
+"name": "Switzerland County School Corp",
+"ela_tested": 615,
+"ela_proficient": 205,
+"math_tested": 616,
+"math_proficient": 161
+},
+"7855": {
+"name": "Lafayette School Corporation",
+"ela_tested": 3185,
+"ela_proficient": 977,
+"math_tested": 3188,
+"math_proficient": 953
+},
+"7865": {
+"name": "Tippecanoe School Corp",
+"ela_tested": 6263,
+"ela_proficient": 3222,
+"math_tested": 6258,
+"math_proficient": 3206
+},
+"7875": {
+"name": "West Lafayette Com School Corp",
+"ela_tested": 1094,
+"ela_proficient": 700,
+"math_tested": 1095,
+"math_proficient": 792
+},
+"7935": {
+"name": "Tri-Central Community Schools",
+"ela_tested": 357,
+"ela_proficient": 160,
+"math_tested": 357,
+"math_proficient": 104
+},
+"7945": {
+"name": "Tipton Community School Corp",
+"ela_tested": 627,
+"ela_proficient": 282,
+"math_tested": 626,
+"math_proficient": 297
+},
+"7950": {
+"name": "Union Co/Clg Corner Joint Sch Dist",
+"ela_tested": 573,
+"ela_proficient": 251,
+"math_tested": 573,
+"math_proficient": 230
+},
+"7995": {
+"name": "Evansville Vanderburgh School Corp",
+"ela_tested": 9276,
+"ela_proficient": 3185,
+"math_tested": 9259,
+"math_proficient": 3192
+},
+"8010": {
+"name": "North Vermillion Com Sch Corp",
+"ela_tested": 283,
+"ela_proficient": 65,
+"math_tested": 282,
+"math_proficient": 62
+},
+"8020": {
+"name": "South Vermillion Com Sch Corp",
+"ela_tested": 697,
+"ela_proficient": 231,
+"math_tested": 696,
+"math_proficient": 298
+},
+"8030": {
+"name": "Vigo County School Corp",
+"ela_tested": 5642,
+"ela_proficient": 1762,
+"math_tested": 5639,
+"math_proficient": 1861
+},
+"8045": {
+"name": "Manchester Community Schools",
+"ela_tested": 580,
+"ela_proficient": 247,
+"math_tested": 579,
+"math_proficient": 272
+},
+"8050": {
+"name": "MSD Wabash County Schools",
+"ela_tested": 808,
+"ela_proficient": 343,
+"math_tested": 806,
+"math_proficient": 395
+},
+"8060": {
+"name": "Wabash City Schools",
+"ela_tested": 591,
+"ela_proficient": 211,
+"math_tested": 591,
+"math_proficient": 166
+},
+"8115": {
+"name": "MSD Warren County",
+"ela_tested": 651,
+"ela_proficient": 262,
+"math_tested": 651,
+"math_proficient": 258
+},
+"8130": {
+"name": "Warrick County School Corp",
+"ela_tested": 4533,
+"ela_proficient": 2623,
+"math_tested": 4526,
+"math_proficient": 2862
+},
+"8205": {
+"name": "Salem Community Schools",
+"ela_tested": 742,
+"ela_proficient": 272,
+"math_tested": 739,
+"math_proficient": 293
+},
+"8215": {
+"name": "East Washington School Corp",
+"ela_tested": 549,
+"ela_proficient": 230,
+"math_tested": 549,
+"math_proficient": 227
+},
+"8220": {
+"name": "West Washington School Corp",
+"ela_tested": 437,
+"ela_proficient": 261,
+"math_tested": 437,
+"math_proficient": 268
+},
+"8305": {
+"name": "Nettle Creek School Corporation",
+"ela_tested": 474,
+"ela_proficient": 222,
+"math_tested": 475,
+"math_proficient": 203
+},
+"8355": {
+"name": "Western Wayne Schools",
+"ela_tested": 273,
+"ela_proficient": 107,
+"math_tested": 273,
+"math_proficient": 112
+},
+"8360": {
+"name": "Centerville-Abington Com Schs",
+"ela_tested": 728,
+"ela_proficient": 359,
+"math_tested": 727,
+"math_proficient": 346
+},
+"8375": {
+"name": "Northeastern Wayne Schools",
+"ela_tested": 567,
+"ela_proficient": 225,
+"math_tested": 567,
+"math_proficient": 209
+},
+"8385": {
+"name": "Richmond Community Schools",
+"ela_tested": 1749,
+"ela_proficient": 436,
+"math_tested": 1749,
+"math_proficient": 469
+},
+"8425": {
+"name": "Southern Wells Com Schools",
+"ela_tested": 416,
+"ela_proficient": 188,
+"math_tested": 416,
+"math_proficient": 134
+},
+"8435": {
+"name": "Norwell Community Schools",
+"ela_tested": 1080,
+"ela_proficient": 538,
+"math_tested": 1080,
+"math_proficient": 570
+},
+"8445": {
+"name": "MSD Bluffton-Harrison",
+"ela_tested": 829,
+"ela_proficient": 295,
+"math_tested": 829,
+"math_proficient": 330
+},
+"8515": {
+"name": "North White School Corp",
+"ela_tested": 388,
+"ela_proficient": 61,
+"math_tested": 388,
+"math_proficient": 75
+},
+"8525": {
+"name": "Frontier School Corporation",
+"ela_tested": 299,
+"ela_proficient": 126,
+"math_tested": 299,
+"math_proficient": 134
+},
+"8535": {
+"name": "Tri-County School Corporation",
+"ela_tested": 368,
+"ela_proficient": 149,
+"math_tested": 367,
+"math_proficient": 153
+},
+"8565": {
+"name": "Twin Lakes School Corp",
+"ela_tested": 978,
+"ela_proficient": 340,
+"math_tested": 978,
+"math_proficient": 336
+},
+"8625": {
+"name": "Smith-Green Community Schools",
+"ela_tested": 518,
+"ela_proficient": 229,
+"math_tested": 518,
+"math_proficient": 226
+},
+"8665": {
+"name": "Whitley County Con Schools",
+"ela_tested": 1584,
+"ela_proficient": 713,
+"math_tested": 1583,
+"math_proficient": 644
+},
+"8675": {
+"name": "Invent Learning Hub",
+"ela_tested": 162,
+"ela_proficient": 21,
+"math_tested": 162,
+"math_proficient": 28
+},
+"8685": {
+"name": "PLA at George H Fisher School 93",
+"ela_tested": 215,
+"ela_proficient": 51,
+"math_tested": 215,
+"math_proficient": 79
+},
+"8690": {
+"name": "Dynamic Minds Academy",
+"ela_tested": 40,
+"ela_proficient": 1,
+"math_tested": 39,
+"math_proficient": 1
+},
+"8950": {
+"name": "Phalen Leadership Academy at Francis Scott Key School 103",
+"ela_tested": 351,
+"ela_proficient": 37,
+"math_tested": 350,
+"math_proficient": 75
+},
+"8970": {
+"name": "GEO Next Generation Academy",
+"ela_tested": 86,
+"ela_proficient": 11,
+"math_tested": 86,
+"math_proficient": 4
+},
+"8980": {
+"name": "The PATH School",
+"ela_tested": 424,
+"ela_proficient": 69,
+"math_tested": 426,
+"math_proficient": 52
+},
+"9000": {
+"name": "Phalen Virtual Leadership Academy",
+"ela_tested": 108,
+"ela_proficient": 12,
+"math_tested": 109,
+"math_proficient": 6
+},
+"9004": {
+"name": "Paramount School of Excellence South Bend",
+"ela_tested": 261,
+"ela_proficient": 76,
+"math_tested": 261,
+"math_proficient": 67
+},
+"9022": {
+"name": "Paramount School of Excellence Lafayette",
+"ela_tested": 131,
+"ela_proficient": 61,
+"math_tested": 130,
+"math_proficient": 54
+},
+"9027": {
+"name": "Success Academy at Boys and Girls Club",
+"ela_tested": 60,
+"ela_proficient": 6,
+"math_tested": 60,
+"math_proficient": 12
+},
+"9030": {
+"name": "Otwell Miller Academy",
+"ela_tested": 44,
+"ela_proficient": 11,
+"math_tested": 44,
+"math_proficient": 16
+},
+"9035": {
+"name": "Indiana Connections Academy K-6",
+"ela_tested": 1030,
+"ela_proficient": 206,
+"math_tested": 1032,
+"math_proficient": 188
+},
+"9040": {
+"name": "Avondale Meadows Middle School",
+"ela_tested": 169,
+"ela_proficient": 36,
+"math_tested": 169,
+"math_proficient": 18
+},
+"9043": {
+"name": "Premier Arts Academy",
+"ela_tested": 202,
+"ela_proficient": 32,
+"math_tested": 201,
+"math_proficient": 26
+},
+"9045": {
+"name": "James & Rosemary Phalen Leadership Academy Middle School",
+"ela_tested": 282,
+"ela_proficient": 52,
+"math_tested": 279,
+"math_proficient": 40
+},
+"9060": {
+"name": "Paramount Cottage Home",
+"ela_tested": 179,
+"ela_proficient": 117,
+"math_tested": 179,
+"math_proficient": 115
+},
+"9065": {
+"name": "Allegiant Preparatory Academy",
+"ela_tested": 46,
+"ela_proficient": 15,
+"math_tested": 46,
+"math_proficient": 11
+},
+"9090": {
+"name": "Matchbook Learning",
+"ela_tested": 465,
+"ela_proficient": 38,
+"math_tested": 463,
+"math_proficient": 45
+},
+"9091": {
+"name": "Indiana Microschool Collaborative",
+"ela_tested": 35,
+"ela_proficient": 12,
+"math_tested": 35,
+"math_proficient": 6
+},
+"9100": {
+"name": "Indiana Department of Correction",
+"ela_tested": 21,
+"ela_proficient": 0,
+"math_tested": 21,
+"math_proficient": 0
+},
+"9120": {
+"name": "Hoosier College and Career Academy",
+"ela_tested": 274,
+"ela_proficient": 32,
+"math_tested": 273,
+"math_proficient": 17
+},
+"9130": {
+"name": "Adelante Schools",
+"ela_tested": 313,
+"ela_proficient": 63,
+"math_tested": 313,
+"math_proficient": 94
+},
+"9150": {
+"name": "Circle City Prep Charter School",
+"ela_tested": 255,
+"ela_proficient": 57,
+"math_tested": 255,
+"math_proficient": 84
+},
+"9165": {
+"name": "Paramount Englewood",
+"ela_tested": 203,
+"ela_proficient": 95,
+"math_tested": 203,
+"math_proficient": 81
+},
+"9170": {
+"name": "Rooted School Indianapolis",
+"ela_tested": 44,
+"ela_proficient": 6,
+"math_tested": 45,
+"math_proficient": 12
+},
+"9195": {
+"name": "Timothy L. Johnson Academy Middle",
+"ela_tested": 162,
+"ela_proficient": 22,
+"math_tested": 162,
+"math_proficient": 7
+},
+"9200": {
+"name": "Archdiocese of Indianapolis",
+"ela_tested": 9721,
+"ela_proficient": 5859,
+"math_tested": 9719,
+"math_proficient": 5472
+},
+"9205": {
+"name": "Diocese of Gary",
+"ela_tested": 2892,
+"ela_proficient": 1578,
+"math_tested": 2890,
+"math_proficient": 1442
+},
+"9210": {
+"name": "Diocese of Lafayette Catholic Sch",
+"ela_tested": 2308,
+"ela_proficient": 1515,
+"math_tested": 2309,
+"math_proficient": 1464
+},
+"9215": {
+"name": "Diocese of Evansville",
+"ela_tested": 2981,
+"ela_proficient": 2008,
+"math_tested": 2981,
+"math_proficient": 2017
+},
+"9220": {
+"name": "Diocese of Fort Wayne - South Bend",
+"ela_tested": 6283,
+"ela_proficient": 3589,
+"math_tested": 6285,
+"math_proficient": 3203
+},
+"9230": {
+"name": "Lutheran Schools of Indiana",
+"ela_tested": 4668,
+"ela_proficient": 2418,
+"math_tested": 4663,
+"math_proficient": 2320
+},
+"9240": {
+"name": "The Oaks Academy",
+"ela_tested": 655,
+"ela_proficient": 381,
+"math_tested": 655,
+"math_proficient": 341
+},
+"9308": {
+"name": "Victory College Prep Middle School",
+"ela_tested": 435,
+"ela_proficient": 117,
+"math_tested": 437,
+"math_proficient": 104
+},
+"9310": {
+"name": "Charter School of the Dunes",
+"ela_tested": 476,
+"ela_proficient": 72,
+"math_tested": 477,
+"math_proficient": 51
+},
+"9320": {
+"name": "Community Montessori Inc",
+"ela_tested": 207,
+"ela_proficient": 48,
+"math_tested": 207,
+"math_proficient": 27
+},
+"9325": {
+"name": "Options Charter Schools",
+"ela_tested": 111,
+"ela_proficient": 17,
+"math_tested": 109,
+"math_proficient": 5
+},
+"9331": {
+"name": "Irvington Community Elementary School",
+"ela_tested": 160,
+"ela_proficient": 36,
+"math_tested": 160,
+"math_proficient": 39
+},
+"9332": {
+"name": "Irvington Community Middle School",
+"ela_tested": 220,
+"ela_proficient": 50,
+"math_tested": 220,
+"math_proficient": 28
+},
+"9337": {
+"name": "Girls IN STEM Academy",
+"ela_tested": 43,
+"ela_proficient": 27,
+"math_tested": 43,
+"math_proficient": 20
+},
+"9350": {
+"name": "Timothy L Johnson Academy",
+"ela_tested": 224,
+"ela_proficient": 35,
+"math_tested": 224,
+"math_proficient": 40
+},
+"9353": {
+"name": "Indiana Agriculture & Technology School - USI Campus",
+"ela_tested": 17,
+"ela_proficient": 1,
+"math_tested": 17,
+"math_proficient": 1
+},
+"9365": {
+"name": "Enlace Academy",
+"ela_tested": 444,
+"ela_proficient": 109,
+"math_tested": 444,
+"math_proficient": 142
+},
+"9380": {
+"name": "Christel House Academy South",
+"ela_tested": 365,
+"ela_proficient": 78,
+"math_tested": 363,
+"math_proficient": 61
+},
+"9395": {
+"name": "Christel House Academy West",
+"ela_tested": 327,
+"ela_proficient": 70,
+"math_tested": 327,
+"math_proficient": 81
+},
+"9400": {
+"name": "KIPP Indy College Prep Middle",
+"ela_tested": 370,
+"ela_proficient": 69,
+"math_tested": 369,
+"math_proficient": 66
+},
+"9410": {
+"name": "KIPP Indy Unite Elementary",
+"ela_tested": 353,
+"ela_proficient": 56,
+"math_tested": 352,
+"math_proficient": 78
+},
+"9425": {
+"name": "Tindley Genesis Academy",
+"ela_tested": 190,
+"ela_proficient": 35,
+"math_tested": 189,
+"math_proficient": 24
+},
+"9430": {
+"name": "Tindley Summit Academy",
+"ela_tested": 104,
+"ela_proficient": 14,
+"math_tested": 103,
+"math_proficient": 17
+},
+"9445": {
+"name": "Charles A Tindley Accelerated Sch",
+"ela_tested": 105,
+"ela_proficient": 21,
+"math_tested": 105,
+"math_proficient": 10
+},
+"9460": {
+"name": "Thea Bowman Leadership Academy",
+"ela_tested": 326,
+"ela_proficient": 48,
+"math_tested": 320,
+"math_proficient": 22
+},
+"9485": {
+"name": "SE Neighborhood Sch of Excellence",
+"ela_tested": 336,
+"ela_proficient": 57,
+"math_tested": 336,
+"math_proficient": 84
+},
+"9495": {
+"name": "Joshua Academy",
+"ela_tested": 118,
+"ela_proficient": 33,
+"math_tested": 118,
+"math_proficient": 24
+},
+"9505": {
+"name": "Indiana Agriculture and Technology",
+"ela_tested": 56,
+"ela_proficient": 12,
+"math_tested": 55,
+"math_proficient": 6
+},
+"9531": {
+"name": "Paramount Online Academy",
+"ela_tested": 126,
+"ela_proficient": 45,
+"math_tested": 126,
+"math_proficient": 20
+},
+"9535": {
+"name": "Gary Lighthouse Charter School",
+"ela_tested": 462,
+"ela_proficient": 58,
+"math_tested": 463,
+"math_proficient": 55
+},
+"9536": {
+"name": "Lawrence County Independent Schools",
+"ela_tested": 104,
+"ela_proficient": 30,
+"math_tested": 104,
+"math_proficient": 34
+},
+"9537": {
+"name": "The Nature School of Central Indiana",
+"ela_tested": 103,
+"ela_proficient": 44,
+"math_tested": 103,
+"math_proficient": 34
+},
+"9538": {
+"name": "Herron Preparatory Academy",
+"ela_tested": 317,
+"ela_proficient": 147,
+"math_tested": 318,
+"math_proficient": 178
+},
+"9545": {
+"name": "21st Century Charter Sch of Gary",
+"ela_tested": 486,
+"ela_proficient": 101,
+"math_tested": 485,
+"math_proficient": 66
+},
+"9555": {
+"name": "East Chicago Urban Enterprise Academy",
+"ela_tested": 284,
+"ela_proficient": 103,
+"math_tested": 282,
+"math_proficient": 93
+},
+"9575": {
+"name": "Victory College Prep Elementary School",
+"ela_tested": 192,
+"ela_proficient": 50,
+"math_tested": 191,
+"math_proficient": 97
+},
+"9595": {
+"name": "East Chicago Lighthouse Charter",
+"ela_tested": 301,
+"ela_proficient": 53,
+"math_tested": 299,
+"math_proficient": 41
+},
+"9605": {
+"name": "IN Sch for the Blind & Vis Imprd",
+"ela_tested": 34,
+"ela_proficient": 2,
+"math_tested": 33,
+"math_proficient": 0
+},
+"9610": {
+"name": "Indiana School For The Deaf",
+"ela_tested": 149,
+"ela_proficient": 15,
+"math_tested": 149,
+"math_proficient": 11
+},
+"9615": {
+"name": "Andrew J Brown Academy",
+"ela_tested": 294,
+"ela_proficient": 66,
+"math_tested": 294,
+"math_proficient": 74
+},
+"9620": {
+"name": "Burris Laboratory School",
+"ela_tested": 327,
+"ela_proficient": 140,
+"math_tested": 327,
+"math_proficient": 133
+},
+"9645": {
+"name": "Avondale Meadows Academy",
+"ela_tested": 105,
+"ela_proficient": 10,
+"math_tested": 105,
+"math_proficient": 16
+},
+"9665": {
+"name": "Geist Montessori Academy",
+"ela_tested": 146,
+"ela_proficient": 51,
+"math_tested": 146,
+"math_proficient": 39
+},
+"9680": {
+"name": "Paramount Brookside",
+"ela_tested": 531,
+"ela_proficient": 314,
+"math_tested": 530,
+"math_proficient": 361
+},
+"9685": {
+"name": "Aspire Charter Academy",
+"ela_tested": 398,
+"ela_proficient": 100,
+"math_tested": 398,
+"math_proficient": 83
+},
+"9690": {
+"name": "Renaissance Academy Charter School",
+"ela_tested": 144,
+"ela_proficient": 67,
+"math_tested": 144,
+"math_proficient": 73
+},
+"9705": {
+"name": "Hammond Academy of Science & Tech",
+"ela_tested": 293,
+"ela_proficient": 106,
+"math_tested": 293,
+"math_proficient": 76
+},
+"9722": {
+"name": "Springville Community Academy",
+"ela_tested": 122,
+"ela_proficient": 46,
+"math_tested": 122,
+"math_proficient": 57
+},
+"9725": {
+"name": "Canaan Community Academy",
+"ela_tested": 79,
+"ela_proficient": 16,
+"math_tested": 79,
+"math_proficient": 16
+},
+"9735": {
+"name": "Inspire Academy - A Sch of Inquiry",
+"ela_tested": 107,
+"ela_proficient": 13,
+"math_tested": 107,
+"math_proficient": 14
+},
+"9737": {
+"name": "Liberty Grove Schools",
+"ela_tested": 135,
+"ela_proficient": 17,
+"math_tested": 135,
+"math_proficient": 7
+},
+"9760": {
+"name": "Smith Academy for Excellence",
+"ela_tested": 45,
+"ela_proficient": 6,
+"math_tested": 45,
+"math_proficient": 5
+},
+"9785": {
+"name": "IN Math & Science Academy",
+"ela_tested": 348,
+"ela_proficient": 201,
+"math_tested": 348,
+"math_proficient": 218
+},
+"9790": {
+"name": "Anderson Preparatory Academy",
+"ela_tested": 295,
+"ela_proficient": 26,
+"math_tested": 291,
+"math_proficient": 31
+},
+"9829": {
+"name": "Monarca Academy",
+"ela_tested": 213,
+"ela_proficient": 32,
+"math_tested": 213,
+"math_proficient": 18
+},
+"9835": {
+"name": "The Bloomington Project School",
+"ela_tested": 186,
+"ela_proficient": 113,
+"math_tested": 185,
+"math_proficient": 96
+},
+"9870": {
+"name": "Discovery Charter School",
+"ela_tested": 303,
+"ela_proficient": 162,
+"math_tested": 303,
+"math_proficient": 139
+},
+"9875": {
+"name": "Rock Creek Community Academy",
+"ela_tested": 345,
+"ela_proficient": 146,
+"math_tested": 345,
+"math_proficient": 128
+},
+"9895": {
+"name": "IN Math & Science Academy - North",
+"ela_tested": 289,
+"ela_proficient": 84,
+"math_tested": 289,
+"math_proficient": 53
+},
+"9905": {
+"name": "Indiana Connections Academy 7-12",
+"ela_tested": 1024,
+"ela_proficient": 216,
+"math_tested": 1024,
+"math_proficient": 120
+},
+"9920": {
+"name": "Damar Charter Academy",
+"ela_tested": 32,
+"ela_proficient": 1,
+"math_tested": 31,
+"math_proficient": 0
+},
+"9925": {
+"name": "Phalen Leadership Academy - IN Inc",
+"ela_tested": 193,
+"ela_proficient": 41,
+"math_tested": 194,
+"math_proficient": 43
+},
+"9935": {
+"name": "Vision Academy",
+"ela_tested": 217,
+"ela_proficient": 48,
+"math_tested": 216,
+"math_proficient": 27
+},
+"9950": {
+"name": "Dugger Union Community School Corp",
+"ela_tested": 256,
+"ela_proficient": 37,
+"math_tested": 256,
+"math_proficient": 39
+},
+"9953": {
+"name": "GEO Next Generation Elementary Academy",
+"ela_tested": 142,
+"ela_proficient": 16,
+"math_tested": 142,
+"math_proficient": 14
+},
+"9954": {
+"name": "Phalen Leadership Academy at Louis B Russell School 48",
+"ela_tested": 110,
+"ela_proficient": 11,
+"math_tested": 110,
+"math_proficient": 27
+},
+"9955": {
+"name": "Mays Community Academy",
+"ela_tested": 54,
+"ela_proficient": 9,
+"math_tested": 54,
+"math_proficient": 8
+},
+"9960": {
+"name": "Success Academy Primary School",
+"ela_tested": 280,
+"ela_proficient": 71,
+"math_tested": 280,
+"math_proficient": 69
+},
+"9965": {
+"name": "Career Academy Middle School",
+"ela_tested": 430,
+"ela_proficient": 83,
+"math_tested": 430,
+"math_proficient": 62
+},
+"9970": {
+"name": "ACE Preparatory Academy",
+"ela_tested": 62,
+"ela_proficient": 19,
+"math_tested": 62,
+"math_proficient": 16
+},
+"9975": {
+"name": "Global Preparatory Academy",
+"ela_tested": 482,
+"ela_proficient": 114,
+"math_tested": 482,
+"math_proficient": 133
+},
+"9980": {
+"name": "Steel City Academy",
+"ela_tested": 132,
+"ela_proficient": 28,
+"math_tested": 131,
+"math_proficient": 18
+},
+"9985": {
+"name": "Seven Oaks Classical School",
+"ela_tested": 299,
+"ela_proficient": 138,
+"math_tested": 299,
+"math_proficient": 175
+},
+"9990": {
+"name": "Higher Institute of Arts & Tech",
+"ela_tested": 167,
+"ela_proficient": 19,
+"math_tested": 167,
+"math_proficient": 8
+}
+}
+}

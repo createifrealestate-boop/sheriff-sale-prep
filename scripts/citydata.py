@@ -12,7 +12,9 @@ Runs in GitHub Actions (.github/workflows/citydata.yml): the Claude workspace ca
 data.milwaukee.gov: its robots.txt keeps bots off /api/ and asks for 10 seconds between requests, so files are found from
 the public dataset pages and downloaded directly, one request every 10 seconds.
 
-Usage: python3 scripts/citydata.py JOB [JOB ...]   (JOB: acs crime schools hoods extras, or all)
+Usage: python3 scripts/citydata.py JOB [JOB ...]   (JOB: acs crime schools hoods extras deeds probe, or all)
+       python3 scripts/citydata.py import DIR DATE   Milwaukee files a person downloaded by hand (data.milwaukee.gov answers
+                                                     GitHub Actions with 403), saved the same way; DATE = when they were downloaded
 """
 import csv, datetime as dt, gzip, io, json, re, sys, time, urllib.parse, urllib.request, zipfile
 from collections import Counter, defaultdict
@@ -241,7 +243,8 @@ def job_acs():
 
 
 def A_get(A, geo):
-    url = f"https://api.censusreporter.org/1.0/data/show/latest?table_ids={A.TABLES}&geo_ids={geo}"
+    # B01003 = total population (crime rates per neighborhood); Allegheny's fetch_acs.py doesn't ask for it
+    url = f"https://api.censusreporter.org/1.0/data/show/latest?table_ids={A.TABLES},B01003&geo_ids={geo}"
     d = json.loads(get(url))
     out = {}
     for geoid, tabs in d["data"].items():
@@ -252,6 +255,7 @@ def A_get(A, geo):
         rec = {"name": d["geography"][geoid]["name"].split(",")[0], "geoid": geoid}
         for k, col in A.COLS.items():
             rec[k] = g(col)
+        rec["population"] = g("B01003001")
         t, ren = g("B25003001"), g("B25003003")
         rec["renter_share"] = round(ren / t, 3) if t and ren is not None else None
         u, v = g("B25002001"), g("B25002003")
@@ -270,66 +274,79 @@ def job_crime():
 def crime_milwaukee(years=4):
     """WIBR incidents (Milwaukee Police): this year to date + past years from the archive. Not the 'monthly' set."""
     cat = Catalog("milwaukee")
-    from pyproj import Transformer
-    tr = Transformer.from_crs("EPSG:32054", "EPSG:4326", always_xy=True)  # Wisconsin South, NAD27, US feet
-    keep_from = TODAY.year - years + 1
-    rows, srcs, cols_seen = [], [], None
     try:
+        parts = []
         for slug in ("wibr", "wibrarchive"):
             links, title = mke_resources(slug)
             csvs = [l for l in links if l.lower().endswith(".csv")]
             if not csvs:
                 raise RuntimeError(f"no CSV on the {slug} page")
-            blob = get(csvs[0], timeout=900)
-            data = read_csv_blob(blob)
-            cols_seen = list(data[0].keys()) if data else []
-            log(f"  {slug}: {len(data)} rows, columns {cols_seen}")
-            dcol = next((c for c in cols_seen if "reporteddate" in c.lower().replace("_", "")), None)
-            if not dcol:
-                raise RuntimeError(f"{slug}: no ReportedDateTime column in {cols_seen}")
-            n = 0
-            for r in data:
-                y = str(r.get(dcol) or "")[:4]
-                if y.isdigit() and int(y) >= keep_from:
-                    rows.append(r)
-                    n += 1
-            srcs.append({"dataset": title, "page": f"https://data.milwaukee.gov/dataset/{slug}", "file": csvs[0], "rows_total": len(data), "rows_kept": n})
-        cols = clean_cols(list(rows[0].keys()))
-        xcol = next((c for c in cols if c.lower() in ("roughx", "x")), None)
-        ycol = next((c for c in cols if c.lower() in ("roughy", "y")), None)
-        bad, (x0, y0, x1, y1) = 0, CITIES["milwaukee"]["bbox"]
-        for r in rows:
-            try:
-                lon, lat = tr.transform(float(r[xcol]), float(r[ycol]))
-                if x0 - 0.1 <= lon <= x1 + 0.1 and y0 - 0.1 <= lat <= y1 + 0.1:
-                    r["lat"], r["lon"] = round(lat, 5), round(lon, 5)
-                else:
-                    bad += 1
-            except (TypeError, ValueError, KeyError):
-                bad += 1
-        log(f"  WIBR: {len(rows)} rows from {keep_from}, {bad} without a usable location")
-        dcol = next(c for c in cols if "reporteddate" in c.lower().replace("_", ""))
-        rows.sort(key=lambda r: r.get(dcol) or "")
-        seen, uniq = set(), []
-        idcol = next((c for c in cols if "incident" in c.lower()), None)
-        for r in rows:
-            k = (r.get(idcol), r.get(dcol)) if idcol else None
-            if k and k in seen:
-                continue
-            seen.add(k)
-            uniq.append(r)
-        out_cols = cols + ["lat", "lon"]
-        write_csv_gz(cat.dir / "crime_incidents.csv.gz", uniq, out_cols)
-        by_year = Counter(str(r.get(dcol))[:4] for r in uniq)
-        flags = [c for c in cols if set(str(uniq[0].get(c))) <= set("01") and c not in (xcol, ycol)][:30] if uniq else []
-        cat.ok("crime", source="Milwaukee Police WIBR crime data (data.milwaukee.gov): current year + archive", url=srcs[0]["page"],
-               sources=srcs, rows=len(uniq), latest=(uniq[-1].get(dcol) or "")[:10] if uniq else None,
-               coverage=f"incidents {keep_from} to date, by year {dict(sorted(by_year.items()))}; {bad} rows had no usable location",
-               fields=out_cols, offense_flags=flags, file="crime_incidents.csv.gz",
-               note="Block-level location (RoughX/RoughY, Wisconsin South NAD27 feet) converted to lat/lon. Not scored yet; "
-                    "Wisconsin and Pennsylvania counts are not on a common scale.")
+            parts.append((title, slug, csvs[0], read_csv_blob(get(csvs[0], timeout=900))))
+        save_crime(cat, parts, TODAY.year - years + 1)
     except Exception as e:  # noqa: BLE001
         cat.fail("crime", e, "https://data.milwaukee.gov/dataset/wibr")
+
+
+def save_crime(cat, parts, first_year, **info):
+    """parts: [(title, dataset slug, file, rows)]. Reads both layouts the city has used: the older one (ReportedDateTime,
+    RoughX/RoughY in Wisconsin South NAD27 feet, EPSG:32054) and the 2026 one (Incident_Date, Address_Longitude/Latitude in
+    degrees, NIBRS codes in OffenseList)."""
+    x0, y0, x1, y1 = CITIES["milwaukee"]["bbox"]
+    rows, srcs, tr, bad, late = [], [], None, 0, 0
+    for title, slug, file, data in parts:
+        cols = clean_cols(data[0].keys()) if data else []
+        dcol = next((c for c in cols if c.lower().replace("_", "") in ("reporteddatetime", "incidentdate")), None)
+        xcol = next((c for c in cols if c.lower() in ("address_longitude", "roughx")), None)
+        ycol = next((c for c in cols if c.lower() in ("address_latitude", "roughy")), None)
+        if not (dcol and xcol and ycol):
+            raise RuntimeError(f"{slug}: no date or location column in {cols}")
+        feet = "rough" in xcol.lower()
+        if feet and tr is None:
+            from pyproj import Transformer
+            tr = Transformer.from_crs("EPSG:32054", "EPSG:4326", always_xy=True)
+        n = 0
+        for r in data:
+            d = str(r.get(dcol) or "")
+            if not d[:4].isdigit() or int(d[:4]) < first_year:
+                continue
+            if d[:10] > TODAY.isoformat():  # a typing error in the source: kept, but it is not the latest date
+                late += 1
+            o = {c: r.get(c) for c in cols}
+            o["_date"] = d
+            try:
+                lon, lat = float(r[xcol]), float(r[ycol])
+                if feet:
+                    lon, lat = tr.transform(lon, lat)
+                if not (x0 - 0.1 <= lon <= x1 + 0.1 and y0 - 0.1 <= lat <= y1 + 0.1):
+                    raise ValueError("outside the city")
+                o["lat"], o["lon"] = round(lat, 5), round(lon, 5)
+            except (TypeError, ValueError):
+                bad += 1
+            if not feet:  # the same numbers, unrounded
+                o.pop(xcol), o.pop(ycol)
+            rows.append(o)
+            n += 1
+        srcs.append({"dataset": title, "page": f"https://data.milwaukee.gov/dataset/{slug}", "file": file, "rows_total": len(data),
+                     "rows_kept": n, "location": "converted from Wisconsin South NAD27 feet" if feet else "latitude/longitude as published"})
+    rows.sort(key=lambda r: r["_date"])
+    cols = [c for c in dict.fromkeys(k for r in rows for k in r) if c not in ("_date", "lat", "lon")]
+    cols = [c for c in cols if any(r.get(c) not in (None, "") for r in rows)] + ["lat", "lon"]
+    idcol = next((c for c in cols if c.lower() in ("case_number", "incidentnum")), None)
+    seen, uniq = set(), []
+    for r in rows:
+        k = (r.get(idcol), r["_date"], r.get("OffenseList"))
+        if idcol and k in seen:
+            continue
+        seen.add(k)
+        uniq.append(r)
+    write_csv_gz(cat.dir / "crime_incidents.csv.gz", uniq, cols)
+    past = [r["_date"][:10] for r in uniq if r["_date"][:10] <= TODAY.isoformat()]
+    cat.ok("crime", source="Milwaukee Police WIBR crime data (data.milwaukee.gov): current file + archive", url=srcs[0]["page"], sources=srcs,
+           rows=len(uniq), latest=max(past) if past else None, fields=cols, file="crime_incidents.csv.gz",
+           coverage=f"incidents {first_year} to date, by year {dict(sorted(Counter(d[:4] for d in past).items()))}; {bad} rows had no usable "
+                    f"location; {late} dated in the future (source typo)",
+           note="One row per incident; OffenseList can hold several NIBRS codes. Scored per neighborhood on a Milwaukee-only scale by "
+                "scripts/milwaukee_city.py crime; not comparable with Pittsburgh.", **info)
 
 
 def crime_southbend():
@@ -588,34 +605,123 @@ def extras_southbend():
                note="Code enforcement cases; the open layer only covers 2018-2020. Newer cases are only in the city's Accela portal.")
 
 
+# MPROP deed codes, from the city's MPROP documentation (Appendix D). TO, MT, IN, AV and AM are not in it.
+DEEDS = {"SD": "sheriff deed", "SH": "sheriff deed", "JF": "foreclosure judgment (land contract)", "IR": "in rem judgment (city tax foreclosure)",
+         "CO": "court order", "FJ": "final judgment", "FD": "final decree", "AW": "condemnation award", "RD": "receiver's deed", "MD": "marshal's deed",
+         "PR": "personal representative (estate) deed", "PD": "personal representative (estate) deed", "AD": "administrator's deed",
+         "TD": "trustee's deed", "GD": "guardian's deed", "AS": "affidavit of survivorship", "CS": "certificate of survivorship",
+         "DL": "judgment of descent", "DV": "divorce judgment", "JD": "divorce judgment", "AJ": "changed divorce judgment",
+         "AF": "affidavit or changed decree", "AP": "adverse possession", "E": "end of an interest or survivorship", "AL": "assignment of land contract or lease",
+         "LS": "lease", "RS": "resolution", "QC": "quitclaim deed", "TO": "TO (not in the city's code list)", "MT": "MT (not in the city's code list)",
+         "IN": "IN (not in the city's code list)", "AV": "AV (not in the city's code list)", "AM": "AM (not in the city's code list)"}
+FORECLOSURE = {"SD", "SH", "JF", "IR"}
+MARKET_DEEDS = {"WD", "SW", "CD", "D", "LC", "LD", "W", ""}  # warranty, special warranty, condominium, plain deed, land contract, blank
+
+
 def job_deeds():
-    """Milwaukee non-market deeds (item 17, partial): the city's sales file lists arm's-length sales only. MPROP keeps each
-    parcel's LAST deed type (CONVEY_TYPE) and date, so foreclosure, sheriff, tax and other non-market deeds show up there
-    when they were the last transfer. Earlier ones (a sheriff deed followed by a resale) are missed. Owner fields dropped."""
+    """Milwaukee non-market deeds: the city's sales file lists arm's-length sales only. MPROP keeps each parcel's LAST deed
+    (CONVEY_TYPE) and its date, so foreclosure, sheriff, tax and other non-market deeds show up there when they were the last
+    transfer. Earlier ones (a sheriff deed followed by a resale) are missed. Owner fields dropped."""
     cat = Catalog("milwaukee")
     try:
         links, title = mke_resources("mprop")
         u = next(l for l in links if l.lower().endswith(".csv"))
-        data = read_csv_blob(get(u, timeout=900))
-        head = list(data[0].keys())
-        log(f"  MPROP {len(data)} rows; deed columns {[h for h in head if 'CONVEY' in h.upper()]}")
-        keep = ["TAXKEY", "HOUSE_NR_LO", "SDIR", "STREET", "STTYPE", "GEO_ZIP_CODE", "LAND_USE_GP", "NR_UNITS", "CONVEY_DATE",
-                "CONVEY_TYPE", "CONVEY_FEE", "C_A_TOTAL", "YR_BUILT"]
-        keep = [k for k in keep if k in head]
-        types = Counter((r.get("CONVEY_TYPE") or "").strip() for r in data)
-        log(f"  CONVEY_TYPE counts: {types.most_common(40)}")
-        market_like = {"WD", "LC", "W", ""}  # warranty deed / land contract / blank: treat as possibly arm's-length
-        rows = [{k: r.get(k) for k in keep} for r in data if (r.get("CONVEY_TYPE") or "").strip() not in market_like
-                and (r.get("LAND_USE_GP") or "").strip() in ("1", "2", "3", "4")]
-        write_csv_gz(cat.dir / "deeds_last_nonmarket.csv.gz", rows, keep)
-        cat.ok("nonmarket_deeds", source=f"{title}: last deed per parcel (CONVEY_TYPE)", url="https://data.milwaukee.gov/dataset/mprop",
-               file_url=u, rows=len(rows), latest=latest_date(r.get("CONVEY_DATE") for r in rows),
-               coverage=f"1-4 unit parcels whose last deed is not a warranty deed or land contract; deed types {dict(types.most_common(25))}",
-               file="deeds_last_nonmarket.csv.gz",
-               note="Partial: only the most recent deed per parcel. The state transfer returns (full history) need an account "
-                    "or a request to the Wisconsin Department of Revenue.")
+        save_deeds(cat, read_csv_blob(get(u, timeout=900)), title, file_url=u)
     except Exception as e:  # noqa: BLE001
         cat.fail("nonmarket_deeds", e, "https://data.milwaukee.gov/dataset/mprop")
+
+
+def save_deeds(cat, data, title, **info):
+    keep = ["TAXKEY", "HOUSE_NR_LO", "HOUSE_NR_HI", "SDIR", "STREET", "STTYPE", "GEO_ZIP_CODE", "LAND_USE_GP", "NR_UNITS", "CONVEY_DATE",
+            "CONVEY_TYPE", "CONVEY_FEE", "C_A_TOTAL", "YR_BUILT"]
+    types, rows = Counter(), []
+    for r in data:
+        t = (r.get("CONVEY_TYPE") or "").strip()
+        types[t] += 1
+        if t in MARKET_DEEDS or (r.get("LAND_USE_GP") or "").strip() not in ("1", "2", "3", "4"):
+            continue
+        fee = float(r.get("CONVEY_FEE") or 0)
+        rows.append({**{k: r.get(k) for k in keep}, "CONVEY_DATE": (r.get("CONVEY_DATE") or "")[:10], "deed": DEEDS.get(t, t),
+                     "foreclosure": 1 if t in FORECLOSURE else 0, "price": round(fee / 0.003) if fee > 0 else None})
+    rows.sort(key=lambda r: r["CONVEY_DATE"], reverse=True)
+    write_csv_gz(cat.dir / "deeds_last_nonmarket.csv.gz", rows, keep + ["deed", "foreclosure", "price"])
+    cat.ok("nonmarket_deeds", source=f"{title}: last deed per parcel (CONVEY_TYPE)", url="https://data.milwaukee.gov/dataset/mprop",
+           rows=len(rows), latest=latest_date(r["CONVEY_DATE"] for r in rows if r["CONVEY_DATE"] <= TODAY.isoformat()),
+           coverage=f"residential parcels whose last deed is not an ordinary sale deed; {sum(r['foreclosure'] for r in rows)} are sheriff, "
+                    f"foreclosure or in rem; deed types of all parcels {dict(types.most_common(40))}",
+           code_list="https://city.milwaukee.gov/ImageLibrary/Public/GIS/MMDocumentation/MPROP_Documentation.pdf (Appendix D)",
+           file="deeds_last_nonmarket.csv.gz",
+           note="Only the most recent deed per parcel. price = transfer fee / 0.003, blank when no fee was paid. How many earlier deeds "
+                "this misses is measured in flip_rates.json (scripts/milwaukee_city.py flips).", **info)
+
+
+# ---------------------------------------------------------------- files downloaded by hand
+def job_import(folder, downloaded):
+    """Files a person downloaded from data.milwaukee.gov, saved the way the jobs above save them."""
+    dt.date.fromisoformat(downloaded)
+    cat, folder = Catalog("milwaukee"), Path(folder)
+    info = {"fetched": downloaded, "how": "downloaded by hand (the site answers GitHub Actions with 403)"}
+
+    def find(word, ext=".csv"):
+        return next((p for p in sorted(folder.iterdir()) if word in p.name.lower() and p.name.lower().endswith(ext)), None)
+
+    def read(p):  # the city's hand downloads end lines with a bare carriage return and are Windows-encoded
+        with open(p, newline="", encoding="utf-8-sig") as f:
+            try:
+                return list(csv.DictReader(f))
+            except UnicodeDecodeError:
+                pass
+        with open(p, newline="", encoding="cp1252", errors="replace") as f:
+            return list(csv.DictReader(f))
+
+    def table(name, p, slug, source, dcols, coverage, note, data=None, keep=()):
+        data = read(p) if data is None else data
+        head = list(data[0].keys())
+        cols = clean_cols(head, keep)
+        cols = [c for c in cols if any(r.get(c) not in (None, "") for r in data)]
+        write_csv_gz(cat.dir / f"{name}.csv.gz", data, cols)
+        dates = [str(r.get(c))[:10] for r in data for c in dcols if r.get(c)]
+        past = [d for d in dates if d <= TODAY.isoformat()]
+        cat.ok(name, source=source, url=f"https://data.milwaukee.gov/dataset/{slug}", rows=len(data), latest=max(past) if past else None,
+               coverage=coverage(data) + (f"; {len(dates) - len(past)} dated in the future (source typo)" if len(dates) > len(past) else ""),
+               fields=cols, dropped_owner_fields=[c for c in head if c not in clean_cols(head, keep)],
+               file=f"{name}.csv.gz", note=note, **info)
+        return data
+
+    years = lambda data, c: dict(sorted(Counter(str(r.get(c))[:4] for r in data).items()))  # noqa: E731
+    if p := find("accelavacant"):
+        table("vacant_buildings", p, "a9d52246-c06e-4ec2-a58e-a53ea0a72ded", "City of Milwaukee vacant building registry (Accela)", ("DATEOPENED",),
+              lambda d: f"{len(d)} open registrations by year opened {years(d, 'DATEOPENED')}",
+              "PARCELNBR is the tax key. DATEOPENED = when the vacant-building record was opened.")
+    if p := find("buildingpermits"):
+        table("building_permits", p, "buildingpermits", "City of Milwaukee building permits", ("Date Issued",),
+              lambda d: f"issued permits by year {years(d, 'Date Issued')}",
+              "Addresses only, no tax key (matched to parcels by address in scripts/city_flags.py). Residential alteration permits carry no "
+              "cost: Construction Total Cost is 0 on every one of them. A permit issued in stages repeats its Record ID.")
+    if p := find("mprop"):
+        data = table("mprop", p, "mprop", "City of Milwaukee Master Property File (MPROP)", ("CONVEY_DATE",),
+                     lambda d: f"every parcel; assessment year {dict(Counter(r['YR_ASSMT'] for r in d))}",
+                     "Owner names, mailing address and owner-change date dropped; columns empty on every row left out. The city no longer fills "
+                     "TAX_DELQ, BI_VIOL and RAZE_STATUS (the same placeholder on every parcel).", keep=("OWN_OCPD",))
+        save_deeds(cat, data, "Master Property File (MPROP)", **info)
+    cur, arc = find("wibr.csv"), find("wibrarchive")
+    if cur and arc:
+        save_crime(cat, [("WIBR crime data (current)", "wibr", "wibr.csv", read(cur)), ("WIBR crime data (historical)", "wibrarchive",
+                         "wibrarchive.csv", read(arc))], TODAY.year - 3, **info)
+    p = find("delqre", ".xlsx") or find("delqre") or find("delinq", ".xlsx") or find("delinq")
+    if p:
+        data = read(p) if p.suffix.lower() == ".csv" else max(xlsx_rows(p.read_bytes()).values(), key=lambda v: len(v[1]))[1]
+        table("delinquent_taxes", p, "f376a61a-b279-4ff5-b6da-776a3df14ca0", "City of Milwaukee delinquent real estate tax accounts",
+              [c for c in data[0] if re.search(r"date", c, re.I)], lambda d: f"{len(d)} delinquent tax-key and levy-year accounts",
+              "Owner name and mailing address dropped.", data=data)
+    else:
+        old = cat.d.get("delinquent_taxes") or {}
+        if "rows" not in old:
+            cat.d["delinquent_taxes"] = {**old, "url": "https://data.milwaukee.gov/dataset/f376a61a-b279-4ff5-b6da-776a3df14ca0",
+                                         "note": f"Not loaded: no delinquent-tax file (delqreweb.xlsx) was among the files downloaded by hand {downloaded}. "
+                                                 "MPROP's own delinquency field is no longer filled by the city."}
+            cat.save()
+        log("::warning::no delinquent-tax file (delqreweb.xlsx) in the folder; nothing saved for it")
 
 
 def job_probe():
@@ -634,6 +740,8 @@ def job_probe():
 JOBS = {"deeds": job_deeds, "probe": job_probe, "acs": job_acs, "crime": job_crime, "schools": job_schools, "hoods": job_hoods, "extras": job_extras}
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["import"]:
+        sys.exit(job_import(*sys.argv[2:4]))
     want = sys.argv[1:] or ["all"]
     for j in (list(JOBS) if "all" in want else want):
         log(f"== {j}")

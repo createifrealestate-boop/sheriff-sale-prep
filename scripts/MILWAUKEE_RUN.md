@@ -20,3 +20,16 @@ questions) are the same. State: `state/onmarket_milwaukee/`. Workflow: "Milwauke
   house). Otherwise as in section 3 of the Pittsburgh run, with workflow `milwaukee.yml`, `state/onmarket_milwaukee/rent_todo.json`
   and `--market milwaukee` on the extract.
 - Report in one line: listings found, active, scored, rents added.
+
+## City files downloaded by hand (not part of the daily run)
+
+data.milwaukee.gov refuses GitHub Actions, so these come from a person: WIBR crime (current + archive), MPROP, building
+permits, vacant buildings, and the delinquent-tax file (`delqreweb.xlsx`, not received yet). To load new copies, put them
+in one folder and run, with the date they were downloaded:
+
+    python3 scripts/citydata.py import FOLDER 2026-12-24
+    MARKET=milwaukee COUNTY_CACHE=cache_milwaukee/county.pkl.gz python3 scripts/milwaukee_city.py points crime flips areas
+
+Owner, taxpayer and mailing columns are dropped before anything is written: the repo is public. The daily update then puts
+`city_flags` on every active listing (`scripts/city_flags.py`). They stay out of `crm.json` until the CRM's tables keep the
+cities apart.

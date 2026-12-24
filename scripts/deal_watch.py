@@ -12,6 +12,8 @@ State: state/deal_watch/sent.json {"outstanding": {key: price}, "second": {key: 
 import json, re, sys
 from pathlib import Path
 
+from deal import reassess_check
+
 ROOT = Path(__file__).resolve().parent.parent
 SENT = ROOT / "state/deal_watch/sent.json"
 MIN_PCT, MIN_PRICE, MIN_DANGER = 0.90, 40000, -15
@@ -41,12 +43,23 @@ def outstanding(x):
                 and not x.get("ws_stale") and not x.get("ws_out_of_county"))
 
 
+def tax_risk(x):
+    """One line when a tax reassessment would leave no refi at our minimum cash flow, else None. Allegheny County only."""
+    if x.get("market") or x.get("ws_out_of_county"):
+        return None
+    c = reassess_check(x.get("arv") or x.get("county_arv"), x.get("rent_est"), x.get("property_tax"), x.get("assessed_value"), x.get("municipality"))
+    if not c or c["level"] != "fails":
+        return None
+    return (f"rental risk: a reassessment could raise the tax from ${c['tax_now']:,.0f} to ${c['tax_after']:,.0f} a year, "
+            f"and then no refi passes (best cash flow ${c['best_after']:,.0f}/mo)")
+
+
 def brief(x):
     price, mx = x["list_price"], max_offer(x)
     return {"key": key(x), "address": x.get("address"), "city": x.get("city"), "zip": x.get("zip"), "asking": price,
             "max_offer": round(mx) if mx is not None else None, "max_offer_pct": round(mx / price, 2) if mx is not None and price else None,
             "arv": x.get("county_arv"), "arv_confidence": x.get("county_arv_conf"), "rehab": x.get("rehab_est"),
-            "rehab_level": x.get("rehab_level"), "danger": x.get("danger_reasons") or [], "source": x.get("source") or "on market",
+            "rehab_level": x.get("rehab_level"), "danger": x.get("danger_reasons") or [], "tax_risk": tax_risk(x), "source": x.get("source") or "on market",
             "wholesaler": x.get("ws_wholesaler"), "deadline": x.get("ws_deadline"), "first_seen": x.get("first_seen"),
             "motivation": x.get("motivation_score"), "url": x.get("url") or x.get("ws_deal_url"), "photos": x.get("broker_photo_urls") or []}
 

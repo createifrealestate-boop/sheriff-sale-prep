@@ -6,7 +6,7 @@ Wisconsin (state/citydata/milwaukee/): the state report card's overall district 
   above or below the average district; newest three years at 50/30/20 (as in school_scores.py); then percent of districts beaten.
 Indiana (state/citydata/southbend/): 2026 ILEARN grades 3-8, share proficient in English and math weighted by students tested
   (one year only: the 2026 cut scores can't be compared with earlier years); then percent of districts beaten.
-Ranked against public school districts with their own territory; charter networks (Indiana corporation ids from 9000, Wisconsin
+Ranked against public school districts with their own territory; charter networks (Indiana corporation ids from 8670, Wisconsin
 agency types other than "Public school district") are neither scored nor counted, because a house isn't zoned to them.
 The districts scored are the ones in the city's raw file (schools_report_cards.json, schools_test_results.json); the ranking
 uses every district in the state (schools_statewide.json). Both come from scripts/citydata.py schools.
@@ -61,7 +61,7 @@ def indiana():
     raw, state = (json.load(open(RAW / "southbend" / f)) for f in ("schools_test_results.json", "schools_statewide.json"))
     share, corps = {}, state["corporations"]
     for k, c in corps.items():
-        if int(k) < 9000 and c.get("ela_tested") and c.get("math_tested"):
+        if int(k) < 8670 and c.get("ela_tested") and c.get("math_tested"):
             share[k] = 100 * (c["ela_proficient"] + c["math_proficient"]) / (c["ela_tested"] + c["math_tested"])
     if not 250 <= len(share) <= 320:
         sys.exit(f"Indiana: {len(share)} districts with results, expected about 290")

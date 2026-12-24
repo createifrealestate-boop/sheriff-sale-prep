@@ -1,0 +1,7586 @@
+{
+"2025-26": [
+{
+"name": "Arrowhead High",
+"code": 2450,
+"type": "Public school",
+"score": 87.8
+},
+{
+"name": "Big Foot High",
+"code": 6013,
+"type": "Public school",
+"score": 60.9
+},
+{
+"name": "Brighton Elementary",
+"code": 657,
+"type": "Public school",
+"score": 69.3
+},
+{
+"name": "Bristol Elementary",
+"code": 665,
+"type": "Public school",
+"score": 83.5
+},
+{
+"name": "Brown Deer",
+"code": 721,
+"type": "Public school district",
+"score": 68
+},
+{
+"name": "Cedarburg",
+"code": 1015,
+"type": "Public school district",
+"score": 95
+},
+{
+"name": "Cudahy",
+"code": 1253,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Elmbrook",
+"code": 714,
+"type": "Public school district",
+"score": 90.6
+},
+{
+"name": "Fox Point J2",
+"code": 1890,
+"type": "Public school district",
+"score": 97.9
+},
+{
+"name": "Franklin Public",
+"code": 1900,
+"type": "Public school district",
+"score": 80.2
+},
+{
+"name": "Germantown",
+"code": 2058,
+"type": "Public school district",
+"score": 81.1
+},
+{
+"name": "Glendale-River Hills",
+"code": 2184,
+"type": "Public school district",
+"score": 69.7
+},
+{
+"name": "Grafton",
+"code": 2217,
+"type": "Public school district",
+"score": 85.4
+},
+{
+"name": "Greendale",
+"code": 2296,
+"type": "Public school district",
+"score": 78.5
+},
+{
+"name": "Greenfield",
+"code": 2303,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Hamilton",
+"code": 2420,
+"type": "Public school district",
+"score": 87.1
+},
+{
+"name": "Hartland-Lakeside J3",
+"code": 2460,
+"type": "Public school district",
+"score": 91.5
+},
+{
+"name": "Kenosha",
+"code": 2793,
+"type": "Public school district",
+"score": 62.6
+},
+{
+"name": "Kettle Moraine",
+"code": 1376,
+"type": "Public school district",
+"score": 87.7
+},
+{
+"name": "Maple Dale-Indian Hill",
+"code": 1897,
+"type": "Public school district",
+"score": 94.3
+},
+{
+"name": "Menomonee Falls",
+"code": 3437,
+"type": "Public school district",
+"score": 80.3
+},
+{
+"name": "Mequon-Thiensville",
+"code": 3479,
+"type": "Public school district",
+"score": 89.5
+},
+{
+"name": "Merton Community",
+"code": 3528,
+"type": "Public school district",
+"score": 92.9
+},
+{
+"name": "Milwaukee",
+"code": 3619,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Mukwonago",
+"code": 3822,
+"type": "Public school district",
+"score": 85.8
+},
+{
+"name": "Muskego-Norway",
+"code": 3857,
+"type": "Public school district",
+"score": 88.4
+},
+{
+"name": "New Berlin",
+"code": 3925,
+"type": "Public school district",
+"score": 88.2
+},
+{
+"name": "Norris",
+"code": 3976,
+"type": "Public school district",
+"score": "NA"
+},
+{
+"name": "Northern Ozaukee",
+"code": 1945,
+"type": "Public school district",
+"score": 78.4
+},
+{
+"name": "Oak Creek-Franklin Joint",
+"code": 4018,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Oconomowoc Area",
+"code": 4060,
+"type": "Public school district",
+"score": 79.4
+},
+{
+"name": "Pewaukee",
+"code": 4312,
+"type": "Public school district",
+"score": 85.2
+},
+{
+"name": "Port Washington-Saukville",
+"code": 4515,
+"type": "Public school district",
+"score": 75.6
+},
+{
+"name": "Racine Unified",
+"code": 4620,
+"type": "Public school district",
+"score": 57.7
+},
+{
+"name": "Saint Francis",
+"code": 5026,
+"type": "Public school district",
+"score": 62.2
+},
+{
+"name": "Shorewood",
+"code": 5355,
+"type": "Public school district",
+"score": 85.2
+},
+{
+"name": "South Milwaukee",
+"code": 5439,
+"type": "Public school district",
+"score": 55.5
+},
+{
+"name": "Waukesha",
+"code": 6174,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Wauwatosa",
+"code": 6244,
+"type": "Public school district",
+"score": 76.1
+},
+{
+"name": "West Allis-West Milwaukee",
+"code": 6300,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Whitefish Bay",
+"code": 6419,
+"type": "Public school district",
+"score": 97.2
+},
+{
+"name": "Whitnall",
+"code": 6470,
+"type": "Public school district",
+"score": 79.4
+},
+{
+"name": "Albany",
+"code": 63,
+"type": "Public school district",
+"score": 77.4
+},
+{
+"name": "Belleville",
+"code": 350,
+"type": "Public school district",
+"score": 81.7
+},
+{
+"name": "Beloit",
+"code": 413,
+"type": "Public school district",
+"score": 57.6
+},
+{
+"name": "Beloit Turner",
+"code": 422,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "Brodhead",
+"code": 700,
+"type": "Public school district",
+"score": 68.9
+},
+{
+"name": "Burlington Area",
+"code": 777,
+"type": "Public school district",
+"score": 78.7
+},
+{
+"name": "Cambridge",
+"code": 896,
+"type": "Public school district",
+"score": 77.5
+},
+{
+"name": "Clinton Community",
+"code": 1134,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "De Forest Area",
+"code": 1316,
+"type": "Public school district",
+"score": 76.2
+},
+{
+"name": "Deerfield Community",
+"code": 1309,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Delavan-Darien",
+"code": 1380,
+"type": "Public school district",
+"score": 59.6
+},
+{
+"name": "East Troy Community",
+"code": 1540,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "Edgerton",
+"code": 1568,
+"type": "Public school district",
+"score": 78.4
+},
+{
+"name": "Elkhorn Area",
+"code": 1638,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Evansville Community",
+"code": 1694,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Fort Atkinson",
+"code": 1883,
+"type": "Public school district",
+"score": 77.7
+},
+{
+"name": "Genoa City J2",
+"code": 2051,
+"type": "Public school district",
+"score": 72.9
+},
+{
+"name": "Janesville",
+"code": 2695,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Jefferson",
+"code": 2702,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Juda",
+"code": 2737,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Lake Geneva-Genoa City UHS",
+"code": 2884,
+"type": "Public school district",
+"score": 71.4
+},
+{
+"name": "Lake Geneva J1",
+"code": 2885,
+"type": "Public school district",
+"score": 75.3
+},
+{
+"name": "Lake Mills Area",
+"code": 2898,
+"type": "Public school district",
+"score": 74.6
+},
+{
+"name": "Madison Metropolitan",
+"code": 3269,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Marshall",
+"code": 3332,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "McFarland",
+"code": 3381,
+"type": "Public school district",
+"score": 79.3
+},
+{
+"name": "Middleton-Cross Plains Area",
+"code": 3549,
+"type": "Public school district",
+"score": 85.5
+},
+{
+"name": "Milton",
+"code": 3612,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "Monona Grove",
+"code": 3675,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "Monroe",
+"code": 3682,
+"type": "Public school district",
+"score": 75.6
+},
+{
+"name": "Monticello",
+"code": 3696,
+"type": "Public school district",
+"score": 67.4
+},
+{
+"name": "Mount Horeb Area",
+"code": 3794,
+"type": "Public school district",
+"score": 79.9
+},
+{
+"name": "New Glarus",
+"code": 3934,
+"type": "Public school district",
+"score": 86.1
+},
+{
+"name": "Oregon",
+"code": 4144,
+"type": "Public school district",
+"score": 80.1
+},
+{
+"name": "Palmyra-Eagle Area",
+"code": 4221,
+"type": "Public school district",
+"score": 65.2
+},
+{
+"name": "Parkview",
+"code": 4151,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Stoughton Area",
+"code": 5621,
+"type": "Public school district",
+"score": 72
+},
+{
+"name": "Sun Prairie Area",
+"code": 5656,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "Verona Area",
+"code": 5901,
+"type": "Public school district",
+"score": 77.6
+},
+{
+"name": "Waterford Graded J1",
+"code": 6113,
+"type": "Public school district",
+"score": 76.4
+},
+{
+"name": "Waterloo",
+"code": 6118,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Watertown Unified",
+"code": 6125,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Waunakee Community",
+"code": 6181,
+"type": "Public school district",
+"score": 87.9
+},
+{
+"name": "Whitewater Unified",
+"code": 6461,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Williams Bay",
+"code": 6482,
+"type": "Public school district",
+"score": 78.8
+},
+{
+"name": "Wisconsin Heights",
+"code": 469,
+"type": "Public school district",
+"score": 79.4
+},
+{
+"name": "Argyle",
+"code": 161,
+"type": "Public school district",
+"score": 82.2
+},
+{
+"name": "Barneveld",
+"code": 287,
+"type": "Public school district",
+"score": 77.4
+},
+{
+"name": "Belmont Community",
+"code": 364,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Benton",
+"code": 427,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Black Hawk",
+"code": 2240,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Boscobel Area",
+"code": 609,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Cassville",
+"code": 994,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Cuba City",
+"code": 1246,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Darlington Community",
+"code": 1295,
+"type": "Public school district",
+"score": 72.1
+},
+{
+"name": "Dodgeville",
+"code": 1428,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Fennimore Community",
+"code": 1813,
+"type": "Public school district",
+"score": 79.6
+},
+{
+"name": "Highland",
+"code": 2527,
+"type": "Public school district",
+"score": 67.3
+},
+{
+"name": "Iowa-Grant",
+"code": 2646,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Ithaca",
+"code": 2660,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Kickapoo Area",
+"code": 5960,
+"type": "Public school district",
+"score": 63.5
+},
+{
+"name": "Lancaster Community",
+"code": 2912,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Mineral Point Unified",
+"code": 3633,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "North Crawford",
+"code": 2016,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Pecatonica Area",
+"code": 490,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Platteville",
+"code": 4389,
+"type": "Public school district",
+"score": 76.7
+},
+{
+"name": "Potosi",
+"code": 4529,
+"type": "Public school district",
+"score": 75.6
+},
+{
+"name": "Prairie du Chien Area",
+"code": 4543,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Richland",
+"code": 4851,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "River Ridge",
+"code": 4904,
+"type": "Public school district",
+"score": 76.9
+},
+{
+"name": "River Valley",
+"code": 5523,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Riverdale",
+"code": 3850,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Seneca Area",
+"code": 5124,
+"type": "Public school district",
+"score": 72.9
+},
+{
+"name": "Shullsburg",
+"code": 5362,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Southwestern Wisconsin",
+"code": 2485,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Wauzeka-Steuben",
+"code": 6251,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Weston",
+"code": 6354,
+"type": "Public school district",
+"score": 65
+},
+{
+"name": "Alma",
+"code": 84,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Alma Center",
+"code": 91,
+"type": "Public school district",
+"score": 66.1
+},
+{
+"name": "Arcadia",
+"code": 154,
+"type": "Public school district",
+"score": 59.1
+},
+{
+"name": "Bangor",
+"code": 245,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Black River Falls",
+"code": 476,
+"type": "Public school district",
+"score": 55.7
+},
+{
+"name": "Blair-Taylor",
+"code": 485,
+"type": "Public school district",
+"score": 66.1
+},
+{
+"name": "Cashton",
+"code": 980,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Cochrane-Fountain City",
+"code": 1155,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "De Soto Area",
+"code": 1421,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Galesville-Ettrick-Trempealeau",
+"code": 2009,
+"type": "Public school district",
+"score": 77.2
+},
+{
+"name": "Hillsboro",
+"code": 2541,
+"type": "Public school district",
+"score": 65
+},
+{
+"name": "Holmen",
+"code": 2562,
+"type": "Public school district",
+"score": 78.1
+},
+{
+"name": "Independence",
+"code": 2632,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "La Crosse",
+"code": 2849,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "La Farge",
+"code": 2863,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Melrose-Mindoro",
+"code": 3428,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Norwalk-Ontario-Wilton",
+"code": 3990,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Onalaska",
+"code": 4095,
+"type": "Public school district",
+"score": 78.4
+},
+{
+"name": "Royall",
+"code": 1673,
+"type": "Public school district",
+"score": 73.9
+},
+{
+"name": "Sparta Area",
+"code": 5460,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Tomah Area",
+"code": 5747,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Viroqua Area",
+"code": 5985,
+"type": "Public school district",
+"score": 74.4
+},
+{
+"name": "West Salem",
+"code": 6370,
+"type": "Public school district",
+"score": 77.1
+},
+{
+"name": "Westby Area",
+"code": 6321,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Whitehall",
+"code": 6426,
+"type": "Public school district",
+"score": 64.3
+},
+{
+"name": "Wonewoc-Union Center",
+"code": 6713,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Adams-Friendship Area",
+"code": 14,
+"type": "Public school district",
+"score": 58.7
+},
+{
+"name": "Almond-Bancroft",
+"code": 105,
+"type": "Public school district",
+"score": 54.8
+},
+{
+"name": "Auburndale",
+"code": 203,
+"type": "Public school district",
+"score": 65.5
+},
+{
+"name": "Baraboo",
+"code": 280,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Cambria-Friesland",
+"code": 882,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Columbus",
+"code": 1183,
+"type": "Public school district",
+"score": 75.5
+},
+{
+"name": "Fall River",
+"code": 1736,
+"type": "Public school district",
+"score": 73.5
+},
+{
+"name": "Iola-Scandinavia",
+"code": 2639,
+"type": "Public school district",
+"score": 78
+},
+{
+"name": "Lodi",
+"code": 3150,
+"type": "Public school district",
+"score": 85.2
+},
+{
+"name": "Marshfield Unified",
+"code": 3339,
+"type": "Public school district",
+"score": 71.9
+},
+{
+"name": "Mauston",
+"code": 3360,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Montello",
+"code": 3689,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "Necedah Area",
+"code": 3871,
+"type": "Public school district",
+"score": 60.7
+},
+{
+"name": "Nekoosa",
+"code": 3906,
+"type": "Public school district",
+"score": 71.9
+},
+{
+"name": "New Lisbon",
+"code": 3948,
+"type": "Public school district",
+"score": 60.2
+},
+{
+"name": "Pardeeville Area",
+"code": 4228,
+"type": "Public school district",
+"score": 73.5
+},
+{
+"name": "Pittsville",
+"code": 4368,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Port Edwards",
+"code": 4508,
+"type": "Public school district",
+"score": 73.7
+},
+{
+"name": "Portage Community",
+"code": 4501,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Poynette",
+"code": 4536,
+"type": "Public school district",
+"score": 80.4
+},
+{
+"name": "Randolph",
+"code": 4634,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Reedsburg",
+"code": 4753,
+"type": "Public school district",
+"score": 68
+},
+{
+"name": "Rio Community",
+"code": 4865,
+"type": "Public school district",
+"score": 74.6
+},
+{
+"name": "Rosholt",
+"code": 4963,
+"type": "Public school district",
+"score": 73.7
+},
+{
+"name": "Sauk Prairie",
+"code": 5100,
+"type": "Public school district",
+"score": 76.2
+},
+{
+"name": "Stevens Point Area Public",
+"code": 5607,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Tomorrow River",
+"code": 126,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "Tri-County Area",
+"code": 4375,
+"type": "Public school district",
+"score": 64.8
+},
+{
+"name": "Waupaca",
+"code": 6195,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Wautoma Area",
+"code": 6237,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Westfield",
+"code": 6335,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Wild Rose",
+"code": 6475,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Wisconsin Dells",
+"code": 6678,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Wisconsin Rapids",
+"code": 6685,
+"type": "Public school district",
+"score": 62.9
+},
+{
+"name": "Appleton Area",
+"code": 147,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Beaver Dam Unified",
+"code": 336,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Berlin Area",
+"code": 434,
+"type": "Public school district",
+"score": 62
+},
+{
+"name": "Campbellsport",
+"code": 910,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Dodgeland",
+"code": 2744,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Fond du Lac",
+"code": 1862,
+"type": "Public school district",
+"score": 73.1
+},
+{
+"name": "Freedom Area",
+"code": 1953,
+"type": "Public school district",
+"score": 79.4
+},
+{
+"name": "Green Lake",
+"code": 2310,
+"type": "Public school district",
+"score": 73.1
+},
+{
+"name": "Hartford J1",
+"code": 2443,
+"type": "Public school district",
+"score": 62.4
+},
+{
+"name": "Herman-Neosho-Rubicon",
+"code": 2525,
+"type": "Public school district",
+"score": 74.3
+},
+{
+"name": "Holy Hill Area",
+"code": 2570,
+"type": "Public school district",
+"score": 88.4
+},
+{
+"name": "Horicon",
+"code": 2576,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Hortonville Area",
+"code": 2583,
+"type": "Public school district",
+"score": 80.5
+},
+{
+"name": "Hustisford",
+"code": 2625,
+"type": "Public school district",
+"score": 71.1
+},
+{
+"name": "Kaukauna Area",
+"code": 2758,
+"type": "Public school district",
+"score": 75.1
+},
+{
+"name": "Kewaskum",
+"code": 2800,
+"type": "Public school district",
+"score": 78.2
+},
+{
+"name": "Kimberly Area",
+"code": 2835,
+"type": "Public school district",
+"score": 82.1
+},
+{
+"name": "Little Chute Area",
+"code": 3129,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Lomira",
+"code": 3171,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Manawa",
+"code": 3276,
+"type": "Public school district",
+"score": 68
+},
+{
+"name": "Markesan",
+"code": 3325,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Mayville",
+"code": 3367,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Menasha Joint",
+"code": 3430,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Neenah Joint",
+"code": 3892,
+"type": "Public school district",
+"score": 70.4
+},
+{
+"name": "New London",
+"code": 3955,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "North Fond du Lac",
+"code": 3983,
+"type": "Public school district",
+"score": 61.9
+},
+{
+"name": "Oakfield",
+"code": 4025,
+"type": "Public school district",
+"score": 83.8
+},
+{
+"name": "Omro",
+"code": 4088,
+"type": "Public school district",
+"score": 79.3
+},
+{
+"name": "Oshkosh Area",
+"code": 4179,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Ripon Area",
+"code": 4872,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "Rosendale-Brandon",
+"code": 4956,
+"type": "Public school district",
+"score": 81.2
+},
+{
+"name": "Shiocton",
+"code": 5348,
+"type": "Public school district",
+"score": 77.4
+},
+{
+"name": "Slinger",
+"code": 5390,
+"type": "Public school district",
+"score": 86.5
+},
+{
+"name": "Waupun",
+"code": 6216,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "West Bend",
+"code": 6307,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Weyauwega-Fremont",
+"code": 6384,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "Winneconne Community",
+"code": 6608,
+"type": "Public school district",
+"score": 82.4
+},
+{
+"name": "Algoma",
+"code": 70,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Ashwaubenon",
+"code": 182,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Brillion",
+"code": 658,
+"type": "Public school district",
+"score": 77.5
+},
+{
+"name": "Cedar Grove-Belgium Area",
+"code": 1029,
+"type": "Public school district",
+"score": 87.3
+},
+{
+"name": "Chilton",
+"code": 1085,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "De Pere",
+"code": 1414,
+"type": "Public school district",
+"score": 84.8
+},
+{
+"name": "Denmark",
+"code": 1407,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Elkhart Lake-Glenbeulah",
+"code": 1631,
+"type": "Public school district",
+"score": 88.7
+},
+{
+"name": "Gibraltar Area",
+"code": 2114,
+"type": "Public school district",
+"score": 84.3
+},
+{
+"name": "Green Bay Area Public",
+"code": 2289,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "Hilbert",
+"code": 2534,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Howard-Suamico",
+"code": 2604,
+"type": "Public school district",
+"score": 77.6
+},
+{
+"name": "Howards Grove",
+"code": 2605,
+"type": "Public school district",
+"score": 80.1
+},
+{
+"name": "Kewaunee",
+"code": 2814,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Kiel Area",
+"code": 2828,
+"type": "Public school district",
+"score": 76.3
+},
+{
+"name": "Kohler",
+"code": 2842,
+"type": "Public school district",
+"score": 93.6
+},
+{
+"name": "Luxemburg-Casco",
+"code": 3220,
+"type": "Public school district",
+"score": 77.7
+},
+{
+"name": "Manitowoc",
+"code": 3290,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Mishicot",
+"code": 3661,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "New Holstein",
+"code": 3941,
+"type": "Public school district",
+"score": 80.6
+},
+{
+"name": "Oostburg",
+"code": 4137,
+"type": "Public school district",
+"score": 93.2
+},
+{
+"name": "Plymouth Joint",
+"code": 4473,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Pulaski Community",
+"code": 4613,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "Random Lake",
+"code": 4641,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Reedsville",
+"code": 4760,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Sevastopol",
+"code": 5130,
+"type": "Public school district",
+"score": 82.7
+},
+{
+"name": "Seymour Community",
+"code": 5138,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Sheboygan Area",
+"code": 5271,
+"type": "Public school district",
+"score": 61.7
+},
+{
+"name": "Sheboygan Falls",
+"code": 5278,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Southern Door County",
+"code": 5457,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Stockbridge",
+"code": 5614,
+"type": "Public school district",
+"score": 62.2
+},
+{
+"name": "Sturgeon Bay",
+"code": 5642,
+"type": "Public school district",
+"score": 78
+},
+{
+"name": "Two Rivers Public",
+"code": 5824,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Valders Area",
+"code": 5866,
+"type": "Public school district",
+"score": 73.5
+},
+{
+"name": "Washington Island",
+"code": 6069,
+"type": "Public school district",
+"score": 78.9
+},
+{
+"name": "West De Pere",
+"code": 6328,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Wrightstown Community",
+"code": 6734,
+"type": "Public school district",
+"score": 77.8
+},
+{
+"name": "Beecher-Dunbar-Pembine",
+"code": 4263,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Bonduel",
+"code": 602,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Bowler",
+"code": 623,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Clintonville",
+"code": 1141,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Coleman",
+"code": 1169,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Crandon",
+"code": 1218,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "Crivitz",
+"code": 1232,
+"type": "Public school district",
+"score": 76.3
+},
+{
+"name": "Florence County",
+"code": 1855,
+"type": "Public school district",
+"score": 76.1
+},
+{
+"name": "Gillett",
+"code": 2128,
+"type": "Public school district",
+"score": 55.2
+},
+{
+"name": "Goodman-Armstrong Creek",
+"code": 2212,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Gresham",
+"code": 2415,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Laona",
+"code": 2940,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Lena",
+"code": 2961,
+"type": "Public school district",
+"score": 60.7
+},
+{
+"name": "Marinette",
+"code": 3311,
+"type": "Public school district",
+"score": 58.5
+},
+{
+"name": "Marion",
+"code": 3318,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Menominee Indian",
+"code": 3434,
+"type": "Public school district",
+"score": 58.2
+},
+{
+"name": "Niagara",
+"code": 3969,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Oconto Falls Public",
+"code": 4074,
+"type": "Public school district",
+"score": 74.5
+},
+{
+"name": "Oconto Unified",
+"code": 4067,
+"type": "Public school district",
+"score": 58.4
+},
+{
+"name": "Peshtigo",
+"code": 4305,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Shawano",
+"code": 5264,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Suring Public",
+"code": 5670,
+"type": "Public school district",
+"score": 57.4
+},
+{
+"name": "Tigerton",
+"code": 5740,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Wabeno Area",
+"code": 5992,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Wausaukee",
+"code": 6230,
+"type": "Public school district",
+"score": 60.9
+},
+{
+"name": "White Lake",
+"code": 6440,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Wittenberg-Birnamwood",
+"code": 6692,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Antigo Unified",
+"code": 140,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Athens",
+"code": 196,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "D C Everest Area",
+"code": 4970,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "Edgar",
+"code": 1561,
+"type": "Public school district",
+"score": 73.1
+},
+{
+"name": "Elcho",
+"code": 1582,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Lakeland UHS",
+"code": 3647,
+"type": "Public school district",
+"score": 64.3
+},
+{
+"name": "Marathon City",
+"code": 3304,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Merrill Area",
+"code": 3500,
+"type": "Public school district",
+"score": 56.5
+},
+{
+"name": "Minocqua J1",
+"code": 3640,
+"type": "Public school district",
+"score": 76.4
+},
+{
+"name": "Mosinee",
+"code": 3787,
+"type": "Public school district",
+"score": 71.7
+},
+{
+"name": "Northland Pines",
+"code": 1526,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Phelps",
+"code": 4330,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "Prentice",
+"code": 4571,
+"type": "Public school district",
+"score": 61.7
+},
+{
+"name": "Rhinelander",
+"code": 4781,
+"type": "Public school district",
+"score": 63.3
+},
+{
+"name": "Rib Lake",
+"code": 4795,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Stratford",
+"code": 5628,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Three Lakes",
+"code": 5733,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Tomahawk",
+"code": 5754,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Wausau",
+"code": 6223,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Abbotsford",
+"code": 7,
+"type": "Public school district",
+"score": 62.2
+},
+{
+"name": "Altoona",
+"code": 112,
+"type": "Public school district",
+"score": 72.1
+},
+{
+"name": "Augusta",
+"code": 217,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Bloomer",
+"code": 497,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Bruce",
+"code": 735,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Cadott Community",
+"code": 870,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "Chippewa Falls Area Unified",
+"code": 1092,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Colby",
+"code": 1162,
+"type": "Public school district",
+"score": 58.5
+},
+{
+"name": "Cornell",
+"code": 1204,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Eau Claire Area",
+"code": 1554,
+"type": "Public school district",
+"score": 72
+},
+{
+"name": "Eleva-Strum",
+"code": 1600,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Fall Creek",
+"code": 1729,
+"type": "Public school district",
+"score": 82.7
+},
+{
+"name": "Flambeau",
+"code": 5757,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Gilman",
+"code": 2135,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Gilmanton",
+"code": 2142,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Granton Area",
+"code": 2226,
+"type": "Public school district",
+"score": 56.3
+},
+{
+"name": "Greenwood",
+"code": 2394,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Ladysmith",
+"code": 2856,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Lake Holcombe",
+"code": 2891,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Loyal",
+"code": 3206,
+"type": "Public school district",
+"score": 60.9
+},
+{
+"name": "Medford Area Public",
+"code": 3409,
+"type": "Public school district",
+"score": 59
+},
+{
+"name": "Mondovi",
+"code": 3668,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Neillsville",
+"code": 3899,
+"type": "Public school district",
+"score": 66.1
+},
+{
+"name": "New Auburn",
+"code": 3920,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Osseo-Fairchild",
+"code": 4186,
+"type": "Public school district",
+"score": 64.3
+},
+{
+"name": "Owen-Withee",
+"code": 4207,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Spencer",
+"code": 5467,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Stanley-Boyd Area",
+"code": 5593,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Thorp",
+"code": 5726,
+"type": "Public school district",
+"score": 56.7
+},
+{
+"name": "Amery",
+"code": 119,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Baldwin-Woodville Area",
+"code": 231,
+"type": "Public school district",
+"score": 76.7
+},
+{
+"name": "Barron Area",
+"code": 308,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Birchwood",
+"code": 441,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Boyceville Community",
+"code": 637,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "Cameron",
+"code": 903,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Chetek-Weyerhaeuser Area",
+"code": 1080,
+"type": "Public school district",
+"score": 64.2
+},
+{
+"name": "Clayton",
+"code": 1120,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Clear Lake",
+"code": 1127,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Colfax",
+"code": 1176,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Cumberland",
+"code": 1260,
+"type": "Public school district",
+"score": 74.3
+},
+{
+"name": "Durand-Arkansaw",
+"code": 1499,
+"type": "Public school district",
+"score": 76.5
+},
+{
+"name": "Elk Mound Area",
+"code": 1645,
+"type": "Public school district",
+"score": 85.6
+},
+{
+"name": "Ellsworth Community",
+"code": 1659,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Elmwood",
+"code": 1666,
+"type": "Public school district",
+"score": 82.6
+},
+{
+"name": "Frederic",
+"code": 1939,
+"type": "Public school district",
+"score": 72.1
+},
+{
+"name": "Glenwood City",
+"code": 2198,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "Grantsburg",
+"code": 2233,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Hudson",
+"code": 2611,
+"type": "Public school district",
+"score": 80.5
+},
+{
+"name": "Luck",
+"code": 3213,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Menomonie Area",
+"code": 3444,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "New Richmond",
+"code": 3962,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "Osceola",
+"code": 4165,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Pepin Area",
+"code": 4270,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Plum City",
+"code": 4459,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Prairie Farm Public",
+"code": 4557,
+"type": "Public school district",
+"score": 78
+},
+{
+"name": "Prescott",
+"code": 4578,
+"type": "Public school district",
+"score": 80.8
+},
+{
+"name": "Rice Lake Area",
+"code": 4802,
+"type": "Public school district",
+"score": 67.9
+},
+{
+"name": "River Falls",
+"code": 4893,
+"type": "Public school district",
+"score": 78.1
+},
+{
+"name": "Saint Croix Central",
+"code": 2422,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Saint Croix Falls",
+"code": 5019,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Shell Lake",
+"code": 5306,
+"type": "Public school district",
+"score": 79.1
+},
+{
+"name": "Siren",
+"code": 5376,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Somerset",
+"code": 5432,
+"type": "Public school district",
+"score": 75.9
+},
+{
+"name": "Spooner Area",
+"code": 5474,
+"type": "Public school district",
+"score": 66.9
+},
+{
+"name": "Spring Valley",
+"code": 5586,
+"type": "Public school district",
+"score": 82.1
+},
+{
+"name": "Turtle Lake",
+"code": 5810,
+"type": "Public school district",
+"score": 75.3
+},
+{
+"name": "Unity",
+"code": 238,
+"type": "Public school district",
+"score": 61
+},
+{
+"name": "Webster",
+"code": 6293,
+"type": "Public school district",
+"score": 64.6
+},
+{
+"name": "Ashland",
+"code": 170,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Bayfield",
+"code": 315,
+"type": "Public school district",
+"score": 61.1
+},
+{
+"name": "Butternut",
+"code": 840,
+"type": "Public school district",
+"score": 54.6
+},
+{
+"name": "Chequamegon",
+"code": 1071,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Drummond Area",
+"code": 1491,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Hayward Community",
+"code": 2478,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Hurley",
+"code": 2618,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Maple",
+"code": 3297,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Northwood",
+"code": 3654,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Phillips",
+"code": 4347,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Solon Springs",
+"code": 5397,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "South Shore",
+"code": 4522,
+"type": "Public school district",
+"score": 73.1
+},
+{
+"name": "Superior",
+"code": 5663,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Washburn",
+"code": 6027,
+"type": "Public school district",
+"score": 69.7
+},
+{
+"name": "Winter",
+"code": 6615,
+"type": "Public school district",
+"score": 63.5
+},
+{
+"name": "Kansasville Elementary",
+"code": 1449,
+"type": "Public school",
+"score": 85.1
+},
+{
+"name": "Erin Elementary",
+"code": 1687,
+"type": "Public school",
+"score": 84.2
+},
+{
+"name": "Fontana Elementary",
+"code": 1870,
+"type": "Public school",
+"score": 77
+},
+{
+"name": "Woods Elementary",
+"code": 2044,
+"type": "Public school",
+"score": 86.5
+},
+{
+"name": "Hartford High",
+"code": 2436,
+"type": "Public school",
+"score": 72.4
+},
+{
+"name": "Johnson Creek Public School",
+"code": 2730,
+"type": "Public school",
+"score": 73.7
+},
+{
+"name": "Lac du Flambeau Elementary",
+"code": 1848,
+"type": "Public school",
+"score": 62.4
+},
+{
+"name": "Lake Country School",
+"code": 3862,
+"type": "Public school",
+"score": 89.7
+},
+{
+"name": "Traver Elementary",
+"code": 3087,
+"type": "Public school",
+"score": 68.6
+},
+{
+"name": "Reek Elementary",
+"code": 3094,
+"type": "Public school",
+"score": 88.8
+},
+{
+"name": "Mellen Public School",
+"code": 3427,
+"type": "Public school",
+"score": 64.1
+},
+{
+"name": "Mercer School",
+"code": 3484,
+"type": "Public school",
+"score": 65.4
+},
+{
+"name": "Nicolet High",
+"code": 2177,
+"type": "Public school",
+"score": 85.2
+},
+{
+"name": "North Cape Elementary",
+"code": 4690,
+"type": "Public school",
+"score": 79.5
+},
+{
+"name": "North Lake Elementary",
+"code": 3514,
+"type": "Public school",
+"score": 89.4
+},
+{
+"name": "North Lakeland Elementary",
+"code": 616,
+"type": "Public school",
+"score": 74.6
+},
+{
+"name": "Drought Elementary",
+"code": 4011,
+"type": "Public school",
+"score": 87.6
+},
+{
+"name": "Paris Elementary",
+"code": 4235,
+"type": "Public school",
+"score": 74.6
+},
+{
+"name": "Princeton School",
+"code": 4606,
+"type": "Public school",
+"score": 63
+},
+{
+"name": "Randall Consolidated School",
+"code": 4627,
+"type": "Public school",
+"score": 78.5
+},
+{
+"name": "Raymond Elementary",
+"code": 4686,
+"type": "Public school",
+"score": 86.1
+},
+{
+"name": "Richmond Elementary",
+"code": 3122,
+"type": "Public school",
+"score": 89.2
+},
+{
+"name": "Salem Elementary",
+"code": 5068,
+"type": "Public school",
+"score": 68.6
+},
+{
+"name": "Sharon Community",
+"code": 5258,
+"type": "Public school",
+"score": 85.1
+},
+{
+"name": "Riverview Elementary",
+"code": 5369,
+"type": "Public school",
+"score": 72
+},
+{
+"name": "Stone Bank Elementary",
+"code": 3542,
+"type": "Public school",
+"score": 89.3
+},
+{
+"name": "Swallow Elementary",
+"code": 3510,
+"type": "Public school",
+"score": 99
+},
+{
+"name": "Trevor-Wilmot Grade",
+"code": 5780,
+"type": "Public school",
+"score": 78.8
+},
+{
+"name": "Lakewood Elementary",
+"code": 5817,
+"type": "Public school",
+"score": 67.7
+},
+{
+"name": "Union Grove Elementary",
+"code": 5859,
+"type": "Public school",
+"score": 76
+},
+{
+"name": "Union Grove High",
+"code": 5852,
+"type": "Public school",
+"score": 63.2
+},
+{
+"name": "Walworth Elementary",
+"code": 6022,
+"type": "Public school",
+"score": 65.9
+},
+{
+"name": "Washington Elementary",
+"code": 6104,
+"type": "Public school",
+"score": 75.1
+},
+{
+"name": "Waterford High",
+"code": 6083,
+"type": "Public school",
+"score": 80.3
+},
+{
+"name": "Central High",
+"code": 5054,
+"type": "Public school",
+"score": 65.7
+},
+{
+"name": "Wheatland Center Elementary",
+"code": 6412,
+"type": "Public school",
+"score": 79.9
+},
+{
+"name": "Wilmot High",
+"code": 6545,
+"type": "Public school",
+"score": 61.1
+},
+{
+"name": "Arbor Vitae-Woodruff Elementary",
+"code": 6720,
+"type": "Public school",
+"score": 71
+},
+{
+"name": "Yorkville Elementary",
+"code": 6748,
+"type": "Public school",
+"score": 85.1
+}
+],
+"2024-25": [
+{
+"name": "Arrowhead High",
+"code": 2450,
+"type": "Public school",
+"score": 86.4
+},
+{
+"name": "Big Foot High",
+"code": 6013,
+"type": "Public school",
+"score": 60.8
+},
+{
+"name": "Brighton Elementary",
+"code": 657,
+"type": "Public school",
+"score": 72.4
+},
+{
+"name": "Bristol Elementary",
+"code": 665,
+"type": "Public school",
+"score": 82.5
+},
+{
+"name": "Brown Deer",
+"code": 721,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Cedarburg",
+"code": 1015,
+"type": "Public school district",
+"score": 95.4
+},
+{
+"name": "Cudahy",
+"code": 1253,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "Elmbrook",
+"code": 714,
+"type": "Public school district",
+"score": 89
+},
+{
+"name": "Fox Point J2",
+"code": 1890,
+"type": "Public school district",
+"score": 96.8
+},
+{
+"name": "Franklin Public",
+"code": 1900,
+"type": "Public school district",
+"score": 78.1
+},
+{
+"name": "Germantown",
+"code": 2058,
+"type": "Public school district",
+"score": 81.6
+},
+{
+"name": "Glendale-River Hills",
+"code": 2184,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Grafton",
+"code": 2217,
+"type": "Public school district",
+"score": 86.7
+},
+{
+"name": "Greendale",
+"code": 2296,
+"type": "Public school district",
+"score": 80.3
+},
+{
+"name": "Greenfield",
+"code": 2303,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Hamilton",
+"code": 2420,
+"type": "Public school district",
+"score": 86.3
+},
+{
+"name": "Hartland-Lakeside J3",
+"code": 2460,
+"type": "Public school district",
+"score": 93.4
+},
+{
+"name": "Kenosha",
+"code": 2793,
+"type": "Public school district",
+"score": 63.7
+},
+{
+"name": "Kettle Moraine",
+"code": 1376,
+"type": "Public school district",
+"score": 85.7
+},
+{
+"name": "Maple Dale-Indian Hill",
+"code": 1897,
+"type": "Public school district",
+"score": 91.8
+},
+{
+"name": "Menomonee Falls",
+"code": 3437,
+"type": "Public school district",
+"score": 78.4
+},
+{
+"name": "Mequon-Thiensville",
+"code": 3479,
+"type": "Public school district",
+"score": 85.2
+},
+{
+"name": "Merton Community",
+"code": 3528,
+"type": "Public school district",
+"score": 93.4
+},
+{
+"name": "Milwaukee",
+"code": 3619,
+"type": "Public school district",
+"score": 59.5
+},
+{
+"name": "Mukwonago",
+"code": 3822,
+"type": "Public school district",
+"score": 83.7
+},
+{
+"name": "Muskego-Norway",
+"code": 3857,
+"type": "Public school district",
+"score": 86.5
+},
+{
+"name": "New Berlin",
+"code": 3925,
+"type": "Public school district",
+"score": 88.6
+},
+{
+"name": "Norris",
+"code": 3976,
+"type": "Public school district",
+"score": "NA"
+},
+{
+"name": "Northern Ozaukee",
+"code": 1945,
+"type": "Public school district",
+"score": 78.2
+},
+{
+"name": "Oak Creek-Franklin Joint",
+"code": 4018,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Oconomowoc Area",
+"code": 4060,
+"type": "Public school district",
+"score": 77.6
+},
+{
+"name": "Pewaukee",
+"code": 4312,
+"type": "Public school district",
+"score": 84.2
+},
+{
+"name": "Port Washington-Saukville",
+"code": 4515,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Racine Unified",
+"code": 4620,
+"type": "Public school district",
+"score": 57.4
+},
+{
+"name": "Saint Francis",
+"code": 5026,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Shorewood",
+"code": 5355,
+"type": "Public school district",
+"score": 82.8
+},
+{
+"name": "South Milwaukee",
+"code": 5439,
+"type": "Public school district",
+"score": 56.2
+},
+{
+"name": "Waukesha",
+"code": 6174,
+"type": "Public school district",
+"score": 74.7
+},
+{
+"name": "Wauwatosa",
+"code": 6244,
+"type": "Public school district",
+"score": 75.3
+},
+{
+"name": "West Allis-West Milwaukee",
+"code": 6300,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Whitefish Bay",
+"code": 6419,
+"type": "Public school district",
+"score": 97.5
+},
+{
+"name": "Whitnall",
+"code": 6470,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Albany",
+"code": 63,
+"type": "Public school district",
+"score": 77.2
+},
+{
+"name": "Belleville",
+"code": 350,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Beloit",
+"code": 413,
+"type": "Public school district",
+"score": 55.8
+},
+{
+"name": "Beloit Turner",
+"code": 422,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Brodhead",
+"code": 700,
+"type": "Public school district",
+"score": 69.2
+},
+{
+"name": "Burlington Area",
+"code": 777,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Cambridge",
+"code": 896,
+"type": "Public school district",
+"score": 76.5
+},
+{
+"name": "Clinton Community",
+"code": 1134,
+"type": "Public school district",
+"score": 68.4
+},
+{
+"name": "De Forest Area",
+"code": 1316,
+"type": "Public school district",
+"score": 76.8
+},
+{
+"name": "Deerfield Community",
+"code": 1309,
+"type": "Public school district",
+"score": 73.9
+},
+{
+"name": "Delavan-Darien",
+"code": 1380,
+"type": "Public school district",
+"score": 60.1
+},
+{
+"name": "East Troy Community",
+"code": 1540,
+"type": "Public school district",
+"score": 72.9
+},
+{
+"name": "Edgerton",
+"code": 1568,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "Elkhorn Area",
+"code": 1638,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Evansville Community",
+"code": 1694,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Fort Atkinson",
+"code": 1883,
+"type": "Public school district",
+"score": 77.5
+},
+{
+"name": "Genoa City J2",
+"code": 2051,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Janesville",
+"code": 2695,
+"type": "Public school district",
+"score": 61.6
+},
+{
+"name": "Jefferson",
+"code": 2702,
+"type": "Public school district",
+"score": 65.4
+},
+{
+"name": "Juda",
+"code": 2737,
+"type": "Public school district",
+"score": 78.3
+},
+{
+"name": "Lake Geneva-Genoa City UHS",
+"code": 2884,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Lake Geneva J1",
+"code": 2885,
+"type": "Public school district",
+"score": 76
+},
+{
+"name": "Lake Mills Area",
+"code": 2898,
+"type": "Public school district",
+"score": 77.1
+},
+{
+"name": "Madison Metropolitan",
+"code": 3269,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Marshall",
+"code": 3332,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "McFarland",
+"code": 3381,
+"type": "Public school district",
+"score": 80.1
+},
+{
+"name": "Middleton-Cross Plains Area",
+"code": 3549,
+"type": "Public school district",
+"score": 84.4
+},
+{
+"name": "Milton",
+"code": 3612,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Monona Grove",
+"code": 3675,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Monroe",
+"code": 3682,
+"type": "Public school district",
+"score": 76.8
+},
+{
+"name": "Monticello",
+"code": 3696,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Mount Horeb Area",
+"code": 3794,
+"type": "Public school district",
+"score": 78.8
+},
+{
+"name": "New Glarus",
+"code": 3934,
+"type": "Public school district",
+"score": 85.2
+},
+{
+"name": "Oregon",
+"code": 4144,
+"type": "Public school district",
+"score": 80.9
+},
+{
+"name": "Palmyra-Eagle Area",
+"code": 4221,
+"type": "Public school district",
+"score": 70.4
+},
+{
+"name": "Parkview",
+"code": 4151,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Stoughton Area",
+"code": 5621,
+"type": "Public school district",
+"score": 71.1
+},
+{
+"name": "Sun Prairie Area",
+"code": 5656,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Twin Lakes 4",
+"code": 5817,
+"type": "Public school district",
+"score": 62.5
+},
+{
+"name": "Verona Area",
+"code": 5901,
+"type": "Public school district",
+"score": 76.7
+},
+{
+"name": "Waterford Graded J1",
+"code": 6113,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "Waterloo",
+"code": 6118,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Watertown Unified",
+"code": 6125,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Waunakee Community",
+"code": 6181,
+"type": "Public school district",
+"score": 84.6
+},
+{
+"name": "Whitewater Unified",
+"code": 6461,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Williams Bay",
+"code": 6482,
+"type": "Public school district",
+"score": 74.2
+},
+{
+"name": "Wisconsin Heights",
+"code": 469,
+"type": "Public school district",
+"score": 82.5
+},
+{
+"name": "Argyle",
+"code": 161,
+"type": "Public school district",
+"score": 80.1
+},
+{
+"name": "Barneveld",
+"code": 287,
+"type": "Public school district",
+"score": 78.9
+},
+{
+"name": "Belmont Community",
+"code": 364,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Benton",
+"code": 427,
+"type": "Public school district",
+"score": 71.1
+},
+{
+"name": "Black Hawk",
+"code": 2240,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Boscobel Area",
+"code": 609,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Cassville",
+"code": 994,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Cuba City",
+"code": 1246,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "Darlington Community",
+"code": 1295,
+"type": "Public school district",
+"score": 65.3
+},
+{
+"name": "Dodgeville",
+"code": 1428,
+"type": "Public school district",
+"score": 70.7
+},
+{
+"name": "Fennimore Community",
+"code": 1813,
+"type": "Public school district",
+"score": 79.1
+},
+{
+"name": "Highland",
+"code": 2527,
+"type": "Public school district",
+"score": 68.4
+},
+{
+"name": "Iowa-Grant",
+"code": 2646,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Ithaca",
+"code": 2660,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Kickapoo Area",
+"code": 5960,
+"type": "Public school district",
+"score": 64.1
+},
+{
+"name": "Lancaster Community",
+"code": 2912,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Mineral Point Unified",
+"code": 3633,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "North Crawford",
+"code": 2016,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Pecatonica Area",
+"code": 490,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Platteville",
+"code": 4389,
+"type": "Public school district",
+"score": 77
+},
+{
+"name": "Potosi",
+"code": 4529,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "Prairie du Chien Area",
+"code": 4543,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "Richland",
+"code": 4851,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "River Ridge",
+"code": 4904,
+"type": "Public school district",
+"score": 77.2
+},
+{
+"name": "River Valley",
+"code": 5523,
+"type": "Public school district",
+"score": 74.6
+},
+{
+"name": "Riverdale",
+"code": 3850,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Seneca Area",
+"code": 5124,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Shullsburg",
+"code": 5362,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Southwestern Wisconsin",
+"code": 2485,
+"type": "Public school district",
+"score": 62.4
+},
+{
+"name": "Wauzeka-Steuben",
+"code": 6251,
+"type": "Public school district",
+"score": 74
+},
+{
+"name": "Weston",
+"code": 6354,
+"type": "Public school district",
+"score": 62.9
+},
+{
+"name": "Alma",
+"code": 84,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "Alma Center",
+"code": 91,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Arcadia",
+"code": 154,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Bangor",
+"code": 245,
+"type": "Public school district",
+"score": 65.3
+},
+{
+"name": "Black River Falls",
+"code": 476,
+"type": "Public school district",
+"score": 56.8
+},
+{
+"name": "Blair-Taylor",
+"code": 485,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "Cashton",
+"code": 980,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Cochrane-Fountain City",
+"code": 1155,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "De Soto Area",
+"code": 1421,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Galesville-Ettrick-Trempealeau",
+"code": 2009,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Hillsboro",
+"code": 2541,
+"type": "Public school district",
+"score": 61.8
+},
+{
+"name": "Holmen",
+"code": 2562,
+"type": "Public school district",
+"score": 79.8
+},
+{
+"name": "Independence",
+"code": 2632,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "La Crosse",
+"code": 2849,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "La Farge",
+"code": 2863,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Melrose-Mindoro",
+"code": 3428,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Norwalk-Ontario-Wilton",
+"code": 3990,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Onalaska",
+"code": 4095,
+"type": "Public school district",
+"score": 77
+},
+{
+"name": "Royall",
+"code": 1673,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Sparta Area",
+"code": 5460,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Tomah Area",
+"code": 5747,
+"type": "Public school district",
+"score": 60.8
+},
+{
+"name": "Viroqua Area",
+"code": 5985,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "West Salem",
+"code": 6370,
+"type": "Public school district",
+"score": 77.3
+},
+{
+"name": "Westby Area",
+"code": 6321,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Whitehall",
+"code": 6426,
+"type": "Public school district",
+"score": 65.4
+},
+{
+"name": "Wonewoc-Union Center",
+"code": 6713,
+"type": "Public school district",
+"score": 64.9
+},
+{
+"name": "Adams-Friendship Area",
+"code": 14,
+"type": "Public school district",
+"score": 64.8
+},
+{
+"name": "Almond-Bancroft",
+"code": 105,
+"type": "Public school district",
+"score": 58.8
+},
+{
+"name": "Auburndale",
+"code": 203,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Baraboo",
+"code": 280,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Cambria-Friesland",
+"code": 882,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Columbus",
+"code": 1183,
+"type": "Public school district",
+"score": 78.5
+},
+{
+"name": "Fall River",
+"code": 1736,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Iola-Scandinavia",
+"code": 2639,
+"type": "Public school district",
+"score": 78.3
+},
+{
+"name": "Lodi",
+"code": 3150,
+"type": "Public school district",
+"score": 87.4
+},
+{
+"name": "Marshfield Unified",
+"code": 3339,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Mauston",
+"code": 3360,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Montello",
+"code": 3689,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "Necedah Area",
+"code": 3871,
+"type": "Public school district",
+"score": 60.9
+},
+{
+"name": "Nekoosa",
+"code": 3906,
+"type": "Public school district",
+"score": 76.1
+},
+{
+"name": "New Lisbon",
+"code": 3948,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "Pardeeville Area",
+"code": 4228,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "Pittsville",
+"code": 4368,
+"type": "Public school district",
+"score": 73.5
+},
+{
+"name": "Port Edwards",
+"code": 4508,
+"type": "Public school district",
+"score": 70.2
+},
+{
+"name": "Portage Community",
+"code": 4501,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Poynette",
+"code": 4536,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Randolph",
+"code": 4634,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Reedsburg",
+"code": 4753,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Rio Community",
+"code": 4865,
+"type": "Public school district",
+"score": 75
+},
+{
+"name": "Rosholt",
+"code": 4963,
+"type": "Public school district",
+"score": 74.6
+},
+{
+"name": "Sauk Prairie",
+"code": 5100,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Stevens Point Area Public",
+"code": 5607,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Tomorrow River",
+"code": 126,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "Tri-County Area",
+"code": 4375,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "Waupaca",
+"code": 6195,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Wautoma Area",
+"code": 6237,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Westfield",
+"code": 6335,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Wild Rose",
+"code": 6475,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Wisconsin Dells",
+"code": 6678,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Wisconsin Rapids",
+"code": 6685,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "Appleton Area",
+"code": 147,
+"type": "Public school district",
+"score": 67.3
+},
+{
+"name": "Beaver Dam Unified",
+"code": 336,
+"type": "Public school district",
+"score": 64.8
+},
+{
+"name": "Berlin Area",
+"code": 434,
+"type": "Public school district",
+"score": 58.6
+},
+{
+"name": "Campbellsport",
+"code": 910,
+"type": "Public school district",
+"score": 72.1
+},
+{
+"name": "Dodgeland",
+"code": 2744,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Fond du Lac",
+"code": 1862,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Freedom Area",
+"code": 1953,
+"type": "Public school district",
+"score": 75
+},
+{
+"name": "Green Lake",
+"code": 2310,
+"type": "Public school district",
+"score": 69.2
+},
+{
+"name": "Hartford J1",
+"code": 2443,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Herman-Neosho-Rubicon",
+"code": 2525,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Holy Hill Area",
+"code": 2570,
+"type": "Public school district",
+"score": 89.6
+},
+{
+"name": "Horicon",
+"code": 2576,
+"type": "Public school district",
+"score": 70.4
+},
+{
+"name": "Hortonville Area",
+"code": 2583,
+"type": "Public school district",
+"score": 79.5
+},
+{
+"name": "Hustisford",
+"code": 2625,
+"type": "Public school district",
+"score": 69.7
+},
+{
+"name": "Kaukauna Area",
+"code": 2758,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Kewaskum",
+"code": 2800,
+"type": "Public school district",
+"score": 74.7
+},
+{
+"name": "Kimberly Area",
+"code": 2835,
+"type": "Public school district",
+"score": 80.8
+},
+{
+"name": "Little Chute Area",
+"code": 3129,
+"type": "Public school district",
+"score": 71.9
+},
+{
+"name": "Lomira",
+"code": 3171,
+"type": "Public school district",
+"score": 71.5
+},
+{
+"name": "Manawa",
+"code": 3276,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Markesan",
+"code": 3325,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Mayville",
+"code": 3367,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Menasha Joint",
+"code": 3430,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Neenah Joint",
+"code": 3892,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "New London",
+"code": 3955,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "North Fond du Lac",
+"code": 3983,
+"type": "Public school district",
+"score": 61.5
+},
+{
+"name": "Oakfield",
+"code": 4025,
+"type": "Public school district",
+"score": 84.5
+},
+{
+"name": "Omro",
+"code": 4088,
+"type": "Public school district",
+"score": 79.9
+},
+{
+"name": "Oshkosh Area",
+"code": 4179,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "Ripon Area",
+"code": 4872,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Rosendale-Brandon",
+"code": 4956,
+"type": "Public school district",
+"score": 77.4
+},
+{
+"name": "Shiocton",
+"code": 5348,
+"type": "Public school district",
+"score": 78.8
+},
+{
+"name": "Slinger",
+"code": 5390,
+"type": "Public school district",
+"score": 84.8
+},
+{
+"name": "Waupun",
+"code": 6216,
+"type": "Public school district",
+"score": 71.7
+},
+{
+"name": "West Bend",
+"code": 6307,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Weyauwega-Fremont",
+"code": 6384,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Winneconne Community",
+"code": 6608,
+"type": "Public school district",
+"score": 80.4
+},
+{
+"name": "Algoma",
+"code": 70,
+"type": "Public school district",
+"score": 64.3
+},
+{
+"name": "Ashwaubenon",
+"code": 182,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Brillion",
+"code": 658,
+"type": "Public school district",
+"score": 76.3
+},
+{
+"name": "Cedar Grove-Belgium Area",
+"code": 1029,
+"type": "Public school district",
+"score": 87.6
+},
+{
+"name": "Chilton",
+"code": 1085,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "De Pere",
+"code": 1414,
+"type": "Public school district",
+"score": 87.8
+},
+{
+"name": "Denmark",
+"code": 1407,
+"type": "Public school district",
+"score": 76.1
+},
+{
+"name": "Elkhart Lake-Glenbeulah",
+"code": 1631,
+"type": "Public school district",
+"score": 89.5
+},
+{
+"name": "Gibraltar Area",
+"code": 2114,
+"type": "Public school district",
+"score": 84.7
+},
+{
+"name": "Green Bay Area Public",
+"code": 2289,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Hilbert",
+"code": 2534,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Howard-Suamico",
+"code": 2604,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Howards Grove",
+"code": 2605,
+"type": "Public school district",
+"score": 78.3
+},
+{
+"name": "Kewaunee",
+"code": 2814,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Kiel Area",
+"code": 2828,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Kohler",
+"code": 2842,
+"type": "Public school district",
+"score": 93.5
+},
+{
+"name": "Luxemburg-Casco",
+"code": 3220,
+"type": "Public school district",
+"score": 78.9
+},
+{
+"name": "Manitowoc",
+"code": 3290,
+"type": "Public school district",
+"score": 56.5
+},
+{
+"name": "Mishicot",
+"code": 3661,
+"type": "Public school district",
+"score": 75.2
+},
+{
+"name": "New Holstein",
+"code": 3941,
+"type": "Public school district",
+"score": 79.2
+},
+{
+"name": "Oostburg",
+"code": 4137,
+"type": "Public school district",
+"score": 93.2
+},
+{
+"name": "Plymouth Joint",
+"code": 4473,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Pulaski Community",
+"code": 4613,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Random Lake",
+"code": 4641,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Reedsville",
+"code": 4760,
+"type": "Public school district",
+"score": 67.3
+},
+{
+"name": "Sevastopol",
+"code": 5130,
+"type": "Public school district",
+"score": 83.9
+},
+{
+"name": "Seymour Community",
+"code": 5138,
+"type": "Public school district",
+"score": 72.8
+},
+{
+"name": "Sheboygan Area",
+"code": 5271,
+"type": "Public school district",
+"score": 63.7
+},
+{
+"name": "Sheboygan Falls",
+"code": 5278,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Southern Door County",
+"code": 5457,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "Stockbridge",
+"code": 5614,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Sturgeon Bay",
+"code": 5642,
+"type": "Public school district",
+"score": 83.2
+},
+{
+"name": "Two Rivers Public",
+"code": 5824,
+"type": "Public school district",
+"score": 65
+},
+{
+"name": "Valders Area",
+"code": 5866,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Washington Island",
+"code": 6069,
+"type": "Public school district",
+"score": 83.5
+},
+{
+"name": "West De Pere",
+"code": 6328,
+"type": "Public school district",
+"score": 79.5
+},
+{
+"name": "Wrightstown Community",
+"code": 6734,
+"type": "Public school district",
+"score": 79.2
+},
+{
+"name": "Beecher-Dunbar-Pembine",
+"code": 4263,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Bonduel",
+"code": 602,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Bowler",
+"code": 623,
+"type": "Public school district",
+"score": 64.2
+},
+{
+"name": "Clintonville",
+"code": 1141,
+"type": "Public school district",
+"score": 64.9
+},
+{
+"name": "Coleman",
+"code": 1169,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Crandon",
+"code": 1218,
+"type": "Public school district",
+"score": 63.5
+},
+{
+"name": "Crivitz",
+"code": 1232,
+"type": "Public school district",
+"score": 75.9
+},
+{
+"name": "Florence County",
+"code": 1855,
+"type": "Public school district",
+"score": 74.5
+},
+{
+"name": "Gillett",
+"code": 2128,
+"type": "Public school district",
+"score": 55.5
+},
+{
+"name": "Goodman-Armstrong Creek",
+"code": 2212,
+"type": "Public school district",
+"score": 70.7
+},
+{
+"name": "Gresham",
+"code": 2415,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Laona",
+"code": 2940,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Lena",
+"code": 2961,
+"type": "Public school district",
+"score": 63.3
+},
+{
+"name": "Marinette",
+"code": 3311,
+"type": "Public school district",
+"score": 58.3
+},
+{
+"name": "Marion",
+"code": 3318,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Menominee Indian",
+"code": 3434,
+"type": "Public school district",
+"score": 57.8
+},
+{
+"name": "Niagara",
+"code": 3969,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Oconto Falls Public",
+"code": 4074,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Oconto Unified",
+"code": 4067,
+"type": "Public school district",
+"score": 55.1
+},
+{
+"name": "Peshtigo",
+"code": 4305,
+"type": "Public school district",
+"score": 62
+},
+{
+"name": "Shawano",
+"code": 5264,
+"type": "Public school district",
+"score": 64.9
+},
+{
+"name": "Suring Public",
+"code": 5670,
+"type": "Public school district",
+"score": 58.3
+},
+{
+"name": "Tigerton",
+"code": 5740,
+"type": "Public school district",
+"score": 65.4
+},
+{
+"name": "Wabeno Area",
+"code": 5992,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Wausaukee",
+"code": 6230,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "White Lake",
+"code": 6440,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Wittenberg-Birnamwood",
+"code": 6692,
+"type": "Public school district",
+"score": 65.3
+},
+{
+"name": "Antigo Unified",
+"code": 140,
+"type": "Public school district",
+"score": 68.9
+},
+{
+"name": "Athens",
+"code": 196,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "D C Everest Area",
+"code": 4970,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Edgar",
+"code": 1561,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Elcho",
+"code": 1582,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Lakeland UHS",
+"code": 3647,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "Marathon City",
+"code": 3304,
+"type": "Public school district",
+"score": 73.9
+},
+{
+"name": "Merrill Area",
+"code": 3500,
+"type": "Public school district",
+"score": 52.7
+},
+{
+"name": "Minocqua J1",
+"code": 3640,
+"type": "Public school district",
+"score": 77.8
+},
+{
+"name": "Mosinee",
+"code": 3787,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Northland Pines",
+"code": 1526,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Phelps",
+"code": 4330,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Prentice",
+"code": 4571,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Rhinelander",
+"code": 4781,
+"type": "Public school district",
+"score": 62.9
+},
+{
+"name": "Rib Lake",
+"code": 4795,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Stratford",
+"code": 5628,
+"type": "Public school district",
+"score": 78.3
+},
+{
+"name": "Three Lakes",
+"code": 5733,
+"type": "Public school district",
+"score": 75.4
+},
+{
+"name": "Tomahawk",
+"code": 5754,
+"type": "Public school district",
+"score": 72
+},
+{
+"name": "Wausau",
+"code": 6223,
+"type": "Public school district",
+"score": 67.4
+},
+{
+"name": "Abbotsford",
+"code": 7,
+"type": "Public school district",
+"score": 62.3
+},
+{
+"name": "Altoona",
+"code": 112,
+"type": "Public school district",
+"score": 69.4
+},
+{
+"name": "Augusta",
+"code": 217,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Bloomer",
+"code": 497,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Bruce",
+"code": 735,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Cadott Community",
+"code": 870,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Chippewa Falls Area Unified",
+"code": 1092,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Colby",
+"code": 1162,
+"type": "Public school district",
+"score": 57.4
+},
+{
+"name": "Cornell",
+"code": 1204,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Eau Claire Area",
+"code": 1554,
+"type": "Public school district",
+"score": 71.1
+},
+{
+"name": "Eleva-Strum",
+"code": 1600,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Fall Creek",
+"code": 1729,
+"type": "Public school district",
+"score": 82.6
+},
+{
+"name": "Flambeau",
+"code": 5757,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Gilman",
+"code": 2135,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Gilmanton",
+"code": 2142,
+"type": "Public school district",
+"score": 56.7
+},
+{
+"name": "Granton Area",
+"code": 2226,
+"type": "Public school district",
+"score": 56.2
+},
+{
+"name": "Greenwood",
+"code": 2394,
+"type": "Public school district",
+"score": 64
+},
+{
+"name": "Ladysmith",
+"code": 2856,
+"type": "Public school district",
+"score": 63.3
+},
+{
+"name": "Lake Holcombe",
+"code": 2891,
+"type": "Public school district",
+"score": 60.5
+},
+{
+"name": "Loyal",
+"code": 3206,
+"type": "Public school district",
+"score": 61.9
+},
+{
+"name": "Medford Area Public",
+"code": 3409,
+"type": "Public school district",
+"score": 60.4
+},
+{
+"name": "Mondovi",
+"code": 3668,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Neillsville",
+"code": 3899,
+"type": "Public school district",
+"score": 61.9
+},
+{
+"name": "New Auburn",
+"code": 3920,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Osseo-Fairchild",
+"code": 4186,
+"type": "Public school district",
+"score": 63.9
+},
+{
+"name": "Owen-Withee",
+"code": 4207,
+"type": "Public school district",
+"score": 59.5
+},
+{
+"name": "Spencer",
+"code": 5467,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Stanley-Boyd Area",
+"code": 5593,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Thorp",
+"code": 5726,
+"type": "Public school district",
+"score": 61.1
+},
+{
+"name": "Amery",
+"code": 119,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Baldwin-Woodville Area",
+"code": 231,
+"type": "Public school district",
+"score": 74
+},
+{
+"name": "Barron Area",
+"code": 308,
+"type": "Public school district",
+"score": 61
+},
+{
+"name": "Birchwood",
+"code": 441,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Boyceville Community",
+"code": 637,
+"type": "Public school district",
+"score": 66.1
+},
+{
+"name": "Cameron",
+"code": 903,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Chetek-Weyerhaeuser Area",
+"code": 1080,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Clayton",
+"code": 1120,
+"type": "Public school district",
+"score": 69.4
+},
+{
+"name": "Clear Lake",
+"code": 1127,
+"type": "Public school district",
+"score": 75.3
+},
+{
+"name": "Colfax",
+"code": 1176,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Cumberland",
+"code": 1260,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Durand-Arkansaw",
+"code": 1499,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Elk Mound Area",
+"code": 1645,
+"type": "Public school district",
+"score": 85.5
+},
+{
+"name": "Ellsworth Community",
+"code": 1659,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Elmwood",
+"code": 1666,
+"type": "Public school district",
+"score": 85.7
+},
+{
+"name": "Frederic",
+"code": 1939,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Glenwood City",
+"code": 2198,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Grantsburg",
+"code": 2233,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Hudson",
+"code": 2611,
+"type": "Public school district",
+"score": 77
+},
+{
+"name": "Luck",
+"code": 3213,
+"type": "Public school district",
+"score": 72
+},
+{
+"name": "Menomonie Area",
+"code": 3444,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "New Richmond",
+"code": 3962,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Osceola",
+"code": 4165,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Pepin Area",
+"code": 4270,
+"type": "Public school district",
+"score": 69.1
+},
+{
+"name": "Plum City",
+"code": 4459,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Prairie Farm Public",
+"code": 4557,
+"type": "Public school district",
+"score": 75.6
+},
+{
+"name": "Prescott",
+"code": 4578,
+"type": "Public school district",
+"score": 81.5
+},
+{
+"name": "Rice Lake Area",
+"code": 4802,
+"type": "Public school district",
+"score": 64
+},
+{
+"name": "River Falls",
+"code": 4893,
+"type": "Public school district",
+"score": 76.2
+},
+{
+"name": "Saint Croix Central",
+"code": 2422,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Saint Croix Falls",
+"code": 5019,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Shell Lake",
+"code": 5306,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Siren",
+"code": 5376,
+"type": "Public school district",
+"score": 62.1
+},
+{
+"name": "Somerset",
+"code": 5432,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Spooner Area",
+"code": 5474,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Spring Valley",
+"code": 5586,
+"type": "Public school district",
+"score": 83.1
+},
+{
+"name": "Turtle Lake",
+"code": 5810,
+"type": "Public school district",
+"score": 71.4
+},
+{
+"name": "Unity",
+"code": 238,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Webster",
+"code": 6293,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Ashland",
+"code": 170,
+"type": "Public school district",
+"score": 60
+},
+{
+"name": "Bayfield",
+"code": 315,
+"type": "Public school district",
+"score": 58.1
+},
+{
+"name": "Butternut",
+"code": 840,
+"type": "Public school district",
+"score": 59.7
+},
+{
+"name": "Chequamegon",
+"code": 1071,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Drummond Area",
+"code": 1491,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Hayward Community",
+"code": 2478,
+"type": "Public school district",
+"score": 72.1
+},
+{
+"name": "Hurley",
+"code": 2618,
+"type": "Public school district",
+"score": 65.5
+},
+{
+"name": "Maple",
+"code": 3297,
+"type": "Public school district",
+"score": 74.9
+},
+{
+"name": "Northwood",
+"code": 3654,
+"type": "Public school district",
+"score": 61.6
+},
+{
+"name": "Phillips",
+"code": 4347,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Solon Springs",
+"code": 5397,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "South Shore",
+"code": 4522,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Superior",
+"code": 5663,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Washburn",
+"code": 6027,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Winter",
+"code": 6615,
+"type": "Public school district",
+"score": 65.8
+},
+{
+"name": "Kansasville Elementary",
+"code": 1449,
+"type": "Public school",
+"score": 84.9
+},
+{
+"name": "Erin Elementary",
+"code": 1687,
+"type": "Public school",
+"score": 86
+},
+{
+"name": "Fontana Elementary",
+"code": 1870,
+"type": "Public school",
+"score": 81.8
+},
+{
+"name": "Woods Elementary",
+"code": 2044,
+"type": "Public school",
+"score": 90.5
+},
+{
+"name": "Hartford High",
+"code": 2436,
+"type": "Public school",
+"score": 71.9
+},
+{
+"name": "Johnson Creek Public School",
+"code": 2730,
+"type": "Public school",
+"score": 76.2
+},
+{
+"name": "Lac du Flambeau Elementary",
+"code": 1848,
+"type": "Public school",
+"score": 57
+},
+{
+"name": "Lake Country School",
+"code": 3862,
+"type": "Public school",
+"score": 89
+},
+{
+"name": "Traver Elementary",
+"code": 3087,
+"type": "Public school",
+"score": 63.5
+},
+{
+"name": "Reek Elementary",
+"code": 3094,
+"type": "Public school",
+"score": 86.7
+},
+{
+"name": "Mellen Public School",
+"code": 3427,
+"type": "Public school",
+"score": 64.3
+},
+{
+"name": "Mercer School",
+"code": 3484,
+"type": "Public school",
+"score": 62.7
+},
+{
+"name": "Nicolet High",
+"code": 2177,
+"type": "Public school",
+"score": 82.2
+},
+{
+"name": "North Cape Elementary",
+"code": 4690,
+"type": "Public school",
+"score": 82.9
+},
+{
+"name": "North Lake Elementary",
+"code": 3514,
+"type": "Public school",
+"score": 86.3
+},
+{
+"name": "North Lakeland Elementary",
+"code": 616,
+"type": "Public school",
+"score": 79.9
+},
+{
+"name": "Drought Elementary",
+"code": 4011,
+"type": "Public school",
+"score": 83.6
+},
+{
+"name": "Paris Elementary",
+"code": 4235,
+"type": "Public school",
+"score": 81.3
+},
+{
+"name": "Princeton School",
+"code": 4606,
+"type": "Public school",
+"score": 63.8
+},
+{
+"name": "Randall Consolidated School",
+"code": 4627,
+"type": "Public school",
+"score": 74.1
+},
+{
+"name": "Raymond Elementary",
+"code": 4686,
+"type": "Public school",
+"score": 87.3
+},
+{
+"name": "Richmond Elementary",
+"code": 3122,
+"type": "Public school",
+"score": 89.2
+},
+{
+"name": "Salem Elementary",
+"code": 5068,
+"type": "Public school",
+"score": 65.8
+},
+{
+"name": "Sharon Community",
+"code": 5258,
+"type": "Public school",
+"score": 86.4
+},
+{
+"name": "Riverview Elementary",
+"code": 5369,
+"type": "Public school",
+"score": 73.3
+},
+{
+"name": "Stone Bank Elementary",
+"code": 3542,
+"type": "Public school",
+"score": 86.1
+},
+{
+"name": "Swallow Elementary",
+"code": 3510,
+"type": "Public school",
+"score": 99
+},
+{
+"name": "Trevor-Wilmot Grade",
+"code": 5780,
+"type": "Public school",
+"score": 77.7
+},
+{
+"name": "Union Grove Elementary",
+"code": 5859,
+"type": "Public school",
+"score": 76.2
+},
+{
+"name": "Union Grove High",
+"code": 5852,
+"type": "Public school",
+"score": 62.4
+},
+{
+"name": "Walworth Elementary",
+"code": 6022,
+"type": "Public school",
+"score": 68.3
+},
+{
+"name": "Washington Elementary",
+"code": 6104,
+"type": "Public school",
+"score": 75.8
+},
+{
+"name": "Waterford High",
+"code": 6083,
+"type": "Public school",
+"score": 78.6
+},
+{
+"name": "Central High",
+"code": 5054,
+"type": "Public school",
+"score": 64
+},
+{
+"name": "Wheatland Center Elementary",
+"code": 6412,
+"type": "Public school",
+"score": 81.1
+},
+{
+"name": "Wilmot High",
+"code": 6545,
+"type": "Public school",
+"score": 58.5
+},
+{
+"name": "Arbor Vitae-Woodruff Elementary",
+"code": 6720,
+"type": "Public school",
+"score": 74.5
+},
+{
+"name": "Yorkville Elementary",
+"code": 6748,
+"type": "Public school",
+"score": 84.5
+}
+],
+"2023-24": [
+{
+"name": "Arrowhead UHS",
+"code": 2450,
+"type": "Public school",
+"score": 80.5
+},
+{
+"name": "Big Foot UHS",
+"code": 6013,
+"type": "Public school",
+"score": 61.3
+},
+{
+"name": "Brighton #1",
+"code": 657,
+"type": "Public school",
+"score": 71.5
+},
+{
+"name": "Bristol #1",
+"code": 665,
+"type": "Public school",
+"score": 76.7
+},
+{
+"name": "Brown Deer",
+"code": 721,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Cedarburg",
+"code": 1015,
+"type": "Public school district",
+"score": 91.6
+},
+{
+"name": "Cudahy",
+"code": 1253,
+"type": "Public school district",
+"score": 58.7
+},
+{
+"name": "Elmbrook",
+"code": 714,
+"type": "Public school district",
+"score": 85.1
+},
+{
+"name": "Fox Point J2",
+"code": 1890,
+"type": "Public school district",
+"score": 93.8
+},
+{
+"name": "Franklin Public",
+"code": 1900,
+"type": "Public school district",
+"score": 75
+},
+{
+"name": "Germantown",
+"code": 2058,
+"type": "Public school district",
+"score": 75.9
+},
+{
+"name": "Glendale-River Hills",
+"code": 2184,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Grafton",
+"code": 2217,
+"type": "Public school district",
+"score": 81.5
+},
+{
+"name": "Greendale",
+"code": 2296,
+"type": "Public school district",
+"score": 76
+},
+{
+"name": "Greenfield",
+"code": 2303,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Hamilton",
+"code": 2420,
+"type": "Public school district",
+"score": 81.8
+},
+{
+"name": "Hartland-Lakeside J3",
+"code": 2460,
+"type": "Public school district",
+"score": 92.9
+},
+{
+"name": "Kenosha",
+"code": 2793,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "Kettle Moraine",
+"code": 1376,
+"type": "Public school district",
+"score": 80.9
+},
+{
+"name": "Maple Dale-Indian Hill",
+"code": 1897,
+"type": "Public school district",
+"score": 85.5
+},
+{
+"name": "Menomonee Falls",
+"code": 3437,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Mequon-Thiensville",
+"code": 3479,
+"type": "Public school district",
+"score": 83.1
+},
+{
+"name": "Merton Community",
+"code": 3528,
+"type": "Public school district",
+"score": 93.5
+},
+{
+"name": "Milwaukee",
+"code": 3619,
+"type": "Public school district",
+"score": 58.2
+},
+{
+"name": "Mukwonago",
+"code": 3822,
+"type": "Public school district",
+"score": 77.5
+},
+{
+"name": "Muskego-Norway",
+"code": 3857,
+"type": "Public school district",
+"score": 84.6
+},
+{
+"name": "New Berlin",
+"code": 3925,
+"type": "Public school district",
+"score": 83.5
+},
+{
+"name": "Norris",
+"code": 3976,
+"type": "Public school district",
+"score": "NA"
+},
+{
+"name": "Northern Ozaukee",
+"code": 1945,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Oak Creek-Franklin Joint",
+"code": 4018,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Oconomowoc Area",
+"code": 4060,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Pewaukee",
+"code": 4312,
+"type": "Public school district",
+"score": 81.8
+},
+{
+"name": "Port Washington-Saukville",
+"code": 4515,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Racine Unified",
+"code": 4620,
+"type": "Public school district",
+"score": 56.4
+},
+{
+"name": "Saint Francis",
+"code": 5026,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Shorewood",
+"code": 5355,
+"type": "Public school district",
+"score": 77.6
+},
+{
+"name": "South Milwaukee",
+"code": 5439,
+"type": "Public school district",
+"score": 58.6
+},
+{
+"name": "Waukesha",
+"code": 6174,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Wauwatosa",
+"code": 6244,
+"type": "Public school district",
+"score": 71.3
+},
+{
+"name": "West Allis-West Milwaukee",
+"code": 6300,
+"type": "Public school district",
+"score": 64.2
+},
+{
+"name": "Whitefish Bay",
+"code": 6419,
+"type": "Public school district",
+"score": 94.3
+},
+{
+"name": "Whitnall",
+"code": 6470,
+"type": "Public school district",
+"score": 74.3
+},
+{
+"name": "Albany",
+"code": 63,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Belleville",
+"code": 350,
+"type": "Public school district",
+"score": 75.1
+},
+{
+"name": "Beloit",
+"code": 413,
+"type": "Public school district",
+"score": 53.1
+},
+{
+"name": "Beloit Turner",
+"code": 422,
+"type": "Public school district",
+"score": 66.6
+},
+{
+"name": "Brodhead",
+"code": 700,
+"type": "Public school district",
+"score": 68.4
+},
+{
+"name": "Burlington Area",
+"code": 777,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Cambridge",
+"code": 896,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Clinton Community",
+"code": 1134,
+"type": "Public school district",
+"score": 64.7
+},
+{
+"name": "De Forest Area",
+"code": 1316,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Deerfield Community",
+"code": 1309,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Delavan-Darien",
+"code": 1380,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "East Troy Community",
+"code": 1540,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Edgerton",
+"code": 1568,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Elkhorn Area",
+"code": 1638,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Evansville Community",
+"code": 1694,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Fort Atkinson",
+"code": 1883,
+"type": "Public school district",
+"score": 70.7
+},
+{
+"name": "Genoa City J2",
+"code": 2051,
+"type": "Public school district",
+"score": 55
+},
+{
+"name": "Janesville",
+"code": 2695,
+"type": "Public school district",
+"score": 55.7
+},
+{
+"name": "Jefferson",
+"code": 2702,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Juda",
+"code": 2737,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Lake Geneva-Genoa City UHS",
+"code": 2884,
+"type": "Public school district",
+"score": 66.1
+},
+{
+"name": "Lake Geneva J1",
+"code": 2885,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Lake Mills Area",
+"code": 2898,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Madison Metropolitan",
+"code": 3269,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Marshall",
+"code": 3332,
+"type": "Public school district",
+"score": 65.2
+},
+{
+"name": "McFarland",
+"code": 3381,
+"type": "Public school district",
+"score": 78.5
+},
+{
+"name": "Middleton-Cross Plains Area",
+"code": 3549,
+"type": "Public school district",
+"score": 78.6
+},
+{
+"name": "Milton",
+"code": 3612,
+"type": "Public school district",
+"score": 67.4
+},
+{
+"name": "Monona Grove",
+"code": 3675,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Monroe",
+"code": 3682,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Monticello",
+"code": 3696,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Mount Horeb Area",
+"code": 3794,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "New Glarus",
+"code": 3934,
+"type": "Public school district",
+"score": 82.4
+},
+{
+"name": "Oregon",
+"code": 4144,
+"type": "Public school district",
+"score": 76.3
+},
+{
+"name": "Palmyra-Eagle Area",
+"code": 4221,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Parkview",
+"code": 4151,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Stoughton Area",
+"code": 5621,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Sun Prairie Area",
+"code": 5656,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Twin Lakes #4",
+"code": 5817,
+"type": "Public school district",
+"score": 54.9
+},
+{
+"name": "Verona Area",
+"code": 5901,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Waterford Graded J1",
+"code": 6113,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Waterloo",
+"code": 6118,
+"type": "Public school district",
+"score": 65.2
+},
+{
+"name": "Watertown Unified",
+"code": 6125,
+"type": "Public school district",
+"score": 62.2
+},
+{
+"name": "Waunakee Community",
+"code": 6181,
+"type": "Public school district",
+"score": 78.9
+},
+{
+"name": "Whitewater Unified",
+"code": 6461,
+"type": "Public school district",
+"score": 62.9
+},
+{
+"name": "Williams Bay",
+"code": 6482,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Wisconsin Heights",
+"code": 469,
+"type": "Public school district",
+"score": 81.1
+},
+{
+"name": "Argyle",
+"code": 161,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Barneveld",
+"code": 287,
+"type": "Public school district",
+"score": 75.8
+},
+{
+"name": "Belmont Community",
+"code": 364,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Benton",
+"code": 427,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "Black Hawk",
+"code": 2240,
+"type": "Public school district",
+"score": 60.8
+},
+{
+"name": "Boscobel Area",
+"code": 609,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Cassville",
+"code": 994,
+"type": "Public school district",
+"score": 67.2
+},
+{
+"name": "Cuba City",
+"code": 1246,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Darlington Community",
+"code": 1295,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Dodgeville",
+"code": 1428,
+"type": "Public school district",
+"score": 69.7
+},
+{
+"name": "Fennimore Community",
+"code": 1813,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Highland",
+"code": 2527,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Iowa-Grant",
+"code": 2646,
+"type": "Public school district",
+"score": 75.1
+},
+{
+"name": "Ithaca",
+"code": 2660,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Kickapoo Area",
+"code": 5960,
+"type": "Public school district",
+"score": 62.1
+},
+{
+"name": "Lancaster Community",
+"code": 2912,
+"type": "Public school district",
+"score": 70.4
+},
+{
+"name": "Mineral Point Unified",
+"code": 3633,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "North Crawford",
+"code": 2016,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Pecatonica Area",
+"code": 490,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Platteville",
+"code": 4389,
+"type": "Public school district",
+"score": 72.5
+},
+{
+"name": "Potosi",
+"code": 4529,
+"type": "Public school district",
+"score": 73.6
+},
+{
+"name": "Prairie du Chien Area",
+"code": 4543,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Richland",
+"code": 4851,
+"type": "Public school district",
+"score": 72
+},
+{
+"name": "River Ridge",
+"code": 4904,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "River Valley",
+"code": 5523,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "Riverdale",
+"code": 3850,
+"type": "Public school district",
+"score": 63.5
+},
+{
+"name": "Seneca Area",
+"code": 5124,
+"type": "Public school district",
+"score": 70.6
+},
+{
+"name": "Shullsburg",
+"code": 5362,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Southwestern Wisconsin",
+"code": 2485,
+"type": "Public school district",
+"score": 60.7
+},
+{
+"name": "Wauzeka-Steuben",
+"code": 6251,
+"type": "Public school district",
+"score": 75
+},
+{
+"name": "Weston",
+"code": 6354,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "Alma",
+"code": 84,
+"type": "Public school district",
+"score": 73.4
+},
+{
+"name": "Alma Center",
+"code": 91,
+"type": "Public school district",
+"score": 65.5
+},
+{
+"name": "Arcadia",
+"code": 154,
+"type": "Public school district",
+"score": 67.1
+},
+{
+"name": "Bangor",
+"code": 245,
+"type": "Public school district",
+"score": 62.4
+},
+{
+"name": "Black River Falls",
+"code": 476,
+"type": "Public school district",
+"score": 56.7
+},
+{
+"name": "Blair-Taylor",
+"code": 485,
+"type": "Public school district",
+"score": 58.6
+},
+{
+"name": "Cashton",
+"code": 980,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Cochrane-Fountain City",
+"code": 1155,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "De Soto Area",
+"code": 1421,
+"type": "Public school district",
+"score": 58.6
+},
+{
+"name": "Galesville-Ettrick-Trempealeau",
+"code": 2009,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Hillsboro",
+"code": 2541,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Holmen",
+"code": 2562,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Independence",
+"code": 2632,
+"type": "Public school district",
+"score": 61.8
+},
+{
+"name": "La Crosse",
+"code": 2849,
+"type": "Public school district",
+"score": 63
+},
+{
+"name": "La Farge",
+"code": 2863,
+"type": "Public school district",
+"score": 71.6
+},
+{
+"name": "Melrose-Mindoro",
+"code": 3428,
+"type": "Public school district",
+"score": 63.4
+},
+{
+"name": "Norwalk-Ontario-Wilton",
+"code": 3990,
+"type": "Public school district",
+"score": 63.4
+},
+{
+"name": "Onalaska",
+"code": 4095,
+"type": "Public school district",
+"score": 71.5
+},
+{
+"name": "Royall",
+"code": 1673,
+"type": "Public school district",
+"score": 57.5
+},
+{
+"name": "Sparta Area",
+"code": 5460,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Tomah Area",
+"code": 5747,
+"type": "Public school district",
+"score": 58.5
+},
+{
+"name": "Viroqua Area",
+"code": 5985,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "West Salem",
+"code": 6370,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Westby Area",
+"code": 6321,
+"type": "Public school district",
+"score": 65.9
+},
+{
+"name": "Whitehall",
+"code": 6426,
+"type": "Public school district",
+"score": 65
+},
+{
+"name": "Wonewoc-Union Center",
+"code": 6713,
+"type": "Public school district",
+"score": 59.9
+},
+{
+"name": "Adams-Friendship Area",
+"code": 14,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Almond-Bancroft",
+"code": 105,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Auburndale",
+"code": 203,
+"type": "Public school district",
+"score": 61.4
+},
+{
+"name": "Baraboo",
+"code": 280,
+"type": "Public school district",
+"score": 61.5
+},
+{
+"name": "Cambria-Friesland",
+"code": 882,
+"type": "Public school district",
+"score": 61.1
+},
+{
+"name": "Columbus",
+"code": 1183,
+"type": "Public school district",
+"score": 71.9
+},
+{
+"name": "Fall River",
+"code": 1736,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Iola-Scandinavia",
+"code": 2639,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Lodi",
+"code": 3150,
+"type": "Public school district",
+"score": 80.1
+},
+{
+"name": "Marshfield Unified",
+"code": 3339,
+"type": "Public school district",
+"score": 66.5
+},
+{
+"name": "Mauston",
+"code": 3360,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Montello",
+"code": 3689,
+"type": "Public school district",
+"score": 69.2
+},
+{
+"name": "Necedah Area",
+"code": 3871,
+"type": "Public school district",
+"score": 58
+},
+{
+"name": "Nekoosa",
+"code": 3906,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "New Lisbon",
+"code": 3948,
+"type": "Public school district",
+"score": 57.9
+},
+{
+"name": "Pardeeville Area",
+"code": 4228,
+"type": "Public school district",
+"score": 69.8
+},
+{
+"name": "Pittsville",
+"code": 4368,
+"type": "Public school district",
+"score": 74.1
+},
+{
+"name": "Port Edwards",
+"code": 4508,
+"type": "Public school district",
+"score": 64.6
+},
+{
+"name": "Portage Community",
+"code": 4501,
+"type": "Public school district",
+"score": 60
+},
+{
+"name": "Poynette",
+"code": 4536,
+"type": "Public school district",
+"score": 73.8
+},
+{
+"name": "Randolph",
+"code": 4634,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Reedsburg",
+"code": 4753,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Rio Community",
+"code": 4865,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Rosholt",
+"code": 4963,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Sauk Prairie",
+"code": 5100,
+"type": "Public school district",
+"score": 66.3
+},
+{
+"name": "Stevens Point Area Public",
+"code": 5607,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Tomorrow River",
+"code": 126,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Tri-County Area",
+"code": 4375,
+"type": "Public school district",
+"score": 54.8
+},
+{
+"name": "Waupaca",
+"code": 6195,
+"type": "Public school district",
+"score": 66.9
+},
+{
+"name": "Wautoma Area",
+"code": 6237,
+"type": "Public school district",
+"score": 69.9
+},
+{
+"name": "Westfield",
+"code": 6335,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Wild Rose",
+"code": 6475,
+"type": "Public school district",
+"score": 62.4
+},
+{
+"name": "Wisconsin Dells",
+"code": 6678,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "Wisconsin Rapids",
+"code": 6685,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Appleton Area",
+"code": 147,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Beaver Dam Unified",
+"code": 336,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "Berlin Area",
+"code": 434,
+"type": "Public school district",
+"score": 55.4
+},
+{
+"name": "Campbellsport",
+"code": 910,
+"type": "Public school district",
+"score": 70.1
+},
+{
+"name": "Dodgeland",
+"code": 2744,
+"type": "Public school district",
+"score": 69.4
+},
+{
+"name": "Fond du Lac",
+"code": 1862,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Freedom Area",
+"code": 1953,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Green Lake",
+"code": 2310,
+"type": "Public school district",
+"score": 65.3
+},
+{
+"name": "Hartford J1",
+"code": 2443,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Herman-Neosho-Rubicon",
+"code": 2525,
+"type": "Public school district",
+"score": 63.6
+},
+{
+"name": "Holy Hill Area",
+"code": 2570,
+"type": "Public school district",
+"score": 87.1
+},
+{
+"name": "Horicon",
+"code": 2576,
+"type": "Public school district",
+"score": 69.3
+},
+{
+"name": "Hortonville Area",
+"code": 2583,
+"type": "Public school district",
+"score": 73.7
+},
+{
+"name": "Hustisford",
+"code": 2625,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Kaukauna Area",
+"code": 2758,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Kewaskum",
+"code": 2800,
+"type": "Public school district",
+"score": 71.8
+},
+{
+"name": "Kimberly Area",
+"code": 2835,
+"type": "Public school district",
+"score": 76.9
+},
+{
+"name": "Little Chute Area",
+"code": 3129,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Lomira",
+"code": 3171,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Manawa",
+"code": 3276,
+"type": "Public school district",
+"score": 63.4
+},
+{
+"name": "Markesan",
+"code": 3325,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Mayville",
+"code": 3367,
+"type": "Public school district",
+"score": 67.8
+},
+{
+"name": "Menasha Joint",
+"code": 3430,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Neenah Joint",
+"code": 3892,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "New London",
+"code": 3955,
+"type": "Public school district",
+"score": 62.8
+},
+{
+"name": "North Fond du Lac",
+"code": 3983,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Oakfield",
+"code": 4025,
+"type": "Public school district",
+"score": 79.5
+},
+{
+"name": "Omro",
+"code": 4088,
+"type": "Public school district",
+"score": 71.5
+},
+{
+"name": "Oshkosh Area",
+"code": 4179,
+"type": "Public school district",
+"score": 69.7
+},
+{
+"name": "Ripon Area",
+"code": 4872,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Rosendale-Brandon",
+"code": 4956,
+"type": "Public school district",
+"score": 65.9
+},
+{
+"name": "Shiocton",
+"code": 5348,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Slinger",
+"code": 5390,
+"type": "Public school district",
+"score": 80.7
+},
+{
+"name": "Waupun",
+"code": 6216,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "West Bend",
+"code": 6307,
+"type": "Public school district",
+"score": 67.9
+},
+{
+"name": "Weyauwega-Fremont",
+"code": 6384,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Winneconne Community",
+"code": 6608,
+"type": "Public school district",
+"score": 77.9
+},
+{
+"name": "Algoma",
+"code": 70,
+"type": "Public school district",
+"score": 63.1
+},
+{
+"name": "Ashwaubenon",
+"code": 182,
+"type": "Public school district",
+"score": 64.1
+},
+{
+"name": "Brillion",
+"code": 658,
+"type": "Public school district",
+"score": 71.7
+},
+{
+"name": "Cedar Grove-Belgium Area",
+"code": 1029,
+"type": "Public school district",
+"score": 84.8
+},
+{
+"name": "Chilton",
+"code": 1085,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "De Pere",
+"code": 1414,
+"type": "Public school district",
+"score": 83.2
+},
+{
+"name": "Denmark",
+"code": 1407,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Elkhart Lake-Glenbeulah",
+"code": 1631,
+"type": "Public school district",
+"score": 82.9
+},
+{
+"name": "Gibraltar Area",
+"code": 2114,
+"type": "Public school district",
+"score": 81.9
+},
+{
+"name": "Green Bay Area Public",
+"code": 2289,
+"type": "Public school district",
+"score": 60.1
+},
+{
+"name": "Hilbert",
+"code": 2534,
+"type": "Public school district",
+"score": 70.4
+},
+{
+"name": "Howard-Suamico",
+"code": 2604,
+"type": "Public school district",
+"score": 75.3
+},
+{
+"name": "Howards Grove",
+"code": 2605,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Kewaunee",
+"code": 2814,
+"type": "Public school district",
+"score": 64.1
+},
+{
+"name": "Kiel Area",
+"code": 2828,
+"type": "Public school district",
+"score": 68.1
+},
+{
+"name": "Kohler",
+"code": 2842,
+"type": "Public school district",
+"score": 89.2
+},
+{
+"name": "Luxemburg-Casco",
+"code": 3220,
+"type": "Public school district",
+"score": 73.9
+},
+{
+"name": "Manitowoc",
+"code": 3290,
+"type": "Public school district",
+"score": 54.9
+},
+{
+"name": "Mishicot",
+"code": 3661,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "New Holstein",
+"code": 3941,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Oostburg",
+"code": 4137,
+"type": "Public school district",
+"score": 85.8
+},
+{
+"name": "Plymouth Joint",
+"code": 4473,
+"type": "Public school district",
+"score": 65.2
+},
+{
+"name": "Pulaski Community",
+"code": 4613,
+"type": "Public school district",
+"score": 72.7
+},
+{
+"name": "Random Lake",
+"code": 4641,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Reedsville",
+"code": 4760,
+"type": "Public school district",
+"score": 57.6
+},
+{
+"name": "Sevastopol",
+"code": 5130,
+"type": "Public school district",
+"score": 80.8
+},
+{
+"name": "Seymour Community",
+"code": 5138,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Sheboygan Area",
+"code": 5271,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "Sheboygan Falls",
+"code": 5278,
+"type": "Public school district",
+"score": 70.7
+},
+{
+"name": "Southern Door County",
+"code": 5457,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Stockbridge",
+"code": 5614,
+"type": "Public school district",
+"score": 65.9
+},
+{
+"name": "Sturgeon Bay",
+"code": 5642,
+"type": "Public school district",
+"score": 74.7
+},
+{
+"name": "Two Rivers Public",
+"code": 5824,
+"type": "Public school district",
+"score": 56.9
+},
+{
+"name": "Valders Area",
+"code": 5866,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Washington Island",
+"code": 6069,
+"type": "Public school district",
+"score": 81.7
+},
+{
+"name": "West De Pere",
+"code": 6328,
+"type": "Public school district",
+"score": 75.7
+},
+{
+"name": "Wrightstown Community",
+"code": 6734,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Beecher-Dunbar-Pembine",
+"code": 4263,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Bonduel",
+"code": 602,
+"type": "Public school district",
+"score": 69.6
+},
+{
+"name": "Bowler",
+"code": 623,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Clintonville",
+"code": 1141,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Coleman",
+"code": 1169,
+"type": "Public school district",
+"score": 72.4
+},
+{
+"name": "Crandon",
+"code": 1218,
+"type": "Public school district",
+"score": 56.5
+},
+{
+"name": "Crivitz",
+"code": 1232,
+"type": "Public school district",
+"score": 75.1
+},
+{
+"name": "Florence County",
+"code": 1855,
+"type": "Public school district",
+"score": 73.7
+},
+{
+"name": "Gillett",
+"code": 2128,
+"type": "Public school district",
+"score": 58.8
+},
+{
+"name": "Goodman-Armstrong Creek",
+"code": 2212,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Gresham",
+"code": 2415,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Laona",
+"code": 2940,
+"type": "Public school district",
+"score": 57.8
+},
+{
+"name": "Lena",
+"code": 2961,
+"type": "Public school district",
+"score": 61.2
+},
+{
+"name": "Marinette",
+"code": 3311,
+"type": "Public school district",
+"score": 56.3
+},
+{
+"name": "Marion",
+"code": 3318,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Menominee Indian",
+"code": 3434,
+"type": "Public school district",
+"score": 56.6
+},
+{
+"name": "Niagara",
+"code": 3969,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Oconto Falls Public",
+"code": 4074,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Oconto Unified",
+"code": 4067,
+"type": "Public school district",
+"score": 57.1
+},
+{
+"name": "Peshtigo",
+"code": 4305,
+"type": "Public school district",
+"score": 60.5
+},
+{
+"name": "Shawano",
+"code": 5264,
+"type": "Public school district",
+"score": 63.9
+},
+{
+"name": "Suring Public",
+"code": 5670,
+"type": "Public school district",
+"score": 64.6
+},
+{
+"name": "Tigerton",
+"code": 5740,
+"type": "Public school district",
+"score": 64.9
+},
+{
+"name": "Wabeno Area",
+"code": 5992,
+"type": "Public school district",
+"score": 63.5
+},
+{
+"name": "Wausaukee",
+"code": 6230,
+"type": "Public school district",
+"score": 60.4
+},
+{
+"name": "White Lake",
+"code": 6440,
+"type": "Public school district",
+"score": 71
+},
+{
+"name": "Wittenberg-Birnamwood",
+"code": 6692,
+"type": "Public school district",
+"score": 60.8
+},
+{
+"name": "Antigo Unified",
+"code": 140,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Athens",
+"code": 196,
+"type": "Public school district",
+"score": 66.8
+},
+{
+"name": "D C Everest Area",
+"code": 4970,
+"type": "Public school district",
+"score": 70.8
+},
+{
+"name": "Edgar",
+"code": 1561,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Elcho",
+"code": 1582,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Lakeland UHS",
+"code": 3647,
+"type": "Public school district",
+"score": 53.8
+},
+{
+"name": "Marathon City",
+"code": 3304,
+"type": "Public school district",
+"score": 70.5
+},
+{
+"name": "Merrill Area",
+"code": 3500,
+"type": "Public school district",
+"score": 55.2
+},
+{
+"name": "Minocqua J1",
+"code": 3640,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Mosinee",
+"code": 3787,
+"type": "Public school district",
+"score": 68.6
+},
+{
+"name": "Northland Pines",
+"code": 1526,
+"type": "Public school district",
+"score": 68.2
+},
+{
+"name": "Phelps",
+"code": 4330,
+"type": "Public school district",
+"score": 66.4
+},
+{
+"name": "Prentice",
+"code": 4571,
+"type": "Public school district",
+"score": 61.5
+},
+{
+"name": "Rhinelander",
+"code": 4781,
+"type": "Public school district",
+"score": 63.1
+},
+{
+"name": "Rib Lake",
+"code": 4795,
+"type": "Public school district",
+"score": 68.9
+},
+{
+"name": "Stratford",
+"code": 5628,
+"type": "Public school district",
+"score": 77.5
+},
+{
+"name": "Three Lakes",
+"code": 5733,
+"type": "Public school district",
+"score": 73.2
+},
+{
+"name": "Tomahawk",
+"code": 5754,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Wausau",
+"code": 6223,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Abbotsford",
+"code": 7,
+"type": "Public school district",
+"score": 60.2
+},
+{
+"name": "Altoona",
+"code": 112,
+"type": "Public school district",
+"score": 70.3
+},
+{
+"name": "Augusta",
+"code": 217,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Bloomer",
+"code": 497,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Bruce",
+"code": 735,
+"type": "Public school district",
+"score": 72.3
+},
+{
+"name": "Cadott Community",
+"code": 870,
+"type": "Public school district",
+"score": 64.5
+},
+{
+"name": "Chippewa Falls Area Unified",
+"code": 1092,
+"type": "Public school district",
+"score": 67
+},
+{
+"name": "Colby",
+"code": 1162,
+"type": "Public school district",
+"score": 57.4
+},
+{
+"name": "Cornell",
+"code": 1204,
+"type": "Public school district",
+"score": 63.2
+},
+{
+"name": "Eau Claire Area",
+"code": 1554,
+"type": "Public school district",
+"score": 67.3
+},
+{
+"name": "Eleva-Strum",
+"code": 1600,
+"type": "Public school district",
+"score": 61.9
+},
+{
+"name": "Fall Creek",
+"code": 1729,
+"type": "Public school district",
+"score": 77.9
+},
+{
+"name": "Flambeau",
+"code": 5757,
+"type": "Public school district",
+"score": 67.7
+},
+{
+"name": "Gilman",
+"code": 2135,
+"type": "Public school district",
+"score": 66
+},
+{
+"name": "Gilmanton",
+"code": 2142,
+"type": "Public school district",
+"score": 56.1
+},
+{
+"name": "Granton Area",
+"code": 2226,
+"type": "Public school district",
+"score": 59.6
+},
+{
+"name": "Greenwood",
+"code": 2394,
+"type": "Public school district",
+"score": 64
+},
+{
+"name": "Ladysmith",
+"code": 2856,
+"type": "Public school district",
+"score": 56
+},
+{
+"name": "Lake Holcombe",
+"code": 2891,
+"type": "Public school district",
+"score": 59.7
+},
+{
+"name": "Loyal",
+"code": 3206,
+"type": "Public school district",
+"score": 62
+},
+{
+"name": "Medford Area Public",
+"code": 3409,
+"type": "Public school district",
+"score": 63.7
+},
+{
+"name": "Mondovi",
+"code": 3668,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Neillsville",
+"code": 3899,
+"type": "Public school district",
+"score": 58.4
+},
+{
+"name": "New Auburn",
+"code": 3920,
+"type": "Public school district",
+"score": 68.3
+},
+{
+"name": "Osseo-Fairchild",
+"code": 4186,
+"type": "Public school district",
+"score": 60.6
+},
+{
+"name": "Owen-Withee",
+"code": 4207,
+"type": "Public school district",
+"score": 53.6
+},
+{
+"name": "Spencer",
+"code": 5467,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Stanley-Boyd Area",
+"code": 5593,
+"type": "Public school district",
+"score": 64.3
+},
+{
+"name": "Thorp",
+"code": 5726,
+"type": "Public school district",
+"score": 68.4
+},
+{
+"name": "Amery",
+"code": 119,
+"type": "Public school district",
+"score": 72.2
+},
+{
+"name": "Baldwin-Woodville Area",
+"code": 231,
+"type": "Public school district",
+"score": 68.5
+},
+{
+"name": "Barron Area",
+"code": 308,
+"type": "Public school district",
+"score": 58.9
+},
+{
+"name": "Birchwood",
+"code": 441,
+"type": "Public school district",
+"score": 62.1
+},
+{
+"name": "Boyceville Community",
+"code": 637,
+"type": "Public school district",
+"score": 62
+},
+{
+"name": "Cameron",
+"code": 903,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Chetek-Weyerhaeuser Area",
+"code": 1080,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "Clayton",
+"code": 1120,
+"type": "Public school district",
+"score": 62.1
+},
+{
+"name": "Clear Lake",
+"code": 1127,
+"type": "Public school district",
+"score": 71.2
+},
+{
+"name": "Colfax",
+"code": 1176,
+"type": "Public school district",
+"score": 64.4
+},
+{
+"name": "Cumberland",
+"code": 1260,
+"type": "Public school district",
+"score": 67.6
+},
+{
+"name": "Durand-Arkansaw",
+"code": 1499,
+"type": "Public school district",
+"score": 65.5
+},
+{
+"name": "Elk Mound Area",
+"code": 1645,
+"type": "Public school district",
+"score": 76.9
+},
+{
+"name": "Ellsworth Community",
+"code": 1659,
+"type": "Public school district",
+"score": 70.7
+},
+{
+"name": "Elmwood",
+"code": 1666,
+"type": "Public school district",
+"score": 81.1
+},
+{
+"name": "Frederic",
+"code": 1939,
+"type": "Public school district",
+"score": 64.1
+},
+{
+"name": "Glenwood City",
+"code": 2198,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Grantsburg",
+"code": 2233,
+"type": "Public school district",
+"score": 65.6
+},
+{
+"name": "Hudson",
+"code": 2611,
+"type": "Public school district",
+"score": 72.9
+},
+{
+"name": "Luck",
+"code": 3213,
+"type": "Public school district",
+"score": 69.5
+},
+{
+"name": "Menomonie Area",
+"code": 3444,
+"type": "Public school district",
+"score": 62.1
+},
+{
+"name": "New Richmond",
+"code": 3962,
+"type": "Public school district",
+"score": 67.5
+},
+{
+"name": "Osceola",
+"code": 4165,
+"type": "Public school district",
+"score": 72.6
+},
+{
+"name": "Pepin Area",
+"code": 4270,
+"type": "Public school district",
+"score": 66.7
+},
+{
+"name": "Plum City",
+"code": 4459,
+"type": "Public school district",
+"score": 70.2
+},
+{
+"name": "Prairie Farm Public",
+"code": 4557,
+"type": "Public school district",
+"score": 68.8
+},
+{
+"name": "Prescott",
+"code": 4578,
+"type": "Public school district",
+"score": 79.4
+},
+{
+"name": "Rice Lake Area",
+"code": 4802,
+"type": "Public school district",
+"score": 59
+},
+{
+"name": "River Falls",
+"code": 4893,
+"type": "Public school district",
+"score": 71.1
+},
+{
+"name": "Saint Croix Central",
+"code": 2422,
+"type": "Public school district",
+"score": 73
+},
+{
+"name": "Saint Croix Falls",
+"code": 5019,
+"type": "Public school district",
+"score": 67.9
+},
+{
+"name": "Shell Lake",
+"code": 5306,
+"type": "Public school district",
+"score": 69
+},
+{
+"name": "Siren",
+"code": 5376,
+"type": "Public school district",
+"score": 61.5
+},
+{
+"name": "Somerset",
+"code": 5432,
+"type": "Public school district",
+"score": 70.9
+},
+{
+"name": "Spooner Area",
+"code": 5474,
+"type": "Public school district",
+"score": 66.2
+},
+{
+"name": "Spring Valley",
+"code": 5586,
+"type": "Public school district",
+"score": 74.8
+},
+{
+"name": "Turtle Lake",
+"code": 5810,
+"type": "Public school district",
+"score": 68.9
+},
+{
+"name": "Unity",
+"code": 238,
+"type": "Public school district",
+"score": 68.7
+},
+{
+"name": "Webster",
+"code": 6293,
+"type": "Public school district",
+"score": 61.6
+},
+{
+"name": "Ashland",
+"code": 170,
+"type": "Public school district",
+"score": 56.3
+},
+{
+"name": "Bayfield",
+"code": 315,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Butternut",
+"code": 840,
+"type": "Public school district",
+"score": 58.2
+},
+{
+"name": "Chequamegon",
+"code": 1071,
+"type": "Public school district",
+"score": 73.3
+},
+{
+"name": "Drummond Area",
+"code": 1491,
+"type": "Public school district",
+"score": 64
+},
+{
+"name": "Hayward Community",
+"code": 2478,
+"type": "Public school district",
+"score": 65.7
+},
+{
+"name": "Hurley",
+"code": 2618,
+"type": "Public school district",
+"score": 65.1
+},
+{
+"name": "Maple",
+"code": 3297,
+"type": "Public school district",
+"score": 70
+},
+{
+"name": "Northwood",
+"code": 3654,
+"type": "Public school district",
+"score": 60.7
+},
+{
+"name": "Phillips",
+"code": 4347,
+"type": "Public school district",
+"score": 63.7
+},
+{
+"name": "Solon Springs",
+"code": 5397,
+"type": "Public school district",
+"score": 63.8
+},
+{
+"name": "South Shore",
+"code": 4522,
+"type": "Public school district",
+"score": 65.9
+},
+{
+"name": "Superior",
+"code": 5663,
+"type": "Public school district",
+"score": 62.7
+},
+{
+"name": "Washburn",
+"code": 6027,
+"type": "Public school district",
+"score": 58.7
+},
+{
+"name": "Winter",
+"code": 6615,
+"type": "Public school district",
+"score": 62.4
+},
+{
+"name": "Dover #1",
+"code": 1449,
+"type": "Public school",
+"score": 87.9
+},
+{
+"name": "Erin",
+"code": 1687,
+"type": "Public school",
+"score": 82.2
+},
+{
+"name": "Fontana J8",
+"code": 1870,
+"type": "Public school",
+"score": 75.5
+},
+{
+"name": "Geneva J4",
+"code": 2044,
+"type": "Public school",
+"score": 92.1
+},
+{
+"name": "Hartford UHS",
+"code": 2436,
+"type": "Public school",
+"score": 61.9
+},
+{
+"name": "Johnson Creek",
+"code": 2730,
+"type": "Public school",
+"score": 71.7
+},
+{
+"name": "Lac du Flambeau #1",
+"code": 1848,
+"type": "Public school",
+"score": 57.1
+},
+{
+"name": "Lake Country",
+"code": 3862,
+"type": "Public school",
+"score": 89.3
+},
+{
+"name": "Linn J4",
+"code": 3087,
+"type": "Public school",
+"score": 59.2
+},
+{
+"name": "Linn J6",
+"code": 3094,
+"type": "Public school",
+"score": 86.3
+},
+{
+"name": "Mellen",
+"code": 3427,
+"type": "Public school",
+"score": 59.1
+},
+{
+"name": "Mercer",
+"code": 3484,
+"type": "Public school",
+"score": 60.3
+},
+{
+"name": "Nicolet Union High School",
+"code": 2177,
+"type": "Public school",
+"score": 77.8
+},
+{
+"name": "North Cape",
+"code": 4690,
+"type": "Public school",
+"score": 78.5
+},
+{
+"name": "North Lake",
+"code": 3514,
+"type": "Public school",
+"score": 86.9
+},
+{
+"name": "North Lakeland",
+"code": 616,
+"type": "Public school",
+"score": 81.5
+},
+{
+"name": "Norway J7",
+"code": 4011,
+"type": "Public school",
+"score": 82.6
+},
+{
+"name": "Paris J1",
+"code": 4235,
+"type": "Public school",
+"score": 82.3
+},
+{
+"name": "Princeton",
+"code": 4606,
+"type": "Public school",
+"score": 62.8
+},
+{
+"name": "Randall J1",
+"code": 4627,
+"type": "Public school",
+"score": 64.4
+},
+{
+"name": "Raymond #14",
+"code": 4686,
+"type": "Public school",
+"score": 81.5
+},
+{
+"name": "Richmond",
+"code": 3122,
+"type": "Public school",
+"score": 89.3
+},
+{
+"name": "Salem",
+"code": 5068,
+"type": "Public school",
+"score": 64.3
+},
+{
+"name": "Sharon J11",
+"code": 5258,
+"type": "Public school",
+"score": 84
+},
+{
+"name": "Silver Lake J1",
+"code": 5369,
+"type": "Public school",
+"score": 80.8
+},
+{
+"name": "Stone Bank",
+"code": 3542,
+"type": "Public school",
+"score": 81.4
+},
+{
+"name": "Swallow",
+"code": 3510,
+"type": "Public school",
+"score": 96.2
+},
+{
+"name": "Trevor-Wilmot Consolidated",
+"code": 5780,
+"type": "Public school",
+"score": 74.9
+},
+{
+"name": "Union Grove J1",
+"code": 5859,
+"type": "Public school",
+"score": 69.3
+},
+{
+"name": "Union Grove UHS",
+"code": 5852,
+"type": "Public school",
+"score": 54.8
+},
+{
+"name": "Walworth J1",
+"code": 6022,
+"type": "Public school",
+"score": 68.7
+},
+{
+"name": "Washington-Caldwell",
+"code": 6104,
+"type": "Public school",
+"score": 77.6
+},
+{
+"name": "Waterford UHS",
+"code": 6083,
+"type": "Public school",
+"score": 70.5
+},
+{
+"name": "Westosha Central UHS",
+"code": 5054,
+"type": "Public school",
+"score": 62.4
+},
+{
+"name": "Wheatland J1",
+"code": 6412,
+"type": "Public school",
+"score": 81.6
+},
+{
+"name": "Wilmot UHS",
+"code": 6545,
+"type": "Public school",
+"score": 54.4
+},
+{
+"name": "Woodruff J1",
+"code": 6720,
+"type": "Public school",
+"score": 74.7
+},
+{
+"name": "Yorkville J2",
+"code": 6748,
+"type": "Public school",
+"score": 80.2
+}
+]
+}

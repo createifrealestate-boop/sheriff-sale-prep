@@ -209,7 +209,7 @@ def outlines(keys):
     uses; areas without a published outline (assessor areas, townships, towns) get the ground their own houses cover."""
     import math, tempfile
     from shapely import make_valid, set_precision
-    from shapely.geometry import MultiPoint, MultiPolygon, Polygon, mapping
+    from shapely.geometry import MultiPolygon, Polygon, box, mapping
     from shapely.ops import transform, unary_union
     lat0 = st.median(xy[0] for xy in C.XY.values())
     kx, ky = 111320 * math.cos(math.radians(lat0)), 110574  # meters per degree
@@ -239,8 +239,9 @@ def outlines(keys):
     for a in sorted(keys):
         g, src = known.get(a), "map"
         if g is None and pts.get(a):
-            r = 90 if a.startswith("South Bend:") else 350
-            g = MultiPoint([(x * kx, y * ky) for y, x in pts[a]]).buffer(r, 4).buffer(-r / 2, 4)
+            c = 80 if a.startswith("South Bend:") else 250  # grid cells with a house in them, in meters, then smoothed
+            cells = {(math.floor(x * kx / c), math.floor(y * ky / c)) for y, x in pts[a]}
+            g = unary_union([box(i * c, j * c, (i + 1) * c, (j + 1) * c) for i, j in cells]).buffer(c).buffer(-c)
             g, src = transform(lambda x, y: (x / kx, y / ky), g).difference(drawn), "houses"
         if g is None or g.is_empty:
             print("no outline:", a)

@@ -1,0 +1,389 @@
+{
+ "county_data": "2026-12-21",
+ "latest_sale": "2026-12-07",
+ "sales": 24,
+ "rows": 8805,
+ "wins_valued": 545,
+ "flip_max_beats": 125,
+ "brrrr_max_beats": 18,
+ "either_beats": 127,
+ "gap_median": -28704,
+ "price_to_arv_median": 0.334,
+ "redone": {
+  "all": {
+   "n": 76,
+   "good": 24,
+   "cheap_rehab": 16,
+   "thin": 36,
+   "asis": 0,
+   "loss": 0
+  },
+  "lost": {
+   "n": 56,
+   "good": 14,
+   "cheap_rehab": 14,
+   "thin": 28,
+   "asis": 0,
+   "loss": 0
+  }
+ },
+ "flip_max_at_resale_beats": {
+  "n": 121,
+  "ours": 33,
+  "with_true_resale": 24
+ },
+ "by_sale": {
+  "2025-01-06": {
+   "postponed": 199,
+   "third_party": 43,
+   "stayed": 32,
+   "plaintiff": 33,
+   "paid": 4
+  },
+  "2025-02-03": {
+   "stayed": 46,
+   "postponed": 194,
+   "third_party": 25,
+   "plaintiff": 13,
+   "unsold": 2,
+   "paid": 7
+  },
+  "2025-03-03": {
+   "postponed": 222,
+   "stayed": 45,
+   "third_party": 20,
+   "plaintiff": 19,
+   "unsold": 1,
+   "paid": 4
+  },
+  "2025-04-07": {
+   "postponed": 228,
+   "stayed": 60,
+   "third_party": 43,
+   "plaintiff": 21,
+   "paid": 5
+  },
+  "2025-05-05": {
+   "postponed": 212,
+   "plaintiff": 30,
+   "stayed": 39,
+   "third_party": 29,
+   "paid": 2
+  },
+  "2025-06-02": {
+   "postponed": 246,
+   "stayed": 59,
+   "third_party": 38,
+   "plaintiff": 19,
+   "paid": 7
+  },
+  "2025-07-07": {
+   "stayed": 59,
+   "postponed": 199,
+   "third_party": 42,
+   "plaintiff": 21,
+   "paid": 4
+  },
+  "2025-08-04": {
+   "third_party": 40,
+   "postponed": 207,
+   "stayed": 49,
+   "paid": 8,
+   "plaintiff": 32
+  },
+  "2025-09-02": {
+   "postponed": 255,
+   "third_party": 35,
+   "stayed": 35,
+   "plaintiff": 33,
+   "paid": 2
+  },
+  "2025-10-06": {
+   "postponed": 238,
+   "third_party": 29,
+   "stayed": 57,
+   "plaintiff": 31,
+   "paid": 7
+  },
+  "2025-11-03": {
+   "postponed": 223,
+   "stayed": 49,
+   "third_party": 32,
+   "plaintiff": 18,
+   "paid": 3
+  },
+  "2025-12-01": {
+   "postponed": 289,
+   "third_party": 46,
+   "stayed": 66,
+   "plaintiff": 31,
+   "paid": 10
+  },
+  "2026-01-05": {
+   "postponed": 258,
+   "stayed": 55,
+   "third_party": 37,
+   "plaintiff": 19,
+   "paid": 7
+  },
+  "2026-02-02": {
+   "postponed": 264,
+   "stayed": 55,
+   "third_party": 41,
+   "plaintiff": 27,
+   "paid": 6
+  },
+  "2026-03-02": {
+   "postponed": 265,
+   "stayed": 52,
+   "third_party": 30,
+   "plaintiff": 42,
+   "paid": 1
+  },
+  "2026-04-06": {
+   "postponed": 249,
+   "third_party": 31,
+   "stayed": 51,
+   "plaintiff": 52,
+   "paid": 7
+  },
+  "2026-05-04": {
+   "postponed": 253,
+   "stayed": 54,
+   "third_party": 32,
+   "plaintiff": 41,
+   "paid": 4
+  },
+  "2026-06-01": {
+   "postponed": 283,
+   "stayed": 59,
+   "third_party": 26,
+   "plaintiff": 27,
+   "paid": 1
+  },
+  "2026-07-06": {
+   "postponed": 266,
+   "third_party": 41,
+   "stayed": 67,
+   "paid": 2,
+   "plaintiff": 31
+  },
+  "2026-08-03": {
+   "postponed": 248,
+   "stayed": 57,
+   "third_party": 32,
+   "plaintiff": 22,
+   "paid": 7
+  },
+  "2026-09-08": {
+   "postponed": 300,
+   "stayed": 48,
+   "third_party": 21,
+   "plaintiff": 15,
+   "paid": 4
+  },
+  "2026-10-05": {
+   "postponed": 241,
+   "stayed": 52,
+   "third_party": 42,
+   "plaintiff": 35,
+   "paid": 7
+  },
+  "2026-11-02": {
+   "postponed": 293,
+   "stayed": 68,
+   "third_party": 39,
+   "plaintiff": 25,
+   "paid": 5
+  },
+  "2026-12-07": {
+   "postponed": 280,
+   "stayed": 57,
+   "plaintiff": 44,
+   "third_party": 28,
+   "paid": 2
+  }
+ },
+ "scenarios": [
+  {
+   "name": "Our rules today",
+   "won": 125,
+   "of": 545,
+   "resold": 20,
+   "median_profit": 34734,
+   "lost_money": 7,
+   "met_target": 10
+  },
+  {
+   "name": "$20k profit target",
+   "won": 171,
+   "of": 545,
+   "resold": 27,
+   "median_profit": 7306,
+   "lost_money": 12,
+   "met_target": 12
+  },
+  {
+   "name": "$15k profit target",
+   "won": 186,
+   "of": 545,
+   "resold": 31,
+   "median_profit": 7306,
+   "lost_money": 14,
+   "met_target": 14
+  },
+  {
+   "name": "Rehab 25% cheaper",
+   "won": 196,
+   "of": 545,
+   "resold": 32,
+   "median_profit": 31044,
+   "lost_money": 12,
+   "met_target": 16
+  },
+  {
+   "name": "Cash, no hard money",
+   "won": 169,
+   "of": 545,
+   "resold": 28,
+   "median_profit": 26950,
+   "lost_money": 11,
+   "met_target": 13
+  },
+  {
+   "name": "Cash and $15k target",
+   "won": 239,
+   "of": 545,
+   "resold": 36,
+   "median_profit": 26950,
+   "lost_money": 13,
+   "met_target": 21
+  },
+  {
+   "name": "Cash, $15k and rehab 25% cheaper",
+   "won": 327,
+   "of": 545,
+   "resold": 48,
+   "median_profit": 42312,
+   "lost_money": 17,
+   "met_target": 30
+  }
+ ],
+ "judged": {
+  "n": 121,
+  "good": 24,
+  "cheap_rehab": 16,
+  "thin": 36,
+  "asis": 31,
+  "loss": 14
+ },
+ "judged_lost": {
+  "n": 88,
+  "good": 14,
+  "cheap_rehab": 14,
+  "thin": 28,
+  "asis": 21,
+  "loss": 11
+ },
+ "judged_beat": {
+  "n": 33,
+  "good": 10,
+  "cheap_rehab": 2,
+  "thin": 8,
+  "asis": 10,
+  "loss": 3
+ },
+ "by_price": {
+  "under $50k": {
+   "n": 54,
+   "good": 5,
+   "cheap_rehab": 2,
+   "thin": 20,
+   "asis": 22,
+   "loss": 5
+  },
+  "$50-100k": {
+   "n": 35,
+   "good": 12,
+   "cheap_rehab": 4,
+   "thin": 9,
+   "asis": 3,
+   "loss": 7
+  },
+  "$100-200k": {
+   "n": 23,
+   "good": 5,
+   "cheap_rehab": 9,
+   "thin": 4,
+   "asis": 4,
+   "loss": 1
+  },
+  "$200k+": {
+   "n": 9,
+   "good": 2,
+   "cheap_rehab": 1,
+   "thin": 3,
+   "asis": 2,
+   "loss": 1
+  }
+ },
+ "year_old": {
+  "n": 274,
+  "resold": 96
+ },
+ "arv_check": {
+  "n": 76,
+  "median_bias": 0.008,
+  "median_miss": 0.249,
+  "over_10": 0.408,
+  "under_10": 0.382
+ },
+ "room_sqft": {
+  "median": -2.8,
+  "p25": -16.6,
+  "p75": 45.4
+ },
+ "our_rehab_sqft_median": 53.6,
+ "factors": {
+  "County assessed value": {
+   "n": 545,
+   "rank_corr": 0.67
+  },
+  "ARV": {
+   "n": 545,
+   "rank_corr": 0.65
+  },
+  "Flip max bid": {
+   "n": 545,
+   "rank_corr": 0.65
+  },
+  "Year built": {
+   "n": 545,
+   "rank_corr": 0.49
+  },
+  "Rent": {
+   "n": 545,
+   "rank_corr": 0.38
+  },
+  "Danger points": {
+   "n": 545,
+   "rank_corr": 0.34
+  },
+  "BRRRR max bid": {
+   "n": 281,
+   "rank_corr": 0.33
+  },
+  "Living area": {
+   "n": 545,
+   "rank_corr": 0.22
+  },
+  "Opening bid": {
+   "n": 545,
+   "rank_corr": 0.07
+  },
+  "Rehab estimate": {
+   "n": 545,
+   "rank_corr": -0.01
+  }
+ }
+}
