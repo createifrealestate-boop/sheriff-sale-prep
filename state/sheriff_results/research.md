@@ -1,4 +1,4 @@
-# Sheriff sale research (2026-12-24 county data, 24 sales to 2026-12-07)
+# Sheriff sale research (2026-12-21 county data, 24 sales to 2026-12-07)
 
 Outside-buyer wins that held and could be valued from county records: 545. Our rebuilt max was at or above the price on: flip 125, BRRRR 18, either 127.
 Median better max minus price: $-28,704. Median price / ARV: 33%.
@@ -38,6 +38,6 @@ Median better max minus price: $-28,704. Median price / ARV: 33%.
 | $20k profit target | 171 of 545 | 27 | 7306 | 12 | 12 |
 | $15k profit target | 186 of 545 | 31 | 7306 | 14 | 14 |
 | Rehab 25% cheaper | 196 of 545 | 32 | 31044 | 16 | 12 |
-| Cash, no hard money | 170 of 545 | 28 | 26950 | 13 | 11 |
+| Cash, no hard money | 169 of 545 | 28 | 26950 | 13 | 11 |
 | Cash and $15k target | 239 of 545 | 36 | 26950 | 21 | 13 |
-| Cash, $15k and rehab 25% cheaper | 328 of 545 | 48 | 42312 | 30 | 17 |
+| Cash, $15k and rehab 25% cheaper | 327 of 545 | 48 | 42312 | 30 | 17 |
