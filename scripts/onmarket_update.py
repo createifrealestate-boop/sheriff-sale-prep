@@ -10,6 +10,8 @@ State (state/onmarket/):
   broker.json       Coldwell Banker listing history by zpid (scripts/broker_cb.py, run right after this script)
   rent_todo.json    listings worth a Rent Zestimate (read by the next Claude run)
   house_details.json  South Bend only: year built, beds, baths, neighborhood by zpid (scripts/house_details.py)
+                    Milwaukee only: active listings carry city_flags (registered vacant, permits, back taxes; scripts/city_flags.py),
+                    which stay out of crm.json
   crm.json          payload for the CRM's On-Market page (scripts/push_onmarket.py)
   alert_email.json  alert email (only when something new reaches the threshold)
 
@@ -358,6 +360,10 @@ def main():
     if market.DEFAULT:
         json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
     BR = broker.load()  # Coldwell Banker listing history by zpid (scripts/broker_cb.py)
+    FL = None
+    if market.KEY == "milwaukee":  # the city's vacant, permit and back-tax records (scripts/city_flags.py)
+        import city_flags
+        FL = city_flags.load()
     for z, r in L.items():  # gone listings are kept for good (our own listing database)
         r.update(broker.fields(BR.get(z)))
         if r.get("status") != "active":
@@ -369,6 +375,8 @@ def main():
         r.update(auction.annotate(r, AH))
         r.update(risky_penalty(r))
         r["dom"] = dom_today(r)
+        if FL:
+            r["city_flags"] = FL.flags(r)
     meta.update({"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "county_data": C.built})
     json.dump(state, open(ST / "listings.json", "w"), indent=0, default=str)
 
@@ -399,7 +407,8 @@ def main():
     # CRM payload: every listing, gone ones included (the page shows the last 45 days of gone by default)
     show = []
     for z, r in L.items():
-        p = {k: v for k, v in r.items() if v is not None and k != "dom"}  # the page works out days on market from dom_floor
+        # the page works out days on market from dom_floor; city_flags isn't sent until the CRM's tables keep the cities apart
+        p = {k: v for k, v in r.items() if v is not None and k not in ("dom", "city_flags")}
         p["address"] = r.get("line1")
         if not market.DEFAULT:
             p["market"] = market.KEY
