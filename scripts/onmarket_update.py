@@ -198,6 +198,14 @@ def apply_raw(L, meta):
     return rents, events
 
 
+def area_key(p, xy):
+    """The market area's key, as in that city's area model; None when the record names no place."""
+    if market.DEFAULT:
+        return area_lookup.area_of(p["muni"], *xy)[0]
+    a = area_lookup.city_area(market.KEY, p, *xy)
+    return None if a == "?" else a
+
+
 def property_tax(rec):
     """Yearly property tax: Allegheny millage tables, or one city-wide rate on the assessment (reference/markets.json)."""
     T = MK["property_tax"]
@@ -234,7 +242,7 @@ def score_listing(r, C, rents, offer_pct=None):
             out["out_of_box"] = "more than 4 units"
         xy = (C.XY.get(pid) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
         if MK["areas"]:
-            out["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]  # key of the CRM's AreaInsight (Market insights)
+            out["area_name"] = area_key(p, xy)  # key of the CRM's AreaInsight (Market insights)
     sqft = r.get("sqft") or (p or {}).get("sqft")
     out["sqft_used"] = sqft
     rv = rents.get(r["zpid"]) or {}
@@ -386,7 +394,7 @@ def main():
         p = C.P.get(r.get("parid")) if r.get("parid") else None
         if MK["areas"] and p and not r.get("area_name"):
             xy = (C.XY.get(r["parid"]) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
-            r["area_name"] = area_lookup.area_of(p["muni"], *xy)[0]
+            r["area_name"] = area_key(p, xy)
 
     # CRM payload: every listing, gone ones included (the page shows the last 45 days of gone by default)
     show = []

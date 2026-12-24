@@ -10,7 +10,8 @@ city's sweep has run) and the verdict.
 Not in this version: per-area census, crime and school scores (crime and schools aren't on a scale that compares across
 states, and the census tracts aren't joined to areas yet), so there is no A-D class grade.
 
-Writes state/areas_<market>/areas.json and areas.csv; not sent to the CRM (AreaInsight doesn't keep cities apart yet).
+Writes state/areas_<market>/areas.json and areas.csv; scripts/push_areas.py --market <market> sends them to the CRM.
+With --outlines (once; boundaries rarely change) also outlines.geojson, the shapes behind the CRM's Area map.
 Usage: MARKET=milwaukee COUNTY_CACHE=cache_milwaukee/county.pkl.gz python3 scripts/area_cities.py
 """
 import csv, datetime as dt, json, statistics as st, sys
@@ -18,7 +19,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import county as CO, deal as D, market  # noqa: E402
+import area_lookup as AL, county as CO, deal as D, market  # noqa: E402
 
 if market.DEFAULT:
     sys.exit("Pittsburgh uses scripts/area_insights.py")
@@ -42,33 +43,8 @@ OM = json.load(open(ST_DIR / "listings.json"))["listings"]
 PER_1000 = MK["property_tax"]["per_1000"]
 
 
-HOODS = []
-_hf = ROOT / "state" / "citydata" / market.KEY / "neighborhoods.geojson"
-if market.KEY == "southbend" and _hf.exists():  # City of South Bend neighborhood associations (scripts/citydata.py)
-    from shapely.geometry import shape, Point
-    from shapely.strtree import STRtree
-    for f in json.load(open(_hf))["features"]:
-        if f.get("geometry") and (f["properties"].get("Name") or "").strip():
-            HOODS.append((shape(f["geometry"]), f["properties"]["Name"].strip()))
-    TREE = STRtree([g for g, _ in HOODS])
-
-
 def area_of(pid):
-    p = C.P[pid]
-    nb = (p.get("nbname") or "").strip()
-    if nb and not nb.isdigit():
-        return nb.title()
-    if market.KEY == "southbend":
-        if p.get("muni") != "South Bend":
-            return p.get("muni") or "?"
-        xy = C.XY.get(pid)
-        if HOODS and xy:
-            pt = Point(xy[1], xy[0])
-            for i in TREE.query(pt):
-                if HOODS[i][0].contains(pt):
-                    return f"South Bend: {HOODS[i][1]}"
-        return f"South Bend: assessor area {p.get('nb') or '?'}"
-    return nb or (p.get("muni") or "?")
+    return AL.city_area(market.KEY, C.P[pid], *(C.XY.get(pid) or (None, None)))
 
 
 AREA = {pid: area_of(pid) for pid in C.P}
@@ -140,8 +116,11 @@ def safmr(area, beds):
     return sum(HUD["zips"][z][beds] * n for z, n in zs.items() if z in HUD["zips"]) / tot
 
 
-def brrrr(arv, rent, tax, sqft, level="Medium"):
+def brrrr(arv, rent, tax, sqft, level="Medium", fixed=False):
+    """fixed: only the 30/15-yr loans, not the 5-yr interest-only (as in area_insights.py)."""
     passing, allopts = D.refi_options(arv, rent, tax)
+    if fixed:
+        passing, allopts = [[o for o in x if IO not in o["loan_type"]] for x in (passing, allopts)]
     rehab = D.rehab_for(sqft, arv, level)
     if not passing:
         best = max(allopts, key=lambda o: o["cash_flow"]) if allopts else {}
@@ -190,8 +169,10 @@ for a, s in par.items():
     sq = [x["sqft"] for x in sl if x["sqft"]]
     sqft = st.median(sq) if sq else 1200
     b = brrrr(arv, rent3, tax, sqft) if rent3 else {"ok": False, "cf": None}
+    bf = brrrr(arv, rent3, tax, sqft, fixed=True) if rent3 else {"ok": False}
     sw = SW[a]
     sold = sw["sold"]
+    sw_active = sum(1 for f in sw["open"] if f.get("status") == "Active")
     r = {"area": a, "market": market.KEY, "homes": s["n"], "owner_occ": round(s["home"] / s["n"], 3), "multi_share": round(s["multi"] / s["n"], 3),
          "year_built": st.median(s["yr"]) if s["yr"] else None, "sales_30m": len(pr), "sale_p20": q(0.2), "sale_med": q(0.5),
          "sale_p75": q(0.75), "sqft_med": sqft, "flips_n": len(fl), "flip_buy_med": st.median([f["buy"] for f in fl]) if fl else None,
@@ -199,13 +180,13 @@ for a, s in par.items():
          "arv_src": "flip resales" if arv_flip else "75th pct sale", "low_buy": buy, "low_buy_src": "flip buys" if len(fl) >= 4 else "20th pct sale",
          "rent3": rent3, "hud3": round(s3) if s3 else None, "zillow3_n": len(zl), "tax_med": tax,
          "refi_ok": b["ok"], "cash_flow": round(b["cf"]) if b.get("cf") is not None else None, "max_buy": b.get("mao20"),
-         "refi_loan": b.get("loan_type"), "sales_12m": len(sfr12[a]),
+         "refi_loan": b.get("loan_type"), "refi_fixed": bf["ok"], "max_buy_fixed": bf.get("mao20"), "sales_12m": len(sfr12[a]),
          "sold_under_max_12m": sum(1 for x in sfr12[a] if b.get("mao20") and b["ok"] and x <= b["mao20"]),
          "active_listings": len(om_open.get(a, [])), "sweep_sold_6m": len(sold),
          "sweep_sale_to_ask": round(st.median(f["sale_to_ask"] for f in sold), 3) if sold else None,
          "sweep_days": st.median(f["days_on_market"] for f in sold if f.get("days_on_market") is not None) if any(f.get("days_on_market") is not None for f in sold) else None,
-         "sweep_open": len(sw["open"]),
-         "months_supply": round(len(sw["open"]) / (len(sold) / 6), 1) if sold else None}
+         "sweep_open": len(sw["open"]), "sweep_active": sw_active,
+         "months_supply": round(sw_active / (len(sold) / 6), 1) if sold else None}
     r["verdict"] = verdict(r)
     rows.append(r)
 
@@ -220,3 +201,57 @@ with open(OUT / "areas.csv", "w", newline="") as f:
     w.writeheader()
     w.writerows(rows)
 print(json.dumps(meta))
+
+
+# ---------------------------------------------------------------- outlines for the CRM's Area map
+def outlines(keys):
+    """Milwaukee: the city's own neighborhood map. South Bend: the association areas, overlaps given to the one the model
+    uses; areas without a published outline (assessor areas, townships, towns) get the ground their own houses cover."""
+    import math, tempfile
+    from shapely import make_valid, set_precision
+    from shapely.geometry import MultiPoint, MultiPolygon, Polygon, mapping
+    from shapely.ops import transform, unary_union
+    lat0 = st.median(xy[0] for xy in C.XY.values())
+    kx, ky = 111320 * math.cos(math.radians(lat0)), 110574  # meters per degree
+    known = {}
+    if market.KEY == "milwaukee":
+        import county_milwaukee as CM
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, _, rings in CM.neighborhoods(Path(tmp)):
+                g = None
+                for r in rings:  # even-odd, the rule that placed the houses
+                    q = make_valid(Polygon(r))
+                    g = q if g is None else g.symmetric_difference(q)
+                known[name] = unary_union([known[name], g]) if name in known else g
+    else:
+        taken = None
+        for name, _, polys in AL.sb_hoods():
+            g = make_valid(MultiPolygon([(p[0], p[1:]) for p in polys]))
+            g = g if taken is None else g.difference(taken)
+            taken = g if taken is None else unary_union([taken, g])
+            known[f"South Bend: {name}"] = g
+    pts = defaultdict(list)
+    for pid, a in AREA.items():
+        if a in keys and a not in known and pid in C.XY:
+            pts[a].append(C.XY[pid])
+    drawn = unary_union(list(known.values()))
+    feats = []
+    for a in sorted(keys):
+        g, src = known.get(a), "map"
+        if g is None and pts.get(a):
+            r = 90 if a.startswith("South Bend:") else 350
+            g = MultiPoint([(x * kx, y * ky) for y, x in pts[a]]).buffer(r, 4).buffer(-r / 2, 4)
+            g, src = transform(lambda x, y: (x / kx, y / ky), g).difference(drawn), "houses"
+        if g is None or g.is_empty:
+            print("no outline:", a)
+            continue
+        g = make_valid(set_precision(g.simplify(0.00006 if src == "map" else 0.0004), 0.00001))
+        parts = [p for p in getattr(g, "geoms", [g]) if p.geom_type in ("Polygon", "MultiPolygon")]
+        m = json.loads(json.dumps(mapping(unary_union(parts))), parse_float=lambda v: round(float(v), 5))
+        feats.append({"type": "Feature", "properties": {"area_key": a, "label": a.replace("South Bend: ", ""), "source": src}, "geometry": m})
+    json.dump({"type": "FeatureCollection", "features": feats}, open(OUT / "outlines.geojson", "w"), separators=(",", ":"))
+    print(f"{len(feats)} outlines for {len(keys)} areas")
+
+
+if "--outlines" in sys.argv:
+    outlines({r["area"] for r in rows})

@@ -368,7 +368,7 @@ def schools_wi():
     files = {"2025-26": ("https://dpi.wi.gov/media/56550/download?inline", "https://dpi.wi.gov/media/56551/download?inline")}
     for y in ("2024-25", "2023-24"):
         files[y] = tuple(f"https://dpi.wi.gov/sites/default/files/imce/accountability/xlsx/{y}_{k}_reportcard_data.xlsx" for k in ("school", "district"))
-    out, got = {}, []
+    out, got, state = {}, [], {}
     for year, urls in files.items():
         for kind, u in zip(("school", "district"), urls):
             try:
@@ -380,10 +380,17 @@ def schools_wi():
                 keep = [r for r in data if (cc and "milwaukee" in str(r.get(cc) or "").lower()) or (dn and "milwaukee" in str(r.get(dn) or "").lower())]
                 out.setdefault(year, {})[kind] = {"header": head, "rows": [{k: v for k, v in r.items() if not OWNERISH.search(k)} for r in keep]}
                 got.append(f"{year} {kind}: {len(keep)} of {len(data)}")
+                if kind == "district":  # every district in the state, for ranking within Wisconsin (school_scores_cities.py)
+                    state[year] = [{"name": r.get("District Name"), "code": r.get("District Code"), "type": r.get("Agency Type"),
+                                    "score": r.get("Overall Accountability Score")} for r in data]
             except Exception as e:  # noqa: BLE001
                 log(f"::warning::WI report card {year} {kind}: {e}")
     if out:
         json.dump(out, open(cat.dir / "schools_report_cards.json", "w"), default=str, indent=0)
+        if len(state) == len(files):
+            json.dump(state, open(cat.dir / "schools_statewide.json", "w"), default=str, indent=0)
+        else:
+            log(f"::warning::WI statewide districts read for {sorted(state)} only; last copy kept")
         cat.ok("schools", source="Wisconsin DPI school report cards (overall score 0-100 and rating)", url="https://apps6.dpi.wi.gov/reportcards/HistoricalReports",
                rows=sum(len(k["rows"]) for y in out.values() for k in y.values()), latest=max(out),
                coverage="; ".join(got), file="schools_report_cards.json",
@@ -391,6 +398,39 @@ def schools_wi():
                     "Pennsylvania's or Indiana's test results without a common scale.")
     else:
         cat.fail("schools", "no report card file could be read", files["2025-26"][0])
+
+
+def in_corporations(blob):
+    """Every Indiana corporation's all-grades ILEARN result: {id: {name, ela_tested, ela_proficient, math_tested, ...}}.
+    The sheets repeat the same columns per grade; the last block is all grades together, which is checked here."""
+    import openpyxl
+    wb = openpyxl.load_workbook(io.BytesIO(blob), read_only=True, data_only=True)
+    out = {}
+    for subj in ("ELA", "Math"):
+        head, ok, off = None, 0, 0
+        for r in wb[subj].iter_rows(values_only=True):
+            cells = [re.sub(r"\s+", " ", str(c)).strip() if c is not None else "" for c in r]
+            if head is None:
+                if any(re.fullmatch(r"corp(oration)? id", c, re.I) for c in cells):
+                    head = cells
+                    ic = next(i for i, c in enumerate(cells) if re.fullmatch(r"corp(oration)? id", c, re.I))
+                    nc = next(i for i, c in enumerate(cells) if re.fullmatch(r"corp(oration)? name", c, re.I))
+                    tested = [i for i, c in enumerate(cells) if re.search(r"total tested$", c, re.I)]
+                    prof = [i for i, c in enumerate(cells) if re.search(r"total proficient$", c, re.I)]
+                    log(f"  IN corporations {subj}: {len(tested)} grade blocks, header {cells[:12]}")
+                continue
+            n, k, cid = r[tested[-1]], r[prof[-1]], str(r[ic] or "").split(".")[0].strip()
+            if not cid or not isinstance(n, (int, float)) or not isinstance(k, (int, float)):
+                continue  # blank or suppressed (few students)
+            grades = [r[i] for i in tested[:-1]]
+            if all(isinstance(g, (int, float)) for g in grades):
+                ok, off = ok + (sum(grades) == n), off + (sum(grades) != n)
+            d = out.setdefault(cid.zfill(4), {"name": str(r[nc]).strip()})
+            d[f"{subj.lower()}_tested"], d[f"{subj.lower()}_proficient"] = n, k
+        log(f"  IN corporations {subj}: last block equals the sum of the grades on {ok} rows, differs on {off}")
+        if head is None or ok < 100 or off > 0.02 * ok:
+            raise RuntimeError(f"corporation sheet {subj} not understood")
+    return out
 
 
 def schools_in():
@@ -433,11 +473,18 @@ def schools_in():
                 if cc and ic and "joseph" in str(r.get(cc) or "").lower():
                     corps.add(str(r.get(ic)).split(".")[0].zfill(4))
     log(f"  St. Joseph County corporations: {sorted(corps)}")
+    if "ilearn_corp" in blobs:  # every corporation in the state, for ranking within Indiana (school_scores_cities.py)
+        try:
+            st = in_corporations(blobs["ilearn_corp"])
+            json.dump({"year": 2026, "corporations": st}, open(cat.dir / "schools_statewide.json", "w"), indent=0)
+            log(f"  IN statewide: {len(st)} corporations")
+        except Exception as e:  # noqa: BLE001
+            log(f"::warning::IN statewide corporations: {e}; last copy kept")
     out, got = {}, []
     for k in ("ilearn_school", "ilearn_corp", "iread"):
         if k not in blobs:
             continue
-        for name, (head, data) in xlsx_rows(blobs[k], header_hint="corp").items():
+        for name, (head, data) in xlsx_rows(blobs[k], header_hint="corp" if k == "iread" else "corp id").items():
             ic = next((h for h in head if re.search(r"corp.*(id|number|no)", h, re.I)), None)
             keep = [r for r in data if ic and str(r.get(ic)).split(".")[0].zfill(4) in corps] if corps else []
             out.setdefault(k, {})[name] = {"header": head, "rows": keep}
