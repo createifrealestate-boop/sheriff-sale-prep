@@ -8,6 +8,8 @@ State (state/onmarket/):
                     gone listings get sold_* from the county's sales (sold_match); broker_* come from broker.json
   rents.json        Rent Zestimates by zpid
   broker.json       Coldwell Banker listing history by zpid (scripts/broker_cb.py, run right after this script)
+  photo_condition.json  condition read from the listing photos by zpid (other cities only, written in a Claude session);
+                    used for the rehab level when the county record has no condition
   rent_todo.json    listings worth a Rent Zestimate (read by the next Claude run)
   crm.json          payload for the CRM's On-Market page (scripts/push_onmarket.py)
   alert_email.json  alert email (only when something new reaches the threshold)
@@ -42,6 +44,10 @@ HUD = json.load(open(ST / "hud_safmr.json")) if (ST / "hud_safmr.json").exists()
 
 def load(p, default):
     return json.load(open(p)) if Path(p).exists() else default
+
+
+# Never read for Pittsburgh: its levels rest on the county's own ratings.
+PHOTO_COND = {} if market.DEFAULT else load(ST / "photo_condition.json", {})
 
 
 def dom_today(r):
@@ -262,7 +268,8 @@ def score_listing(r, C, rents, offer_pct=None):
     costs = buy_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
                                   p["last_sale"], p["last_price"], TODAY,
-                                  price_signal=not (r.get("words_from_email") and r.get("listing_words")))
+                                  price_signal=not (r.get("words_from_email") and r.get("listing_words")),
+                                  photo_cond=(PHOTO_COND.get(r["zpid"]) or {}).get("condition"))
     out.update({"rehab_level": lvl, "rehab_level_why": lvl_why})
     uw = underwrite(offer, arv, sqft, rent, p["fmv"], None, tax, tax_note, costs=costs, level=lvl)
     W = DM["scores"]["total_weights"]
