@@ -5231,7 +5231,7 @@
 "zillow_price": 104900
 },
 "11279659": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 75500
@@ -7421,7 +7421,7 @@
 "zillow_price": 125000
 },
 "11291764": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -16927,7 +16927,7 @@
 "zillow_price": 68000
 },
 "11317031": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -24097,7 +24097,7 @@
 "zillow_price": 176000
 },
 "11352970": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -52985,9 +52985,66 @@
 "zillow_price": 60000
 },
 "11459366": {
-"checked": "2026-12-10",
-"note": "not found on Coldwell Banker",
-"url": null,
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-11",
+"description": "Welcome to this beautifully renovated home, where modern elegance meets comfort and convenience! Thoughtfully updated throughout, this inviting property features a new electric fireplace, updated kitchen with brand-new appliances, including a refrigerator, microwave, gas range oven, and a stylish kitchen island. Major upgrades include a new HVAC system, water heater, doors, windows, and two fully renovated bathrooms. Fresh contemporary paint enhances the home's warm and welcoming appeal. Originally a two-bedroom home, the property now offers additional versatile space with an extra room in the basement. The upper level features two spacious bedrooms with generous closets, plus a bonus room ideal for a home office, study, or remote workspace. Enjoy relaxing on the charming front veranda or entertaining on the rear patio. A large private storage building at the rear provides excellent additional storage space. Commuting is a breeze with a bus stop conveniently located right at your doorstep. This move-in-ready home offers modern updates, flexible living space, and everyday convenience. A wonderful opportunity to make this beautifully refreshed property your new home!",
+"history": [
+{
+"date": "2026-07-23",
+"event": "Sold",
+"price": 26000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 140000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2026-07-23",
+"last_sale_price": 26000.0,
+"list_date": "2026-12-11",
+"list_price": 140000,
+"mls": "1783995",
+"original_price": 140000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1783995/530417b8F4074f6/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/fac848ea8f64475/full.webp",
+"https://m.cbhomes.com/p/716/1783995/6CE51A3C43e94B1/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/dA7fec294Bd3490/full.webp",
+"https://m.cbhomes.com/p/716/1783995/fA93d103D0dF45F/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/962FEEcD5E134Dd/full.webp",
+"https://m.cbhomes.com/p/716/1783995/0326c50435e9444/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/E4C65D5023AA4B6/full.webp",
+"https://m.cbhomes.com/p/716/1783995/7E2602B8b66a4bf/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/259105A421dB492/full.webp",
+"https://m.cbhomes.com/p/716/1783995/Dd6488673846455/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/F83E4a4Dbe284f6/full.webp",
+"https://m.cbhomes.com/p/716/1783995/9b6bc3093eD141B/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/d4cD26D5FE5F473/full.webp",
+"https://m.cbhomes.com/p/716/1783995/c73CFD8a60f04DC/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/C40aFde02d0E4e4/full.webp",
+"https://m.cbhomes.com/p/716/1783995/157e8d3B9Ec240c/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/37477dd03f5D4ec/full.webp",
+"https://m.cbhomes.com/p/716/1783995/48a2c558aB2E4Cd/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/A0D2f5206Fd940B/full.webp",
+"https://m.cbhomes.com/p/716/1783995/3b0C7fd7a4a84b5/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/Ed6Eeeb32B394C9/full.webp",
+"https://m.cbhomes.com/p/716/1783995/85417eE6F1b546e/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/b720dC5C4b4647a/full.webp",
+"https://m.cbhomes.com/p/716/1783995/d2c6Ad5Cde09449/full.webp"
+],
+"photos": 25,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/duquesne/305-s-4th-st/pid_75074087/",
 "zillow_price": 140000
 },
 "11459488": {
@@ -77470,7 +77527,7 @@
 "zillow_price": 109900
 },
 "11537294": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -85998,7 +86055,7 @@
 "zillow_price": 199995
 },
 "11567540": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 169000
@@ -94360,7 +94417,7 @@
 "zillow_price": 159900
 },
 "11602016": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-05",
@@ -103400,10 +103457,53 @@
 "zillow_price": 149900
 },
 "11647846": {
-"checked": "2026-12-10",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 62000
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-09-30",
+"description": "Bring your vision and explore the possibilities at 2255 Almont Street! This character-filled Pittsburgh home offers an opportunity for investors, renovators, or owner-occupants ready to take on a project and make a home their own. Inside, two decorative fireplaces provide distinctive architectural character, while a convenient main-floor half bath adds everyday functionality. The basement offers plenty of storage space for tools, materials, and household essentials. Outside, the detached two-car garage is a standout feature, providing valuable off-street parking and additional utility space. A metal roof adds another notable feature to the property. Conveniently located in Pittsburgh's Carrick neighborhood, the home offers access to public transportation, nearby shopping and everyday conveniences, and connections to surrounding neighborhoods and the greater Pittsburgh area. Whether you're looking for your next renovation project, an investment opportunity, or a home you can transform to suit your own style, 2255 Almont Street offers a chance to bring new life to an existing property. Bring your ideas, plan your improvements, and discover what you could create!",
+"history": [
+{
+"date": "2026-09-30",
+"event": "Listed",
+"price": 62000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-16",
+"event": "Price Reduced",
+"price": 55000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-09-30",
+"list_price": 55000,
+"mls": "1776539",
+"original_price": 62000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1776539/F12757Fb65CE4E4/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/04f61922BD8D48c/full.webp",
+"https://m.cbhomes.com/p/716/1776539/4E629d93fdDe4Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/673cdF677F4340B/full.webp",
+"https://m.cbhomes.com/p/716/1776539/F2CF5107a4554Bd/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/972BBCd7b371432/full.webp",
+"https://m.cbhomes.com/p/716/1776539/0eA27100cbe242b/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/AA515F4305f4496/full.webp",
+"https://m.cbhomes.com/p/716/1776539/95fB5FA507f04f0/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/A64a6F5B325c4B8/full.webp",
+"https://m.cbhomes.com/p/716/1776539/3F21C4D02E044a6/full.webp"
+],
+"photos": 11,
+"price_cuts": 1,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2255-almont-st/pid_74008868/",
+"zillow_price": 55000
 },
 "11647901": {
 "checked": "2026-12-02",
