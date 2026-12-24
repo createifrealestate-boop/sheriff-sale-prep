@@ -97,5 +97,5 @@ jobs:
           git add -A state/onmarket state/area_flip_rates.json
           if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
           git commit -q -m "On-Market update $(date -u +%FT%H%MZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5 + RANDOM % 10)); done
           echo "::error::could not push the On-Market state"; exit 1

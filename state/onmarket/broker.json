@@ -1186,11 +1186,12 @@
 "zillow_price": 159900
 },
 "11254993": {
-"checked": "2026-12-04",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-03",
-"description": "Beautifully renovated and move-in ready, this charming 3-bedroom, 1.5-bath home in Scott Township combines stylish updates with a versatile and functional floor plan! The inviting main level features an open living and dining room combination and a beautifully updated kitchen complete with brand-new stainless steel appliances, abundant cabinetry, and generous counter space. A main-level bedroom, full bathroom, and conveniently located laundry room offer added convenience. An additional multipurpose room with a large closet provides the perfect space for a den, home office, or oversized mudroom. Upstairs, you'll find two bedrooms showcasing beautiful hardwood floors and a half bath. One of the bedrooms boasts an adjoining bonus space, ideal for creating a private retreat, dressing area, study space, or cozy reading nook. Outside, enjoy a low-maintenance yard and off-street parking for two vehicles, with the potential for a third. Ideally located just minutes from I-79, shopping, dining, and all the conveniences of Scott Township, Carnegie, and Heidelberg. With its fresh interior updates, flexible living spaces, and convenient location, this home is a must-see!",
+"description": "Beautifully renovated and move-in ready, this charming 3-bedroom, 1.5-bath home in Scott Township combines stylish updates with a versatile and functional floor plan! The inviting main level features an open living and dining room combination and a beautifully updated kitchen complete with brand-new stainless steel appliances, abundant cabinetry, and generous counter space. A main-level bedroom, full bathroom, and conveniently located laundry room offer added convenience. An additional multipurpose room with a large closet provides the perfect space for a den, home office, or oversized mudroom. Upstairs, you'll find two bedrooms showcasing beautiful refinished wooden floors and a half bath. One of the bedrooms boasts an adjoining bonus space, ideal for creating a private retreat, dressing area, study space, or cozy reading nook. Outside, enjoy a low-maintenance yard and off-street parking for two vehicles, with the potential for a third. Ideally located just minutes from I-79, shopping, dining, and all the conveniences of Scott Township, Carnegie, and Heidelberg. With its fresh interior updates, flexible living spaces, and convenient location, this home is a must-see!",
 "history": [
 {
 "date": "2026-12-03",
@@ -1206,38 +1207,40 @@
 "mls": "1785324",
 "original_price": 175000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785324/8a48BCABF9b3463/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/dd496400040840C/full.webp",
-"https://m.cbhomes.com/p/716/1785324/23Eb3548a4954f4/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/442B659a508045d/full.webp",
-"https://m.cbhomes.com/p/716/1785324/a778BFF85c724E9/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/8F715ce4Ab3c4C5/full.webp",
-"https://m.cbhomes.com/p/716/1785324/cEd42EDc514b4a6/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/637B3954448A4DF/full.webp",
-"https://m.cbhomes.com/p/716/1785324/2450070600B749e/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/f70805f41e5042D/full.webp",
-"https://m.cbhomes.com/p/716/1785324/4E1734db859b467/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/54E8988a24b04F1/full.webp",
-"https://m.cbhomes.com/p/716/1785324/6F9b2beED74e439/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/e26955b95Ac64EF/full.webp",
-"https://m.cbhomes.com/p/716/1785324/9e53869f513340f/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/2BAEBd59070e46c/full.webp",
-"https://m.cbhomes.com/p/716/1785324/33562E084d6e4FF/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/A28AAef210044b2/full.webp",
-"https://m.cbhomes.com/p/716/1785324/C8e6d4fF6099489/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/2eAC6012452f4CC/full.webp",
-"https://m.cbhomes.com/p/716/1785324/55b580985F56479/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/34204950e29b4Ce/full.webp",
-"https://m.cbhomes.com/p/716/1785324/B3507d992f16430/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/93Af89452bc3486/full.webp",
-"https://m.cbhomes.com/p/716/1785324/F5704FCb20e54b4/full.webp",
-"https://m1.cbhomes.com/p/716/1785324/dFd05c2570Bb436/full.webp",
-"https://m.cbhomes.com/p/716/1785324/590ffA42d5594b3/full.webp"
+"https://m1.cbhomes.com/p/716/1785324/9e2Fa2D1038444e/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/3cC8B00992Ef4e8/full.webp",
+"https://m.cbhomes.com/p/716/1785324/c5f3B0e2205F420/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/5032Cb3e47F0485/full.webp",
+"https://m.cbhomes.com/p/716/1785324/2fcCF3fE82b246f/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/DB9bb763c77A4A5/full.webp",
+"https://m.cbhomes.com/p/716/1785324/5f816Fbb507a441/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/8722AeEd38b241a/full.webp",
+"https://m.cbhomes.com/p/716/1785324/16b5B6517075495/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/7113FB4c2dCf4f1/full.webp",
+"https://m.cbhomes.com/p/716/1785324/989056E59ae54E6/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/8C146f8ff46A479/full.webp",
+"https://m.cbhomes.com/p/716/1785324/8775c4602Af641B/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/1985AF7235b84f7/full.webp",
+"https://m.cbhomes.com/p/716/1785324/81681Ba7F79A486/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/993f8add6C244BF/full.webp",
+"https://m.cbhomes.com/p/716/1785324/94FEbB3703A4404/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/B6b39A2DE0db4DD/full.webp",
+"https://m.cbhomes.com/p/716/1785324/142c2be299c14eF/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/Eb9aC0c3045b466/full.webp",
+"https://m.cbhomes.com/p/716/1785324/2aab4A70f220445/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/41B4aD981a6244d/full.webp",
+"https://m.cbhomes.com/p/716/1785324/28627E4dB30c411/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/096d0513c034404/full.webp",
+"https://m.cbhomes.com/p/716/1785324/26BF7B33b22E472/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/E0bF0655B8E8405/full.webp",
+"https://m.cbhomes.com/p/716/1785324/F781eeb1f3C14f0/full.webp",
+"https://m1.cbhomes.com/p/716/1785324/da5ccba519fD4E2/full.webp",
+"https://m.cbhomes.com/p/716/1785324/b17900fd7554409/full.webp"
 ],
-"photos": 27,
+"photos": 29,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -2027,7 +2030,8 @@
 "zillow_price": 99900
 },
 "11259299": {
-"checked": "2026-12-18",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-17",
@@ -2047,43 +2051,43 @@
 "mls": "1785841",
 "original_price": 192900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785841/430459E3abA04cc/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/e903F7314B654ab/full.webp",
-"https://m.cbhomes.com/p/716/1785841/9837d8dd591143c/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/5F83177B9Cc8430/full.webp",
-"https://m.cbhomes.com/p/716/1785841/2Db9884485B64c4/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/333bC7ea12B9474/full.webp",
-"https://m.cbhomes.com/p/716/1785841/4aDd5d94CbFe484/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/4df675a53142413/full.webp",
-"https://m.cbhomes.com/p/716/1785841/77a0d3f3266748b/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/CbAE02aa05254C3/full.webp",
-"https://m.cbhomes.com/p/716/1785841/C22849fdA5F349B/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/05360582D0E2449/full.webp",
-"https://m.cbhomes.com/p/716/1785841/175524b3eCdf407/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/E639701aEA1e436/full.webp",
-"https://m.cbhomes.com/p/716/1785841/A654d872EB00419/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/80Fc5f04950E4Db/full.webp",
-"https://m.cbhomes.com/p/716/1785841/F882522BDDbC4D1/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/4b9615d0530f4Ca/full.webp",
-"https://m.cbhomes.com/p/716/1785841/b41362c87960489/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/C63eBadA03ad40D/full.webp",
-"https://m.cbhomes.com/p/716/1785841/3e9CE3980f8a4a7/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/c504b3bE3975432/full.webp",
-"https://m.cbhomes.com/p/716/1785841/4fc29252084044a/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/2ed87f2121184AF/full.webp",
-"https://m.cbhomes.com/p/716/1785841/C7dBaf6E318b4E9/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/E047d8b4Ff5142c/full.webp",
-"https://m.cbhomes.com/p/716/1785841/fF06E07A00324b6/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/6D8D174286B7434/full.webp",
-"https://m.cbhomes.com/p/716/1785841/59afB176D01b469/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/f8F082a1Ff34420/full.webp",
-"https://m.cbhomes.com/p/716/1785841/64838fe0df6f43b/full.webp",
-"https://m1.cbhomes.com/p/716/1785841/A7908cA8eBA1412/full.webp"
+"https://m1.cbhomes.com/p/716/1785841/Ff10Fbcd20204Af/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/F20C25891ffC4ad/full.webp",
+"https://m.cbhomes.com/p/716/1785841/DE97e4aF3d9e403/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/9d8794D7AACd4f3/full.webp",
+"https://m.cbhomes.com/p/716/1785841/7227FC6A49384B9/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/80a77a356D5b47e/full.webp",
+"https://m.cbhomes.com/p/716/1785841/7267b3aA313a494/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/8f40403B76284aa/full.webp",
+"https://m.cbhomes.com/p/716/1785841/1F3C26bA5528413/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/573d47AA9a7F416/full.webp",
+"https://m.cbhomes.com/p/716/1785841/7856d4B977cB4e9/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/D5056B60b72c480/full.webp",
+"https://m.cbhomes.com/p/716/1785841/f0E8Dee96e8B41d/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/748b88A2Cc7e47b/full.webp",
+"https://m.cbhomes.com/p/716/1785841/f6C75BC0C89E4f7/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/9Da190CEF371442/full.webp",
+"https://m.cbhomes.com/p/716/1785841/a6e2e202AbF1452/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/f22654c402C5453/full.webp",
+"https://m.cbhomes.com/p/716/1785841/B1c132cAb4154Bb/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/D9D84802B43D41a/full.webp",
+"https://m.cbhomes.com/p/716/1785841/7E0d3fb046bf442/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/A4448646dCC54b8/full.webp",
+"https://m.cbhomes.com/p/716/1785841/258Ee9FD8566478/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/BcCae6eC7D41424/full.webp",
+"https://m.cbhomes.com/p/716/1785841/47Bc9227061E472/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/0604A80c69f14f4/full.webp",
+"https://m.cbhomes.com/p/716/1785841/d8FDcD0C1AE4455/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/0f5E16A4686D49f/full.webp",
+"https://m.cbhomes.com/p/716/1785841/188fF847bc3c404/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/570E7731D13d4FE/full.webp",
+"https://m.cbhomes.com/p/716/1785841/3239aBb2f64A413/full.webp",
+"https://m1.cbhomes.com/p/716/1785841/19B444fc63094aD/full.webp"
 ],
 "photos": 32,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -2582,7 +2586,8 @@
 "zillow_price": 64500
 },
 "11265436": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-22",
@@ -2658,10 +2663,10 @@
 "photos": 40,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/mckees-rocks/141-davis-ave/pid_74407214/",
 "zillow_price": 139900
 },
@@ -5231,7 +5236,7 @@
 "zillow_price": 104900
 },
 "11279659": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 75500
@@ -6060,7 +6065,8 @@
 "zillow_price": 59900
 },
 "11282299": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-11",
@@ -6128,10 +6134,10 @@
 "photos": 26,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/112-black-hills-rd/pid_74709349/",
 "zillow_price": 195000
 },
@@ -7421,7 +7427,7 @@
 "zillow_price": 125000
 },
 "11291764": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -9486,11 +9492,11 @@
 "zillow_price": 175000
 },
 "11295815": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-11",
-"description": "Completely renovated, income-producing, and truly move-in ready! This beautifully updated 2-bedroom, 1-bath home offers modern finishes, strong rental income, and low owner-paid utilities. Inside, you'll find brand-new flooring, fresh paint throughout, a fully updated kitchen with brand-new stainless steel appliances, and a renovated bathroom.  Living room flows into the eat-in kitchen, with plenty of room to add an island if desired. Rear deck off of the kitchen making entertaining a breeze plus a flat backyard. Major improvements include a new roof, new windows, new water heater, central A/C, basement laundry hookup, and newly installed off-street parking pad. New exterior electrical service line. Owner just replaced interior sewer line and drain...talk about peace of mind!  The property is currently tenant-occupied at $1,500/month, however tenant is in process of moving out as of 11/18. Property Will BE DELIVERED VACANT by closing. The landlord is responsible for sewer and trash only, making this an attractive option for a new investor or someone looking to expand an existing rental portfolio with an already stabilized property. Conveniently located near The Waterfront, shopping, restaurants, parks, and 5 min drive to Steel Valley high school / 15 min walk. Whether you're looking for a turnkey investment or a low-maintenance addition to your portfolio, much of the heavy lifting has already been done.",
+"description": "Completely renovated, income-producing, and truly move-in ready! This beautifully updated 2-bedroom, 1-bath home offers modern finishes, strong rental income, and low owner-paid utilities. Inside, you'll find brand-new flooring, fresh paint throughout, a fully updated kitchen with brand-new stainless steel appliances, and a renovated bathroom.  Living room flows into the eat-in kitchen, with plenty of room to add an island if desired. Rear deck off of the kitchen making entertaining a breeze plus a flat backyard. Major improvements include a new roof, new windows, new water heater, central A/C, basement laundry hookup, and newly installed off-street parking pad. New exterior electrical service line. Owner just replaced interior sewer line and drain...talk about peace of mind! ***  Now vacant!! *** The property was just tenant-occupied at $1,500/month. The landlord was responsible for sewer and trash only, making this an attractive option for a new investor or someone looking to expand an existing rental portfolio with an already stabilized property. Conveniently located near The Waterfront, shopping, restaurants, parks, and 5 min drive to Steel Valley high school / 15 min walk. Whether you're looking for a turnkey home, or a low-maintenance addition to your investment property portfolio, much of the heavy lifting has already been done.",
 "history": [
 {
 "date": "2024-03-11",
@@ -9509,12 +9515,18 @@
 "event": "Price Reduced",
 "price": 131000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 121000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2024-03-11",
 "last_sale_price": 35000.0,
 "list_date": "2026-08-11",
-"list_price": 131000,
+"list_price": 121000,
 "mls": "1768922",
 "original_price": 135999.0,
 "photo_urls": [
@@ -9548,17 +9560,18 @@
 "https://m1.cbhomes.com/p/716/1768922/2D6F3EEd90A8404/full.webp"
 ],
 "photos": 28,
-"price_cuts": 1,
+"price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/munhall/3907-mcwhinney-st/pid_73001580/",
-"zillow_price": 131000
+"zillow_price": 121000
 },
 "11296148": {
-"checked": "2026-12-03",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -9584,48 +9597,48 @@
 "mls": "1785072",
 "original_price": 199900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785072/56e6330acd864BD/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/Aac2956dfc14468/full.webp",
-"https://m.cbhomes.com/p/716/1785072/9E4441A7db8E4F3/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/678F3a24Cc5448c/full.webp",
-"https://m.cbhomes.com/p/716/1785072/F54d8621b2dB499/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/A0EB4047EeFF484/full.webp",
-"https://m.cbhomes.com/p/716/1785072/d4C5DBB26f6b486/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/ab34e1D4D321444/full.webp",
-"https://m.cbhomes.com/p/716/1785072/76200bBd7b7e49e/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/DfAAfC2747114f8/full.webp",
-"https://m.cbhomes.com/p/716/1785072/4e57eA124D5247a/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/5f5C8ABA1807416/full.webp",
-"https://m.cbhomes.com/p/716/1785072/DAAaBEF296b24BD/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/47d6F026C0A3447/full.webp",
-"https://m.cbhomes.com/p/716/1785072/B55462f4BEAF43a/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/9B6D19eC4405465/full.webp",
-"https://m.cbhomes.com/p/716/1785072/6AF69D6564094f7/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/ADe672ee9146485/full.webp",
-"https://m.cbhomes.com/p/716/1785072/5dcE1F56B38640D/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/168779B630554a9/full.webp",
-"https://m.cbhomes.com/p/716/1785072/986F72D7551647A/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/De240790a7Ee47e/full.webp",
-"https://m.cbhomes.com/p/716/1785072/EE10f76218524cb/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/392CEe962e084b9/full.webp",
-"https://m.cbhomes.com/p/716/1785072/D686680300894cC/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/340bD44A283c43A/full.webp",
-"https://m.cbhomes.com/p/716/1785072/Cd7AF33B101842F/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/6106f64ed516461/full.webp",
-"https://m.cbhomes.com/p/716/1785072/cd050Ef38FCe4e6/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/aCADa2a79Ca5413/full.webp",
-"https://m.cbhomes.com/p/716/1785072/9e2494690e144e6/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/2ef79D296DfD42C/full.webp",
-"https://m.cbhomes.com/p/716/1785072/eD6A57dD0741436/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/9342C703fA834c8/full.webp",
-"https://m.cbhomes.com/p/716/1785072/D44E36bbc9164bc/full.webp",
-"https://m1.cbhomes.com/p/716/1785072/b61101edAB7B471/full.webp",
+"https://m.cbhomes.com/p/716/1785072/C9Ef02A1b518478/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/245040589cd7462/full.webp",
+"https://m.cbhomes.com/p/716/1785072/746278B79839483/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/2940C31FDD38410/full.webp",
+"https://m.cbhomes.com/p/716/1785072/A681eFC2a60D412/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/49475A9dBfdD4C7/full.webp",
+"https://m.cbhomes.com/p/716/1785072/a469D242f9364fe/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/D3d1fE07FA7e40A/full.webp",
+"https://m.cbhomes.com/p/716/1785072/58F4D00A619D43e/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/EF91aDCA750E46b/full.webp",
+"https://m.cbhomes.com/p/716/1785072/6E3A612BB2d0449/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/F746B8F1c5b341c/full.webp",
+"https://m.cbhomes.com/p/716/1785072/3f9370E93328424/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/c19a6502D83249B/full.webp",
+"https://m.cbhomes.com/p/716/1785072/4493e600f4Ac4d3/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/e919ef34569E4Ef/full.webp",
+"https://m.cbhomes.com/p/716/1785072/507eFa316B3C4CC/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/0c78449F4EA6476/full.webp",
+"https://m.cbhomes.com/p/716/1785072/510FF9CbB256431/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/91c874B9f4fA4cD/full.webp",
+"https://m.cbhomes.com/p/716/1785072/2676c70Db2b04Af/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/AFDE799fDce1427/full.webp",
+"https://m.cbhomes.com/p/716/1785072/4b072C1dcfFD473/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/65979024A01e4F8/full.webp",
+"https://m.cbhomes.com/p/716/1785072/BECA8FA4BdF345d/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/51Fc2c5B5b65474/full.webp",
+"https://m.cbhomes.com/p/716/1785072/97C8d9bb7CEb4c6/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/644b5b63acbc404/full.webp",
+"https://m.cbhomes.com/p/716/1785072/736b758Fc4e146c/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/aE06a53EEd16488/full.webp",
+"https://m.cbhomes.com/p/716/1785072/e778BF7E77d4417/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/D3c33bBbf023470/full.webp",
+"https://m.cbhomes.com/p/716/1785072/62586d2fA4e94b5/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/0842D76161114c0/full.webp",
+"https://m.cbhomes.com/p/716/1785072/C9e6032E034a4b8/full.webp",
+"https://m1.cbhomes.com/p/716/1785072/b878f6eB6E244Ee/full.webp",
 "https://m.cbhomes.com/p/716/1785072/36A6fa4E4e41402/full.webp"
 ],
 "photos": 37,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -11153,7 +11166,8 @@
 "zillow_price": 125000
 },
 "11302759": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-29",
@@ -11201,11 +11215,11 @@
 "photos": 12,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
-"url": "https://www.coldwellbankerhomes.com/pittsburgh/3344-vernon-ave/pid_73989722/",
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3344-vernon-ave/pid_73989722/",
 "zillow_price": 150000
 },
 "11302996": {
@@ -13428,7 +13442,8 @@
 "zillow_price": 100000
 },
 "11306198": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-13",
@@ -13496,10 +13511,10 @@
 "photos": 32,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/180-provost-rd/pid_71336449/",
 "zillow_price": 144000
 },
@@ -15723,7 +15738,8 @@
 "zillow_price": 39900
 },
 "11315098": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-25",
@@ -15769,10 +15785,10 @@
 "photos": 10,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/920-excelsior-st/pid_73250947/",
 "zillow_price": 95000
 },
@@ -16927,7 +16943,7 @@
 "zillow_price": 68000
 },
 "11317031": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -19142,6 +19158,54 @@
 "url": "https://www.coldwellbankerhomes.com/pittsburgh/4052-franklin-rd/pid_74256810/",
 "zillow_price": 100000
 },
+"11328043": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Welcome to 4051 Grizella... just minutes from Downtown Pittsburgh!! Large Living room space, hardwood floors, covered front porch, functional layout & plenty of kitchen cabinet space w/ fridge & stove.  Awesome backyard!!  Perfect starter home, or great investment property/strong rental.  Close to city, shopping, dining, hospitals, schools & public transit!",
+"history": [
+{
+"date": "2015-08-07",
+"event": "Sold",
+"price": 54000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 156900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2015-08-07",
+"last_sale_price": 54000.0,
+"list_date": "2026-12-23",
+"list_price": 156900,
+"mls": "1787022",
+"original_price": 156900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1787022/b73f85E888Df43D/full.webp",
+"https://m1.cbhomes.com/p/716/1787022/169b0f0b4B9F4f7/full.webp",
+"https://m.cbhomes.com/p/716/1787022/39fc7f0650764C1/full.webp",
+"https://m1.cbhomes.com/p/716/1787022/Fa6A2Ff591C945e/full.webp",
+"https://m.cbhomes.com/p/716/1787022/670bb86ec1a24e5/full.webp",
+"https://m1.cbhomes.com/p/716/1787022/F8f7b555c8c5412/full.webp",
+"https://m.cbhomes.com/p/716/1787022/82edCE47AfBE4d8/full.webp",
+"https://m1.cbhomes.com/p/716/1787022/20052C1c75fd45A/full.webp",
+"https://m.cbhomes.com/p/716/1787022/7E7146c8094C420/full.webp",
+"https://m1.cbhomes.com/p/716/1787022/1F6Ca19607C8472/full.webp"
+],
+"photos": 10,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/4051-grizella-st/pid_75190954/",
+"zillow_price": 156900
+},
 "11328250": {
 "checked": "2026-12-21",
 "detail": {
@@ -20358,7 +20422,8 @@
 "zillow_price": 104900
 },
 "11334121": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-04",
@@ -20378,22 +20443,22 @@
 "mls": "1785512",
 "original_price": 145000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785512/985e7308deD4464/full.webp",
-"https://m1.cbhomes.com/p/716/1785512/56C019ED89d1497/full.webp",
-"https://m.cbhomes.com/p/716/1785512/f87274c180e441b/full.webp",
-"https://m1.cbhomes.com/p/716/1785512/d1b620711ed64EF/full.webp",
-"https://m.cbhomes.com/p/716/1785512/0Eb89F98551b4A9/full.webp",
-"https://m1.cbhomes.com/p/716/1785512/D19fE0F9Ed1F444/full.webp",
-"https://m.cbhomes.com/p/716/1785512/06b3032F1a884d0/full.webp",
-"https://m1.cbhomes.com/p/716/1785512/B15bC0B18089414/full.webp",
-"https://m.cbhomes.com/p/716/1785512/7C73ee0c3905439/full.webp",
-"https://m1.cbhomes.com/p/716/1785512/63d226c8AFA24dD/full.webp",
-"https://m.cbhomes.com/p/716/1785512/cD58b3b7aF764DD/full.webp"
+"https://m.cbhomes.com/p/716/1785512/5Dcec0Dc6448466/full.webp",
+"https://m1.cbhomes.com/p/716/1785512/3E7Ab1DDf23F48b/full.webp",
+"https://m.cbhomes.com/p/716/1785512/Df4A139A0767442/full.webp",
+"https://m1.cbhomes.com/p/716/1785512/2Ce6B98bb71E431/full.webp",
+"https://m.cbhomes.com/p/716/1785512/5e9aD732c961491/full.webp",
+"https://m1.cbhomes.com/p/716/1785512/1D56E0AC115a4B0/full.webp",
+"https://m.cbhomes.com/p/716/1785512/AF28c433F3844c8/full.webp",
+"https://m1.cbhomes.com/p/716/1785512/7De95F60FBf5461/full.webp",
+"https://m.cbhomes.com/p/716/1785512/4d11E28B741048a/full.webp",
+"https://m1.cbhomes.com/p/716/1785512/847749a94D034d2/full.webp",
+"https://m.cbhomes.com/p/716/1785512/d1Ea8FCA5002491/full.webp"
 ],
 "photos": 11,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -20401,7 +20466,8 @@
 "zillow_price": 145000
 },
 "11334468": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-01",
@@ -20427,23 +20493,23 @@
 "mls": "1785088",
 "original_price": 135000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785088/1Ba8Da8637CB436/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/80DD6D231aB34b6/full.webp",
-"https://m.cbhomes.com/p/716/1785088/1f262BAD7135415/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/dae448444EF54DC/full.webp",
-"https://m.cbhomes.com/p/716/1785088/05EE7cEbE64E46a/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/53C85F3926b0441/full.webp",
-"https://m.cbhomes.com/p/716/1785088/fff937E273e74a7/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/cab1551D7e3549C/full.webp",
-"https://m.cbhomes.com/p/716/1785088/07497c8f16844f8/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/856CdbCC60244a5/full.webp",
-"https://m.cbhomes.com/p/716/1785088/324222F78974484/full.webp",
-"https://m1.cbhomes.com/p/716/1785088/E02e5F8D510342E/full.webp"
+"https://m.cbhomes.com/p/716/1785088/bfc3a25F3982431/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/eF8a656aAA3c40b/full.webp",
+"https://m.cbhomes.com/p/716/1785088/F8104D4c73ed40F/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/7CdE388a8d77459/full.webp",
+"https://m.cbhomes.com/p/716/1785088/047aC771e30f468/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/9d7Ac2C4465143b/full.webp",
+"https://m.cbhomes.com/p/716/1785088/9Abc87F6Da954d7/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/18E5867D1e41461/full.webp",
+"https://m.cbhomes.com/p/716/1785088/8eD7959DFf3f453/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/37e5ef958E734A4/full.webp",
+"https://m.cbhomes.com/p/716/1785088/BA8EA9fD52D242a/full.webp",
+"https://m1.cbhomes.com/p/716/1785088/d3B699a35bE34C8/full.webp"
 ],
 "photos": 12,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -20524,7 +20590,8 @@
 "zillow_price": 167500
 },
 "11334478": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-01",
@@ -20550,24 +20617,24 @@
 "mls": "1785107",
 "original_price": 135000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785107/17e102ED19fA4F8/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/BFF83E94e8574C6/full.webp",
-"https://m.cbhomes.com/p/716/1785107/8371Dc7afF8D492/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/9da0e6Ad21CE4D5/full.webp",
-"https://m.cbhomes.com/p/716/1785107/41CAA9580057464/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/eA283f8dACfA48E/full.webp",
-"https://m.cbhomes.com/p/716/1785107/421ECd30928446c/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/Ab1a593FCbFb410/full.webp",
-"https://m.cbhomes.com/p/716/1785107/96Ce0266618E43B/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/5EafF0C2B077422/full.webp",
-"https://m.cbhomes.com/p/716/1785107/7958E3418bd040a/full.webp",
-"https://m1.cbhomes.com/p/716/1785107/227069d44BB34d0/full.webp",
-"https://m.cbhomes.com/p/716/1785107/Aaa94d0823e1422/full.webp"
+"https://m1.cbhomes.com/p/716/1785107/F0cD34b37cf6418/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/A149FdbE1672460/full.webp",
+"https://m.cbhomes.com/p/716/1785107/4DC489dF2d3d475/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/40B458D5d1A442c/full.webp",
+"https://m.cbhomes.com/p/716/1785107/51Cf5E735c6449f/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/4a81490300D342C/full.webp",
+"https://m.cbhomes.com/p/716/1785107/38C3C2a993984ee/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/6C9d7AbE4f404CB/full.webp",
+"https://m.cbhomes.com/p/716/1785107/DE849493280c479/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/Bd25fF9CfFa6495/full.webp",
+"https://m.cbhomes.com/p/716/1785107/EED02E71446B45D/full.webp",
+"https://m1.cbhomes.com/p/716/1785107/65E7eB27876145C/full.webp",
+"https://m.cbhomes.com/p/716/1785107/c9Ffc491974e4FE/full.webp"
 ],
 "photos": 13,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -22152,7 +22219,7 @@
 "zillow_price": 139900
 },
 "11345752": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-17",
 "detail": {
 "back_on_market": false,
@@ -22224,7 +22291,7 @@
 },
 "note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/7313-florence/pid_74454957/",
-"zillow_price": 140000
+"zillow_price": 99900
 },
 "11345809": {
 "checked": "2026-12-02",
@@ -23675,7 +23742,8 @@
 "zillow_price": 147500
 },
 "11349770": {
-"checked": "2026-12-04",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-03",
@@ -23738,10 +23806,10 @@
 "photos": 33,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/munhall/129-bellwood-dr/pid_74987888/",
 "zillow_price": 199900
 },
@@ -24097,7 +24165,7 @@
 "zillow_price": 176000
 },
 "11352970": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -24240,7 +24308,8 @@
 "zillow_price": 169900
 },
 "11353084": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-05",
@@ -24306,7 +24375,7 @@
 "photos": 36,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -25348,7 +25417,8 @@
 "zillow_price": 99000
 },
 "11356713": {
-"checked": "2026-12-19",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-18",
@@ -25368,7 +25438,7 @@
 "mls": "1786682",
 "original_price": 84900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1786682/53c343104BDd464/full.webp",
+"https://m1.cbhomes.com/p/716/1786682/53c343104BDd464/full.webp",
 "https://m1.cbhomes.com/p/716/1786682/173737485aE1411/full.webp",
 "https://m.cbhomes.com/p/716/1786682/ED48FfeBBeA24DE/full.webp",
 "https://m1.cbhomes.com/p/716/1786682/7D6350e03B0742c/full.webp",
@@ -25400,7 +25470,7 @@
 "photos": 28,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -26842,7 +26912,8 @@
 "zillow_price": 150000
 },
 "11368684": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-03",
@@ -26916,10 +26987,10 @@
 "photos": 26,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/522-marie-ave/pid_71717664/",
 "zillow_price": 190000
 },
@@ -31538,7 +31609,7 @@
 "zillow_price": 189900
 },
 "11382673": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-12",
@@ -31561,65 +31632,71 @@
 "event": "Price Reduced",
 "price": 174900.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 172900.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2024-10-17",
 "last_sale_price": 155000.0,
 "list_date": "2026-11-12",
-"list_price": 174900,
+"list_price": 172900,
 "mls": "1783209",
 "original_price": 179900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1783209/A1a183096eEd4a6/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/2D37B256Cb6e443/full.webp",
-"https://m.cbhomes.com/p/716/1783209/B543fF42Afb2400/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/1f683B41A73F452/full.webp",
-"https://m.cbhomes.com/p/716/1783209/3bc65F508Ea5424/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/5e6c7663002C459/full.webp",
-"https://m.cbhomes.com/p/716/1783209/A5277917b42240c/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/05F9172569De450/full.webp",
-"https://m.cbhomes.com/p/716/1783209/49cB0d8Da30D4a7/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/51C29842F4BB47d/full.webp",
-"https://m.cbhomes.com/p/716/1783209/dc8688217Bf1418/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/86B3e7C8fA22475/full.webp",
-"https://m.cbhomes.com/p/716/1783209/25934e63c625454/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/B7d2aB096C0c4B1/full.webp",
-"https://m.cbhomes.com/p/716/1783209/711C355722bc422/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/44167E76E0F94B7/full.webp",
-"https://m.cbhomes.com/p/716/1783209/cd020EC7EBFF417/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/A53cf878Ae6046F/full.webp",
-"https://m.cbhomes.com/p/716/1783209/68af2D1e35b44Ff/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/42a6CF7fa1f646d/full.webp",
-"https://m.cbhomes.com/p/716/1783209/3Cabc8f00b44437/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/13F66D40Fd7c427/full.webp",
-"https://m.cbhomes.com/p/716/1783209/c20e18b085814ff/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/B0CDF890eDb643c/full.webp",
-"https://m.cbhomes.com/p/716/1783209/BCEC0a3c8047452/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/1dBE710f08E14eE/full.webp",
-"https://m.cbhomes.com/p/716/1783209/32E068435CA4462/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/3fbf46271B2D45b/full.webp",
-"https://m.cbhomes.com/p/716/1783209/B2c66d6A3bf646e/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/2336A10BE5d8414/full.webp",
-"https://m.cbhomes.com/p/716/1783209/5adED289ADAf4C1/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/8943aEa1B91C4a1/full.webp",
-"https://m.cbhomes.com/p/716/1783209/8144d9e6F7764db/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/56921110cc4A4f3/full.webp",
-"https://m.cbhomes.com/p/716/1783209/a3949d9797C246a/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/b1fAF94cbD384F3/full.webp",
-"https://m.cbhomes.com/p/716/1783209/87f66A5134d04B2/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/1932D3f222F4413/full.webp",
-"https://m.cbhomes.com/p/716/1783209/5A4827daeA594A1/full.webp",
-"https://m1.cbhomes.com/p/716/1783209/4Ac537335C25466/full.webp"
+"https://m1.cbhomes.com/p/716/1783209/38F797a498654Bf/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/87289572Fce04c9/full.webp",
+"https://m.cbhomes.com/p/716/1783209/55F2B107Fb2D4ca/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/7C42Ef0988e24e0/full.webp",
+"https://m.cbhomes.com/p/716/1783209/72040b1Ef3814AD/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/b0F3b5E329Ca430/full.webp",
+"https://m.cbhomes.com/p/716/1783209/9B17531efd7B4E0/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/3644F7e93C514a2/full.webp",
+"https://m.cbhomes.com/p/716/1783209/A40eF4ac3e09441/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/b288e86330F542e/full.webp",
+"https://m.cbhomes.com/p/716/1783209/fb949b6Ae98b408/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/00015EC10828462/full.webp",
+"https://m.cbhomes.com/p/716/1783209/9e0e9c12705F454/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/Bd31f5e4CCdA413/full.webp",
+"https://m.cbhomes.com/p/716/1783209/1ED8637Ab7B74C3/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/50a0d0bab6314CE/full.webp",
+"https://m.cbhomes.com/p/716/1783209/d395b3521e79401/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/F3CD0590547340c/full.webp",
+"https://m.cbhomes.com/p/716/1783209/fb1Ca833a74C4Fb/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/054d7AE9b6F249D/full.webp",
+"https://m.cbhomes.com/p/716/1783209/2558D26e67a6486/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/C62F47A5A69E4c8/full.webp",
+"https://m.cbhomes.com/p/716/1783209/58f4B74315e746d/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/1d3Ed79D12Ae456/full.webp",
+"https://m.cbhomes.com/p/716/1783209/A4e2b36e39Fa433/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/10ebb5C8bB50413/full.webp",
+"https://m.cbhomes.com/p/716/1783209/553C76293376447/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/47931A1289654bA/full.webp",
+"https://m.cbhomes.com/p/716/1783209/8AF78d2697a24B8/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/6d9996e0a9e9467/full.webp",
+"https://m.cbhomes.com/p/716/1783209/82c5829de9c24A5/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/1015E0A18072400/full.webp",
+"https://m.cbhomes.com/p/716/1783209/819722de2c88450/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/60BaceBFa1834da/full.webp",
+"https://m.cbhomes.com/p/716/1783209/67598417Fa0946f/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/F887E8890B29406/full.webp",
+"https://m.cbhomes.com/p/716/1783209/fFE8913De086434/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/0831cF7994204c0/full.webp",
+"https://m.cbhomes.com/p/716/1783209/4Be20D125497470/full.webp",
+"https://m1.cbhomes.com/p/716/1783209/A65f26A2dCdD415/full.webp"
 ],
 "photos": 43,
-"price_cuts": 1,
+"price_cuts": 2,
 "prior_listings": 0,
 "status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/7700-saint-lawrence-ave/pid_74734443/",
-"zillow_price": 174900
+"zillow_price": 172900
 },
 "11382677": {
 "checked": "2026-12-10",
@@ -35469,7 +35546,8 @@
 "zillow_price": 195000
 },
 "11393221": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-28",
@@ -35532,8 +35610,8 @@
 "photos": 27,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/1264-grove-rd/pid_73313511/",
@@ -36046,23 +36124,30 @@
 "zillow_price": 140000
 },
 "11395001": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-01",
-"description": "Perfect for an investor or handy homeowner. Great opportunity to purchase a home in Historic Deutschtown. Located on a short dead end street ripe for development. Less than a minute to I-279. Walk or Bike to Town the Strip and all the amenities the North Side / North Shore has to offer.  The side lot is owned by the city and may be purchased for off street parking. The home is a large 4 story dwelling with 2 full baths with large room sizes. Sold as is",
+"description": "Perfect for an investor or handy homeowner. Great opportunity to purchase a home in Historic Deutschtown. Located on a short dead end street ripe for development. Less than a minute to I-279. Walk or Bike to Town the Strip and all the amenities the North Side / North Shore has to offer.  The side lot is owned by the city and may be available to purchase for off street parking. The home is a large 4 story dwelling with 2 full baths with large room sizes. Sold as is",
 "history": [
 {
 "date": "2026-12-01",
 "event": "Listed",
 "price": 79500.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 74000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-12-01",
-"list_price": 79500,
+"list_price": 74000,
 "mls": "1783631",
 "original_price": 79500.0,
 "photo_urls": [
@@ -36105,9 +36190,9 @@
 "https://m.cbhomes.com/p/716/1783631/aeE44e9986774eF/full.webp"
 ],
 "photos": 37,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
@@ -37147,6 +37232,80 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/schenley-heights/3341-webster-ave/pid_72063384/",
 "zillow_price": 39900
+},
+"11403417": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Calling all investors and contractors! Bring your vision and creativity to this character-filled Pittsburgh home, gutted to the studs and awaiting a complete transformation. This charming two-story home with a spacious unfinished attic features a classic exterior, covered front porch, exposed brick, decorative fireplace mantels, original staircase woodwork, and abundant natural light. The exposed framing offers an opportunity to reimagine the interior layout while preserving its original architectural charm. Seller improvements include additional basement support beams and posts, newer siding across the entire rear and portions of the side exterior, and an unused air handler installed approximately five years ago that requires an exterior condenser. Whether you're looking for your next fix-and-flip, a long-term rental investment, or an opportunity to create a customized home, the possibilities are exciting. Much of the demolition has already been completed. Bring your plans, your tools, and your imagination to bring this classic Pittsburgh home back to life!",
+"history": [
+{
+"date": "2019-05-28",
+"event": "Sold",
+"price": 45000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 75000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2019-05-28",
+"last_sale_price": 45000.0,
+"list_date": "2026-12-23",
+"list_price": 75000,
+"mls": "1786909",
+"original_price": 75000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786909/69387E2D4e03438/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/61BdEbc37CF54e5/full.webp",
+"https://m.cbhomes.com/p/716/1786909/5923610a16514e5/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/72BEddc4171f487/full.webp",
+"https://m.cbhomes.com/p/716/1786909/D14E7f5DA36A475/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/3a34B7aD366b419/full.webp",
+"https://m.cbhomes.com/p/716/1786909/bc08bf260cd748f/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/13A083fa20e74Af/full.webp",
+"https://m.cbhomes.com/p/716/1786909/12fbDdF4bF0d4ae/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/3d45F9725d1e482/full.webp",
+"https://m.cbhomes.com/p/716/1786909/86Ec1e7BEca041B/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/D4c2fb76F1724B7/full.webp",
+"https://m.cbhomes.com/p/716/1786909/08ce05b10B14453/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/745B0F28462640B/full.webp",
+"https://m.cbhomes.com/p/716/1786909/59F4398AB522416/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/7dbB26F9B1a144c/full.webp",
+"https://m.cbhomes.com/p/716/1786909/a6679BAf9c05447/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/373327f2BEB14C9/full.webp",
+"https://m.cbhomes.com/p/716/1786909/50f18F9134554a6/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/BdEEA4f9aC6148c/full.webp",
+"https://m.cbhomes.com/p/716/1786909/719Af8017b17437/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/7E86BD69034140E/full.webp",
+"https://m.cbhomes.com/p/716/1786909/62F92556fd9048B/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/30a4A5dF47b2462/full.webp",
+"https://m.cbhomes.com/p/716/1786909/dCEf86BCA2Ba4ae/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/D1bCB23Bb09f46A/full.webp",
+"https://m.cbhomes.com/p/716/1786909/C7Cf4A9742e24b6/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/6F89464480624B0/full.webp",
+"https://m.cbhomes.com/p/716/1786909/15004cE3E2bF4f0/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/f3c09B55f1814cD/full.webp",
+"https://m.cbhomes.com/p/716/1786909/a3B5D08E7b724cd/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/5Ac506Ff609b4C8/full.webp",
+"https://m.cbhomes.com/p/716/1786909/5E09E0BA73fE44b/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/17Aabf6c802E4f0/full.webp",
+"https://m.cbhomes.com/p/716/1786909/600a57E95F8b442/full.webp",
+"https://m1.cbhomes.com/p/716/1786909/5b8d1b50E3444B5/full.webp"
+],
+"photos": 36,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3369-milwaukee/pid_75189656/",
+"zillow_price": 75000
 },
 "11403489": {
 "checked": "2026-12-02",
@@ -38351,7 +38510,8 @@
 "zillow_price": 189000
 },
 "11415446": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-07",
@@ -38408,10 +38568,10 @@
 "photos": 27,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/10144-pearl-rd/pid_74656152/",
 "zillow_price": 159000
 },
@@ -39103,7 +39263,8 @@
 "zillow_price": 145000
 },
 "11416511": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-08",
@@ -39171,8 +39332,8 @@
 "photos": 32,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2067-w-kendon-dr/pid_75041860/",
@@ -40337,7 +40498,7 @@
 "zillow_price": 189900
 },
 "11418879": {
-"checked": "2026-12-03",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -40354,16 +40515,22 @@
 "event": "Listed",
 "price": 189900.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 179900.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2023-04-11",
 "last_sale_price": 164000.0,
 "list_date": "2026-12-02",
-"list_price": 189900,
+"list_price": 179900,
 "mls": "1785188",
 "original_price": 189900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785188/2b760c4e1fdA46c/full.webp",
+"https://m1.cbhomes.com/p/716/1785188/2b760c4e1fdA46c/full.webp",
 "https://m1.cbhomes.com/p/716/1785188/261cD0c7E7A54F4/full.webp",
 "https://m.cbhomes.com/p/716/1785188/b13B01809C0B48f/full.webp",
 "https://m1.cbhomes.com/p/716/1785188/ced7CBef0F75411/full.webp",
@@ -40392,14 +40559,14 @@
 "https://m.cbhomes.com/p/716/1785188/C6fc49428B8F4E4/full.webp"
 ],
 "photos": 27,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/7-bryn-mawr-rd/pid_74958753/",
-"zillow_price": 189900
+"zillow_price": 179900
 },
 "11418929": {
 "checked": "2026-12-02",
@@ -43811,7 +43978,7 @@
 "zillow_price": 199900
 },
 "11432932": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-22",
@@ -43840,56 +44007,63 @@
 "event": "Price Reduced",
 "price": 177000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 168000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2006-08-25",
 "last_sale_price": 92000.0,
 "list_date": "2026-06-22",
-"list_price": 177000,
+"list_price": 168000,
 "mls": "1761026",
 "original_price": 222000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1761026/a4dcc5B1bb05474/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/9f3E31929aeE458/full.webp",
-"https://m.cbhomes.com/p/716/1761026/a71C713076E84bA/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/7b234dB1544E447/full.webp",
-"https://m.cbhomes.com/p/716/1761026/951ce7C8766B42b/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/Ec7125Ca7abd4dF/full.webp",
-"https://m.cbhomes.com/p/716/1761026/1213f4178D7f433/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/9b150083487C407/full.webp",
-"https://m.cbhomes.com/p/716/1761026/f315487e8C1B4eB/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/C1067d06e775475/full.webp",
-"https://m.cbhomes.com/p/716/1761026/C198bDCBe7F9486/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/EeEa796cB49D4fc/full.webp",
-"https://m.cbhomes.com/p/716/1761026/6DE1f81e89d0490/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/Fd77863D609c4F3/full.webp",
-"https://m.cbhomes.com/p/716/1761026/CaD23cF9Ed5d42e/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/83908e14E21d4D8/full.webp",
-"https://m.cbhomes.com/p/716/1761026/86B22ad1175A449/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/35878576AB63426/full.webp",
-"https://m.cbhomes.com/p/716/1761026/5a8bb0619136493/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/1B94747a53b64Ab/full.webp",
-"https://m.cbhomes.com/p/716/1761026/2B67403FEBbc449/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/c137284073F7494/full.webp",
-"https://m.cbhomes.com/p/716/1761026/F2ECD20231f34b7/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/586E1599a1834d4/full.webp",
-"https://m.cbhomes.com/p/716/1761026/60167e6E04CD474/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/564f76d79F6148e/full.webp",
-"https://m.cbhomes.com/p/716/1761026/7A942564ca964dA/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/F0486eAaC0b9492/full.webp",
-"https://m.cbhomes.com/p/716/1761026/8D402AA81f5540C/full.webp",
-"https://m1.cbhomes.com/p/716/1761026/77dEFD37B3b0427/full.webp",
-"https://m.cbhomes.com/p/716/1761026/24192064f7D9418/full.webp"
+"https://m.cbhomes.com/p/716/1761026/D8c71AB864724A6/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/71f8b90F0a8842F/full.webp",
+"https://m.cbhomes.com/p/716/1761026/F827b296BA0A47A/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/ECb98B216cc04e7/full.webp",
+"https://m.cbhomes.com/p/716/1761026/42930C1759d3462/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/63A87B119EB842C/full.webp",
+"https://m.cbhomes.com/p/716/1761026/0e553A3B9cEF499/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/d204Ab50506543a/full.webp",
+"https://m.cbhomes.com/p/716/1761026/228C774Fd28a4d6/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/97014b0C95fC495/full.webp",
+"https://m.cbhomes.com/p/716/1761026/97B4F2130ECF422/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/764dCC7548Da452/full.webp",
+"https://m.cbhomes.com/p/716/1761026/2623B996136F485/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/19b5CA699D1348d/full.webp",
+"https://m.cbhomes.com/p/716/1761026/550Deb2D7B6e4FE/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/6AFD5804fC984a4/full.webp",
+"https://m.cbhomes.com/p/716/1761026/e59bf1c6e1fA4A5/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/1c281423B9f3450/full.webp",
+"https://m.cbhomes.com/p/716/1761026/b0E0196b1344437/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/D96C002fdcD04d2/full.webp",
+"https://m.cbhomes.com/p/716/1761026/E43D64b1C9d7449/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/74296d2C2E2B43d/full.webp",
+"https://m.cbhomes.com/p/716/1761026/54e0dBcf8e5A46A/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/1100b118217D46d/full.webp",
+"https://m.cbhomes.com/p/716/1761026/eA4F517740D5471/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/785449a4A6b047e/full.webp",
+"https://m.cbhomes.com/p/716/1761026/ddFcF29DFD074F1/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/E299dcDbf0dD407/full.webp",
+"https://m.cbhomes.com/p/716/1761026/854e64C2aBf442d/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/3DEB87f47c4e49E/full.webp",
+"https://m.cbhomes.com/p/716/1761026/5283Dd26c3504E0/full.webp",
+"https://m1.cbhomes.com/p/716/1761026/EFEb309360624F5/full.webp"
 ],
-"photos": 31,
-"price_cuts": 2,
+"photos": 32,
+"price_cuts": 3,
 "prior_listings": 0,
 "status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/93-adams-dr/pid_72110335/",
-"zillow_price": 177000
+"zillow_price": 168000
 },
 "11434312": {
 "checked": "2026-12-01",
@@ -44013,16 +44187,17 @@
 "zillow_price": 175000
 },
 "11434897": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-09",
 "description": "Investor Special! Great Investment Opportunity in Mount Oliver! Bring your vision and creativity to 200 Ormsby Avenue. This property presents an opportunity for investors, contractors, and experienced renovators looking for their next project. The property requires a complete renovation and is being sold strictly AS-IS, with no repairs or improvements to be made by the seller. All utilities are currently turned off. Whether you're looking for your next investment or renovation project, this property offers an opportunity to create something of your own. Conveniently located in Mount Oliver with access to surrounding Pittsburgh neighborhoods and major roadways. Offered at $49,900. Don't miss this investment opportunity!",
 "history": [
 {
-"date": "2018-09-12",
+"date": "2015-09-11",
 "event": "Sold",
-"price": 1026.0,
+"price": 40548.0,
 "source": "Public Record"
 },
 {
@@ -44032,27 +44207,27 @@
 "source": "MLS"
 }
 ],
-"last_sale_date": "2018-09-12",
-"last_sale_price": 1026.0,
+"last_sale_date": "2015-09-11",
+"last_sale_price": 40548.0,
 "list_date": "2026-12-09",
 "list_price": 49900,
 "mls": "1785939",
 "original_price": 49900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785939/2958E9690Ee6492/full.webp",
-"https://m1.cbhomes.com/p/716/1785939/0AFc4b07055A4A9/full.webp",
-"https://m.cbhomes.com/p/716/1785939/eDeA3c9A1d524e6/full.webp",
-"https://m1.cbhomes.com/p/716/1785939/8677D99b43844E4/full.webp",
-"https://m.cbhomes.com/p/716/1785939/4BA8913602a54a1/full.webp",
-"https://m1.cbhomes.com/p/716/1785939/0D8079c64442488/full.webp",
-"https://m.cbhomes.com/p/716/1785939/980ad9836060429/full.webp",
-"https://m1.cbhomes.com/p/716/1785939/aE1f7237c91D4CE/full.webp",
-"https://m.cbhomes.com/p/716/1785939/859B3B07D0214dC/full.webp"
+"https://m1.cbhomes.com/p/716/1785939/1d65a3ab2beA46B/full.webp",
+"https://m1.cbhomes.com/p/716/1785939/eEbED0cB230f4a3/full.webp",
+"https://m.cbhomes.com/p/716/1785939/6c0c7Ab982b0422/full.webp",
+"https://m1.cbhomes.com/p/716/1785939/78E269C87385495/full.webp",
+"https://m.cbhomes.com/p/716/1785939/CdCa2C5ABb25415/full.webp",
+"https://m1.cbhomes.com/p/716/1785939/eD36b91CE89a4AB/full.webp",
+"https://m.cbhomes.com/p/716/1785939/e576146B26ce467/full.webp",
+"https://m1.cbhomes.com/p/716/1785939/d3CE6032F1474f2/full.webp",
+"https://m.cbhomes.com/p/716/1785939/c1e48A38dB744FB/full.webp"
 ],
 "photos": 9,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -45682,6 +45857,82 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/213-wilbur-st/pid_73546678/",
 "zillow_price": 69900
+},
+"11437273": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Space, character, and endless possibilities! Situated on a desirable corner lot next to Transverse Park in Mt. Oliver, this spacious, well-built home features generously sized rooms, two full bathrooms, a welcoming covered front porch, and a large basement offering additional storage and potential for expanded living space. What truly sets this property apart is the oversized two-car detached garage with a separate upper-level office. Imagine the possibilities-a home office, contractor's workspace, creative studio, hobby room, man cave, or potential conversion into an in-law suite or additional living quarters, subject to municipal approval. Whether you're an investor, entrepreneur, hobbyist, or simply looking for a home with room to grow, this property offers a unique combination of living space, functionality, and flexibility that's hard to find. Bring your imagination and make this property work for you!",
+"history": [
+{
+"date": "2009-02-14",
+"event": "Sold",
+"price": 63000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 149900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2009-02-14",
+"last_sale_price": 63000.0,
+"list_date": "2026-12-23",
+"list_price": 149900,
+"mls": "1786961",
+"original_price": 149900.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1786961/B8ebC8346FD84D6/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/66830099003E4d7/full.webp",
+"https://m.cbhomes.com/p/716/1786961/498950F0B53e486/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/0f3d2C9f89CB423/full.webp",
+"https://m.cbhomes.com/p/716/1786961/e906E7aCF2424Ea/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/eB51823Dd0C149E/full.webp",
+"https://m.cbhomes.com/p/716/1786961/0aB5d03ff40445d/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/736F1e402679474/full.webp",
+"https://m.cbhomes.com/p/716/1786961/3993E4bA57A5478/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/6D63CD4E119c497/full.webp",
+"https://m.cbhomes.com/p/716/1786961/68626Ad31537442/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/9bfBd6cEE7C447D/full.webp",
+"https://m.cbhomes.com/p/716/1786961/2Dbb440ABA6D4f5/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/7cDb6B09D6cd4B1/full.webp",
+"https://m.cbhomes.com/p/716/1786961/F4D31D4090BD4ae/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/8505C511CC1d46a/full.webp",
+"https://m.cbhomes.com/p/716/1786961/585301c07F304e8/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/633C8dd1BC224F1/full.webp",
+"https://m.cbhomes.com/p/716/1786961/D3f33898508740c/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/94F075f31011461/full.webp",
+"https://m.cbhomes.com/p/716/1786961/bb764739F62c4d4/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/53E1DC8F66A6471/full.webp",
+"https://m.cbhomes.com/p/716/1786961/c4d6728A06E24b0/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/5dcE473ce5aF4fE/full.webp",
+"https://m.cbhomes.com/p/716/1786961/cE5ED4eB0C78472/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/C252D750c62c473/full.webp",
+"https://m.cbhomes.com/p/716/1786961/42278E638916428/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/933CD00e677241a/full.webp",
+"https://m.cbhomes.com/p/716/1786961/269B8F3df319449/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/7c8941E38C95478/full.webp",
+"https://m.cbhomes.com/p/716/1786961/2209C8Fd10dc4F6/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/a6EeD2411a4145A/full.webp",
+"https://m.cbhomes.com/p/716/1786961/9e7f1Fe94fD7415/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/82142675c9e244F/full.webp",
+"https://m.cbhomes.com/p/716/1786961/139F655c908247E/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/65396A2E42e54F3/full.webp",
+"https://m.cbhomes.com/p/716/1786961/BEaACca2ab4142f/full.webp",
+"https://m1.cbhomes.com/p/716/1786961/739E8496566F453/full.webp"
+],
+"photos": 38,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/535-giffin-ave/pid_75187911/",
+"zillow_price": 149900
 },
 "11437301": {
 "checked": "2026-12-07",
@@ -48716,7 +48967,8 @@
 "zillow_price": 140000
 },
 "11448809": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-09",
@@ -48736,7 +48988,7 @@
 "mls": "1785936",
 "original_price": 70000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785936/Ac8641c9e7d04B4/full.webp",
+"https://m.cbhomes.com/p/716/1785936/Ac8641c9e7d04B4/full.webp",
 "https://m1.cbhomes.com/p/716/1785936/02E4658075c741a/full.webp",
 "https://m.cbhomes.com/p/716/1785936/0022E02d4787409/full.webp",
 "https://m1.cbhomes.com/p/716/1785936/64E6be4Bd79245B/full.webp",
@@ -48755,7 +49007,7 @@
 "photos": 15,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -48869,7 +49121,8 @@
 "zillow_price": 99000
 },
 "11449369": {
-"checked": "2026-12-05",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-17",
@@ -50183,7 +50436,7 @@
 "zillow_price": 99900
 },
 "11453076": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-06",
@@ -50212,16 +50465,22 @@
 "event": "Price Reduced",
 "price": 185000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-22",
+"event": "Price Reduced",
+"price": 180000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-11-06",
-"list_price": 185000,
+"list_price": 180000,
 "mls": "1782070",
 "original_price": 225000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1782070/3979505dfE104c3/full.webp",
+"https://m1.cbhomes.com/p/716/1782070/3979505dfE104c3/full.webp",
 "https://m1.cbhomes.com/p/716/1782070/876259a4189142f/full.webp",
 "https://m.cbhomes.com/p/716/1782070/0cB35A299A32452/full.webp",
 "https://m1.cbhomes.com/p/716/1782070/933cdD85cDC2465/full.webp",
@@ -50254,14 +50513,14 @@
 "https://m.cbhomes.com/p/716/1782070/Cb28D971947D48b/full.webp"
 ],
 "photos": 31,
-"price_cuts": 3,
+"price_cuts": 4,
 "prior_listings": 0,
 "status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pittsburgh/2440-potomac-ave/pid_74635958/",
-"zillow_price": 185000
+"zillow_price": 180000
 },
 "11453517": {
 "checked": "2026-12-21",
@@ -50837,7 +51096,8 @@
 "zillow_price": 164900
 },
 "11455145": {
-"checked": "2026-12-14",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-09",
@@ -50857,7 +51117,7 @@
 "mls": "1778545",
 "original_price": 149900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1778545/3197BD37243446e/full.webp",
+"https://m1.cbhomes.com/p/716/1778545/3197BD37243446e/full.webp",
 "https://m1.cbhomes.com/p/716/1778545/1F4f6a85fe734ef/full.webp",
 "https://m.cbhomes.com/p/716/1778545/D19d3229fF6F4A1/full.webp",
 "https://m1.cbhomes.com/p/716/1778545/970d31CDD22148A/full.webp",
@@ -50890,7 +51150,7 @@
 "photos": 29,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -52985,9 +53245,66 @@
 "zillow_price": 60000
 },
 "11459366": {
-"checked": "2026-12-10",
-"note": "not found on Coldwell Banker",
-"url": null,
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-11",
+"description": "Welcome to this beautifully renovated home, where modern elegance meets comfort and convenience! Thoughtfully updated throughout, this inviting property features a new electric fireplace, updated kitchen with brand-new appliances, including a refrigerator, microwave, gas range oven, and a stylish kitchen island. Major upgrades include a new HVAC system, water heater, doors, windows, and two fully renovated bathrooms. Fresh contemporary paint enhances the home's warm and welcoming appeal. Originally a two-bedroom home, the property now offers additional versatile space with an extra room in the basement. The upper level features two spacious bedrooms with generous closets, plus a bonus room ideal for a home office, study, or remote workspace. Enjoy relaxing on the charming front veranda or entertaining on the rear patio. A large private storage building at the rear provides excellent additional storage space. Commuting is a breeze with a bus stop conveniently located right at your doorstep. This move-in-ready home offers modern updates, flexible living space, and everyday convenience. A wonderful opportunity to make this beautifully refreshed property your new home!",
+"history": [
+{
+"date": "2026-07-23",
+"event": "Sold",
+"price": 26000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-11",
+"event": "Listed",
+"price": 140000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2026-07-23",
+"last_sale_price": 26000.0,
+"list_date": "2026-12-11",
+"list_price": 140000,
+"mls": "1783995",
+"original_price": 140000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1783995/530417b8F4074f6/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/fac848ea8f64475/full.webp",
+"https://m.cbhomes.com/p/716/1783995/6CE51A3C43e94B1/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/dA7fec294Bd3490/full.webp",
+"https://m.cbhomes.com/p/716/1783995/fA93d103D0dF45F/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/962FEEcD5E134Dd/full.webp",
+"https://m.cbhomes.com/p/716/1783995/0326c50435e9444/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/E4C65D5023AA4B6/full.webp",
+"https://m.cbhomes.com/p/716/1783995/7E2602B8b66a4bf/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/259105A421dB492/full.webp",
+"https://m.cbhomes.com/p/716/1783995/Dd6488673846455/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/F83E4a4Dbe284f6/full.webp",
+"https://m.cbhomes.com/p/716/1783995/9b6bc3093eD141B/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/d4cD26D5FE5F473/full.webp",
+"https://m.cbhomes.com/p/716/1783995/c73CFD8a60f04DC/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/C40aFde02d0E4e4/full.webp",
+"https://m.cbhomes.com/p/716/1783995/157e8d3B9Ec240c/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/37477dd03f5D4ec/full.webp",
+"https://m.cbhomes.com/p/716/1783995/48a2c558aB2E4Cd/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/A0D2f5206Fd940B/full.webp",
+"https://m.cbhomes.com/p/716/1783995/3b0C7fd7a4a84b5/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/Ed6Eeeb32B394C9/full.webp",
+"https://m.cbhomes.com/p/716/1783995/85417eE6F1b546e/full.webp",
+"https://m1.cbhomes.com/p/716/1783995/b720dC5C4b4647a/full.webp",
+"https://m.cbhomes.com/p/716/1783995/d2c6Ad5Cde09449/full.webp"
+],
+"photos": 25,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/duquesne/305-s-4th-st/pid_75074087/",
 "zillow_price": 140000
 },
 "11459488": {
@@ -53211,7 +53528,7 @@
 "zillow_price": 110000
 },
 "11459934": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-03",
@@ -53222,12 +53539,18 @@
 "event": "Listed",
 "price": 85000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 79000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-10-03",
-"list_price": 85000,
+"list_price": 79000,
 "mls": "1777098",
 "original_price": 85000.0,
 "photo_urls": [
@@ -53252,14 +53575,14 @@
 "https://m.cbhomes.com/p/716/1777098/26b7768382e74c2/full.webp"
 ],
 "photos": 19,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/mckeesport/2405-cronemeyer-st/pid_74087463/",
-"zillow_price": 85000
+"zillow_price": 79000
 },
 "11460096": {
 "checked": "2026-12-21",
@@ -55565,7 +55888,8 @@
 "zillow_price": 139000
 },
 "11463526": {
-"checked": "2026-12-05",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-04",
@@ -55623,10 +55947,10 @@
 "photos": 28,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/mckeesport/1816-wesley-st/pid_74998447/",
 "zillow_price": 94900
 },
@@ -59623,6 +59947,73 @@
 "url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1089-main-st/pid_70356419/",
 "zillow_price": 175000
 },
+"11478932": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Tucked away on Fawcett Circle, this classic brick beauty offers the perfect blend of comfort and timeless appeal. From the moment you step inside, the main level greets you with a bright, airy living room bathed in natural light-an ideal spot for morning coffee or unwinding after a long day.  The layout flows effortlessly into the dining area, where sliding glass doors lead directly out to a private back deck. It's a seamless setup for indoor-outdoor living, whether you're hosting a weekend BBQ or simply enjoying the fresh air. The kitchen is a home chef's dream, featuring generous cabinet space and plenty of room to move around. Three comfortable bedrooms and a well-appointed full bathroom round out the main floor.  Downstairs, the finished lower level provides that extra \"flex\" space everyone is looking for-think movie marathons, a home gym, or a dedicated hobby area. You'll also find a second full bathroom and a spacious laundry room for added convenience. Outside, the backyard is ready for play or gardening, and the deck is just waiting for entertaining.  With easy access to major highways and local shopping, this Coraopolis gem puts you right where you need to be while offering a peaceful retreat to call your own.",
+"history": [
+{
+"date": "2020-12-08",
+"event": "Sold",
+"price": 180000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 189900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2020-12-08",
+"last_sale_price": 180000.0,
+"list_date": "2026-12-23",
+"list_price": 189900,
+"mls": "1787021",
+"original_price": 189900.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1787021/E3B800D8770A4C7/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/F221E5E2Fa9648C/full.webp",
+"https://m.cbhomes.com/p/716/1787021/04440ef12FC140b/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/D85B630c77824A4/full.webp",
+"https://m.cbhomes.com/p/716/1787021/92eD0C18565342E/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/1d80AAe0B37945D/full.webp",
+"https://m.cbhomes.com/p/716/1787021/B10fF79Ef85c4Cb/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/1A527c22A9234F2/full.webp",
+"https://m.cbhomes.com/p/716/1787021/Cc5490c57438440/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/0eC7fA543262449/full.webp",
+"https://m.cbhomes.com/p/716/1787021/cD5313f1DC1E435/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/09C14e9fCaad44e/full.webp",
+"https://m.cbhomes.com/p/716/1787021/E516009a660940b/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/6c327A486699451/full.webp",
+"https://m.cbhomes.com/p/716/1787021/025316681C94444/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/4c61C0c7a27d44d/full.webp",
+"https://m.cbhomes.com/p/716/1787021/7231B9DaB25740B/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/047a710F4135454/full.webp",
+"https://m.cbhomes.com/p/716/1787021/5945dbd18791404/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/1e3E6c234DAa434/full.webp",
+"https://m.cbhomes.com/p/716/1787021/B5F9b20ba8144E6/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/EE21D5f08Fd7411/full.webp",
+"https://m.cbhomes.com/p/716/1787021/52d5CffC1f2C4DD/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/83d3a3ca960A40F/full.webp",
+"https://m.cbhomes.com/p/716/1787021/63C39ce5F74444e/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/78b44ba773b84D7/full.webp",
+"https://m.cbhomes.com/p/716/1787021/52f60Cefc72b4e4/full.webp",
+"https://m1.cbhomes.com/p/716/1787021/B0CA31dCFdFD439/full.webp",
+"https://m.cbhomes.com/p/716/1787021/7cA2A892eD4442C/full.webp"
+],
+"photos": 29,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/coraopolis/1-fawcett-circle/pid_75191454/",
+"zillow_price": 189900
+},
 "11479041": {
 "checked": "2026-12-02",
 "detail": {
@@ -60059,7 +60450,8 @@
 "zillow_price": 79900
 },
 "11479911": {
-"checked": "2026-12-14",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-25",
@@ -60085,34 +60477,34 @@
 "mls": "1784579",
 "original_price": 129900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1784579/3cc4Ee7e791e420/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/5C85CE3910F74E2/full.webp",
-"https://m.cbhomes.com/p/716/1784579/40d41fa1144D44B/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/ebf22a5e563D4D0/full.webp",
-"https://m.cbhomes.com/p/716/1784579/b047A3f8c77d4E6/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/9B68ed9A301B471/full.webp",
-"https://m.cbhomes.com/p/716/1784579/CC79ca4bF6dd4aE/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/D3604d7cfA6b416/full.webp",
-"https://m.cbhomes.com/p/716/1784579/bEdbE44Eaa12459/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/4f5Ef9fBa436446/full.webp",
-"https://m.cbhomes.com/p/716/1784579/56f69290F6C2493/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/E85C383bf24c474/full.webp",
-"https://m.cbhomes.com/p/716/1784579/9f62b31A6b55443/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/eb471210aeF74c2/full.webp",
-"https://m.cbhomes.com/p/716/1784579/7f26b778977B482/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/2585820BB0A84E2/full.webp",
-"https://m.cbhomes.com/p/716/1784579/C4F83c1ca81D448/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/797bd8862080451/full.webp",
-"https://m.cbhomes.com/p/716/1784579/0BcbEC2820d649a/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/2F4CDDDF8A8744B/full.webp",
-"https://m.cbhomes.com/p/716/1784579/aDd22a383a82443/full.webp",
-"https://m1.cbhomes.com/p/716/1784579/8fD2e23a84454E0/full.webp"
+"https://m.cbhomes.com/p/716/1784579/D153646d5491410/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/B905eD99aBeA4B2/full.webp",
+"https://m.cbhomes.com/p/716/1784579/9c241080CC074Bb/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/acd8600422884bB/full.webp",
+"https://m.cbhomes.com/p/716/1784579/13691F4F5c8F4b0/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/739eb5bFaed041F/full.webp",
+"https://m.cbhomes.com/p/716/1784579/dD0F67cbEb0147e/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/d76204EE1eDD44b/full.webp",
+"https://m.cbhomes.com/p/716/1784579/9160e37ba1544F7/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/25FddBb7D09f4C0/full.webp",
+"https://m.cbhomes.com/p/716/1784579/13a32b6a93d749E/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/b3A16F517A8b486/full.webp",
+"https://m.cbhomes.com/p/716/1784579/0D9e3eDc333C486/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/06C2DE2d31eE4E9/full.webp",
+"https://m.cbhomes.com/p/716/1784579/63d9e8371F314D0/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/a4dB38C02D974E9/full.webp",
+"https://m.cbhomes.com/p/716/1784579/5D8bAFA95D9b4D8/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/86598c8631a841B/full.webp",
+"https://m.cbhomes.com/p/716/1784579/0302224478d9416/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/5C8bE8A03eC248E/full.webp",
+"https://m.cbhomes.com/p/716/1784579/b33c93E4c5844c7/full.webp",
+"https://m1.cbhomes.com/p/716/1784579/ad9b4b28b5f845f/full.webp"
 ],
 "photos": 22,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/27-scotia-st/pid_74902778/",
@@ -61746,7 +62138,8 @@
 "zillow_price": 75000
 },
 "11485634": {
-"checked": "2026-12-15",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-14",
@@ -61766,51 +62159,51 @@
 "mls": "1786392",
 "original_price": 199900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1786392/e4aD3bCde92449E/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/18DBeD3Aa126472/full.webp",
-"https://m.cbhomes.com/p/716/1786392/d55231CfB28a4Ab/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/3Bb6eeb3D8334E1/full.webp",
-"https://m.cbhomes.com/p/716/1786392/58aFbd05efae4Ed/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/eF0906d2Cd7845f/full.webp",
-"https://m.cbhomes.com/p/716/1786392/B21176C7522B4b6/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/7EeE3fD8bacc4c7/full.webp",
-"https://m.cbhomes.com/p/716/1786392/094fDac0E29b4BD/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/28B29fd4ef7E457/full.webp",
-"https://m.cbhomes.com/p/716/1786392/922f0d7e3D384C6/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/A304867Fb4F842B/full.webp",
-"https://m.cbhomes.com/p/716/1786392/d3c76322907C45f/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/Da6923183FDD40b/full.webp",
-"https://m.cbhomes.com/p/716/1786392/c0C9Accb210C4b6/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/B585D2d95400429/full.webp",
-"https://m.cbhomes.com/p/716/1786392/86DbD9e93713473/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/5F035f452a2A4C6/full.webp",
-"https://m.cbhomes.com/p/716/1786392/4F8c4F1489A14e5/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/437dA39b0533457/full.webp",
-"https://m.cbhomes.com/p/716/1786392/6435118eDC21442/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/a44e548c32284e5/full.webp",
-"https://m.cbhomes.com/p/716/1786392/AC841faFf67c461/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/909214390Dd442b/full.webp",
-"https://m.cbhomes.com/p/716/1786392/8b9d72e98641424/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/a11264655fec4C2/full.webp",
-"https://m.cbhomes.com/p/716/1786392/5C1e3Ea8562a41d/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/dA21B5e05aB8414/full.webp",
-"https://m.cbhomes.com/p/716/1786392/f0Aec47789bf43A/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/Da7a44047Ec24cC/full.webp",
-"https://m.cbhomes.com/p/716/1786392/6626d6d0864B478/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/4aa6dc05f1444f6/full.webp",
-"https://m.cbhomes.com/p/716/1786392/Fb57b73A9FfD40a/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/CE4dfC88876149d/full.webp",
-"https://m.cbhomes.com/p/716/1786392/EB096cf7d3e2448/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/cDA78FCE0bCD472/full.webp",
-"https://m.cbhomes.com/p/716/1786392/65F435DFe2B1452/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/b8a51f957Ebf435/full.webp",
-"https://m.cbhomes.com/p/716/1786392/83ed44e247D8458/full.webp",
-"https://m1.cbhomes.com/p/716/1786392/6E673c6Eea5D421/full.webp"
+"https://m.cbhomes.com/p/716/1786392/9bD97cb723A64D1/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/7dB194781B364A2/full.webp",
+"https://m.cbhomes.com/p/716/1786392/9b1Cf2D871eF4Ee/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/D69bd71397554D3/full.webp",
+"https://m.cbhomes.com/p/716/1786392/Aeed9cd516f44c6/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/33b9D58D81D64F7/full.webp",
+"https://m.cbhomes.com/p/716/1786392/3161d4c708364B8/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/614642C0DAFD49C/full.webp",
+"https://m.cbhomes.com/p/716/1786392/22EBf784e6FC463/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/915AC79278Ce48a/full.webp",
+"https://m.cbhomes.com/p/716/1786392/48F76b11E4F4421/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/99BF710E0F5b4Ff/full.webp",
+"https://m.cbhomes.com/p/716/1786392/3CDeD9974F2d447/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/B5Ee7B6a2a554f3/full.webp",
+"https://m.cbhomes.com/p/716/1786392/f3099Ff6A366462/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/F19a6F70D424448/full.webp",
+"https://m.cbhomes.com/p/716/1786392/C48Be38f4BD94Ac/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/57764Ba7412E499/full.webp",
+"https://m.cbhomes.com/p/716/1786392/d3bbF30f66B341A/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/95ed7ea8918249C/full.webp",
+"https://m.cbhomes.com/p/716/1786392/eC89f1497279444/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/9846Aa79A23C4CD/full.webp",
+"https://m.cbhomes.com/p/716/1786392/68c5AB0BAa55431/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/CDDBB89AFa1D48A/full.webp",
+"https://m.cbhomes.com/p/716/1786392/678b7f7b39aF4aE/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/d004e17c43B14E6/full.webp",
+"https://m.cbhomes.com/p/716/1786392/9cFfe1a4Edaf439/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/481D6b2111934Ea/full.webp",
+"https://m.cbhomes.com/p/716/1786392/A1c9942859A14B0/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/47Ef61d7bC7948a/full.webp",
+"https://m.cbhomes.com/p/716/1786392/15B67A6FF6A94D5/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/9754418Ba35843B/full.webp",
+"https://m.cbhomes.com/p/716/1786392/33FaE1b9512A4b9/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/CD4b4af0C84e42c/full.webp",
+"https://m.cbhomes.com/p/716/1786392/2B4D387d21Cf4a1/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/9468DD12Cae042B/full.webp",
+"https://m.cbhomes.com/p/716/1786392/876317aF7C22473/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/4D7F533DADae428/full.webp",
+"https://m.cbhomes.com/p/716/1786392/f19C83287Da440E/full.webp",
+"https://m1.cbhomes.com/p/716/1786392/52c7bac42Ab44e6/full.webp"
 ],
 "photos": 43,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -61818,7 +62211,7 @@
 "zillow_price": 199900
 },
 "11487784": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-01",
@@ -61847,16 +62240,22 @@
 "event": "Price Reduced",
 "price": 119999.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 115000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2022-04-18",
 "last_sale_price": 17500.0,
 "list_date": "2026-09-01",
-"list_price": 119999,
+"list_price": 115000,
 "mls": "1770414",
 "original_price": 124999.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1770414/F3a17d5fBCeD4F6/full.webp",
+"https://m.cbhomes.com/p/716/1770414/F3a17d5fBCeD4F6/full.webp",
 "https://m1.cbhomes.com/p/716/1770414/5b976439CC6e4E1/full.webp",
 "https://m.cbhomes.com/p/716/1770414/7c50fcFfdb79493/full.webp",
 "https://m1.cbhomes.com/p/716/1770414/B4234D75A9Ca430/full.webp",
@@ -61886,14 +62285,14 @@
 "https://m1.cbhomes.com/p/716/1770414/f31E280f40Df4fC/full.webp"
 ],
 "photos": 28,
-"price_cuts": 2,
+"price_cuts": 3,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/mckees-rocks/111-churchill-st/pid_73362334/",
-"zillow_price": 119999
+"zillow_price": 115000
 },
 "11487891": {
 "checked": "2026-12-02",
@@ -62252,7 +62651,8 @@
 "zillow_price": 139999
 },
 "11488236": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-29",
@@ -62334,10 +62734,10 @@
 "photos": 41,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/mckees-rocks/727-mary-st/pid_72778303/",
 "zillow_price": 110000
 },
@@ -62771,7 +63171,8 @@
 "zillow_price": 129999
 },
 "11490265": {
-"checked": "2026-12-18",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-17",
@@ -62797,44 +63198,44 @@
 "mls": "1786546",
 "original_price": 199900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1786546/506eeE68949546A/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/082d21aaA53c49a/full.webp",
-"https://m.cbhomes.com/p/716/1786546/E0360fD22CbE4A8/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/eebda611D2e2404/full.webp",
-"https://m.cbhomes.com/p/716/1786546/1355E041d42b4DE/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/21295B05453e44e/full.webp",
-"https://m.cbhomes.com/p/716/1786546/69510926F2B7498/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/3D01f5761D25422/full.webp",
-"https://m.cbhomes.com/p/716/1786546/A78648b493Ae45e/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/6580EE6dB1a9481/full.webp",
-"https://m.cbhomes.com/p/716/1786546/cd2bdFaed9584cc/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/8FB6D154E225442/full.webp",
-"https://m.cbhomes.com/p/716/1786546/9bb267A3F94C43D/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/A5034cB939164e5/full.webp",
-"https://m.cbhomes.com/p/716/1786546/1e543B46259A4c5/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/49F5eEe68319452/full.webp",
-"https://m.cbhomes.com/p/716/1786546/a37eFc130B36404/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/9F2a5f51d1A14CF/full.webp",
-"https://m.cbhomes.com/p/716/1786546/8799A67EedB44BE/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/aa848054b7C74aE/full.webp",
-"https://m.cbhomes.com/p/716/1786546/A90acF89F92C47b/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/c443a76cc48747A/full.webp",
-"https://m.cbhomes.com/p/716/1786546/aD00234A184C4a1/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/1EEdD006A146434/full.webp",
-"https://m.cbhomes.com/p/716/1786546/62b0462e6d60454/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/CD5CbD0c5ebe4c8/full.webp",
-"https://m.cbhomes.com/p/716/1786546/E910e0F650de4AE/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/7E2F9fb1239847D/full.webp",
-"https://m.cbhomes.com/p/716/1786546/Aa0eFc5e3bcC435/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/4EBcf306BFa0424/full.webp",
-"https://m.cbhomes.com/p/716/1786546/0499B296647c436/full.webp",
-"https://m1.cbhomes.com/p/716/1786546/b1907b6BA524463/full.webp",
-"https://m.cbhomes.com/p/716/1786546/6b3ac8cb383847D/full.webp"
+"https://m1.cbhomes.com/p/716/1786546/177c5ff52e524C8/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/2ebFc8eBbB50495/full.webp",
+"https://m.cbhomes.com/p/716/1786546/973ed274447344f/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/855c1382f9D24B2/full.webp",
+"https://m.cbhomes.com/p/716/1786546/BcF3F3ce29a144F/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/2D7341005383435/full.webp",
+"https://m.cbhomes.com/p/716/1786546/2C5E775E54Bc4C5/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/B0ef7b9E6bAa4c9/full.webp",
+"https://m.cbhomes.com/p/716/1786546/bFF90f2ba823475/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/901bBD2751a1496/full.webp",
+"https://m.cbhomes.com/p/716/1786546/42421824837b447/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/481E809516884A5/full.webp",
+"https://m.cbhomes.com/p/716/1786546/27655217f7074f9/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/eaF8381AFa4e4df/full.webp",
+"https://m.cbhomes.com/p/716/1786546/977Ae4b98C1942d/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/680e03907f14449/full.webp",
+"https://m.cbhomes.com/p/716/1786546/C43E25f0881a4eA/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/8fC1540C66ab4a7/full.webp",
+"https://m.cbhomes.com/p/716/1786546/D9e510b99f654D5/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/5A545B1D2aED45f/full.webp",
+"https://m.cbhomes.com/p/716/1786546/a8A48B19F7964f7/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/FD6ef9ee0Ec74Fb/full.webp",
+"https://m.cbhomes.com/p/716/1786546/903Dedfa4f43426/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/B2DBb2b08c01481/full.webp",
+"https://m.cbhomes.com/p/716/1786546/ca5bFc275541457/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/11eC2C21508F418/full.webp",
+"https://m.cbhomes.com/p/716/1786546/40e3c4E566c645c/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/42A57f7736dB414/full.webp",
+"https://m.cbhomes.com/p/716/1786546/788820Ae81ae4e6/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/4F196C631a484F7/full.webp",
+"https://m.cbhomes.com/p/716/1786546/4FC7f9A403064ff/full.webp",
+"https://m1.cbhomes.com/p/716/1786546/fa33d42BaA46411/full.webp",
+"https://m.cbhomes.com/p/716/1786546/aD0e549fb11645c/full.webp"
 ],
 "photos": 33,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -63423,7 +63824,8 @@
 "zillow_price": 178900
 },
 "11492206": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-24",
@@ -63483,10 +63885,10 @@
 "photos": 24,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/12027-harvard-dr/pid_74434402/",
 "zillow_price": 179900
 },
@@ -64451,7 +64853,8 @@
 "zillow_price": 179000
 },
 "11493703": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-16",
@@ -64471,7 +64874,7 @@
 "mls": "1786492",
 "original_price": 119000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1786492/DaC3B75385E5481/full.webp",
+"https://m1.cbhomes.com/p/716/1786492/DaC3B75385E5481/full.webp",
 "https://m1.cbhomes.com/p/716/1786492/8FA5945a030D4fC/full.webp",
 "https://m.cbhomes.com/p/716/1786492/A4A12F51Ba1f4bB/full.webp",
 "https://m1.cbhomes.com/p/716/1786492/653575209121464/full.webp",
@@ -64512,8 +64915,8 @@
 "photos": 37,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/130-windsor-dr/pid_75125867/",
@@ -64722,7 +65125,8 @@
 "zillow_price": 95000
 },
 "11494861": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-20",
@@ -64748,7 +65152,7 @@
 "mls": "1783962",
 "original_price": 199900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1783962/4db473b4CCa14EE/full.webp",
+"https://m.cbhomes.com/p/716/1783962/4db473b4CCa14EE/full.webp",
 "https://m1.cbhomes.com/p/716/1783962/9D875aE9394b44d/full.webp",
 "https://m.cbhomes.com/p/716/1783962/a21c2578fcC7481/full.webp",
 "https://m1.cbhomes.com/p/716/1783962/B11ab52E8A474d8/full.webp",
@@ -64792,7 +65196,7 @@
 "photos": 50,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -65724,7 +66128,8 @@
 "zillow_price": 145900
 },
 "11496892": {
-"checked": "2026-12-03",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-29",
@@ -65772,10 +66177,10 @@
 "photos": 18,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/north-versailles/715-greensburg-pike/pid_74497546/",
 "zillow_price": 14900
 },
@@ -67726,7 +68131,8 @@
 "zillow_price": 99300
 },
 "11500075": {
-"checked": "2026-12-14",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-11",
@@ -67764,7 +68170,7 @@
 "mls": "1778739",
 "original_price": 49000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1778739/b9adAF246a674c9/full.webp",
+"https://m.cbhomes.com/p/716/1778739/b9adAF246a674c9/full.webp",
 "https://m1.cbhomes.com/p/716/1778739/ac9C7bd92E874a7/full.webp",
 "https://m.cbhomes.com/p/716/1778739/E6b4045AA5a642A/full.webp",
 "https://m1.cbhomes.com/p/716/1778739/C4E8420329A74E5/full.webp",
@@ -67802,7 +68208,7 @@
 "photos": 34,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -68141,7 +68547,7 @@
 "zillow_price": 165000
 },
 "11501157": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-06",
@@ -68158,16 +68564,22 @@
 "event": "Listed",
 "price": 145000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-22",
+"event": "Price Reduced",
+"price": 139000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2012-03-02",
 "last_sale_price": 83000.0,
 "list_date": "2026-11-06",
-"list_price": 145000,
+"list_price": 139000,
 "mls": "1782476",
 "original_price": 145000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1782476/A2326c13Db1f418/full.webp",
+"https://m.cbhomes.com/p/716/1782476/A2326c13Db1f418/full.webp",
 "https://m1.cbhomes.com/p/716/1782476/695B658e2d504Ad/full.webp",
 "https://m.cbhomes.com/p/716/1782476/3D9A5d0A540a478/full.webp",
 "https://m1.cbhomes.com/p/716/1782476/27C11e1d81E3452/full.webp",
@@ -68209,14 +68621,14 @@
 "https://m1.cbhomes.com/p/716/1782476/028795dD153C4d5/full.webp"
 ],
 "photos": 45,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/white-oak/1163-prescott-st/pid_74644835/",
-"zillow_price": 145000
+"zillow_price": 139000
 },
 "11501197": {
 "checked": "2026-12-10",
@@ -71442,7 +71854,8 @@
 "zillow_price": 79999
 },
 "11504674": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-03",
@@ -71493,10 +71906,10 @@
 "photos": 15,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/glassport/433-euclid-ave/pid_72864415/",
 "zillow_price": 38500
 },
@@ -72049,7 +72462,8 @@
 "zillow_price": 15000
 },
 "11505515": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-03-09",
@@ -72081,7 +72495,7 @@
 "mls": "1742964",
 "original_price": 50000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1742964/48180Fb4FAe34aa/full.webp",
+"https://m.cbhomes.com/p/716/1742964/48180Fb4FAe34aa/full.webp",
 "https://m1.cbhomes.com/p/716/1742964/619563E3B74240B/full.webp",
 "https://m.cbhomes.com/p/716/1742964/7EC5f2D5E3044C5/full.webp",
 "https://m1.cbhomes.com/p/716/1742964/4E50BD9feA354FE/full.webp",
@@ -72113,8 +72527,8 @@
 "photos": 28,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2417-osgood-st/pid_70017463/",
@@ -73484,7 +73898,8 @@
 "zillow_price": 196000
 },
 "11512171": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-14",
@@ -73559,10 +73974,10 @@
 "photos": 33,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2034-ley-st/pid_73726506/",
 "zillow_price": 174999
 },
@@ -76378,7 +76793,8 @@
 "zillow_price": 174900
 },
 "11534796": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-08",
@@ -76427,7 +76843,7 @@
 "photos": 19,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -77470,7 +77886,7 @@
 "zillow_price": 109900
 },
 "11537294": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -77876,7 +78292,7 @@
 "zillow_price": 85000
 },
 "11537722": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-15",
@@ -77887,26 +78303,32 @@
 "event": "Listed",
 "price": 50000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 40000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-10-15",
-"list_price": 50000,
+"list_price": 40000,
 "mls": "1779088",
 "original_price": 50000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1779088/5d367455C5d9416/full.webp"
+"https://m1.cbhomes.com/p/716/1779088/5d367455C5d9416/full.webp"
 ],
 "photos": 1,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/east-mckeesport/813-florence-ave/pid_74292484/",
-"zillow_price": 50000
+"zillow_price": 40000
 },
 "11537727": {
 "checked": "2026-12-02",
@@ -78092,7 +78514,8 @@
 "zillow_price": 147500
 },
 "11537875": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-12",
@@ -78144,15 +78567,16 @@
 "photos": 22,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/east-mckeesport/1327-greensburg-pike/pid_74230380/",
 "zillow_price": 114900
 },
 "11538025": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-16",
@@ -78196,7 +78620,7 @@
 "mls": "1779515",
 "original_price": 95000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1779515/205f92c38614473/full.webp",
+"https://m1.cbhomes.com/p/716/1779515/205f92c38614473/full.webp",
 "https://m1.cbhomes.com/p/716/1779515/45CAd25F31C14A2/full.webp",
 "https://m.cbhomes.com/p/716/1779515/bA0d8a98Ff3D467/full.webp",
 "https://m1.cbhomes.com/p/716/1779515/40b5C013D58849E/full.webp",
@@ -78213,7 +78637,7 @@
 "photos": 13,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -79077,7 +79501,8 @@
 "zillow_price": 99900
 },
 "11539533": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-02-27",
@@ -79110,10 +79535,10 @@
 "photos": 9,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/753-saline-st/pid_69843513/",
 "zillow_price": 200000
 },
@@ -79416,7 +79841,7 @@
 "zillow_price": 189900
 },
 "11541382": {
-"checked": "2026-12-13",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-12",
@@ -79433,26 +79858,59 @@
 "event": "Listed",
 "price": 200000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 180000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2018-03-27",
 "last_sale_price": 82000.0,
 "list_date": "2026-12-12",
-"list_price": 200000,
+"list_price": 180000,
 "mls": "1786265",
 "original_price": 200000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1786265/Dd0996C187a840D/full.webp"
+"https://m.cbhomes.com/p/716/1786265/304D3C583Dcd4F1/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/CDa7c5c5486044C/full.webp",
+"https://m.cbhomes.com/p/716/1786265/3813911a886c4C2/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/F0a96F81649A425/full.webp",
+"https://m.cbhomes.com/p/716/1786265/417D110f2af443d/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/b398AE99E9Ac4E5/full.webp",
+"https://m.cbhomes.com/p/716/1786265/4508Be5ef88e458/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/5b603f7aB7f04C2/full.webp",
+"https://m.cbhomes.com/p/716/1786265/9E1d7A09626244e/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/05152c1980C645d/full.webp",
+"https://m.cbhomes.com/p/716/1786265/b142E7850b29468/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/3588b8E1cEF94Cb/full.webp",
+"https://m.cbhomes.com/p/716/1786265/fd35Dd82d3ba430/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/bF7915C4EfAF444/full.webp",
+"https://m.cbhomes.com/p/716/1786265/F9f34BF7e168400/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/4a2486A0f43649d/full.webp",
+"https://m.cbhomes.com/p/716/1786265/A49a7C8D115A47D/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/2A4A9405B21147f/full.webp",
+"https://m.cbhomes.com/p/716/1786265/2999CCB82Cf04A4/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/309b4C2d406540b/full.webp",
+"https://m.cbhomes.com/p/716/1786265/0E4B09Fc612a408/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/13995196165F4F9/full.webp",
+"https://m.cbhomes.com/p/716/1786265/6bAa2CC35737413/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/bB66cA737f51405/full.webp",
+"https://m.cbhomes.com/p/716/1786265/73D2b92Cf637465/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/6A08AEc7A4c142D/full.webp",
+"https://m.cbhomes.com/p/716/1786265/fB5006f1da824ab/full.webp",
+"https://m1.cbhomes.com/p/716/1786265/aB9337b1B1B74E0/full.webp"
 ],
-"photos": 1,
-"price_cuts": 0,
+"photos": 28,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/white-oak/128-oliver-dr/pid_75093497/",
-"zillow_price": 200000
+"zillow_price": 180000
 },
 "11541746": {
 "checked": "2026-12-10",
@@ -82252,7 +82710,8 @@
 "zillow_price": 149000
 },
 "11550817": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-15",
@@ -82321,7 +82780,7 @@
 "photos": 39,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -82697,7 +83156,7 @@
 "zillow_price": 180000
 },
 "11551869": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-23",
@@ -82738,16 +83197,22 @@
 "event": "Price Reduced",
 "price": 76999.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 75999.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2025-12-30",
 "last_sale_price": 37000.0,
 "list_date": "2026-09-23",
-"list_price": 76999,
+"list_price": 75999,
 "mls": "1775262",
 "original_price": 84999.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1775262/1e1d05D262Ca418/full.webp",
+"https://m.cbhomes.com/p/716/1775262/1e1d05D262Ca418/full.webp",
 "https://m1.cbhomes.com/p/716/1775262/8818e52CEa954e3/full.webp",
 "https://m.cbhomes.com/p/716/1775262/8Db7343D41a3452/full.webp",
 "https://m1.cbhomes.com/p/716/1775262/5fe2E4885ae1481/full.webp",
@@ -82777,17 +83242,18 @@
 "https://m1.cbhomes.com/p/716/1775262/2504E46170114be/full.webp"
 ],
 "photos": 28,
-"price_cuts": 4,
+"price_cuts": 5,
 "prior_listings": 0,
 "status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/226-glenwood-ave/pid_73886315/",
-"zillow_price": 76999
+"zillow_price": 75999
 },
 "11554122": {
-"checked": "2026-12-19",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-19",
@@ -82807,52 +83273,52 @@
 "mls": "1786582",
 "original_price": 188900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1786582/A41943c2b82049D/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/0b9cA424bAC1459/full.webp",
-"https://m.cbhomes.com/p/716/1786582/C3682cA99379458/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/dd210E4A879D4bE/full.webp",
-"https://m.cbhomes.com/p/716/1786582/CA290644fa9744d/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/294fd5ED475f47C/full.webp",
-"https://m.cbhomes.com/p/716/1786582/c8AF60968c7948a/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/4e6B06Dfc9234B9/full.webp",
-"https://m.cbhomes.com/p/716/1786582/05293D0eE39246C/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/a454244dC1cd443/full.webp",
-"https://m.cbhomes.com/p/716/1786582/4A2ba42DF6f0423/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/1e30549DB633461/full.webp",
-"https://m.cbhomes.com/p/716/1786582/cD4645Bd3D6F498/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/dc9e44a3df0E4e9/full.webp",
-"https://m.cbhomes.com/p/716/1786582/71bBB4f8110644E/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/cD11333f776d40d/full.webp",
-"https://m.cbhomes.com/p/716/1786582/33F219bbF08B497/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/d575B568b29F43f/full.webp",
-"https://m.cbhomes.com/p/716/1786582/Ec4CB9e4F723441/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/c4de928F01c3488/full.webp",
-"https://m.cbhomes.com/p/716/1786582/531Cdca76b2949F/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/09F46b67d0C8488/full.webp",
-"https://m.cbhomes.com/p/716/1786582/20cFF1783d0E406/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/67C3e05B9ee24D5/full.webp",
-"https://m.cbhomes.com/p/716/1786582/3d96c1C78C6f4b8/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/81f211F76b0245F/full.webp",
-"https://m.cbhomes.com/p/716/1786582/EB8fbEF4Be2A45e/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/d14d9f843CDc437/full.webp",
-"https://m.cbhomes.com/p/716/1786582/D325C72F73c9496/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/aaC9FBB5c6d44A7/full.webp",
-"https://m.cbhomes.com/p/716/1786582/a6fC93D2620e47C/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/c7CEF3878136446/full.webp",
-"https://m.cbhomes.com/p/716/1786582/e1576a97FfcC4cB/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/4764118C054e420/full.webp",
-"https://m.cbhomes.com/p/716/1786582/9D5E49Ec4Dce453/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/fC991A446A08448/full.webp",
-"https://m.cbhomes.com/p/716/1786582/c560d67cca63430/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/26c061405b0F4fD/full.webp",
-"https://m.cbhomes.com/p/716/1786582/E8f7aCadf38241a/full.webp",
-"https://m1.cbhomes.com/p/716/1786582/b0c8616f9CC0449/full.webp"
+"https://m.cbhomes.com/p/716/1786582/BadcaCacf38047b/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/22FdEB91210e4C7/full.webp",
+"https://m.cbhomes.com/p/716/1786582/65A739b92C8e437/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/bB132F59E9a2440/full.webp",
+"https://m.cbhomes.com/p/716/1786582/40F5c6cCb9C8405/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/946163f63D804E5/full.webp",
+"https://m.cbhomes.com/p/716/1786582/B77569ec4fE044e/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/7AdFCfba0e594C0/full.webp",
+"https://m.cbhomes.com/p/716/1786582/a5cff84d65264bF/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/c1C7a6be93564e1/full.webp",
+"https://m.cbhomes.com/p/716/1786582/2417083817eD4bf/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/D8b71Fb0F80E46d/full.webp",
+"https://m.cbhomes.com/p/716/1786582/ab2d348A68f7444/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/1EE7b2c98C5B441/full.webp",
+"https://m.cbhomes.com/p/716/1786582/aC9b1ecF3c154dD/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/Bc481ebb59e9473/full.webp",
+"https://m.cbhomes.com/p/716/1786582/2ea5C233e11A4cC/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/f159D9b680b3478/full.webp",
+"https://m.cbhomes.com/p/716/1786582/572DeB28B6D94BD/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/C85a8Ad2eD73469/full.webp",
+"https://m.cbhomes.com/p/716/1786582/f9b442c287DE43e/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/945a264332Cd443/full.webp",
+"https://m.cbhomes.com/p/716/1786582/5cF32f3fE35B4D9/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/D7Eec7fbCdCF4c7/full.webp",
+"https://m.cbhomes.com/p/716/1786582/2ba167985F5C418/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/274826fcD775468/full.webp",
+"https://m.cbhomes.com/p/716/1786582/310c4Cf6eb4c4b1/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/71f30B6cd9D3405/full.webp",
+"https://m.cbhomes.com/p/716/1786582/66Ac092B816147A/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/761A92a1D77949f/full.webp",
+"https://m.cbhomes.com/p/716/1786582/5cfC5e137F7f413/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/9587406A50964cB/full.webp",
+"https://m.cbhomes.com/p/716/1786582/75556d74198548F/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/A7188d6767Bf4D9/full.webp",
+"https://m.cbhomes.com/p/716/1786582/c5571eC0f3e8449/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/3DB01Cf4889f451/full.webp",
+"https://m.cbhomes.com/p/716/1786582/aC64299d66f94A7/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/3de5fCd4634447b/full.webp",
+"https://m.cbhomes.com/p/716/1786582/8d6c1876be5A4A6/full.webp",
+"https://m1.cbhomes.com/p/716/1786582/9F67fd45A7F249A/full.webp"
 ],
-"photos": 44,
+"photos": 47,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2001-dowling-st/pid_75158771/",
@@ -85663,7 +86129,8 @@
 "zillow_price": 189900
 },
 "11567096": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-12",
@@ -85729,10 +86196,10 @@
 "photos": 36,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/305-repp-rd/pid_73705696/",
 "zillow_price": 135000
 },
@@ -85998,7 +86465,7 @@
 "zillow_price": 199995
 },
 "11567540": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
 "note": "not found on Coldwell Banker",
 "url": null,
 "zillow_price": 169000
@@ -86866,7 +87333,8 @@
 "zillow_price": 159900
 },
 "11572063": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-10",
@@ -86898,7 +87366,7 @@
 "mls": "1782874",
 "original_price": 52999.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1782874/b8BaC07EeEd4415/full.webp",
+"https://m.cbhomes.com/p/716/1782874/b8BaC07EeEd4415/full.webp",
 "https://m1.cbhomes.com/p/716/1782874/6C977346949a4d3/full.webp",
 "https://m.cbhomes.com/p/716/1782874/a19d349029614B2/full.webp",
 "https://m1.cbhomes.com/p/716/1782874/9d1C360ECB79420/full.webp",
@@ -86908,8 +87376,8 @@
 "photos": 6,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/monroeville/246-willow-dr/pid_74690949/",
@@ -87297,7 +87765,8 @@
 "zillow_price": 190000
 },
 "11573840": {
-"checked": "2026-12-14",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-05",
@@ -87398,7 +87867,7 @@
 "photos": 23,
 "price_cuts": 9,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -87553,7 +88022,8 @@
 "zillow_price": 179400
 },
 "11575032": {
-"checked": "2026-12-20",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-19",
@@ -87579,7 +88049,7 @@
 "mls": "1786720",
 "original_price": 109950.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1786720/BC6afd7d3bE6441/full.webp",
+"https://m.cbhomes.com/p/716/1786720/BC6afd7d3bE6441/full.webp",
 "https://m1.cbhomes.com/p/716/1786720/da41A2A222B1404/full.webp",
 "https://m.cbhomes.com/p/716/1786720/54e181F1aE6f455/full.webp",
 "https://m1.cbhomes.com/p/716/1786720/b743d5Ae543947a/full.webp",
@@ -87617,8 +88087,8 @@
 "photos": 34,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pittsburgh/2135-constitution-blvd/pid_75161928/",
@@ -88695,7 +89165,8 @@
 "zillow_price": 90000
 },
 "11582207": {
-"checked": "2026-12-14",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-24",
@@ -88721,7 +89192,7 @@
 "mls": "1784484",
 "original_price": 140000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1784484/B78Df2a1514F42a/full.webp",
+"https://m1.cbhomes.com/p/716/1784484/B78Df2a1514F42a/full.webp",
 "https://m1.cbhomes.com/p/716/1784484/CFb1f986FfEb4fd/full.webp",
 "https://m.cbhomes.com/p/716/1784484/67a5445ED8884Cb/full.webp",
 "https://m1.cbhomes.com/p/716/1784484/dA37ceF20DDA4C8/full.webp",
@@ -88757,7 +89228,7 @@
 "photos": 32,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -88830,7 +89301,8 @@
 "zillow_price": 178900
 },
 "11582782": {
-"checked": "2026-12-12",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-11",
@@ -88850,7 +89322,7 @@
 "mls": "1785953",
 "original_price": 175000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785953/5E3C5Dfb7179403/full.webp",
+"https://m1.cbhomes.com/p/716/1785953/5E3C5Dfb7179403/full.webp",
 "https://m1.cbhomes.com/p/716/1785953/3ADE19089F0A4Df/full.webp",
 "https://m.cbhomes.com/p/716/1785953/e9035739B2394Ad/full.webp",
 "https://m1.cbhomes.com/p/716/1785953/B74f152b1D7E4D4/full.webp",
@@ -88880,11 +89352,11 @@
 "photos": 26,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
-"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/712-idlewood-ave/pid_75077694/",
+"url": "https://www.coldwellbankerhomes.com/pa/carnegie/712-idlewood-ave/pid_75077694/",
 "zillow_price": 175000
 },
 "11583653": {
@@ -89436,6 +89908,46 @@
 "url": "https://www.coldwellbankerhomes.com/pittsburgh/737-osborne-ln/pid_73216194/",
 "zillow_price": 164000
 },
+"11586944": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Welcome home to this charming and beautifully updated two-story residence in the heart of Crescent Township.  Featuring approximately 1640 square feet of living space, this inviting home offers 3 to 4 bedrooms and 1.5 baths, blending classic character with modern updates.  Recent improvements include updated flooring in the upstairs and on the first-floor bedroom and kitchen.  Remodeled upstairs bathroom and all new paint throughout the house.  A new roof, The spacious living room showcases a decorative fireplace.  Outside features a large, covered patio perfect for outdoor gatherings, New outside steps, along with a detached one-car garage offering additional storage and convenient off-street parking.  This home is situated on a manageable lot in the desirable Moon/Crescent area, providing easy access to major roadways, Pittsburgh International Airport, shipping, dining and local amenities.  Combining comfort, updates and convenience, 173 McGovern Blvd. is an excellent opportunity for homeowners seeking value and move-in-ready appeal.",
+"history": [
+{
+"date": "2017-01-24",
+"event": "Sold",
+"price": 20200.0,
+"source": "Public Record"
+},
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2017-01-24",
+"last_sale_price": 20200.0,
+"list_date": "2026-12-23",
+"list_price": 199900,
+"mls": "1786982",
+"original_price": 199900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1786982/0675A8f78Dff450/full.webp",
+"https://m1.cbhomes.com/p/716/1786982/A3178878Fb4949E/full.webp"
+],
+"photos": 2,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pittsburgh/173-mcgovern-blvd/pid_75187118/",
+"zillow_price": 199900
+},
 "11587045": {
 "checked": "2026-12-02",
 "detail": {
@@ -89571,6 +90083,78 @@
 "url": "https://www.coldwellbankerhomes.com/pa/leetsdale/317-beaver-st/pid_70937716/",
 "zillow_price": 187500
 },
+"11587198": {
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-23",
+"description": "Well maintained 3 bedroom brick home. Very nice 19x13 living room with decorative fireplace. Separate dining area. Enjoy the front and rear porches for sitting or enjoying company. Full basement with workshop, bar area and a partial bathroom. Comes with a double lot giving yard space and flexibility. Fenced yard and storage shed!",
+"history": [
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 155000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-23",
+"list_price": 155000,
+"mls": "1786963",
+"original_price": 155000.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1786963/81d8F9DC33db4d5/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/4558f511428245B/full.webp",
+"https://m.cbhomes.com/p/716/1786963/13b756E9A945485/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/9aFB4D47cB704ca/full.webp",
+"https://m.cbhomes.com/p/716/1786963/5f41446c2eBE4ad/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/A0736F6BA731453/full.webp",
+"https://m.cbhomes.com/p/716/1786963/383B931d0A884DF/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/247B6eceB687420/full.webp",
+"https://m.cbhomes.com/p/716/1786963/b2b0B5259623420/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/77e8ED16533449e/full.webp",
+"https://m.cbhomes.com/p/716/1786963/b900b8E704de4E4/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/5b3Edc297fB947B/full.webp",
+"https://m.cbhomes.com/p/716/1786963/96f46a8dd6dc415/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/8ED3716435594a1/full.webp",
+"https://m.cbhomes.com/p/716/1786963/1f64cE74A08d41B/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/8F0d2589fA774D1/full.webp",
+"https://m.cbhomes.com/p/716/1786963/8c373FCd4bb1476/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/9AE221A4CC5F420/full.webp",
+"https://m.cbhomes.com/p/716/1786963/64f697D1Da63440/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/03eC8d5270F24a6/full.webp",
+"https://m.cbhomes.com/p/716/1786963/8EfBe3160BE044b/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/55f4B12a48a7490/full.webp",
+"https://m.cbhomes.com/p/716/1786963/f6F0aDDa3Cca44F/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/44fb4CD77eD84B4/full.webp",
+"https://m.cbhomes.com/p/716/1786963/5C0aFDFa8E0A494/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/9FC830D781FA4b8/full.webp",
+"https://m.cbhomes.com/p/716/1786963/75344e25642d470/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/13512f0BBA8d4E6/full.webp",
+"https://m.cbhomes.com/p/716/1786963/E0285662bA8c458/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/e3730AD18C524CA/full.webp",
+"https://m.cbhomes.com/p/716/1786963/584455437e364e9/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/877dBB91b531455/full.webp",
+"https://m.cbhomes.com/p/716/1786963/4eFfF77855844bD/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/7eaDDB03E77745c/full.webp",
+"https://m.cbhomes.com/p/716/1786963/f63ea1Be023A4e1/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/54AA74f330Ff473/full.webp",
+"https://m.cbhomes.com/p/716/1786963/2940014A635644e/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/3Ffd1410B891400/full.webp",
+"https://m.cbhomes.com/p/716/1786963/72326FC687B8460/full.webp",
+"https://m1.cbhomes.com/p/716/1786963/Cd96B6F494de41a/full.webp"
+],
+"photos": 42,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/leetsdale/93-broad-st/pid_75192348/",
+"zillow_price": 155000
+},
 "11587274": {
 "checked": "2026-12-17",
 "checked_gone": "2026-12-17",
@@ -89622,7 +90206,8 @@
 "zillow_price": 179900
 },
 "11587316": {
-"checked": "2026-12-19",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-18",
@@ -89648,30 +90233,30 @@
 "mls": "1786675",
 "original_price": 120000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1786675/7b556539E59c4E4/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/867e9BCcEbb447F/full.webp",
-"https://m.cbhomes.com/p/716/1786675/7cECa55b26Bd48C/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/64Be0dBaf178487/full.webp",
-"https://m.cbhomes.com/p/716/1786675/67B7459282f94B7/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/6335D6df9bec46B/full.webp",
-"https://m.cbhomes.com/p/716/1786675/eFd3a69DF14A41f/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/DE39CfF8E2A6400/full.webp",
-"https://m.cbhomes.com/p/716/1786675/b274289E8a834fF/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/3A009Ca43Ffb4FE/full.webp",
-"https://m.cbhomes.com/p/716/1786675/5dB6AFbED9344fd/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/E7628b0E439048f/full.webp",
-"https://m.cbhomes.com/p/716/1786675/042a6f944FAA46c/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/722948e0aEce46f/full.webp",
-"https://m.cbhomes.com/p/716/1786675/95c529b87CA848E/full.webp",
-"https://m1.cbhomes.com/p/716/1786675/09B8c0300b924D7/full.webp",
-"https://m.cbhomes.com/p/716/1786675/56F91eBaeFf442A/full.webp",
+"https://m.cbhomes.com/p/716/1786675/e07C2EB59256427/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/821D65B5d9774d7/full.webp",
+"https://m.cbhomes.com/p/716/1786675/b80f7E2D2b65465/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/1FbabcC0c6Ad4f0/full.webp",
+"https://m.cbhomes.com/p/716/1786675/7aAB60Af7d07440/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/1cECC2E87d70413/full.webp",
+"https://m.cbhomes.com/p/716/1786675/eC8B48FA1B734B4/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/755d02A1905545c/full.webp",
+"https://m.cbhomes.com/p/716/1786675/d41660B626694b6/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/4A03270BbDa446B/full.webp",
+"https://m.cbhomes.com/p/716/1786675/11b73c7B886f4E0/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/A8F31782e17642E/full.webp",
+"https://m.cbhomes.com/p/716/1786675/490A05ce522743c/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/E71Da1f0613c49A/full.webp",
+"https://m.cbhomes.com/p/716/1786675/0217b514F5d3467/full.webp",
+"https://m1.cbhomes.com/p/716/1786675/49C2446e448f463/full.webp",
+"https://m.cbhomes.com/p/716/1786675/ba354da107a846E/full.webp",
 "https://m1.cbhomes.com/p/716/1786675/C2de2C03D4dd47f/full.webp",
 "https://m.cbhomes.com/p/716/1786675/f681e0e81dcc481/full.webp"
 ],
 "photos": 19,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -94015,7 +94600,8 @@
 "zillow_price": 99990
 },
 "11601593": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-10",
@@ -94047,7 +94633,7 @@
 "mls": "1782842",
 "original_price": 154900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1782842/0bf3877fB55E41a/full.webp",
+"https://m1.cbhomes.com/p/716/1782842/0bf3877fB55E41a/full.webp",
 "https://m1.cbhomes.com/p/716/1782842/c723356fDFcf4fd/full.webp",
 "https://m.cbhomes.com/p/716/1782842/0a890ADF7420496/full.webp",
 "https://m1.cbhomes.com/p/716/1782842/6636a3064E0A40A/full.webp",
@@ -94087,7 +94673,7 @@
 "photos": 36,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -94360,7 +94946,7 @@
 "zillow_price": 159900
 },
 "11602016": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-05",
@@ -95149,7 +95735,8 @@
 "zillow_price": 112500
 },
 "11602250": {
-"checked": "2026-12-07",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-14",
@@ -95187,7 +95774,7 @@
 "mls": "1779353",
 "original_price": 29900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1779353/f27bbC4F82144fa/full.webp",
+"https://m.cbhomes.com/p/716/1779353/f27bbC4F82144fa/full.webp",
 "https://m1.cbhomes.com/p/716/1779353/Ee4bFe3018d94A9/full.webp",
 "https://m.cbhomes.com/p/716/1779353/65E6eC16e2c6472/full.webp",
 "https://m1.cbhomes.com/p/716/1779353/48A75282B2364e1/full.webp",
@@ -95212,7 +95799,7 @@
 "photos": 21,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -99024,7 +99611,7 @@
 "zillow_price": 160000
 },
 "11625899": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-18",
@@ -99053,12 +99640,18 @@
 "event": "Price Reduced",
 "price": 199900.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-21",
+"event": "Price Reduced",
+"price": 185000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2022-08-10",
 "last_sale_price": 205000.0,
 "list_date": "2026-08-18",
-"list_price": 199900,
+"list_price": 185000,
 "mls": "1770171",
 "original_price": 215000.0,
 "photo_urls": [
@@ -99093,14 +99686,14 @@
 "https://m.cbhomes.com/p/716/1770171/53b177438D7f4aF/full.webp"
 ],
 "photos": 29,
-"price_cuts": 2,
+"price_cuts": 3,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/4214-new-texas-rd/pid_73128816/",
-"zillow_price": 199900
+"zillow_price": 185000
 },
 "11626064": {
 "checked": "2026-12-01",
@@ -100902,7 +101495,8 @@
 "zillow_price": 69900
 },
 "11634553": {
-"checked": "2026-12-10",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-10",
@@ -100960,10 +101554,10 @@
 "photos": 10,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/clairton/875-desiderio-blvd/pid_73646427/",
 "zillow_price": 110000
 },
@@ -103400,10 +103994,53 @@
 "zillow_price": 149900
 },
 "11647846": {
-"checked": "2026-12-10",
-"note": "not found on Coldwell Banker",
-"url": null,
-"zillow_price": 62000
+"checked": "2026-12-24",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-09-30",
+"description": "Bring your vision and explore the possibilities at 2255 Almont Street! This character-filled Pittsburgh home offers an opportunity for investors, renovators, or owner-occupants ready to take on a project and make a home their own. Inside, two decorative fireplaces provide distinctive architectural character, while a convenient main-floor half bath adds everyday functionality. The basement offers plenty of storage space for tools, materials, and household essentials. Outside, the detached two-car garage is a standout feature, providing valuable off-street parking and additional utility space. A metal roof adds another notable feature to the property. Conveniently located in Pittsburgh's Carrick neighborhood, the home offers access to public transportation, nearby shopping and everyday conveniences, and connections to surrounding neighborhoods and the greater Pittsburgh area. Whether you're looking for your next renovation project, an investment opportunity, or a home you can transform to suit your own style, 2255 Almont Street offers a chance to bring new life to an existing property. Bring your ideas, plan your improvements, and discover what you could create!",
+"history": [
+{
+"date": "2026-09-30",
+"event": "Listed",
+"price": 62000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-16",
+"event": "Price Reduced",
+"price": 55000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-09-30",
+"list_price": 55000,
+"mls": "1776539",
+"original_price": 62000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1776539/F12757Fb65CE4E4/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/04f61922BD8D48c/full.webp",
+"https://m.cbhomes.com/p/716/1776539/4E629d93fdDe4Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/673cdF677F4340B/full.webp",
+"https://m.cbhomes.com/p/716/1776539/F2CF5107a4554Bd/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/972BBCd7b371432/full.webp",
+"https://m.cbhomes.com/p/716/1776539/0eA27100cbe242b/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/AA515F4305f4496/full.webp",
+"https://m.cbhomes.com/p/716/1776539/95fB5FA507f04f0/full.webp",
+"https://m1.cbhomes.com/p/716/1776539/A64a6F5B325c4B8/full.webp",
+"https://m.cbhomes.com/p/716/1776539/3F21C4D02E044a6/full.webp"
+],
+"photos": 11,
+"price_cuts": 1,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2255-almont-st/pid_74008868/",
+"zillow_price": 55000
 },
 "11647901": {
 "checked": "2026-12-02",
@@ -104660,7 +105297,8 @@
 "zillow_price": 140000
 },
 "11650381": {
-"checked": "2026-12-02",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-16",
@@ -104720,8 +105358,8 @@
 "photos": 18,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2910-cedric-ave/pid_73752001/",
@@ -107580,6 +108218,12 @@
 "url": "https://www.coldwellbankerhomes.com/pa/glassport/721-monongahela-ave/pid_72194185/",
 "zillow_price": 30000
 },
+"443567369": {
+"checked": "2026-12-24",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 49899
+},
 "444056241": {
 "checked": "2026-12-10",
 "detail": {
@@ -108911,7 +109555,8 @@
 "zillow_price": 199777
 },
 "463444765": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
+"checked_gone": "2026-12-24",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-24",
@@ -108953,10 +109598,10 @@
 "photos": 6,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pittsburgh/600-oakwood-st/pid_72161678/",
 "zillow_price": 175000
 },
@@ -110241,6 +110886,12 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/stowe-township/70-72-ohio-st/pid_74464043/",
 "zillow_price": 99900
+},
+"466493152": {
+"checked": "2026-12-24",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 199900
 },
 "466534680": {
 "checked": "2026-12-02",
@@ -111552,10 +112203,10 @@
 "zillow_price": 125000
 },
 "59854573": {
-"checked": "2026-12-01",
+"checked": "2026-12-24",
 "note": "not found on Coldwell Banker",
 "url": null,
-"zillow_price": 160000
+"zillow_price": 139900
 },
 "59854996": {
 "checked": "2026-12-02",

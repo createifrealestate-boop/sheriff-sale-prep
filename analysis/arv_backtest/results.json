@@ -1,53 +1,53 @@
 {
- "county_data": "2026-11-30",
- "subjects": 503,
+ "county_data": "2026-12-21",
+ "subjects": 501,
  "size_exp_fit": 0.74,
  "xy_coverage_subjects": 0.988,
  "runs": {
   "v1": {
-   "coverage": 0.97,
+   "coverage": 0.972,
    "all": {
-    "n": 488,
-    "median_miss": 0.122,
-    "within_10": 0.428,
-    "within_20": 0.695,
+    "n": 487,
+    "median_miss": 0.12,
+    "within_10": 0.431,
+    "within_20": 0.698,
     "median_bias": -0.028,
-    "mean_bias": 0.024
+    "mean_bias": 0.026
    },
    "by_path": {
     "fallback": {
-     "n": 306,
+     "n": 304,
      "median_miss": 0.119,
-     "within_10": 0.431,
-     "within_20": 0.673,
-     "median_bias": -0.018,
-     "mean_bias": 0.05
+     "within_10": 0.434,
+     "within_20": 0.678,
+     "median_bias": -0.016,
+     "mean_bias": 0.052
     },
     "flips": {
-     "n": 182,
+     "n": 183,
      "median_miss": 0.122,
-     "within_10": 0.423,
-     "within_20": 0.731,
-     "median_bias": -0.06,
-     "mean_bias": -0.018
+     "within_10": 0.426,
+     "within_20": 0.732,
+     "median_bias": -0.061,
+     "mean_bias": -0.019
     }
    },
    "by_conf": {
     "high": {
      "n": 293,
-     "median_miss": 0.113,
-     "within_10": 0.474,
-     "within_20": 0.754,
+     "median_miss": 0.112,
+     "within_10": 0.478,
+     "within_20": 0.758,
      "median_bias": -0.031,
      "mean_bias": -0.011
     },
     "low": {
-     "n": 195,
-     "median_miss": 0.152,
-     "within_10": 0.359,
-     "within_20": 0.605,
+     "n": 194,
+     "median_miss": 0.15,
+     "within_10": 0.361,
+     "within_20": 0.608,
      "median_bias": -0.008,
-     "mean_bias": 0.078
+     "mean_bias": 0.081
     }
    },
    "by_size": {
@@ -60,12 +60,12 @@
      "mean_bias": 0.044
     },
     "1,600-1,999": {
-     "n": 99,
+     "n": 98,
      "median_miss": 0.114,
-     "within_10": 0.434,
-     "within_20": 0.687,
-     "median_bias": -0.029,
-     "mean_bias": -0.006
+     "within_10": 0.439,
+     "within_20": 0.694,
+     "median_bias": -0.028,
+     "mean_bias": -0.001
     },
     "2,000+": {
      "n": 69,
@@ -78,36 +78,36 @@
     "<1,200": {
      "n": 151,
      "median_miss": 0.123,
-     "within_10": 0.397,
-     "within_20": 0.722,
-     "median_bias": -0.087,
-     "mean_bias": -0.063
+     "within_10": 0.404,
+     "within_20": 0.728,
+     "median_bias": -0.086,
+     "mean_bias": -0.062
     }
    },
    "by_price": {
     "$100-199k": {
-     "n": 150,
+     "n": 151,
      "median_miss": 0.154,
-     "within_10": 0.38,
-     "within_20": 0.607,
+     "within_10": 0.384,
+     "within_20": 0.609,
      "median_bias": -0.007,
-     "mean_bias": 0.089
+     "mean_bias": 0.088
     },
     "$200-299k": {
-     "n": 189,
+     "n": 188,
      "median_miss": 0.117,
-     "within_10": 0.439,
-     "within_20": 0.751,
+     "within_10": 0.441,
+     "within_20": 0.755,
      "median_bias": -0.042,
-     "mean_bias": -0.023
+     "mean_bias": -0.022
     },
     "$300k+": {
-     "n": 135,
+     "n": 134,
      "median_miss": 0.106,
-     "within_10": 0.481,
-     "within_20": 0.741,
+     "within_10": 0.485,
+     "within_20": 0.746,
      "median_bias": -0.065,
-     "mean_bias": -0.037
+     "mean_bias": -0.034
     },
     "<$100k": {
      "n": 14,
@@ -120,67 +120,67 @@
    },
    "by_radius": {
     "n/a": {
-     "n": 488,
-     "median_miss": 0.122,
-     "within_10": 0.428,
-     "within_20": 0.695,
-     "median_bias": -0.028,
-     "mean_bias": 0.024
-    }
-   },
-   "part_size_adjusted_or_ppsf": {
-    "n": 485,
-    "median_miss": 0.16,
-    "within_10": 0.344,
-    "within_20": 0.6,
-    "median_bias": 0.007,
-    "mean_bias": 0.076
-   },
-   "part_price_to_assessed": {
-    "n": 485,
-    "median_miss": 0.149,
-    "within_10": 0.388,
-    "within_20": 0.623,
-    "median_bias": -0.058,
-    "mean_bias": -0.033
-   }
-  },
-  "v1 no flips": {
-   "coverage": 0.97,
-   "all": {
-    "n": 488,
-    "median_miss": 0.113,
-    "within_10": 0.459,
-    "within_20": 0.723,
-    "median_bias": -0.028,
-    "mean_bias": 0.026
-   },
-   "by_path": {
-    "fallback": {
-     "n": 488,
-     "median_miss": 0.113,
-     "within_10": 0.459,
-     "within_20": 0.723,
+     "n": 487,
+     "median_miss": 0.12,
+     "within_10": 0.431,
+     "within_20": 0.698,
      "median_bias": -0.028,
      "mean_bias": 0.026
     }
    },
+   "part_size_adjusted_or_ppsf": {
+    "n": 484,
+    "median_miss": 0.159,
+    "within_10": 0.347,
+    "within_20": 0.603,
+    "median_bias": 0.008,
+    "mean_bias": 0.078
+   },
+   "part_price_to_assessed": {
+    "n": 484,
+    "median_miss": 0.149,
+    "within_10": 0.388,
+    "within_20": 0.626,
+    "median_bias": -0.056,
+    "mean_bias": -0.032
+   }
+  },
+  "v1 no flips": {
+   "coverage": 0.972,
+   "all": {
+    "n": 487,
+    "median_miss": 0.113,
+    "within_10": 0.46,
+    "within_20": 0.727,
+    "median_bias": -0.028,
+    "mean_bias": 0.027
+   },
+   "by_path": {
+    "fallback": {
+     "n": 487,
+     "median_miss": 0.113,
+     "within_10": 0.46,
+     "within_20": 0.727,
+     "median_bias": -0.028,
+     "mean_bias": 0.027
+    }
+   },
    "by_conf": {
     "high": {
-     "n": 310,
+     "n": 309,
      "median_miss": 0.097,
-     "within_10": 0.523,
-     "within_20": 0.79,
+     "within_10": 0.524,
+     "within_20": 0.793,
      "median_bias": -0.031,
-     "mean_bias": 0.001
+     "mean_bias": 0.002
     },
     "low": {
      "n": 178,
      "median_miss": 0.148,
      "within_10": 0.348,
-     "within_20": 0.607,
+     "within_20": 0.612,
      "median_bias": -0.006,
-     "mean_bias": 0.068
+     "mean_bias": 0.069
     }
    },
    "by_size": {
@@ -193,12 +193,12 @@
      "mean_bias": 0.047
     },
     "1,600-1,999": {
-     "n": 99,
-     "median_miss": 0.113,
-     "within_10": 0.455,
-     "within_20": 0.727,
-     "median_bias": -0.033,
-     "mean_bias": -0.008
+     "n": 98,
+     "median_miss": 0.112,
+     "within_10": 0.459,
+     "within_20": 0.735,
+     "median_bias": -0.032,
+     "mean_bias": -0.003
     },
     "2,000+": {
      "n": 69,
@@ -212,35 +212,35 @@
      "n": 151,
      "median_miss": 0.115,
      "within_10": 0.45,
-     "within_20": 0.735,
+     "within_20": 0.742,
      "median_bias": -0.085,
-     "mean_bias": -0.057
+     "mean_bias": -0.056
     }
    },
    "by_price": {
     "$100-199k": {
-     "n": 150,
-     "median_miss": 0.138,
-     "within_10": 0.407,
-     "within_20": 0.633,
+     "n": 151,
+     "median_miss": 0.139,
+     "within_10": 0.404,
+     "within_20": 0.636,
      "median_bias": -0.002,
-     "mean_bias": 0.082
+     "mean_bias": 0.081
     },
     "$200-299k": {
-     "n": 189,
+     "n": 188,
      "median_miss": 0.105,
-     "within_10": 0.481,
-     "within_20": 0.783,
+     "within_10": 0.484,
+     "within_20": 0.787,
      "median_bias": -0.037,
-     "mean_bias": -0.022
+     "mean_bias": -0.021
     },
     "$300k+": {
-     "n": 135,
+     "n": 134,
      "median_miss": 0.098,
-     "within_10": 0.511,
-     "within_20": 0.77,
-     "median_bias": -0.055,
-     "mean_bias": -0.025
+     "within_10": 0.515,
+     "within_20": 0.776,
+     "median_bias": -0.053,
+     "mean_bias": -0.022
     },
     "<$100k": {
      "n": 14,
@@ -253,40 +253,40 @@
    },
    "by_radius": {
     "n/a": {
-     "n": 488,
+     "n": 487,
      "median_miss": 0.113,
-     "within_10": 0.459,
-     "within_20": 0.723,
+     "within_10": 0.46,
+     "within_20": 0.727,
      "median_bias": -0.028,
-     "mean_bias": 0.026
+     "mean_bias": 0.027
     }
    },
    "part_size_adjusted_or_ppsf": {
-    "n": 485,
-    "median_miss": 0.147,
-    "within_10": 0.381,
-    "within_20": 0.633,
+    "n": 484,
+    "median_miss": 0.144,
+    "within_10": 0.384,
+    "within_20": 0.636,
     "median_bias": 0.013,
-    "mean_bias": 0.08
+    "mean_bias": 0.082
    },
    "part_price_to_assessed": {
-    "n": 485,
-    "median_miss": 0.14,
-    "within_10": 0.408,
-    "within_20": 0.662,
+    "n": 484,
+    "median_miss": 0.139,
+    "within_10": 0.409,
+    "within_20": 0.663,
     "median_bias": -0.07,
-    "mean_bias": -0.035
+    "mean_bias": -0.034
    }
   },
   "v2": {
-   "coverage": 0.966,
+   "coverage": 0.968,
    "all": {
-    "n": 486,
-    "median_miss": 0.126,
-    "within_10": 0.418,
-    "within_20": 0.708,
+    "n": 485,
+    "median_miss": 0.125,
+    "within_10": 0.421,
+    "within_20": 0.711,
     "median_bias": -0.045,
-    "mean_bias": -0.002
+    "mean_bias": -0.001
    },
    "by_path": {
     "fallback": {
@@ -298,22 +298,22 @@
      "mean_bias": 0.01
     },
     "flips": {
-     "n": 379,
-     "median_miss": 0.127,
-     "within_10": 0.414,
-     "within_20": 0.71,
-     "median_bias": -0.05,
-     "mean_bias": -0.005
+     "n": 378,
+     "median_miss": 0.125,
+     "within_10": 0.418,
+     "within_20": 0.714,
+     "median_bias": -0.049,
+     "mean_bias": -0.004
     }
    },
    "by_conf": {
     "high": {
      "n": 176,
      "median_miss": 0.092,
-     "within_10": 0.534,
-     "within_20": 0.761,
+     "within_10": 0.54,
+     "within_20": 0.767,
      "median_bias": -0.052,
-     "mean_bias": -0.031
+     "mean_bias": -0.03
     },
     "low": {
      "n": 107,
@@ -324,12 +324,12 @@
      "mean_bias": 0.01
     },
     "medium": {
-     "n": 203,
+     "n": 202,
      "median_miss": 0.146,
-     "within_10": 0.31,
-     "within_20": 0.665,
+     "within_10": 0.312,
+     "within_20": 0.668,
      "median_bias": -0.049,
-     "mean_bias": 0.017
+     "mean_bias": 0.019
     }
    },
    "by_size": {
@@ -342,12 +342,12 @@
      "mean_bias": 0.033
     },
     "1,600-1,999": {
-     "n": 101,
-     "median_miss": 0.132,
-     "within_10": 0.406,
-     "within_20": 0.733,
-     "median_bias": -0.073,
-     "mean_bias": -0.041
+     "n": 100,
+     "median_miss": 0.129,
+     "within_10": 0.41,
+     "within_20": 0.74,
+     "median_bias": -0.071,
+     "mean_bias": -0.037
     },
     "2,000+": {
      "n": 68,
@@ -359,37 +359,37 @@
     },
     "<1,200": {
      "n": 149,
-     "median_miss": 0.12,
-     "within_10": 0.443,
-     "within_20": 0.745,
-     "median_bias": -0.07,
-     "mean_bias": -0.052
+     "median_miss": 0.119,
+     "within_10": 0.45,
+     "within_20": 0.752,
+     "median_bias": -0.069,
+     "mean_bias": -0.051
     }
    },
    "by_price": {
     "$100-199k": {
-     "n": 150,
-     "median_miss": 0.135,
-     "within_10": 0.413,
-     "within_20": 0.66,
+     "n": 151,
+     "median_miss": 0.134,
+     "within_10": 0.417,
+     "within_20": 0.662,
      "median_bias": 0.019,
-     "mean_bias": 0.075
+     "mean_bias": 0.074
     },
     "$200-299k": {
-     "n": 186,
-     "median_miss": 0.111,
-     "within_10": 0.457,
-     "within_20": 0.769,
+     "n": 185,
+     "median_miss": 0.11,
+     "within_10": 0.459,
+     "within_20": 0.773,
      "median_bias": -0.051,
-     "mean_bias": -0.041
+     "mean_bias": -0.04
     },
     "$300k+": {
-     "n": 137,
-     "median_miss": 0.131,
-     "within_10": 0.394,
-     "within_20": 0.708,
-     "median_bias": -0.1,
-     "mean_bias": -0.086
+     "n": 136,
+     "median_miss": 0.13,
+     "within_10": 0.397,
+     "within_20": 0.713,
+     "median_bias": -0.095,
+     "mean_bias": -0.083
     },
     "<$100k": {
      "n": 13,
@@ -402,20 +402,20 @@
    },
    "by_radius": {
     "0.5 mi": {
-     "n": 98,
-     "median_miss": 0.119,
-     "within_10": 0.439,
-     "within_20": 0.755,
-     "median_bias": -0.057,
-     "mean_bias": -0.029
+     "n": 99,
+     "median_miss": 0.118,
+     "within_10": 0.444,
+     "within_20": 0.758,
+     "median_bias": -0.058,
+     "mean_bias": -0.03
     },
     "1 mi": {
-     "n": 252,
-     "median_miss": 0.134,
-     "within_10": 0.413,
-     "within_20": 0.679,
+     "n": 250,
+     "median_miss": 0.132,
+     "within_10": 0.416,
+     "within_20": 0.684,
      "median_bias": -0.042,
-     "mean_bias": 0.007
+     "mean_bias": 0.009
     },
     "1.5 mi": {
      "n": 76,
@@ -443,50 +443,50 @@
     }
    },
    "part_size_adjusted_or_ppsf": {
-    "n": 486,
-    "median_miss": 0.164,
-    "within_10": 0.344,
-    "within_20": 0.574,
-    "median_bias": -0.021,
-    "mean_bias": 0.046
+    "n": 485,
+    "median_miss": 0.162,
+    "within_10": 0.346,
+    "within_20": 0.575,
+    "median_bias": -0.02,
+    "mean_bias": 0.047
    },
    "part_price_to_assessed": {
-    "n": 486,
-    "median_miss": 0.138,
-    "within_10": 0.395,
-    "within_20": 0.615,
-    "median_bias": -0.059,
-    "mean_bias": -0.05
+    "n": 485,
+    "median_miss": 0.137,
+    "within_10": 0.398,
+    "within_20": 0.619,
+    "median_bias": -0.058,
+    "mean_bias": -0.048
    }
   },
   "v2 no flips": {
-   "coverage": 0.964,
+   "coverage": 0.966,
    "all": {
-    "n": 485,
-    "median_miss": 0.123,
-    "within_10": 0.431,
-    "within_20": 0.713,
-    "median_bias": -0.061,
-    "mean_bias": -0.032
+    "n": 484,
+    "median_miss": 0.122,
+    "within_10": 0.432,
+    "within_20": 0.717,
+    "median_bias": -0.06,
+    "mean_bias": -0.03
    },
    "by_path": {
     "fallback": {
-     "n": 485,
-     "median_miss": 0.123,
-     "within_10": 0.431,
-     "within_20": 0.713,
-     "median_bias": -0.061,
-     "mean_bias": -0.032
+     "n": 484,
+     "median_miss": 0.122,
+     "within_10": 0.432,
+     "within_20": 0.717,
+     "median_bias": -0.06,
+     "mean_bias": -0.03
     }
    },
    "by_conf": {
     "low": {
-     "n": 485,
-     "median_miss": 0.123,
-     "within_10": 0.431,
-     "within_20": 0.713,
-     "median_bias": -0.061,
-     "mean_bias": -0.032
+     "n": 484,
+     "median_miss": 0.122,
+     "within_10": 0.432,
+     "within_20": 0.717,
+     "median_bias": -0.06,
+     "mean_bias": -0.03
     }
    },
    "by_size": {
@@ -499,12 +499,12 @@
      "mean_bias": -0.011
     },
     "1,600-1,999": {
-     "n": 101,
-     "median_miss": 0.153,
-     "within_10": 0.327,
-     "within_20": 0.644,
-     "median_bias": -0.09,
-     "mean_bias": -0.079
+     "n": 100,
+     "median_miss": 0.149,
+     "within_10": 0.33,
+     "within_20": 0.65,
+     "median_bias": -0.088,
+     "mean_bias": -0.075
     },
     "2,000+": {
      "n": 67,
@@ -518,35 +518,35 @@
      "n": 149,
      "median_miss": 0.123,
      "within_10": 0.45,
-     "within_20": 0.745,
+     "within_20": 0.752,
      "median_bias": -0.092,
-     "mean_bias": -0.086
+     "mean_bias": -0.084
     }
    },
    "by_price": {
     "$100-199k": {
-     "n": 150,
-     "median_miss": 0.138,
-     "within_10": 0.4,
-     "within_20": 0.673,
+     "n": 151,
+     "median_miss": 0.137,
+     "within_10": 0.397,
+     "within_20": 0.675,
      "median_bias": -0.029,
-     "mean_bias": 0.007
+     "mean_bias": 0.006
     },
     "$200-299k": {
-     "n": 186,
-     "median_miss": 0.115,
-     "within_10": 0.446,
-     "within_20": 0.726,
-     "median_bias": -0.081,
-     "mean_bias": -0.072
+     "n": 185,
+     "median_miss": 0.114,
+     "within_10": 0.449,
+     "within_20": 0.73,
+     "median_bias": -0.078,
+     "mean_bias": -0.071
     },
     "$300k+": {
-     "n": 136,
-     "median_miss": 0.109,
-     "within_10": 0.456,
-     "within_20": 0.765,
-     "median_bias": -0.07,
-     "mean_bias": -0.058
+     "n": 135,
+     "median_miss": 0.107,
+     "within_10": 0.459,
+     "within_20": 0.77,
+     "median_bias": -0.069,
+     "mean_bias": -0.055
     },
     "<$100k": {
      "n": 13,
@@ -559,12 +559,12 @@
    },
    "by_radius": {
     "0.5 mi": {
-     "n": 412,
-     "median_miss": 0.122,
-     "within_10": 0.432,
-     "within_20": 0.723,
+     "n": 411,
+     "median_miss": 0.121,
+     "within_10": 0.433,
+     "within_20": 0.727,
      "median_bias": -0.066,
-     "mean_bias": -0.038
+     "mean_bias": -0.037
     },
     "1 mi": {
      "n": 67,
@@ -584,213 +584,213 @@
     }
    },
    "part_size_adjusted_or_ppsf": {
-    "n": 485,
-    "median_miss": 0.15,
-    "within_10": 0.369,
-    "within_20": 0.629,
+    "n": 484,
+    "median_miss": 0.149,
+    "within_10": 0.372,
+    "within_20": 0.632,
     "median_bias": -0.045,
-    "mean_bias": 0.006
+    "mean_bias": 0.007
    },
    "part_price_to_assessed": {
-    "n": 485,
-    "median_miss": 0.144,
-    "within_10": 0.381,
-    "within_20": 0.623,
-    "median_bias": -0.079,
-    "mean_bias": -0.07
+    "n": 484,
+    "median_miss": 0.143,
+    "within_10": 0.382,
+    "within_20": 0.626,
+    "median_bias": -0.078,
+    "mean_bias": -0.068
    }
   }
  },
  "sweep_v2": {
   "size_exp 0.4": {
-   "n": 486,
-   "median_miss": 0.124,
-   "within_10": 0.416,
-   "within_20": 0.71,
+   "n": 485,
+   "median_miss": 0.122,
+   "within_10": 0.419,
+   "within_20": 0.713,
    "median_bias": -0.051,
-   "mean_bias": -0.007
-  },
-  "size_exp 0.5": {
-   "n": 486,
-   "median_miss": 0.125,
-   "within_10": 0.412,
-   "within_20": 0.712,
-   "median_bias": -0.053,
    "mean_bias": -0.006
   },
-  "size_exp 0.6": {
-   "n": 486,
+  "size_exp 0.5": {
+   "n": 485,
    "median_miss": 0.125,
-   "within_10": 0.424,
-   "within_20": 0.714,
-   "median_bias": -0.05,
-   "mean_bias": -0.004
+   "within_10": 0.414,
+   "within_20": 0.715,
+   "median_bias": -0.052,
+   "mean_bias": -0.005
   },
-  "size_exp 0.7": {
-   "n": 486,
-   "median_miss": 0.127,
-   "within_10": 0.422,
-   "within_20": 0.712,
-   "median_bias": -0.045,
+  "size_exp 0.6": {
+   "n": 485,
+   "median_miss": 0.124,
+   "within_10": 0.427,
+   "within_20": 0.718,
+   "median_bias": -0.05,
    "mean_bias": -0.003
   },
-  "size_exp 0.8": {
-   "n": 486,
-   "median_miss": 0.128,
-   "within_10": 0.422,
-   "within_20": 0.704,
-   "median_bias": -0.043,
+  "size_exp 0.7": {
+   "n": 485,
+   "median_miss": 0.126,
+   "within_10": 0.425,
+   "within_20": 0.715,
+   "median_bias": -0.045,
    "mean_bias": -0.001
   },
+  "size_exp 0.8": {
+   "n": 485,
+   "median_miss": 0.126,
+   "within_10": 0.425,
+   "within_20": 0.707,
+   "median_bias": -0.043,
+   "mean_bias": 0.0
+  },
   "size_exp 1.0": {
-   "n": 486,
+   "n": 485,
    "median_miss": 0.128,
-   "within_10": 0.401,
-   "within_20": 0.695,
+   "within_10": 0.404,
+   "within_20": 0.699,
    "median_bias": -0.036,
-   "mean_bias": 0.004
+   "mean_bias": 0.005
   },
   "weight_size 0.0": {
-   "n": 486,
-   "median_miss": 0.138,
-   "within_10": 0.395,
-   "within_20": 0.615,
-   "median_bias": -0.059,
-   "mean_bias": -0.05
+   "n": 485,
+   "median_miss": 0.137,
+   "within_10": 0.398,
+   "within_20": 0.619,
+   "median_bias": -0.058,
+   "mean_bias": -0.048
   },
   "weight_size 0.3": {
-   "n": 486,
+   "n": 485,
    "median_miss": 0.123,
-   "within_10": 0.434,
-   "within_20": 0.677,
-   "median_bias": -0.051,
-   "mean_bias": -0.021
+   "within_10": 0.437,
+   "within_20": 0.68,
+   "median_bias": -0.05,
+   "mean_bias": -0.02
   },
   "weight_size 0.5": {
-   "n": 486,
-   "median_miss": 0.126,
-   "within_10": 0.418,
-   "within_20": 0.708,
+   "n": 485,
+   "median_miss": 0.125,
+   "within_10": 0.421,
+   "within_20": 0.711,
    "median_bias": -0.045,
-   "mean_bias": -0.002
+   "mean_bias": -0.001
   },
   "weight_size 0.7": {
-   "n": 486,
-   "median_miss": 0.133,
-   "within_10": 0.399,
-   "within_20": 0.66,
+   "n": 485,
+   "median_miss": 0.132,
+   "within_10": 0.402,
+   "within_20": 0.664,
    "median_bias": -0.032,
-   "mean_bias": 0.017
+   "mean_bias": 0.018
   },
   "weight_size 1.0": {
-   "n": 486,
-   "median_miss": 0.164,
-   "within_10": 0.344,
-   "within_20": 0.574,
-   "median_bias": -0.021,
-   "mean_bias": 0.046
+   "n": 485,
+   "median_miss": 0.162,
+   "within_10": 0.346,
+   "within_20": 0.575,
+   "median_bias": -0.02,
+   "mean_bias": 0.047
   },
   "fallback_pct 0.4 (no flips)": {
-   "n": 485,
-   "median_miss": 0.233,
+   "n": 484,
+   "median_miss": 0.232,
    "within_10": 0.153,
-   "within_20": 0.408,
+   "within_20": 0.409,
    "median_bias": -0.218,
-   "mean_bias": -0.212
+   "mean_bias": -0.211
   },
   "fallback_pct 0.5 (no flips)": {
-   "n": 485,
-   "median_miss": 0.184,
-   "within_10": 0.237,
-   "within_20": 0.553,
+   "n": 484,
+   "median_miss": 0.183,
+   "within_10": 0.238,
+   "within_20": 0.554,
    "median_bias": -0.158,
-   "mean_bias": -0.143
+   "mean_bias": -0.142
   },
   "fallback_pct 0.6 (no flips)": {
-   "n": 485,
-   "median_miss": 0.148,
-   "within_10": 0.342,
-   "within_20": 0.654,
-   "median_bias": -0.106,
-   "mean_bias": -0.089
+   "n": 484,
+   "median_miss": 0.147,
+   "within_10": 0.343,
+   "within_20": 0.657,
+   "median_bias": -0.105,
+   "mean_bias": -0.087
   },
   "fallback_pct 0.7 (no flips)": {
-   "n": 485,
-   "median_miss": 0.123,
-   "within_10": 0.431,
-   "within_20": 0.713,
-   "median_bias": -0.061,
-   "mean_bias": -0.032
+   "n": 484,
+   "median_miss": 0.122,
+   "within_10": 0.432,
+   "within_20": 0.717,
+   "median_bias": -0.06,
+   "mean_bias": -0.03
   }
  },
  "live": {
-  "n": 1480,
+  "n": 1653,
   "v1_arv_over_list_by_size": {
    "1,200-1,599": {
-    "n": 456,
+    "n": 508,
     "median": 1.28
    },
    "1,600-1,999": {
-    "n": 199,
+    "n": 221,
     "median": 1.4
    },
    "2,000+": {
-    "n": 99,
-    "median": 1.46
+    "n": 109,
+    "median": 1.48
    },
    "<1,200": {
-    "n": 498,
+    "n": 557,
     "median": 1.16
    }
   },
   "v1_paths": {
-   "none": 140,
-   "fallback": 1047,
-   "flips": 293
+   "none": 155,
+   "fallback": 1187,
+   "flips": 311
   },
   "v1_conf": {
-   "high": 523,
+   "high": 596,
    "medium": 0,
-   "low": 817,
-   "null": 140
+   "low": 902,
+   "null": 155
   },
   "v2_arv_over_list_by_size": {
    "1,200-1,599": {
-    "n": 463,
+    "n": 512,
     "median": 1.32
    },
    "1,600-1,999": {
-    "n": 205,
-    "median": 1.4
+    "n": 226,
+    "median": 1.41
    },
    "2,000+": {
-    "n": 99,
-    "median": 1.5
+    "n": 109,
+    "median": 1.51
    },
    "<1,200": {
-    "n": 501,
-    "median": 1.2
+    "n": 563,
+    "median": 1.19
    }
   },
   "v2_paths": {
-   "none": 124,
-   "flips": 1129,
-   "fallback": 227
+   "none": 141,
+   "flips": 1260,
+   "fallback": 252
   },
   "v2_conf": {
-   "high": 340,
-   "medium": 789,
-   "low": 227,
-   "null": 124
+   "high": 386,
+   "medium": 874,
+   "low": 252,
+   "null": 141
   },
-  "v2_check_flags": 81,
+  "v2_check_flags": 95,
   "spot": [
    {
     "addr": "938 Greenfield Ave",
     "zip": "15217",
     "price": 179900,
     "sqft": 1870,
-    "v1": 390800.0,
+    "v1": 385500.0,
     "v1_conf": "high",
     "v1_path": "fallback",
     "v2": 390600.0,
@@ -804,44 +804,44 @@
     "zip": "15221",
     "price": 20000,
     "sqft": 1452,
-    "v1": 208700.0,
+    "v1": 164200.0,
     "v1_conf": "high",
-    "v1_path": "flips",
-    "v2": 186700.0,
-    "v2_conf": "high",
+    "v1_path": "fallback",
+    "v2": 165200.0,
+    "v2_conf": "medium",
     "v2_path": "flips",
     "v2_check": null,
-    "v2_note": "$208,262 by size-adjusted price, $165,112 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence"
+    "v2_note": "$189,458 by size-adjusted price, $141,031 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 29%"
    }
   ],
   "biggest_drops": [
    {
-    "addr": "1149 Stowe Ave",
-    "zip": "15136",
-    "price": 38000,
-    "sqft": 1061,
-    "v1": 106000.0,
+    "addr": "1372 Traymore Ave",
+    "zip": "15221",
+    "price": 115000,
+    "sqft": 1288,
+    "v1": 278300.0,
     "v1_conf": "low",
-    "v1_path": "fallback",
-    "v2": 42100.0,
-    "v2_conf": "low",
-    "v2_path": "fallback",
-    "v2_check": null,
-    "v2_note": "$45,171 by size-adjusted price, $38,940 by price/assessed (70% percentile of 6 similar sales within 0.5 mi, 18 months (no flips nearby), median 0.4 mi away); low confidence: no flips of a similar house within 2 miles"
+    "v1_path": "flips",
+    "v2": 128300.0,
+    "v2_conf": "medium",
+    "v2_path": "flips",
+    "v2_check": false,
+    "v2_note": "$176,776 by size-adjusted price, $79,800 by price/assessed (5 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 76%"
    },
    {
     "addr": "417 Alexander St",
     "zip": "15136",
     "price": 64900,
     "sqft": 848,
-    "v1": 78100.0,
+    "v1": 84300.0,
     "v1_conf": "low",
     "v1_path": "fallback",
-    "v2": 40200.0,
+    "v2": 39700.0,
     "v2_conf": "low",
     "v2_path": "fallback",
     "v2_check": false,
-    "v2_note": "$43,805 by size-adjusted price, $36,538 by price/assessed (70% percentile of 10 similar sales within 1 mi, 18 months (no flips nearby), median 0.6 mi away); low confidence: no flips of a similar house within 2 miles"
+    "v2_note": "$42,868 by size-adjusted price, $36,538 by price/assessed (70% percentile of 7 similar sales within 1 mi, 18 months (no flips nearby), median 0.6 mi away); low confidence: no flips of a similar house within 2 miles"
    },
    {
     "addr": "647 Rising Main Ave",
@@ -856,6 +856,20 @@
     "v2_path": "flips",
     "v2_check": false,
     "v2_note": "$274,537 by size-adjusted price, $90,224 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 101%"
+   },
+   {
+    "addr": "1307 Labelle Ave",
+    "zip": "15221",
+    "price": 19000,
+    "sqft": 1600,
+    "v1": 173700.0,
+    "v1_conf": "low",
+    "v1_path": "fallback",
+    "v2": 90600.0,
+    "v2_conf": "medium",
+    "v2_path": "flips",
+    "v2_check": null,
+    "v2_note": "$134,514 by size-adjusted price, $46,707 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.8 mi away); medium confidence: the two methods differ by 97%, under $100k, where it tends to read high"
    },
    {
     "addr": "1524 Marie St",
@@ -900,25 +914,25 @@
     "v2_note": "$372,560 by size-adjusted price, $107,179 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.5 mi away); medium confidence: the two methods differ by 111%"
    },
    {
-    "addr": "119 E 1st Ave",
-    "zip": "15084",
-    "price": 125000,
-    "sqft": 1343,
-    "v1": 141400.0,
+    "addr": "1616 Fawcett Ave",
+    "zip": "15131",
+    "price": 185000,
+    "sqft": 1985,
+    "v1": 249500.0,
     "v1_conf": "low",
     "v1_path": "fallback",
-    "v2": 78400.0,
-    "v2_conf": "low",
-    "v2_path": "fallback",
+    "v2": 136100.0,
+    "v2_conf": "high",
+    "v2_path": "flips",
     "v2_check": false,
-    "v2_note": "$54,887 by size-adjusted price, $101,867 by price/assessed (70% percentile of 7 similar sales within 0.5 mi, 18 months (no flips nearby), median 0.3 mi away); low confidence: no flips of a similar house within 2 miles"
+    "v2_note": "$140,210 by size-adjusted price, $132,084 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 0.8 mi away); high confidence"
    },
    {
     "addr": "824 California Ave",
     "zip": "15212",
     "price": 169900,
     "sqft": 2840,
-    "v1": 549000.0,
+    "v1": 546900.0,
     "v1_conf": "low",
     "v1_path": "fallback",
     "v2": 306500.0,
@@ -928,32 +942,18 @@
     "v2_note": "$504,283 by size-adjusted price, $108,630 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 129%"
    },
    {
-    "addr": "906 1st St",
+    "addr": "410 Grove St",
     "zip": "15136",
-    "price": 139999,
-    "sqft": 1924,
-    "v1": 205900.0,
-    "v1_conf": "high",
-    "v1_path": "fallback",
-    "v2": 119200.0,
-    "v2_conf": "high",
-    "v2_path": "flips",
-    "v2_check": false,
-    "v2_note": "$109,092 by size-adjusted price, $129,303 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.4 mi away); high confidence"
-   },
-   {
-    "addr": "449 Terrace Dr",
-    "zip": "15238",
-    "price": 99900,
-    "sqft": 960,
-    "v1": 102400.0,
+    "price": 93000,
+    "sqft": 1663,
+    "v1": 150700.0,
     "v1_conf": "low",
     "v1_path": "fallback",
-    "v2": 59400.0,
-    "v2_conf": "low",
-    "v2_path": "fallback",
+    "v2": 87600.0,
+    "v2_conf": "medium",
+    "v2_path": "flips",
     "v2_check": false,
-    "v2_note": "$60,000 by size-adjusted price, $58,800 by price/assessed (70% percentile of 6 similar sales within 0.5 mi, 18 months (no flips nearby), median 0.1 mi away); low confidence: no flips of a similar house within 2 miles"
+    "v2_note": "$97,936 by size-adjusted price, $77,184 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.4 mi away); medium confidence: under $100k, where it tends to read high"
    }
   ]
  }

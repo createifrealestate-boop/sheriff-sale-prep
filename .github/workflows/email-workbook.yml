@@ -69,7 +69,9 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state/assessed.json
             git commit -m "Update county assessed values"
-            git pull --rebase -q && git push -q || echo "push of assessed.json failed"
+            for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5 + RANDOM % 10)); done
+            # continue-on-error keeps the email going, but the step now shows as failed with an annotation
+            echo "::error::could not push state/assessed.json after 8 tries"; exit 1
           fi
       - name: Send email
         if: steps.changed.outputs.email == 'true'
