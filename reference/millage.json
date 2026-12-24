@@ -1,12 +1,15 @@
 {
- "_readme": "2026 real-estate millage (mills = $ per $1,000 of assessed value) by municipality, from Allegheny County's Community Profile pages (apps.alleghenycounty.us/website/MuniProfile.asp). Annual tax = full assessed value (FAIRMARKETTOTAL, no homestead exclusion since an investor owner has none) x (county + municipal + school) / 1000. Clairton and McKeesport tax land and buildings at different rates. Refresh each year (county and most school rates change in July/January).",
+ "_readme": "2026 real-estate millage (mills = $ per $1,000 of assessed value) by municipality, from Allegheny County's Community Profile pages (apps.alleghenycounty.us/website/MuniProfile.asp). Annual tax = full assessed value (FAIRMARKETTOTAL, no homestead exclusion since an investor owner has none) x (county + municipal + school + other) / 1000. 'other' = taxes the county page leaves out: City of Pittsburgh parks 0.5 + Carnegie Library 0.25. The school rate comes from 'schools', by the parcel's own district (WPRDC SCHOOLDESC), because some towns are split between districts; null = the county table has no rate, so no exact tax. 'clr' = common level ratio for the tax year in clr_year (new one every July): assessment = market value x clr in an appeal. Clairton and McKeesport tax land and buildings at different rates. Refresh each year (county and most school rates change in July/January).",
  "year": 2026,
  "source": "https://apps.alleghenycounty.us/website/MuniProfile.asp",
  "county": 6.43,
+ "clr": 0.493,
+ "clr_year": 2027,
  "municipalities": {
   "City of Pittsburgh": {
    "muni": 9.67,
-   "school": 10.457
+   "school": 10.457,
+   "other": 0.75
   },
   "Aleppo Township": {
    "muni": 3.5,
@@ -515,6 +518,192 @@
   "Wilmerding Borough": {
    "muni": 13.5,
    "school": 29.453
+  }
+ },
+ "schools": {
+  "Allegheny Valley": {
+   "name": "Allegheny Valley",
+   "mills": 21.7049
+  },
+  "Avonworth": {
+   "name": "Avonworth",
+   "mills": 23.05
+  },
+  "Pine-Richland": {
+   "name": "Pine-Richland",
+   "mills": 20.6228
+  },
+  "Baldwin Whitehall": {
+   "name": "Baldwin-Whitehall",
+   "mills": 26.0
+  },
+  "Bethel Park": {
+   "name": "Bethel Park",
+   "mills": 28.4739
+  },
+  "Brentwood Boro": {
+   "name": "Brentwood",
+   "mills": 39.1977
+  },
+  "Carlynton": {
+   "name": "Carlynton",
+   "mills": 29.7622
+  },
+  "Chartiers Valley": {
+   "name": "Chartiers Valley",
+   "mills": 20.1909
+  },
+  "Woodland Hills": {
+   "name": "Woodland Hills",
+   "mills": 29.08
+  },
+  "Clairton City": {
+   "name": "Clairton",
+   "mills": 10.56
+  },
+  "Cornell": {
+   "name": "Cornell",
+   "mills": 29.0006
+  },
+  "Deer Lakes": {
+   "name": "Deer Lakes",
+   "mills": 24.25
+  },
+  "Duquesne City": {
+   "name": "Duquesne Area",
+   "mills": 23.88
+  },
+  "East Allegheny": {
+   "name": "East Allegheny",
+   "mills": 29.453
+  },
+  "Elizabeth Forward": {
+   "name": "Elizabeth-Forward",
+   "mills": 29.7437
+  },
+  "Fox Chapel Area": {
+   "name": "Fox Chapel Area",
+   "mills": 22.6898
+  },
+  "Gateway": {
+   "name": "Gateway",
+   "mills": 25.2718
+  },
+  "Hampton Township": {
+   "name": "Hampton",
+   "mills": 24.75
+  },
+  "Highlands": {
+   "name": "Highlands",
+   "mills": 25.13
+  },
+  "Keystone Oaks": {
+   "name": "Keystone Oaks",
+   "mills": 22.7122
+  },
+  "McKeesport Area": {
+   "name": "McKeesport Area",
+   "mills": 20.96
+  },
+  "Montour": {
+   "name": "Montour",
+   "mills": 17.9638
+  },
+  "Moon Area": {
+   "name": "Moon Area",
+   "mills": 26.0415
+  },
+  "Mt Lebanon": {
+   "name": "Mt. Lebanon",
+   "mills": 32.033
+  },
+  "North Allegheny": {
+   "name": "North Allegheny",
+   "mills": 20.4309
+  },
+  "North Hills": {
+   "name": "North Hills",
+   "mills": 21.22
+  },
+  "Northgate": {
+   "name": "Northgate",
+   "mills": 31.202
+  },
+  "Penn Hills Twp": {
+   "name": "Penn Hills",
+   "mills": 32.5965
+  },
+  "Plum Boro": {
+   "name": "Plum",
+   "mills": 24.619
+  },
+  "Quaker Valley": {
+   "name": "Quaker Valley",
+   "mills": 22.8469
+  },
+  "Riverview": {
+   "name": "Riverview",
+   "mills": 25.8294
+  },
+  "Shaler Area": {
+   "name": "Shaler Area",
+   "mills": 26.3391
+  },
+  "South Allegheny": {
+   "name": "South Allegheny",
+   "mills": 30.0
+  },
+  "South Fayette Twp": {
+   "name": "South Fayette",
+   "mills": 28.9465
+  },
+  "South Park": {
+   "name": "South Park",
+   "mills": 30.31
+  },
+  "Steel Valley": {
+   "name": "Steel Valley",
+   "mills": 32.8595
+  },
+  "Sto-Rox": {
+   "name": "Sto-Rox",
+   "mills": 32.2837
+  },
+  "Upper St Clair": {
+   "name": "Upper St. Clair",
+   "mills": 32.4605
+  },
+  "West Allegheny": {
+   "name": "West Allegheny",
+   "mills": 18.51
+  },
+  "West Jefferson Hills": {
+   "name": "West Jefferson",
+   "mills": 26.119
+  },
+  "West Mifflin Area": {
+   "name": "West Mifflin Area",
+   "mills": 28.6137
+  },
+  "Wilkinsburg Boro": {
+   "name": "Wilkinsburg",
+   "mills": 28.901
+  },
+  "Pittsburgh": {
+   "name": "Pittsburgh",
+   "mills": 10.457
+  },
+  "Fort Cherry": {
+   "name": "Fort Cherry",
+   "mills": 16.952
+  },
+  "Penn-Trafford": {
+   "name": "Penn-Trafford",
+   "mills": 14.18
+  },
+  "Norwin": {
+   "name": "Norwin",
+   "mills": null
   }
  },
  "split": {

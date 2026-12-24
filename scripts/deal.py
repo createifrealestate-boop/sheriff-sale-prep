@@ -28,32 +28,86 @@ def _norm_muni(s):
     return re.sub(r"[^a-z]", "", s)
 
 
-_MILL_BY = {_norm_muni(k): (k, v) for k, v in MILL["municipalities"].items()}
+def _mill_key(s):
+    """_norm_muni, plus borough/township for the three names that are both (Baldwin, Elizabeth, Springdale)."""
+    k = _norm_muni(s)
+    if k in ("baldwin", "elizabeth", "springdale"):
+        k += "twp" if re.search(r"\b(township|twp)\b", s, re.I) else "boro"
+    return k
+
+
+_MILL_BY = {_mill_key(k): (k, v) for k, v in MILL["municipalities"].items()}
+assert len(_MILL_BY) == len(MILL["municipalities"])
 _SPLIT_BY = {_norm_muni(k): (k, v) for k, v in MILL["split"].items()}
 _TT_BY = {_norm_muni(re.sub(r"\s*\(.*\)", "", k)): v for k, v in sorted(TT_RATES.items(), key=lambda kv: "Pittsburgh SD" in kv[0])}  # Pittsburgh SD rate wins
 
 
-def property_tax(rec):
-    """Annual real-estate tax (county + municipal + school) at the year's millage, on the full assessed value
-    (an investor owner gets no homestead exclusion). rec: a state/assessed.json entry (fmv, land, bldg, muni).
-    Returns (annual_tax, note) or (None, reason)."""
-    if not rec or not rec.get("fmv"):
-        return None, "no county assessment"
+def tax_rates(rec):
+    """Mills for one parcel: {name, building, land} (county + town + school + other), or (None, reason).
+    The school district is the parcel's own (a few towns are split between two districts), else the town's usual one."""
     d = rec.get("muni") or ""
     m = re.search(r"ward\s*-\s*(.+)$", d, re.I)
-    key = _norm_muni(m.group(1) if m else d)
-    T, L, B = rec["fmv"], rec.get("land"), rec.get("bldg")
+    key = _mill_key(m.group(1) if m else d)
+    sd = MILL["schools"].get((rec.get("school") or "").strip())
+    if sd and sd["mills"] is None:
+        return None, f"no millage for {sd['name']} School District"
     if key in _SPLIT_BY:
         name, s = _SPLIT_BY[key]
-        if L is None or B is None:
-            return None, f"{name} taxes land and buildings separately; land/building split missing"
-        tax = T * MILL["county"] / 1000 + B * (s["muni_building"] + s["school_building"]) / 1000 + L * (s["muni_land"] + s["school_land"]) / 1000
-        return round(tax), f"{name}, {MILL['year']} land/building rates, on ${T:,.0f} assessed"
+        return {"name": name, "building": MILL["county"] + s["muni_building"] + s["school_building"],
+                "land": MILL["county"] + s["muni_land"] + s["school_land"]}, None
     if key not in _MILL_BY:
         return None, f"no millage for {d.strip()}"
     name, r = _MILL_BY[key]
-    mills = MILL["county"] + r["muni"] + r["school"]
-    return round(T * mills / 1000), f"{name}, {mills:.2f} mills ({MILL['year']}) on ${T:,.0f} assessed"
+    mills = MILL["county"] + r["muni"] + (sd["mills"] if sd else r["school"]) + r.get("other", 0)
+    return {"name": f"{name}, {sd['name']} schools" if sd else name, "building": mills, "land": mills}, None
+
+
+def property_tax(rec):
+    """Annual real-estate tax (county + municipal + school) at the year's millage, on the full assessed value
+    (an investor owner gets no homestead exclusion). rec: a state/assessed.json entry (fmv, land, bldg, muni, school).
+    Returns (annual_tax, note) or (None, reason)."""
+    if not rec or not rec.get("fmv"):
+        return None, "no county assessment"
+    R, why = tax_rates(rec)
+    if not R:
+        return None, why
+    T, L, B = rec["fmv"], rec.get("land"), rec.get("bldg")
+    if R["building"] != R["land"]:
+        if L is None or B is None:
+            return None, f"{R['name']} taxes land and buildings separately; land/building split missing"
+        return round((B * R["building"] + L * R["land"]) / 1000), f"{R['name']}, {MILL['year']} land/building rates, on ${T:,.0f} assessed"
+    return round(T * R["building"] / 1000), f"{R['name']}, {R['building']:.2f} mills ({MILL['year']}) on ${T:,.0f} assessed"
+
+
+# Clairton and McKeesport tax buildings at their own rate, and a rehab adds value to the building. Everywhere else the
+# rate on added value is simply tax / assessment. Same constants in the CRM: src/lib/reassessRule.js.
+SPLIT_BUILDING_MILLS = {k: MILL["county"] + v["muni_building"] + v["school_building"] for k, (_, v) in _SPLIT_BY.items()}
+
+
+def reassess_check(arv, rent, tax, assessed, municipality=None):
+    """Would a reassessment to the common level ratio x ARV break the refi? (user 2026-12-24: a warning only, never a score)
+    None = no refi passes today anyway, the assessment is already that high, or a number is missing.
+    level "fails": no refi keeps the minimum cash flow and DSCR; "smaller": the best refi no longer passes, another one does;
+    "ok": the best refi still passes. The CRM runs the same math in src/lib/reassessRule.js; keep the two in step."""
+    if not (arv and rent and tax and assessed) or min(arv, rent, tax, assessed) <= 0:
+        return None
+    new = MILL["clr"] * arv
+    if new <= assessed:
+        return None
+    now = refi_options(arv, rent, tax)[0]
+    if not now:
+        return None
+    m = re.search(r"ward\s*-\s*(.+)$", municipality or "", re.I)
+    mills = SPLIT_BUILDING_MILLS.get(_norm_muni(m.group(1) if m else municipality)) or tax / assessed * 1000
+    after = round(tax + (new - assessed) * mills / 1000)
+    ok, every = refi_options(arv, rent, after)
+    best = now[0]
+    same = next(o for o in every if (o["ltv"], o["points"], o["loan_type"]) == (best["ltv"], best["points"], best["loan_type"]))
+    R = M["refi"]
+    level = "fails" if not ok else "ok" if same["cash_flow"] >= R["min_cash_flow"] and same["dscr"] >= R["min_dscr"] else "smaller"
+    return {"level": level, "tax_now": tax, "tax_after": after, "assessed_after": round(new), "cash_flow_now": round(best["cash_flow"]),
+            "cash_flow_after": round(same["cash_flow"]), "best_after": round(max(o["cash_flow"] for o in every)),
+            "less_cash_back": round(best["net"] - ok[0]["net"]) if ok else None}
 
 
 def rehab_rate(level=None):
