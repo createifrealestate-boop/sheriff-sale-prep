@@ -1,48 +1,48 @@
 {
  "market": "southbend",
  "built": "2026-12-24",
- "districts_ranked": 299,
- "scale": "Indiana only: percent of 299 Indiana districts it beats",
+ "districts_ranked": 293,
+ "scale": "Indiana only: percent of 293 Indiana districts it beats",
  "source": "Indiana Department of Education ILEARN 2026, grades 3-8, English and math",
  "rows": [
   {
    "name": "John Glenn School Corporation",
-   "score": 76.8,
+   "score": 76.3,
    "raw": {
     "2026": 49.3
    }
   },
   {
    "name": "LaVille Community Schools",
-   "score": 17.6,
+   "score": 16.2,
    "raw": {
     "2026": 28.6
    }
   },
   {
    "name": "New Prairie United School Corp",
-   "score": 81.8,
+   "score": 81.4,
    "raw": {
     "2026": 51.3
    }
   },
   {
    "name": "Penn-Harris-Madison School Corp",
-   "score": 93.8,
+   "score": 93.7,
    "raw": {
     "2026": 62.2
    }
   },
   {
    "name": "School City of Mishawaka",
-   "score": 17.2,
+   "score": 15.9,
    "raw": {
     "2026": 28.4
    }
   },
   {
    "name": "South Bend Community School Corp",
-   "score": 6.9,
+   "score": 5.3,
    "raw": {
     "2026": 19.2
    }
