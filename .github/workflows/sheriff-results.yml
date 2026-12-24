@@ -78,5 +78,5 @@ jobs:
           git add analysis/results state/sheriff_results
           git diff --cached --quiet && exit 0
           git commit -q -m "Sheriff sale results $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
-          exit 1
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5 + RANDOM % 10)); done
+          echo "::error::could not push to main after 8 tries"; exit 1
