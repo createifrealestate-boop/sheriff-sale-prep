@@ -9,6 +9,7 @@ State (state/onmarket/):
   rents.json        Rent Zestimates by zpid
   broker.json       Coldwell Banker listing history by zpid (scripts/broker_cb.py, run right after this script)
   rent_todo.json    listings worth a Rent Zestimate (read by the next Claude run)
+  house_details.json  South Bend only: year built, beds, baths, neighborhood by zpid (scripts/house_details.py)
   crm.json          payload for the CRM's On-Market page (scripts/push_onmarket.py)
   alert_email.json  alert email (only when something new reaches the threshold)
 
@@ -30,6 +31,7 @@ from rehab_level import level as rehab_level  # noqa: E402
 import auction  # noqa: E402
 import area_lookup  # noqa: E402
 import broker_cb as broker  # noqa: E402
+import house_details  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MK = market.M
@@ -38,6 +40,13 @@ county.MI_LON = MK["miles_per_deg_lon"]
 CFG = json.load(open(ROOT / "reference" / "onmarket_config.json"))
 TODAY = dt.date.today()
 HUD = json.load(open(ST / "hud_safmr.json")) if (ST / "hud_safmr.json").exists() else {}
+# South Bend only: details the county doesn't record, by zpid (scripts/house_details.py). Empty for every other city.
+DETAILS = house_details.load() if market.KEY == house_details.MARKET else {}
+
+
+def detail(r, field, county=None):
+    """The county's value; only when it has none, South Bend's value from house_details.json."""
+    return county or ((DETAILS.get(r.get("zpid")) or {}).get(field) or {}).get("value") or county
 
 
 def load(p, default):
@@ -213,9 +222,12 @@ def score_listing(r, C, rents, offer_pct=None):
     out = {"ideal_box": bool(r.get("beds") in CFG["buy_box"]["ideal_beds"] and (r.get("sqft") or 9e9) <= CFG["buy_box"]["ideal_max_sqft"])}
     pid = r.get("parid") or C.match(r.get("line1"), r.get("zip"))
     p = C.P.get(pid) if pid else None
+    if not p and DETAILS:
+        out.update({k: detail(r, k) for k in ("neighborhood", "year_built")})
     if p:
         r["parid"] = pid
-        out.update({"parid": pid, "municipality": p["muni"], "neighborhood": p["nbname"], "units": p["units"], "year_built": p["yr"],
+        out.update({"parid": pid, "municipality": p["muni"], "neighborhood": detail(r, "neighborhood", p["nbname"]), "units": p["units"],
+                    "year_built": detail(r, "year_built", p["yr"]),
                     "county_sqft": p["sqft"], "county_beds": p["beds"], "condition": p["cond"], "assessed_value": p["fmv"],
                     "last_sale_date": p["last_sale"] or None, "last_sale_price": p["last_price"], "homestead": p["homestead"]})
         if p["units"] > CFG["buy_box"]["max_units"]:
@@ -260,7 +272,7 @@ def score_listing(r, C, rents, offer_pct=None):
     pct = offer_pct or DM["on_market"]["offer_pct_of_list"]
     offer = round(r["price"] * pct, -2)
     costs = buy_costs(p["muni"])
-    lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), p["yr"],
+    lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), detail(r, "year_built", p["yr"]),
                                   p["last_sale"], p["last_price"], TODAY,
                                   price_signal=not (r.get("words_from_email") and r.get("listing_words")))
     out.update({"rehab_level": lvl, "rehab_level_why": lvl_why})
@@ -319,12 +331,21 @@ def risky_penalty(r):
 
 
 def main():
+    global DETAILS
     ST.mkdir(parents=True, exist_ok=True)
     state = load(ST / "listings.json", {"meta": {}, "listings": {}})
     L, meta = state["listings"], state["meta"]
     before = {z: r.get("priority_score") for z, r in L.items()}
     rents, events = apply_raw(L, meta)
     C = County()
+    if market.KEY == house_details.MARKET:
+        try:
+            DETAILS = house_details.refresh(L, C, TODAY.isoformat())
+        except Exception as e:  # a problem here must not stop the daily update; the last saved details are used
+            print(f"::warning::house details not refreshed: {e!r}")
+        for z, r in L.items():  # the Zillow listing normally has these
+            if r.get("status") == "active":
+                r.update({k: detail(r, k) for k in ("beds", "baths") if not r.get(k) and detail(r, k)})
     AH = auction.load() if MK["auction"] else {}  # Sheriff sale history by parcel (every results file in analysis/results)
     if market.DEFAULT:
         json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
