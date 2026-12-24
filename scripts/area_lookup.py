@@ -1,7 +1,9 @@
 """Which market area a parcel or listing is in: Pittsburgh neighborhood (by its point, WPRDC neighborhood map) or
 municipality (by the county's municipality name). Pure Python, no shapely. Used by scripts/area_insights.py (the
 monthly area model) and scripts/onmarket_update.py (each On Market listing's `area_name`).
-Area keys: "Pittsburgh: <hood>" or the municipality name, e.g. "Mount Oliver", "Baldwin Twp"."""
+Area keys: "Pittsburgh: <hood>" or the municipality name, e.g. "Mount Oliver", "Baldwin Twp".
+Milwaukee and South Bend: city_area(), used by scripts/area_cities.py and onmarket_update.py so a listing always gets the
+key its area row has."""
 import json, re
 from pathlib import Path
 
@@ -64,3 +66,44 @@ def area_of(muni, lat=None, lng=None):
         h = hood_at(lat, lng)
         return ("Pittsburgh: " + h if h else "Pittsburgh: (unplaced)"), "Pittsburgh neighborhood"
     return muni_name(muni), "Municipality"
+
+
+# ---------------------------------------------------------------- Milwaukee and South Bend
+# South Bend's neighborhood associations overlap in places. Where they do, the one listed first here gets the house
+# (the assignment the area model has used from the start); the rest of the associations don't overlap.
+_SB_FIRST = ["Howard Park", "North East Neighborhood Council", "Lincolnway Neighbors For Change", "LaSalle Area Neighborhood Association",
+             "Woodlawn", "Pinhook Area", "Monroe Park", "Miami Village"]
+_SB = None
+
+
+def sb_hoods():
+    """[(association name, bbox, polygons)] of South Bend, in the order they are checked."""
+    global _SB
+    if _SB is None:
+        _SB = []
+        f = ROOT / "state" / "citydata" / "southbend" / "neighborhoods.geojson"
+        for x in json.load(open(f))["features"] if f.exists() else []:
+            name, geom = (x["properties"].get("Name") or "").strip(), x.get("geometry")
+            if name and geom:
+                polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+                xs, ys = [p[0] for poly in polys for p in poly[0]], [p[1] for poly in polys for p in poly[0]]
+                _SB.append((name, (min(xs), min(ys), max(xs), max(ys)), polys))
+        _SB.sort(key=lambda h: _SB_FIRST.index(h[0]) if h[0] in _SB_FIRST else len(_SB_FIRST))
+    return _SB
+
+
+def city_area(market, p, lat=None, lng=None):
+    """Area key of a parcel record (county.py format) in Milwaukee or South Bend; "?" when the record names no place."""
+    nb = (p.get("nbname") or "").strip()
+    if nb and not nb.isdigit():
+        return nb.title()
+    if market != "southbend":
+        return nb or p.get("muni") or "?"
+    if p.get("muni") != "South Bend":
+        return p.get("muni") or "?"
+    if lat is not None and lng is not None:
+        for name, (x0, y0, x1, y1), polys in sb_hoods():
+            if x0 <= lng <= x1 and y0 <= lat <= y1 and any(
+                    _in_ring(lng, lat, poly[0]) and not any(_in_ring(lng, lat, h) for h in poly[1:]) for poly in polys):
+                return f"South Bend: {name}"
+    return f"South Bend: assessor area {p.get('nb') or '?'}"

@@ -28,13 +28,24 @@ jobs:
       - name: Download
         env: { JOBS: "${{ inputs.jobs || 'all' }}" }
         run: python3 scripts/citydata.py $JOBS
+      - name: School scores (each district ranked within its own state)
+        id: schools
+        run: python3 scripts/school_scores_cities.py
       - name: Save
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A state/citydata
+          for d in state/schools_milwaukee state/schools_southbend; do [ -d "$d" ] && git add -A "$d"; done
           git diff --cached --quiet && { echo "nothing to save"; exit 0; }
           git commit -q -m "City data (Milwaukee, South Bend) $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
+      - name: Send the school scores to the CRM
+        if: steps.schools.outcome == 'success'
+        env:
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+        run: |
+          python3 scripts/push_schools.py --market milwaukee
+          python3 scripts/push_schools.py --market southbend

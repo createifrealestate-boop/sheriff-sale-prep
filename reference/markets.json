@@ -18,7 +18,7 @@
   "crm_live": true,
   "_crm_live_note": "On since 2026-12-22. scripts/push_onmarket.py still sends nothing until the live CRM function answers with the market scope, which arrives with the same publish as the city switch. Set false to stop sending.",
   "auction": false, "areas": false, "area_risk": false, "alerts": false,
-  "_off_note": "auction: Milwaukee County sheriff sales are not collected yet. areas: no Market insights areas yet. area_risk: the city publishes arm's-length sales only, so 'cheap buys rarely flipped here' would be undercounted. alerts: no email (the team doesn't read them)."
+  "_off_note": "auction: Milwaukee County sheriff sales are not collected yet. areas: the switch for this city's area rows, listing area names and school scores in the CRM (push_areas.py, push_schools.py, onmarket_update.py). Turn on only once the CRM pages that keep cities apart are published. area_risk: the city publishes arm's-length sales only, so 'cheap buys rarely flipped here' would be undercounted. alerts: no email (the team doesn't read them)."
  },
  "southbend": {
   "label": "South Bend", "state": "IN", "folder": "onmarket_southbend", "scope": "southbend", "region": "South Bend, IN",
@@ -33,6 +33,6 @@
   "_transfer_tax_note": "Indiana has no real-estate transfer tax.",
   "crm_live": true,
   "auction": false, "areas": false, "area_risk": false, "alerts": false,
-  "_off_note": "auction: sheriff sales not collected yet. areas: no Market insights areas. area_risk: the 1.5% / 8% cut-offs were set on Allegheny County buys and are not checked here. alerts: no email (the team doesn't read them)."
+  "_off_note": "auction: sheriff sales not collected yet. areas: the switch for this city's area rows, listing area names and school scores in the CRM (push_areas.py, push_schools.py, onmarket_update.py). Turn on only once the CRM pages that keep cities apart are published. area_risk: the 1.5% / 8% cut-offs were set on Allegheny County buys and are not checked here. alerts: no email (the team doesn't read them)."
  }
 }
