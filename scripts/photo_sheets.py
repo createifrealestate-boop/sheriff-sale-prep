@@ -7,6 +7,7 @@ Usage: python3 scripts/photo_sheets.py OUT_DIR (--calib | --city milwaukee|south
 Writes OUT_DIR/<zpid>.jpg and OUT_DIR/index.json (photos used, description). Finished houses are skipped on a rerun.
 """
 import argparse, io, json, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -26,20 +27,23 @@ def spread(urls, n):
     return urls if len(urls) <= n else [urls[round(i * (len(urls) - 1) / (n - 1))] for i in range(n)]
 
 
+def one(u):
+    try:
+        im = fetch(u)
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise SystemExit(f"{u}: HTTP {e.code}, stopping")  # refused: do not keep asking
+        return None
+    except OSError:
+        return None
+    im.thumbnail((W, H))
+    return im
+
+
 def sheet(urls):
-    ims = []
-    for u in urls:
-        try:
-            im = fetch(u)
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 429):
-                raise SystemExit(f"{u}: HTTP {e.code}, stopping")  # refused: do not keep asking
-            continue
-        except OSError:
-            continue
-        im.thumbnail((W, H))
-        ims.append(im)
-        time.sleep(0.2)
+    with ThreadPoolExecutor(4) as ex:  # like a browser loading a gallery
+        ims = [im for im in ex.map(one, urls) if im]
+    time.sleep(0.5)
     if not ims:
         return None, 0
     out = Image.new("RGB", (COLS * W, -(-len(ims) // COLS) * H), "white")
@@ -63,6 +67,7 @@ def main():
         f = st / "photo_condition.json"
         done = json.load(open(f)) if f.exists() else {}
         todo = [z for z, r in L.items() if r.get("status") == "active" and r.get("broker_photo_urls") and z not in done]
+        todo.sort(key=lambda z: not L[z].get("rehab_level"))  # listings with an ARV first: only they get a rehab level
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     ix = json.load(open(out / "index.json")) if (out / "index.json").exists() else {}
     for z in todo:
