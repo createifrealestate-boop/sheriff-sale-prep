@@ -42,3 +42,9 @@ Next batch: June – November 2025, then January – May 2025.
     at a different price it is recorded as the resale (`last_sold_price`, `last_sold_ago`).
 - Run order for a new month: build.py, prep.py, todo.py, Zillow lookups merged with zadd.py, analyze.py,
   refine.py, deep.py, extra.py.
+
+## Since Dec 24, 2026: automatic
+
+`.github/workflows/sheriff-results.yml` downloads each new results PDF into `results/`, compares it with our numbers and sends it
+to the CRM (`scripts/sheriff_results.py`, `scripts/push_sheriff_results.py`). No need to add months by hand. Summary:
+`state/sheriff_results/research.md`.
