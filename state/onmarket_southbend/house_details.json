@@ -12,7 +12,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -56,7 +56,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Westside"
   },
   "year_built": {
@@ -78,7 +78,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Westside"
   },
   "year_built": {
@@ -100,8 +100,8 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
-   "value": "South Bend"
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Westside"
   },
   "year_built": {
    "date": "2026-12-24",
@@ -144,7 +144,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Linden Legacy Neighborhood"
   },
   "year_built": {
@@ -188,7 +188,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "Portage Township"
   },
   "year_built": {
@@ -210,7 +210,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -232,8 +232,8 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
-   "value": "Keller Park"
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Near Northwest Neighborhood"
   },
   "year_built": {
    "date": "2026-12-24",
@@ -254,7 +254,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Near Northwest Neighborhood"
   },
   "year_built": {
@@ -276,7 +276,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Northwest"
   },
   "year_built": {
@@ -298,7 +298,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Linden Legacy Neighborhood"
   },
   "year_built": {
@@ -320,7 +320,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Northwest"
   },
   "year_built": {
@@ -342,7 +342,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -364,7 +364,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -386,7 +386,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "LaSalle Area Neighborhood Association"
   },
   "year_built": {
@@ -408,7 +408,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Oliver Gateway"
   },
   "year_built": {
@@ -430,7 +430,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Westside"
   },
   "year_built": {
@@ -452,7 +452,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Westside"
   },
   "year_built": {
@@ -474,7 +474,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "River Park"
   },
   "year_built": {
@@ -496,7 +496,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Erskine Park"
   },
   "year_built": {
@@ -518,7 +518,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Miami Village"
   },
   "year_built": {
@@ -540,7 +540,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Miami Village"
   },
   "year_built": {
@@ -562,7 +562,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Miami Village"
   },
   "year_built": {
@@ -584,7 +584,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Rum Village"
   },
   "year_built": {
@@ -606,7 +606,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Rum Village"
   },
   "year_built": {
@@ -628,7 +628,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Rum Village"
   },
   "year_built": {
@@ -650,7 +650,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "Warren Township"
   },
   "year_built": {
@@ -672,7 +672,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "Clay Township"
   },
   "year_built": {
@@ -716,7 +716,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -738,7 +738,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Linden Legacy Neighborhood"
   },
   "year_built": {
@@ -760,7 +760,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Near Northwest Neighborhood"
   },
   "year_built": {
@@ -782,7 +782,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Near Northwest Neighborhood"
   },
   "year_built": {
@@ -804,7 +804,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Near Northwest Neighborhood"
   },
   "year_built": {
@@ -826,7 +826,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Near Northwest Neighborhood"
   },
   "year_built": {
@@ -848,7 +848,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -870,7 +870,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "South Bend"
   },
   "year_built": {
@@ -892,7 +892,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Keller Park"
   },
   "year_built": {
@@ -914,7 +914,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Northwest"
   },
   "year_built": {
@@ -936,7 +936,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Linden Legacy Neighborhood"
   },
   "year_built": {
@@ -958,7 +958,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "LaSalle Area Neighborhood Association"
   },
   "year_built": {
@@ -980,7 +980,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Lincoln Bendix"
   },
   "year_built": {
@@ -1002,7 +1002,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Lincolnway Neighbors For Change"
   },
   "year_built": {
@@ -1024,7 +1024,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Lincolnway Neighbors For Change"
   },
   "year_built": {
@@ -1046,7 +1046,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Lincolnway Neighbors For Change"
   },
   "year_built": {
@@ -1068,7 +1068,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Northwest"
   },
   "year_built": {
@@ -1090,7 +1090,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "LaSalle Park"
   },
   "year_built": {
@@ -1112,7 +1112,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Westside"
   },
   "year_built": {
@@ -1134,7 +1134,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "River Park"
   },
   "year_built": {
@@ -1156,7 +1156,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Southeast Organized Area Residents"
   },
   "year_built": {
@@ -1178,7 +1178,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Southeast Organized Area Residents"
   },
   "year_built": {
@@ -1200,7 +1200,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Southeast Organized Area Residents"
   },
   "year_built": {
@@ -1222,7 +1222,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Southeast Organized Area Residents"
   },
   "year_built": {
@@ -1244,7 +1244,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Miami Village"
   },
   "year_built": {
@@ -1266,7 +1266,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Rum Village"
   },
   "year_built": {
@@ -1288,7 +1288,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Rum Village"
   },
   "year_built": {
@@ -1310,7 +1310,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
    "value": "Clay Township"
   },
   "year_built": {
@@ -1332,7 +1332,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Far Northwest"
   },
   "year_built": {
@@ -1354,7 +1354,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Oliver Gateway"
   },
   "year_built": {
@@ -1376,7 +1376,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Lincolnway Neighbors For Change"
   },
   "year_built": {
@@ -1398,7 +1398,7 @@
   },
   "neighborhood": {
    "date": "2026-12-24",
-   "source": "South Bend neighborhood associations (Zillow location)",
+   "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Miami Village"
   },
   "year_built": {

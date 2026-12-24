@@ -44,7 +44,7 @@
 "2026-12-22T2348Z-daily.json",
 "2026-12-23T1205Z-daily.json"
 ],
-"updated_at": "2026-12-23T12:06:15+00:00",
+"updated_at": "2026-12-24T10:57:36+00:00",
 "county_data": "2026-12-22",
 "last_sweep": "2026-12-22",
 "words_backfill": "2026-12-22"
@@ -96,6 +96,8 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
+"neighborhood": "South Bend",
+"year_built": 1942,
 "sqft_used": 560,
 "rent_zestimate": null,
 "rent_comp": null,
@@ -114,13 +116,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"181 days on the market"
+"182 days on the market"
 ]
 },
 "77043240": {
@@ -190,9 +192,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "Clay Township",
-"neighborhood": "",
+"neighborhood": "Clay Township",
 "units": 1,
-"year_built": null,
+"year_built": 1945,
 "county_sqft": 1014.0,
 "county_beds": null,
 "condition": "",
@@ -363,7 +365,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 13,
 "motivation_points": {
 "cuts": 8,
@@ -371,7 +373,7 @@
 },
 "motivation_reasons": [
 "Down 13% from $75,000 in 1 cut",
-"1 cut in the last 45 days (latest 21 days ago)"
+"1 cut in the last 45 days (latest 22 days ago)"
 ]
 },
 "77019860": {
@@ -421,9 +423,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "Portage Township",
-"neighborhood": "",
+"neighborhood": "Portage Township",
 "units": 1,
-"year_built": null,
+"year_built": 1924,
 "county_sqft": 1510.0,
 "county_beds": null,
 "condition": "",
@@ -460,13 +462,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 121,
+"dom": 122,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"121 days on the market"
+"122 days on the market"
 ]
 },
 "94562249": {
@@ -516,9 +518,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1921,
 "county_sqft": 2288.0,
 "county_beds": null,
 "condition": "",
@@ -693,7 +695,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"investor special\"",
-"listed at 77% of the ARV"
+"listed at 77% of the ARV",
+"built 1921"
 ],
 "rehab_est": 74400,
 "rehab_rate": 65,
@@ -729,7 +732,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $119,000 (county sales x 92% (medium confidence); $149,127 by size-adjusted price, $109,467 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 31%). Offer $90,000 (90% of $100,000 list); rehab $74,400 (Heavy, $65/sqft: no county condition rating; listing says \"investor special\"; listed at 77% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-85,232 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $207/mo, $121,770 left (BRRRR score 0). MAO flip $-17,493 / $-31,485 / $-45,478; MAO BRRRR $-23,591 / $-9,599 / $4,394. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (57 similar flips nearby). Rent used $1,222/mo: Rent Zestimate.",
+"score_notes": "ARV $119,000 (county sales x 92% (medium confidence); $149,127 by size-adjusted price, $109,467 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 31%). Offer $90,000 (90% of $100,000 list); rehab $74,400 (Heavy, $65/sqft: no county condition rating; listing says \"investor special\"; listed at 77% of the ARV; built 1921) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-85,232 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $207/mo, $121,770 left (BRRRR score 0). MAO flip $-17,493 / $-31,485 / $-45,478; MAO BRRRR $-23,591 / $-9,599 / $4,394. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (57 similar flips nearby). Rent used $1,222/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -738,7 +741,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -796,9 +799,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1910,
 "county_sqft": 1600.0,
 "county_beds": null,
 "condition": "",
@@ -974,7 +977,8 @@
 "no county condition rating",
 "listing says \"needs work\"",
 "listing says \"tlc\"",
-"listed at 36% of the ARV"
+"listed at 36% of the ARV",
+"built 1910"
 ],
 "rehab_est": 142500,
 "rehab_rate": 95,
@@ -1010,7 +1014,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $127,600 (county sales x 92% (medium confidence); $166,918 by size-adjusted price, $110,460 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 41%; CHECK: ARV is 2.8x the list price). Offer $45,000 (90% of $50,000 list); rehab $142,500 (Gut, $95/sqft: no county condition rating; listing says \"needs work\"; listing says \"tlc\"; listed at 36% of the ARV) + $14,250 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-107,050 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 4 pts @ 6.2%, $210/mo, $133,489 left (BRRRR score 0). MAO flip $-82,845 / $-96,838 / $-110,830; MAO BRRRR $-79,523 / $-65,531 / $-51,538. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (30 similar flips nearby). Rent used $1,403/mo: Rent Zestimate.",
+"score_notes": "ARV $127,600 (county sales x 92% (medium confidence); $166,918 by size-adjusted price, $110,460 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 41%; CHECK: ARV is 2.8x the list price). Offer $45,000 (90% of $50,000 list); rehab $142,500 (Gut, $95/sqft: no county condition rating; listing says \"needs work\"; listing says \"tlc\"; listed at 36% of the ARV; built 1910) + $14,250 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-107,050 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 4 pts @ 6.2%, $210/mo, $133,489 left (BRRRR score 0). MAO flip $-82,845 / $-96,838 / $-110,830; MAO BRRRR $-79,523 / $-65,531 / $-51,538. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (30 similar flips nearby). Rent used $1,403/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -1019,7 +1023,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 9,
 "motivation_points": {
 "words": 9
@@ -1072,9 +1076,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "River Park",
 "units": 1,
-"year_built": null,
+"year_built": 1920,
 "county_sqft": 1624.0,
 "county_beds": null,
 "condition": "",
@@ -1236,22 +1240,23 @@
 "arv": 111400.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Cosmetic",
+"rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
-"listed at 82% of the ARV"
+"listed at 82% of the ARV",
+"built 1920"
 ],
-"rehab_est": 20300,
-"rehab_rate": 25,
+"rehab_est": 36500,
+"rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -33537,
+"flip_profit": -51033,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 30631,
-"mao_flip_45k": 16638,
-"mao_flip_60k": 2646,
+"mao_flip_30k": 14310,
+"mao_flip_45k": 317,
+"mao_flip_60k": -13675,
 "property_tax": 1525,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $65,000 assessed",
 "brrrr_cash_left": null,
@@ -1271,7 +1276,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $111,400 (county sales x 92% (medium confidence); $145,444 by size-adjusted price, $96,781 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 40%). Offer $89,900 (90% of $99,900 list); rehab $20,300 (Cosmetic, $25/sqft: no county condition rating; listed at 82% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-33,537 (flip score 0); BRRRR: no refi reaches $200/mo (best $164/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $30,631 / $16,638 / $2,646; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (40 similar flips nearby). Rent used $1,071/mo: Rent Zestimate.",
+"score_notes": "ARV $111,400 (county sales x 92% (medium confidence); $145,444 by size-adjusted price, $96,781 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 40%). Offer $89,900 (90% of $99,900 list); rehab $36,500 (Medium, $45/sqft: no county condition rating; listed at 82% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-51,033 (flip score 0); BRRRR: no refi reaches $200/mo (best $164/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $14,310 / $317 / $-13,675; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (40 similar flips nearby). Rent used $1,071/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -1280,7 +1285,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1332,9 +1337,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Miami Village",
 "units": 1,
-"year_built": null,
+"year_built": 1924,
 "county_sqft": 720.0,
 "county_beds": null,
 "condition": "",
@@ -1472,7 +1477,8 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"renovated\""
+"listing says \"renovated\"",
+"built 1924"
 ],
 "rehab_est": 18000,
 "rehab_rate": 25,
@@ -1508,7 +1514,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $124,100 (county sales (high confidence); $133,508 by size-adjusted price, $114,669 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $53,100 (90% of $59,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $19,827 (flip score 49); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $200/mo, $23,960 left (BRRRR score 68). MAO flip $43,610 / $29,618 / $15,625; MAO BRRRR $30,749 / $44,742 / $58,734. Points: BRRRR 31/45, flip 17/35, confidence 15/20, flips work here +20 (39 similar flips nearby). Rent used $1,156/mo: Rent Zestimate.",
+"score_notes": "ARV $124,100 (county sales (high confidence); $133,508 by size-adjusted price, $114,669 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $53,100 (90% of $59,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; built 1924) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $19,827 (flip score 49); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $200/mo, $23,960 left (BRRRR score 68). MAO flip $43,610 / $29,618 / $15,625; MAO BRRRR $30,749 / $44,742 / $58,734. Points: BRRRR 31/45, flip 17/35, confidence 15/20, flips work here +20 (39 similar flips nearby). Rent used $1,156/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -1517,7 +1523,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1601,9 +1607,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Southeast Organized Area Residents",
 "units": 1,
-"year_built": null,
+"year_built": 1911,
 "county_sqft": 1456.0,
 "county_beds": null,
 "condition": "",
@@ -1774,34 +1780,35 @@
 "arv": 121300.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Heavy",
+"rehab_level": "Gut",
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"as-is\"",
-"listing says \"fixer upper\""
+"listing says \"fixer upper\"",
+"built 1911"
 ],
-"rehab_est": 94600,
-"rehab_rate": 65,
-"contingency": 10000,
+"rehab_est": 138300,
+"rehab_rate": 95,
+"contingency": 13830,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -85575,
+"flip_profit": -136601,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": -35912,
-"mao_flip_45k": -49905,
-"mao_flip_60k": -63897,
+"mao_flip_30k": -83511,
+"mao_flip_45k": -97504,
+"mao_flip_60k": -111496,
 "property_tax": 1138,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $48,500 assessed",
-"brrrr_cash_left": 108009,
+"brrrr_cash_left": 159035,
 "brrrr_score": 0,
 "refi_terms": "75% LTV, 5yr interest-only, 1 pts @ 6.8%",
 "refi_cash_flow": 204,
 "refi_dscr": 1.82,
 "refi_ok": true,
-"mao_brrrr_0k": -28854,
-"mao_brrrr_15k": -14862,
-"mao_brrrr_30k": -869,
+"mao_brrrr_0k": -76453,
+"mao_brrrr_15k": -62461,
+"mao_brrrr_30k": -48468,
 "offer_price": 71900.0,
 "priority_score": 30,
 "dom_bonus": 0,
@@ -1814,7 +1821,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $121,300 (county sales x 92% (medium confidence); $179,543 by size-adjusted price, $83,981 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 73%). Offer $71,900 (90% of $79,900 list); rehab $94,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listing says \"fixer upper\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-85,575 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $204/mo, $108,009 left (BRRRR score 0). MAO flip $-35,912 / $-49,905 / $-63,897; MAO BRRRR $-28,854 / $-14,862 / $-869. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby). Rent used $1,355/mo: Rent Zestimate.",
+"score_notes": "ARV $121,300 (county sales x 92% (medium confidence); $179,543 by size-adjusted price, $83,981 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 73%). Offer $71,900 (90% of $79,900 list); rehab $138,300 (Gut, $95/sqft: no county condition rating; listing says \"as-is\"; listing says \"fixer upper\"; built 1911) + $13,830 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-136,601 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $204/mo, $159,035 left (BRRRR score 0). MAO flip $-83,511 / $-97,504 / $-111,496; MAO BRRRR $-76,453 / $-62,461 / $-48,468. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby). Rent used $1,355/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -1823,7 +1830,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 32,
 "motivation_points": {
 "cuts": 7,
@@ -1833,8 +1840,8 @@
 },
 "motivation_reasons": [
 "Down 11% from $89,900 in 2 cuts",
-"1 cut in the last 45 days (latest 29 days ago)",
-"72 days on the market",
+"1 cut in the last 45 days (latest 30 days ago)",
+"73 days on the market",
 "Listing says: as-is, fixer upper, seller will not repair"
 ]
 },
@@ -1886,9 +1893,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1910,
 "county_sqft": 1112.0,
 "county_beds": null,
 "condition": "",
@@ -2063,7 +2070,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"tlc\"",
-"listed at 42% of the ARV"
+"listed at 42% of the ARV",
+"built 1910"
 ],
 "rehab_est": 91000,
 "rehab_rate": 65,
@@ -2099,7 +2107,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 151+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
+"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 152+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2108,14 +2116,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"151 days on the market",
+"152 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -2201,9 +2209,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Northwest",
 "units": 1,
-"year_built": null,
+"year_built": 1946,
 "county_sqft": 2160.0,
 "county_beds": null,
 "condition": "",
@@ -2417,7 +2425,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 10,
@@ -2426,8 +2434,8 @@
 },
 "motivation_reasons": [
 "Down 17% from $120,000 in 2 cuts",
-"1 cut in the last 45 days (latest 14 days ago)",
-"76 days on the market"
+"1 cut in the last 45 days (latest 15 days ago)",
+"77 days on the market"
 ]
 },
 "77053896": {
@@ -2476,6 +2484,8 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
+"neighborhood": "South Bend",
+"year_built": 1940,
 "sqft_used": 950,
 "rent_zestimate": null,
 "rent_comp": null,
@@ -2494,7 +2504,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -2546,9 +2556,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Linden Legacy Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1890,
 "county_sqft": 972.0,
 "county_beds": null,
 "condition": "",
@@ -2722,7 +2732,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"tlc\""
+"listing says \"tlc\"",
+"built 1890"
 ],
 "rehab_est": 63200,
 "rehab_rate": 65,
@@ -2758,7 +2769,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 121+ days on market +6. Rent used $1,098/mo: Rent Zestimate.",
+"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 122+ days on market +6. Rent used $1,098/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2767,14 +2778,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 121,
+"dom": 122,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"121 days on the market",
+"122 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -2862,9 +2873,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "LaSalle Park",
 "units": 1,
-"year_built": null,
+"year_built": 1950,
 "county_sqft": 725.0,
 "county_beds": null,
 "condition": "",
@@ -3075,7 +3086,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -3165,9 +3176,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1921,
 "county_sqft": 4680.0,
 "county_beds": null,
 "condition": "",
@@ -3342,7 +3353,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"as-is\"",
-"listed at 44% of the ARV"
+"listed at 44% of the ARV",
+"built 1921"
 ],
 "rehab_est": 101400,
 "rehab_rate": 65,
@@ -3374,7 +3386,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $178,400 (county sales x 92% (medium confidence); $162,591 by size-adjusted price, $225,226 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%). Offer $76,400 (90% of $84,900 list); rehab $101,400 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 44% of the ARV) + $10,140 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-46,493 (flip score 0); BRRRR: no refi reaches $200/mo (best $-74/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $5,045 / $-8,948 / $-22,940; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby). Rent used $1,307/mo: Rent Zestimate.",
+"score_notes": "ARV $178,400 (county sales x 92% (medium confidence); $162,591 by size-adjusted price, $225,226 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%). Offer $76,400 (90% of $84,900 list); rehab $101,400 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 44% of the ARV; built 1921) + $10,140 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-46,493 (flip score 0); BRRRR: no refi reaches $200/mo (best $-74/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $5,045 / $-8,948 / $-22,940; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby). Rent used $1,307/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -3383,7 +3395,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -3466,9 +3478,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Linden Legacy Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1895,
 "county_sqft": 1960.0,
 "county_beds": null,
 "condition": "",
@@ -3642,7 +3654,8 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"renovated\""
+"listing says \"renovated\"",
+"built 1895"
 ],
 "rehab_est": 24500,
 "rehab_rate": 25,
@@ -3678,7 +3691,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $101,300 (county sales x 92% (medium confidence); $131,155 by size-adjusted price, $89,024 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 38%). Offer $44,900 (90% of $49,900 list); rehab $24,500 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $1,077 (flip score 2); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $207/mo, $30,115 left (BRRRR score 60). MAO flip $17,920 / $3,927 / $-10,065; MAO BRRRR $16,807 / $30,800 / $44,792. Points: BRRRR 27/45, flip 1/35, confidence 10/20, flips work here +20 (54 similar flips nearby). Rent used $1,146/mo: Rent Zestimate.",
+"score_notes": "ARV $101,300 (county sales x 92% (medium confidence); $131,155 by size-adjusted price, $89,024 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 38%). Offer $44,900 (90% of $49,900 list); rehab $24,500 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; built 1895) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $1,077 (flip score 2); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $207/mo, $30,115 left (BRRRR score 60). MAO flip $17,920 / $3,927 / $-10,065; MAO BRRRR $16,807 / $30,800 / $44,792. Points: BRRRR 27/45, flip 1/35, confidence 10/20, flips work here +20 (54 similar flips nearby). Rent used $1,146/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -3687,7 +3700,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 15,
 "motivation_points": {
 "cuts": 6,
@@ -3696,7 +3709,7 @@
 },
 "motivation_reasons": [
 "Down 9% from $55,000 in 1 cut",
-"1 cut in the last 45 days (latest 9 days ago)",
+"1 cut in the last 45 days (latest 10 days ago)",
 "Listing says: vacant"
 ]
 },
@@ -3748,9 +3761,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1926,
 "county_sqft": 600.0,
 "county_beds": null,
 "condition": "",
@@ -3907,7 +3920,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"new kitchen\"",
-"listing says \"renovated\""
+"listing says \"renovated\"",
+"built 1926"
 ],
 "rehab_est": 15000,
 "rehab_rate": 25,
@@ -3939,7 +3953,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 181+ days on market +12. Rent used $907/mo: Rent Zestimate.",
+"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 182+ days on market +12. Rent used $907/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -3948,13 +3962,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"181 days on the market"
+"182 days on the market"
 ]
 },
 "94566181": {
@@ -4004,9 +4018,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1905,
 "county_sqft": 1844.0,
 "county_beds": null,
 "condition": "",
@@ -4135,7 +4149,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"as-is\""
+"listing says \"as-is\"",
+"built 1905"
 ],
 "rehab_est": 119900,
 "rehab_rate": 65,
@@ -4167,7 +4182,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 91+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
+"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 92+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4176,14 +4191,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"91 days on the market",
+"92 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -4256,9 +4271,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Oliver Gateway",
 "units": 1,
-"year_built": null,
+"year_built": 1902,
 "county_sqft": 2110.0,
 "county_beds": null,
 "condition": "",
@@ -4386,7 +4401,8 @@
 "needs_arv": true,
 "rehab_level": "Medium",
 "rehab_level_why": [
-"no county condition rating"
+"no county condition rating",
+"built 1902"
 ],
 "rehab_est": 95000,
 "rehab_rate": 45,
@@ -4422,7 +4438,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $95,000 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-89,498 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $111,298 left (BRRRR score 0). MAO flip $-34,972 / $-48,965 / $-62,957; MAO BRRRR $-27,323 / $-13,330 / $662. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 151+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
+"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $95,000 (Medium, $45/sqft: no county condition rating; built 1902) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-89,498 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $111,298 left (BRRRR score 0). MAO flip $-34,972 / $-48,965 / $-62,957; MAO BRRRR $-27,323 / $-13,330 / $662. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 152+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4431,13 +4447,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"159 days on the market"
+"160 days on the market"
 ]
 },
 "77021724": {
@@ -4487,9 +4503,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Northwest",
 "units": 1,
-"year_built": null,
+"year_built": 1957,
 "county_sqft": 1176.0,
 "county_beds": null,
 "condition": "",
@@ -4695,7 +4711,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -4771,9 +4787,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1900,
 "county_sqft": 1400.0,
 "county_beds": null,
 "condition": "",
@@ -4947,6 +4963,7 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
+"built 1900",
 "bought for $42,549 11 months ago, now listed at $76,500 (probably redone)"
 ],
 "rehab_est": 35000,
@@ -4979,7 +4996,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $35,000 (Cosmetic, $25/sqft: no county condition rating; bought for $42,549 11 months ago, now listed at $76,500 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $23,786 (flip score 58); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $63,004 / $49,011 / $35,019; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 20/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 181+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
+"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $35,000 (Cosmetic, $25/sqft: no county condition rating; built 1900; bought for $42,549 11 months ago, now listed at $76,500 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $23,786 (flip score 58); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $63,004 / $49,011 / $35,019; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 20/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 182+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4988,7 +5005,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 36,
 "motivation_points": {
 "cuts": 9,
@@ -4997,7 +5014,7 @@
 },
 "motivation_reasons": [
 "Down 15% from $90,000 in 1 cut",
-"208 days on the market",
+"209 days on the market",
 "Owner bought it in 2009 for $14,900 (lots of equity)"
 ]
 },
@@ -5048,9 +5065,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "Warren Township",
-"neighborhood": "",
+"neighborhood": "Warren Township",
 "units": 1,
-"year_built": null,
+"year_built": 1950,
 "county_sqft": 1232.0,
 "county_beds": null,
 "condition": "",
@@ -5152,7 +5169,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 151+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
+"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 152+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5161,14 +5178,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 16,
 "motivation_points": {
 "days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"151 days on the market",
+"152 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -5257,9 +5274,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Oliver Gateway",
 "units": 1,
-"year_built": null,
+"year_built": 1902,
 "county_sqft": 2344.0,
 "county_beds": null,
 "condition": "",
@@ -5416,7 +5433,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"as-is\"",
-"listing says \"tlc\""
+"listing says \"tlc\"",
+"built 1902"
 ],
 "rehab_est": 117000,
 "rehab_rate": 65,
@@ -5452,7 +5470,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $154,000 (county sales (high confidence); $167,518 by size-adjusted price, $140,450 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $117,000 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listing says \"tlc\") + $11,700 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-96,616 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $208/mo, $150,808 left (BRRRR score 0). MAO flip $-32,612 / $-46,604 / $-60,597; MAO BRRRR $-55,179 / $-41,187 / $-27,194. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (41 similar flips nearby). Rent used $1,465/mo: Rent Zestimate.",
+"score_notes": "ARV $154,000 (county sales (high confidence); $167,518 by size-adjusted price, $140,450 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $117,000 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listing says \"tlc\"; built 1902) + $11,700 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-96,616 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $208/mo, $150,808 left (BRRRR score 0). MAO flip $-32,612 / $-46,604 / $-60,597; MAO BRRRR $-55,179 / $-41,187 / $-27,194. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (41 similar flips nearby). Rent used $1,465/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5461,7 +5479,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 17,
 "motivation_points": {
 "words": 10,
@@ -5528,9 +5546,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "River Park",
 "units": 1,
-"year_built": null,
+"year_built": 1923,
 "county_sqft": 660.0,
 "county_beds": null,
 "condition": "",
@@ -5677,7 +5695,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"as-is\""
+"listing says \"as-is\"",
+"built 1923"
 ],
 "rehab_est": 42900,
 "rehab_rate": 65,
@@ -5709,7 +5728,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 121+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
+"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 122+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5718,14 +5737,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 121,
+"dom": 122,
 "motivation_score": 22,
 "motivation_points": {
 "days": 10,
 "words": 12
 },
 "motivation_reasons": [
-"133 days on the market",
+"134 days on the market",
 "Listing says: as-is, investor special"
 ]
 },
@@ -5831,9 +5850,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Lincolnway Neighbors For Change",
 "units": 1,
-"year_built": null,
+"year_built": 1950,
 "county_sqft": 720.0,
 "county_beds": null,
 "condition": "",
@@ -6040,7 +6059,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listed at 82% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 181+ days on market +12. Rent used $984/mo: Rent Zestimate.",
+"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listed at 82% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 182+ days on market +12. Rent used $984/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6049,7 +6068,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 46,
 "motivation_points": {
 "cuts": 18,
@@ -6059,8 +6078,8 @@
 },
 "motivation_reasons": [
 "Down 21% from $112,000 in 4 cuts",
-"1 cut in the last 45 days (latest 15 days ago)",
-"181 days on the market",
+"1 cut in the last 45 days (latest 16 days ago)",
+"182 days on the market",
 "Listing says: motivated seller"
 ]
 },
@@ -6113,9 +6132,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1930,
 "county_sqft": 796.0,
 "county_beds": null,
 "condition": "",
@@ -6274,7 +6293,8 @@
 "listing says \"move-in ready\"",
 "listing says \"new kitchen\"",
 "listing says \"renovated\"",
-"listed at 113% of the ARV"
+"listed at 113% of the ARV",
+"built 1930"
 ],
 "rehab_est": 20200,
 "rehab_rate": 25,
@@ -6310,7 +6330,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $78,700 (county sales x 92% (medium confidence); $103,482 by size-adjusted price, $67,451 by price/assessed (6 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 42%, under $100k, where it tends to read high). Offer $87,100 (90% of $96,800 list); rehab $20,200 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 113% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-59,857 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $229/mo, $74,033 left (BRRRR score 1). MAO flip $3,278 / $-10,715 / $-24,707; MAO BRRRR $18,039 / $32,032 / $46,024. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (8 similar flips nearby). Rent used $1,226/mo: Rent Zestimate.",
+"score_notes": "ARV $78,700 (county sales x 92% (medium confidence); $103,482 by size-adjusted price, $67,451 by price/assessed (6 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 42%, under $100k, where it tends to read high). Offer $87,100 (90% of $96,800 list); rehab $20,200 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 113% of the ARV; built 1930) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-59,857 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $229/mo, $74,033 left (BRRRR score 1). MAO flip $3,278 / $-10,715 / $-24,707; MAO BRRRR $18,039 / $32,032 / $46,024. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (8 similar flips nearby). Rent used $1,226/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6319,7 +6339,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -6389,9 +6409,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1945,
 "county_sqft": 1004.0,
 "county_beds": null,
 "condition": "",
@@ -6592,7 +6612,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 91+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
+"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 92+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6601,14 +6621,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"112 days on the market",
+"113 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -6701,9 +6721,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Lincolnway Neighbors For Change",
 "units": 1,
-"year_built": null,
+"year_built": 1921,
 "county_sqft": 667.0,
 "county_beds": null,
 "condition": "",
@@ -6874,46 +6894,47 @@
 "arv": 86200.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Cosmetic",
+"rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
-"listed at 91% of the ARV"
+"listed at 91% of the ARV",
+"built 1921"
 ],
-"rehab_est": 16700,
-"rehab_rate": 25,
+"rehab_est": 30000,
+"rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -37964,
+"flip_profit": -52328,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 13101,
-"mao_flip_45k": -892,
-"mao_flip_60k": -14884,
+"mao_flip_30k": -299,
+"mao_flip_45k": -14291,
+"mao_flip_60k": -28284,
 "property_tax": 1072,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $45,700 assessed",
-"brrrr_cash_left": 68562,
-"brrrr_score": 9,
+"brrrr_cash_left": 82926,
+"brrrr_score": 0,
 "refi_terms": "60% LTV, 5yr interest-only, 5 pts @ 6.0%",
 "refi_cash_flow": 202,
 "refi_dscr": 2.04,
 "refi_ok": true,
-"mao_brrrr_0k": 12543,
-"mao_brrrr_15k": 26536,
-"mao_brrrr_30k": 40528,
+"mao_brrrr_0k": -856,
+"mao_brrrr_15k": 13137,
+"mao_brrrr_30k": 27129,
 "offer_price": 76500.0,
-"priority_score": 37,
+"priority_score": 33,
 "dom_bonus": 3,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 4.0,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 20,
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: no county condition rating; listed at 91% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 91+ days on market +3. Rent used $958/mo: Rent Zestimate.",
+"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $30,000 (Medium, $45/sqft: no county condition rating; listed at 91% of the ARV; built 1921) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-52,328 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $82,926 left (BRRRR score 0). MAO flip $-299 / $-14,291 / $-28,284; MAO BRRRR $-856 / $13,137 / $27,129. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 92+ days on market +3. Rent used $958/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6922,7 +6943,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 26,
 "motivation_points": {
 "cuts": 16,
@@ -6931,8 +6952,8 @@
 },
 "motivation_reasons": [
 "Down 19% from $105,000 in 3 cuts",
-"1 cut in the last 45 days (latest 15 days ago)",
-"105 days on the market"
+"1 cut in the last 45 days (latest 16 days ago)",
+"106 days on the market"
 ]
 },
 "77027061": {
@@ -6988,9 +7009,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1947,
 "county_sqft": 700.0,
 "county_beds": null,
 "condition": "",
@@ -7208,13 +7229,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"70 days on the market"
+"71 days on the market"
 ]
 },
 "94571983": {
@@ -7264,9 +7285,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Southeast Organized Area Residents",
 "units": 1,
-"year_built": null,
+"year_built": 1910,
 "county_sqft": 1200.0,
 "county_beds": null,
 "condition": "",
@@ -7440,7 +7461,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"as-is\""
+"listing says \"as-is\"",
+"built 1910"
 ],
 "rehab_est": 78000,
 "rehab_rate": 65,
@@ -7476,7 +7498,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $149,000 (county sales (high confidence); $159,579 by size-adjusted price, $138,499 by price/assessed (13 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $81,000 (90% of $90,000 list); rehab $78,000 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-52,472 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $210/mo, $97,102 left (BRRRR score 0). MAO flip $4,067 / $-9,925 / $-23,918; MAO BRRRR $-9,580 / $4,413 / $18,405. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (56 similar flips nearby). Rent used $1,425/mo: Rent Zestimate.",
+"score_notes": "ARV $149,000 (county sales (high confidence); $159,579 by size-adjusted price, $138,499 by price/assessed (13 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $81,000 (90% of $90,000 list); rehab $78,000 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-52,472 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $210/mo, $97,102 left (BRRRR score 0). MAO flip $4,067 / $-9,925 / $-23,918; MAO BRRRR $-9,580 / $4,413 / $18,405. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (56 similar flips nearby). Rent used $1,425/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -7485,7 +7507,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -7559,9 +7581,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Lincolnway Neighbors For Change",
 "units": 1,
-"year_built": null,
+"year_built": 1920,
 "county_sqft": 1248.0,
 "county_beds": null,
 "condition": "",
@@ -7732,46 +7754,47 @@
 "arv": 102600.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Cosmetic",
+"rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
-"listed at 89% of the ARV"
+"listed at 89% of the ARV",
+"built 1920"
 ],
-"rehab_est": 31200,
-"rehab_rate": 25,
+"rehab_est": 56200,
+"rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -52907,
+"flip_profit": -79907,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 12261,
-"mao_flip_45k": -1731,
-"mao_flip_60k": -15724,
+"mao_flip_30k": -12925,
+"mao_flip_45k": -26918,
+"mao_flip_60k": -40910,
 "property_tax": 894,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $38,100 assessed",
-"brrrr_cash_left": 71206,
-"brrrr_score": 5,
+"brrrr_cash_left": 98206,
+"brrrr_score": 0,
 "refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
 "refi_cash_flow": 211,
 "refi_dscr": 1.89,
 "refi_ok": true,
-"mao_brrrr_0k": 23177,
-"mao_brrrr_15k": 37169,
-"mao_brrrr_30k": 51162,
+"mao_brrrr_0k": -2010,
+"mao_brrrr_15k": 11983,
+"mao_brrrr_30k": 25975,
 "offer_price": 89600.0,
-"priority_score": 32,
+"priority_score": 30,
 "dom_bonus": 0,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 2.2,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 20,
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $102,600 (county sales x 92% (medium confidence); $154,808 by size-adjusted price, $68,272 by price/assessed (15 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 78%). Offer $89,600 (90% of $99,500 list); rehab $31,200 (Cosmetic, $25/sqft: no county condition rating; listed at 89% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-52,907 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $211/mo, $71,206 left (BRRRR score 5). MAO flip $12,261 / $-1,731 / $-15,724; MAO BRRRR $23,177 / $37,169 / $51,162. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby). Rent used $1,234/mo: Rent Zestimate.",
+"score_notes": "ARV $102,600 (county sales x 92% (medium confidence); $154,808 by size-adjusted price, $68,272 by price/assessed (15 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 78%). Offer $89,600 (90% of $99,500 list); rehab $56,200 (Medium, $45/sqft: no county condition rating; listed at 89% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-79,907 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $211/mo, $98,206 left (BRRRR score 0). MAO flip $-12,925 / $-26,918 / $-40,910; MAO BRRRR $-2,010 / $11,983 / $25,975. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby). Rent used $1,234/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -7780,7 +7803,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -7829,9 +7852,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Miami Village",
 "units": 1,
-"year_built": null,
+"year_built": 1921,
 "county_sqft": 2112.0,
 "county_beds": null,
 "condition": "",
@@ -7968,7 +7991,8 @@
 "needs_arv": true,
 "rehab_level": "Medium",
 "rehab_level_why": [
-"no county condition rating"
+"no county condition rating",
+"built 1921"
 ],
 "rehab_est": 58500,
 "rehab_rate": 45,
@@ -8004,7 +8028,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $126,200 (county sales x 92% (medium confidence); $195,619 by size-adjusted price, $78,737 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 85%). Offer $75,400 (90% of $83,750 list); rehab $58,500 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,929 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $217/mo, $68,298 left (BRRRR score 9). MAO flip $4,571 / $-9,422 / $-23,414; MAO BRRRR $11,689 / $25,681 / $39,674. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (40 similar flips nearby). Rent used $1,401/mo: Rent Zestimate.",
+"score_notes": "ARV $126,200 (county sales x 92% (medium confidence); $195,619 by size-adjusted price, $78,737 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 85%). Offer $75,400 (90% of $83,750 list); rehab $58,500 (Medium, $45/sqft: no county condition rating; built 1921) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,929 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $217/mo, $68,298 left (BRRRR score 9). MAO flip $4,571 / $-9,422 / $-23,414; MAO BRRRR $11,689 / $25,681 / $39,674. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (40 similar flips nearby). Rent used $1,401/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8013,7 +8037,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -8076,9 +8100,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Miami Village",
 "units": 1,
-"year_built": null,
+"year_built": 1924,
 "county_sqft": 836.0,
 "county_beds": null,
 "condition": "",
@@ -8243,6 +8267,7 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
+"built 1924",
 "bought for $29,986 10 months ago, now listed at $75,000 (probably redone)"
 ],
 "rehab_est": 20900,
@@ -8275,7 +8300,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $20,900 (Cosmetic, $25/sqft: no county condition rating; bought for $29,986 10 months ago, now listed at $75,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $21,688 (flip score 53); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $59,746 / $45,754 / $31,761; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 19/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 91+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
+"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $20,900 (Cosmetic, $25/sqft: no county condition rating; built 1924; bought for $29,986 10 months ago, now listed at $75,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $21,688 (flip score 53); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $59,746 / $45,754 / $31,761; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 19/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 92+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8284,13 +8309,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"105 days on the market"
+"106 days on the market"
 ]
 },
 "77022102": {
@@ -8374,9 +8399,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1946,
 "county_sqft": 1020.0,
 "county_beds": null,
 "condition": "",
@@ -8585,7 +8610,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $45,900 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-33,651 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $64,869 left (BRRRR score 14). MAO flip $11,724 / $-2,269 / $-16,261; MAO BRRRR $10,588 / $24,581 / $38,573. Points: BRRRR 6/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 181+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
+"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $45,900 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-33,651 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $64,869 left (BRRRR score 14). MAO flip $11,724 / $-2,269 / $-16,261; MAO BRRRR $10,588 / $24,581 / $38,573. Points: BRRRR 6/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 182+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8594,7 +8619,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 25,
 "motivation_points": {
 "cuts": 10,
@@ -8602,7 +8627,7 @@
 },
 "motivation_reasons": [
 "Down 17% from $95,000 in 2 cuts",
-"427 days on the market"
+"428 days on the market"
 ]
 },
 "94563917": {
@@ -8685,9 +8710,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "LaSalle Area Neighborhood Association",
 "units": 1,
-"year_built": null,
+"year_built": 1923,
 "county_sqft": 884.0,
 "county_beds": null,
 "condition": "",
@@ -8861,7 +8886,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"as-is\""
+"listing says \"as-is\"",
+"built 1923"
 ],
 "rehab_est": 57500,
 "rehab_rate": 65,
@@ -8897,7 +8923,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $106,200 (county sales x 92% (medium confidence); $139,316 by size-adjusted price, $91,416 by price/assessed (13 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 42%). Offer $71,100 (90% of $79,000 list); rehab $57,500 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-58,239 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 4 pts @ 6.2%, $205/mo, $80,345 left (BRRRR score 0). MAO flip $-11,213 / $-25,205 / $-39,198; MAO BRRRR $-3,848 / $10,144 / $24,137. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (57 similar flips nearby). Rent used $1,206/mo: Rent Zestimate.",
+"score_notes": "ARV $106,200 (county sales x 92% (medium confidence); $139,316 by size-adjusted price, $91,416 by price/assessed (13 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 42%). Offer $71,100 (90% of $79,000 list); rehab $57,500 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-58,239 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 4 pts @ 6.2%, $205/mo, $80,345 left (BRRRR score 0). MAO flip $-11,213 / $-25,205 / $-39,198; MAO BRRRR $-3,848 / $10,144 / $24,137. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (57 similar flips nearby). Rent used $1,206/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8906,7 +8932,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 15,
 "motivation_points": {
 "cuts": 4,
@@ -8915,7 +8941,7 @@
 },
 "motivation_reasons": [
 "Down 7% from $85,000 in 1 cut",
-"1 cut in the last 45 days (latest 29 days ago)",
+"1 cut in the last 45 days (latest 30 days ago)",
 "Listing says: as-is"
 ]
 },
@@ -8963,9 +8989,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1923,
 "county_sqft": 995.0,
 "county_beds": null,
 "condition": "",
@@ -9127,46 +9153,47 @@
 "arv": 116400.0,
 "arv_source": "county sales (high confidence)",
 "needs_arv": false,
-"rehab_level": "Cosmetic",
+"rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
-"listed at 77% of the ARV"
+"listed at 77% of the ARV",
+"built 1923"
 ],
-"rehab_est": 24900,
-"rehab_rate": 25,
+"rehab_est": 44800,
+"rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -24357,
+"flip_profit": -45849,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 30194,
-"mao_flip_45k": 16201,
-"mao_flip_60k": 2209,
+"mao_flip_30k": 10146,
+"mao_flip_45k": -3847,
+"mao_flip_60k": -17840,
 "property_tax": 1811,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $77,200 assessed",
-"brrrr_cash_left": 64766,
-"brrrr_score": 14,
+"brrrr_cash_left": 86258,
+"brrrr_score": 0,
 "refi_terms": "60% LTV, 5yr interest-only, 4 pts @ 6.2%",
 "refi_cash_flow": 201,
 "refi_dscr": 1.88,
 "refi_ok": true,
-"mao_brrrr_0k": 20484,
-"mao_brrrr_15k": 34477,
-"mao_brrrr_30k": 48469,
+"mao_brrrr_0k": 436,
+"mao_brrrr_15k": 14428,
+"mao_brrrr_30k": 28421,
 "offer_price": 80900.0,
-"priority_score": 50,
+"priority_score": 44,
 "dom_bonus": 9,
 "flip_area_bonus": 20,
 "score_points": {
-"brrrr": 6.3,
+"brrrr": 0.0,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 20,
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $24,900 (Cosmetic, $25/sqft: no county condition rating; listed at 77% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-24,357 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $64,766 left (BRRRR score 14). MAO flip $30,194 / $16,201 / $2,209; MAO BRRRR $20,484 / $34,477 / $48,469. Points: BRRRR 6/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 151+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
+"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 152+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9175,13 +9202,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"151 days on the market"
+"152 days on the market"
 ]
 },
 "94572206": {
@@ -9246,9 +9273,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Southeast Organized Area Residents",
 "units": 1,
-"year_built": null,
+"year_built": 1922,
 "county_sqft": 1320.0,
 "county_beds": null,
 "condition": "",
@@ -9422,7 +9449,8 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"renovated\""
+"listing says \"renovated\"",
+"built 1922"
 ],
 "rehab_est": 33000,
 "rehab_rate": 25,
@@ -9454,7 +9482,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $145,200 (county sales (high confidence); $158,337 by size-adjusted price, $131,993 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $82,800 (90% of $92,000 list); rehab $33,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-9,222 (flip score 0); BRRRR: no refi reaches $200/mo (best $124/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $46,213 / $32,220 / $18,228; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (60 similar flips nearby). Rent used $1,186/mo: Rent Zestimate.",
+"score_notes": "ARV $145,200 (county sales (high confidence); $158,337 by size-adjusted price, $131,993 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $82,800 (90% of $92,000 list); rehab $33,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-9,222 (flip score 0); BRRRR: no refi reaches $200/mo (best $124/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $46,213 / $32,220 / $18,228; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (60 similar flips nearby). Rent used $1,186/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9463,7 +9491,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 12,
 "motivation_points": {
 "cuts": 2,
@@ -9472,8 +9500,8 @@
 },
 "motivation_reasons": [
 "Down 3% from $95,000 in 1 cut",
-"1 cut in the last 45 days (latest 21 days ago)",
-"82 days on the market"
+"1 cut in the last 45 days (latest 22 days ago)",
+"83 days on the market"
 ]
 },
 "462768437": {
@@ -9555,9 +9583,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Linden Legacy Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1926,
 "county_sqft": 1152.0,
 "county_beds": null,
 "condition": "",
@@ -9703,7 +9731,8 @@
 "needs_arv": false,
 "rehab_level": "Medium",
 "rehab_level_why": [
-"no county condition rating"
+"no county condition rating",
+"built 1926"
 ],
 "rehab_est": 51800,
 "rehab_rate": 45,
@@ -9735,7 +9764,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 181+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
+"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: no county condition rating; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 182+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9744,7 +9773,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 16,
 "motivation_points": {
 "cuts": 1,
@@ -9752,7 +9781,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $99,000 in 1 cut",
-"208 days on the market"
+"209 days on the market"
 ]
 },
 "99214802": {
@@ -9802,9 +9831,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Northwest",
 "units": 1,
-"year_built": null,
+"year_built": 1954,
 "county_sqft": 1440.0,
 "county_beds": null,
 "condition": "",
@@ -10006,7 +10035,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 121+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
+"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 122+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10015,13 +10044,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 121,
+"dom": 122,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"121 days on the market"
+"122 days on the market"
 ]
 },
 "94562768": {
@@ -10106,9 +10135,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Northwest",
 "units": 1,
-"year_built": null,
+"year_built": 1953,
 "county_sqft": 720.0,
 "county_beds": null,
 "condition": "",
@@ -10330,7 +10359,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 28,
 "motivation_points": {
 "cuts": 6,
@@ -10340,7 +10369,7 @@
 },
 "motivation_reasons": [
 "Down 10% from $99,900 in 2 cuts",
-"2 cuts in the last 45 days (latest 3 days ago)",
+"2 cuts in the last 45 days (latest 4 days ago)",
 "Owner bought it in 2021 for $26,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -10392,9 +10421,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1898,
 "county_sqft": 1094.0,
 "county_beds": null,
 "condition": "",
@@ -10569,7 +10598,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"renovated\"",
-"listed at 83% of the ARV"
+"listed at 83% of the ARV",
+"built 1898"
 ],
 "rehab_est": 27400,
 "rehab_rate": 25,
@@ -10601,7 +10631,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 91+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 92+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10610,13 +10640,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"91 days on the market"
+"92 days on the market"
 ]
 },
 "444982001": {
@@ -10683,6 +10713,8 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
+"neighborhood": "Lincolnway Neighbors For Change",
+"year_built": 1926,
 "sqft_used": 1056,
 "rent_zestimate": null,
 "rent_comp": null,
@@ -10701,7 +10733,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -10774,9 +10806,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1950,
 "county_sqft": 704.0,
 "county_beds": null,
 "condition": "",
@@ -10936,7 +10968,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $31,700 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,336 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $14,948 / $955 / $-13,037; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 151+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
+"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $31,700 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,336 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $14,948 / $955 / $-13,037; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 152+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10945,13 +10977,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"152 days on the market"
+"153 days on the market"
 ]
 },
 "77036862": {
@@ -11031,9 +11063,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Rum Village",
 "units": 1,
-"year_built": null,
+"year_built": 1910,
 "county_sqft": 1848.0,
 "county_beds": null,
 "condition": "",
@@ -11161,7 +11193,8 @@
 "needs_arv": false,
 "rehab_level": "Medium",
 "rehab_level_why": [
-"no county condition rating"
+"no county condition rating",
+"built 1910"
 ],
 "rehab_est": 83200,
 "rehab_rate": 45,
@@ -11193,7 +11226,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $152,400 (county sales (high confidence); $159,305 by size-adjusted price, $145,531 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $98,900 (90% of $109,900 list); rehab $83,200 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-74,217 (flip score 0); BRRRR: no refi reaches $200/mo (best $172/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $1,683 / $-12,310 / $-26,302; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (38 similar flips nearby). Rent used $1,459/mo: Rent Zestimate.",
+"score_notes": "ARV $152,400 (county sales (high confidence); $159,305 by size-adjusted price, $145,531 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $98,900 (90% of $109,900 list); rehab $83,200 (Medium, $45/sqft: no county condition rating; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-74,217 (flip score 0); BRRRR: no refi reaches $200/mo (best $172/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $1,683 / $-12,310 / $-26,302; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (38 similar flips nearby). Rent used $1,459/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -11202,7 +11235,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -11296,9 +11329,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1909,
 "county_sqft": 1456.0,
 "county_beds": null,
 "condition": "",
@@ -11472,7 +11505,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"tlc\""
+"listing says \"tlc\"",
+"built 1909"
 ],
 "rehab_est": 94400,
 "rehab_rate": 65,
@@ -11508,7 +11542,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $160,500 (county sales (high confidence); $169,988 by size-adjusted price, $151,009 by price/assessed (8 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $99,000 (90% of $110,000 list); rehab $94,400 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-79,130 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 3 pts @ 6.4%, $207/mo, $133,658 left (BRRRR score 0). MAO flip $-2,800 / $-16,793 / $-30,785; MAO BRRRR $-25,681 / $-11,688 / $2,304. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (11 similar flips nearby). Rent used $1,471/mo: Rent Zestimate.",
+"score_notes": "ARV $160,500 (county sales (high confidence); $169,988 by size-adjusted price, $151,009 by price/assessed (8 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $99,000 (90% of $110,000 list); rehab $94,400 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1909) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-79,130 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 3 pts @ 6.4%, $207/mo, $133,658 left (BRRRR score 0). MAO flip $-2,800 / $-16,793 / $-30,785; MAO BRRRR $-25,681 / $-11,688 / $2,304. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (11 similar flips nearby). Rent used $1,471/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -11517,7 +11551,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -11594,9 +11628,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 2,
-"year_built": null,
+"year_built": 1910,
 "county_sqft": 1928.0,
 "county_beds": null,
 "condition": "",
@@ -11726,6 +11760,7 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"renovated\"",
+"built 1910",
 "bought for $45,000 5 months ago, now listed at $115,000 (probably redone)"
 ],
 "rehab_est": 48200,
@@ -11758,7 +11793,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $142,000 (county sales x 92% (medium confidence); $186,462 by size-adjusted price, $122,052 by price/assessed (3 flip resales within 2 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 42%). Offer $103,500 (90% of $115,000 list); rehab $48,200 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; bought for $45,000 5 months ago, now listed at $115,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-50,708 (flip score 0); BRRRR: no refi reaches $200/mo (best $150/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,213 / $14,220 / $228; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (33 similar flips nearby). Rent used $1,215/mo: Rent Zestimate.",
+"score_notes": "ARV $142,000 (county sales x 92% (medium confidence); $186,462 by size-adjusted price, $122,052 by price/assessed (3 flip resales within 2 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 42%). Offer $103,500 (90% of $115,000 list); rehab $48,200 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; built 1910; bought for $45,000 5 months ago, now listed at $115,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-50,708 (flip score 0); BRRRR: no refi reaches $200/mo (best $150/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,213 / $14,220 / $228; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (33 similar flips nearby). Rent used $1,215/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -11767,7 +11802,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 15,
@@ -11775,7 +11810,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 1 cut",
-"1 cut in the last 45 days (latest 16 days ago)"
+"1 cut in the last 45 days (latest 17 days ago)"
 ]
 },
 "77035918": {
@@ -11846,9 +11881,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Miami Village",
 "units": 1,
-"year_built": null,
+"year_built": 1923,
 "county_sqft": 816.0,
 "county_beds": null,
 "condition": "",
@@ -12010,22 +12045,23 @@
 "arv": 143700.0,
 "arv_source": "county sales (high confidence)",
 "needs_arv": false,
-"rehab_level": "Cosmetic",
+"rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
-"listed at 76% of the ARV"
+"listed at 76% of the ARV",
+"built 1923"
 ],
-"rehab_est": 20400,
-"rehab_rate": 25,
+"rehab_est": 36700,
+"rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -14223,
+"flip_profit": -31827,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 57647,
-"mao_flip_45k": 43655,
-"mao_flip_60k": 29662,
+"mao_flip_30k": 41226,
+"mao_flip_45k": 27233,
+"mao_flip_60k": 13241,
 "property_tax": 1555,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $66,300 assessed",
 "brrrr_cash_left": null,
@@ -12045,7 +12081,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $143,700 (county sales (high confidence); $140,439 by size-adjusted price, $146,995 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $98,900 (90% of $109,900 list); rehab $20,400 (Cosmetic, $25/sqft: no county condition rating; listed at 76% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,223 (flip score 0); BRRRR: no refi reaches $200/mo (best $93/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $57,647 / $43,655 / $29,662; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (50 similar flips nearby). Rent used $1,113/mo: Rent Zestimate.",
+"score_notes": "ARV $143,700 (county sales (high confidence); $140,439 by size-adjusted price, $146,995 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $98,900 (90% of $109,900 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listed at 76% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,827 (flip score 0); BRRRR: no refi reaches $200/mo (best $93/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $41,226 / $27,233 / $13,241; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (50 similar flips nearby). Rent used $1,113/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -12054,7 +12090,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 8,
 "motivation_points": {
 "cuts": 3,
@@ -12062,7 +12098,7 @@
 },
 "motivation_reasons": [
 "Down 4% from $115,000 in 1 cut",
-"1 cut in the last 45 days (latest 3 days ago)"
+"1 cut in the last 45 days (latest 4 days ago)"
 ]
 },
 "94564623": {
@@ -12161,9 +12197,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Far Northwest",
 "units": 1,
-"year_built": null,
+"year_built": 2006,
 "county_sqft": 1489.0,
 "county_beds": null,
 "condition": "",
@@ -12342,7 +12378,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 11,
 "motivation_points": {
 "words": 11
@@ -12400,9 +12436,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Lincoln Bendix",
 "units": 1,
-"year_built": null,
+"year_built": 1926,
 "county_sqft": 750.0,
 "county_beds": null,
 "condition": "",
@@ -12535,6 +12571,7 @@
 "listing says \"new kitchen\"",
 "listing says \"renovated\"",
 "listed at 94% of the ARV",
+"built 1926",
 "bought for $77,000 3 months ago, now listed at $124,900 (probably redone)"
 ],
 "rehab_est": 18800,
@@ -12567,7 +12604,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $133,500 (county sales (high confidence); $122,999 by size-adjusted price, $144,093 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.5 mi away); high confidence). Offer $112,400 (90% of $124,900 list); rehab $18,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 94% of the ARV; bought for $77,000 3 months ago, now listed at $124,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,147 (flip score 0); BRRRR: no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $50,696 / $36,703 / $22,711; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (44 similar flips nearby). Rent used $1,192/mo: Rent Zestimate.",
+"score_notes": "ARV $133,500 (county sales (high confidence); $122,999 by size-adjusted price, $144,093 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.5 mi away); high confidence). Offer $112,400 (90% of $124,900 list); rehab $18,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 94% of the ARV; built 1926; bought for $77,000 3 months ago, now listed at $124,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,147 (flip score 0); BRRRR: no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $50,696 / $36,703 / $22,711; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (44 similar flips nearby). Rent used $1,192/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -12576,7 +12613,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -12650,9 +12687,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Erskine Park",
 "units": 1,
-"year_built": null,
+"year_built": 1940,
 "county_sqft": 920.0,
 "county_beds": null,
 "condition": "",
@@ -12869,7 +12906,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 12,
 "motivation_points": {
 "owner": 7,
@@ -12927,6 +12964,8 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
+"neighborhood": "Lincolnway Neighbors For Change",
+"year_built": 1905,
 "sqft_used": 1232,
 "rent_zestimate": null,
 "rent_comp": null,
@@ -12945,7 +12984,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -13000,9 +13039,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Rum Village",
 "units": 1,
-"year_built": null,
+"year_built": 1900,
 "county_sqft": 936.0,
 "county_beds": null,
 "condition": "",
@@ -13135,7 +13174,8 @@
 "listing says \"new kitchen\"",
 "listing says \"new roof\"",
 "listing says \"renovated\"",
-"listed at 118% of the ARV"
+"listed at 118% of the ARV",
+"built 1900"
 ],
 "rehab_est": 23400,
 "rehab_rate": 25,
@@ -13171,7 +13211,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 121+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
+"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 122+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13180,13 +13220,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 121,
+"dom": 122,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"121 days on the market"
+"122 days on the market"
 ]
 },
 "94576214": {
@@ -13237,9 +13277,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "Clay Township",
-"neighborhood": "",
+"neighborhood": "Clay Township",
 "units": 1,
-"year_built": null,
+"year_built": 1929,
 "county_sqft": 640.0,
 "county_beds": null,
 "condition": "",
@@ -13315,34 +13355,35 @@
 "arv": 108500.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Medium",
+"rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"as-is\"",
-"listed at 101% of the ARV"
+"listed at 101% of the ARV",
+"built 1929"
 ],
-"rehab_est": 28800,
-"rehab_rate": 45,
+"rehab_est": 41600,
+"rehab_rate": 65,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -63765,
+"flip_profit": -77589,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 19632,
-"mao_flip_45k": 5640,
-"mao_flip_60k": -8353,
+"mao_flip_30k": 6737,
+"mao_flip_45k": -7256,
+"mao_flip_60k": -21248,
 "property_tax": 950,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $40,500 assessed",
-"brrrr_cash_left": 96427,
+"brrrr_cash_left": 110251,
 "brrrr_score": 0,
 "refi_terms": "65% LTV, 5yr interest-only, 4 pts @ 6.2%",
 "refi_cash_flow": 201,
 "refi_dscr": 1.93,
 "refi_ok": true,
-"mao_brrrr_0k": 17149,
-"mao_brrrr_15k": 31142,
-"mao_brrrr_30k": 45135,
+"mao_brrrr_0k": 4254,
+"mao_brrrr_15k": 18247,
+"mao_brrrr_30k": 32239,
 "offer_price": 107100.0,
 "priority_score": 13,
 "dom_bonus": 3,
@@ -13355,7 +13396,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $28,800 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,765 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $96,427 left (BRRRR score 0). MAO flip $19,632 / $5,640 / $-8,353; MAO BRRRR $17,149 / $31,142 / $45,135. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 91+ days on market +3. Rent used $1,100/mo: Rent Zestimate.",
+"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 92+ days on market +3. Rent used $1,100/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13364,14 +13405,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"91 days on the market",
+"92 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -13457,9 +13498,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "LaSalle Area Neighborhood Association",
 "units": 1,
-"year_built": null,
+"year_built": 1951,
 "county_sqft": 980.0,
 "county_beds": null,
 "condition": "",
@@ -13629,7 +13670,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $109,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\") + $10,920 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-98,428 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-16,302 / $-30,295 / $-44,287; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 91+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
+"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $109,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\") + $10,920 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-98,428 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-16,302 / $-30,295 / $-44,287; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 92+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13638,7 +13679,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 91,
+"dom": 92,
 "motivation_score": 24,
 "motivation_points": {
 "cuts": 15,
@@ -13647,7 +13688,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 2 cuts",
-"103 days on the market",
+"104 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -13722,9 +13763,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Keller Park",
 "units": 1,
-"year_built": null,
+"year_built": 1948,
 "county_sqft": 720.0,
 "county_beds": null,
 "condition": "",
@@ -13918,7 +13959,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 12,
 "motivation_points": {
 "owner": 7,
@@ -14012,9 +14053,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Near Northwest Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1922,
 "county_sqft": 1100.0,
 "county_beds": null,
 "condition": "",
@@ -14188,7 +14229,8 @@
 "rehab_level": "Heavy",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"as-is\""
+"listing says \"as-is\"",
+"built 1922"
 ],
 "rehab_est": 71500,
 "rehab_rate": 65,
@@ -14220,7 +14262,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $71,500 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,008 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $7,845 / $-6,147 / $-20,140; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 181+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
+"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $71,500 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,008 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $7,845 / $-6,147 / $-20,140; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 182+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -14229,7 +14271,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 22,
 "motivation_points": {
 "cuts": 1,
@@ -14238,7 +14280,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $120,000 in 1 cut",
-"195 days on the market",
+"196 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -14322,9 +14364,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "South Bend",
 "units": 1,
-"year_built": null,
+"year_built": 1957,
 "county_sqft": 896.0,
 "county_beds": null,
 "condition": "",
@@ -14534,7 +14576,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -14586,9 +14628,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Lincolnway Neighbors For Change",
 "units": 1,
-"year_built": null,
+"year_built": 1920,
 "county_sqft": 896.0,
 "county_beds": null,
 "condition": "",
@@ -14763,7 +14805,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"move-in ready\"",
-"listed at 89% of the ARV"
+"listed at 89% of the ARV",
+"built 1920"
 ],
 "rehab_est": 22400,
 "rehab_rate": 25,
@@ -14799,7 +14842,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $108,700 (county sales x 92% (medium confidence); $140,654 by size-adjusted price, $95,549 by price/assessed (18 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 38%). Offer $94,400 (90% of $104,900 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listed at 89% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,059 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $69,964 left (BRRRR score 7). MAO flip $26,248 / $12,256 / $-1,737; MAO BRRRR $29,135 / $43,127 / $57,120. Points: BRRRR 3/45, flip 0/35, confidence 10/20, flips work here +20 (61 similar flips nearby). Rent used $1,191/mo: Rent Zestimate.",
+"score_notes": "ARV $108,700 (county sales x 92% (medium confidence); $140,654 by size-adjusted price, $95,549 by price/assessed (18 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 38%). Offer $94,400 (90% of $104,900 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listed at 89% of the ARV; built 1920) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,059 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $69,964 left (BRRRR score 7). MAO flip $26,248 / $12,256 / $-1,737; MAO BRRRR $29,135 / $43,127 / $57,120. Points: BRRRR 3/45, flip 0/35, confidence 10/20, flips work here +20 (61 similar flips nearby). Rent used $1,191/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -14808,7 +14851,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -14860,9 +14903,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Southeast Organized Area Residents",
 "units": 1,
-"year_built": null,
+"year_built": 1902,
 "county_sqft": 2592.0,
 "county_beds": null,
 "condition": "",
@@ -15037,7 +15080,8 @@
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"renovated\"",
-"listed at 85% of the ARV"
+"listed at 85% of the ARV",
+"built 1902"
 ],
 "rehab_est": 48600,
 "rehab_rate": 25,
@@ -15073,7 +15117,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $119,200 (county sales x 92% (medium confidence); $167,597 by size-adjusted price, $91,532 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 59%). Offer $99,000 (90% of $110,000 list); rehab $48,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 85% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-66,836 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $475/mo, $87,998 left (BRRRR score 0). MAO flip $8,668 / $-5,325 / $-19,317; MAO BRRRR $16,912 / $30,905 / $44,897. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (30 similar flips nearby). Rent used $1,900/mo: Zillow nearby rentals (no Rent Zestimate).",
+"score_notes": "ARV $119,200 (county sales x 92% (medium confidence); $167,597 by size-adjusted price, $91,532 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 59%). Offer $99,000 (90% of $110,000 list); rehab $48,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 85% of the ARV; built 1902) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-66,836 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $475/mo, $87,998 left (BRRRR score 0). MAO flip $8,668 / $-5,325 / $-19,317; MAO BRRRR $16,912 / $30,905 / $44,897. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (30 similar flips nearby). Rent used $1,900/mo: Zillow nearby rentals (no Rent Zestimate).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15082,7 +15126,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -15147,9 +15191,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Miami Village",
 "units": 1,
-"year_built": null,
+"year_built": 1924,
 "county_sqft": 1040.0,
 "county_beds": null,
 "condition": "",
@@ -15323,7 +15367,8 @@
 "rehab_level": "Cosmetic",
 "rehab_level_why": [
 "no county condition rating",
-"listing says \"renovated\""
+"listing says \"renovated\"",
+"built 1924"
 ],
 "rehab_est": 26000,
 "rehab_rate": 25,
@@ -15355,7 +15400,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $189,200 (county sales x 92% (medium confidence); $153,417 by size-adjusted price, $257,995 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 51%). Offer $99,000 (90% of $110,000 list); rehab $26,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\") + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $20,572 (flip score 51); BRRRR: no refi reaches $200/mo (best $-53/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $90,205 / $76,213 / $62,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 18/35, confidence 10/20, flips work here +20 (53 similar flips nearby). Rent used $1,268/mo: Rent Zestimate.",
+"score_notes": "ARV $189,200 (county sales x 92% (medium confidence); $153,417 by size-adjusted price, $257,995 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 51%). Offer $99,000 (90% of $110,000 list); rehab $26,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; built 1924) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $20,572 (flip score 51); BRRRR: no refi reaches $200/mo (best $-53/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $90,205 / $76,213 / $62,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 18/35, confidence 10/20, flips work here +20 (53 similar flips nearby). Rent used $1,268/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15364,13 +15409,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"81 days on the market"
+"82 days on the market"
 ]
 },
 "450583865": {
@@ -15463,9 +15508,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Westside",
 "units": 1,
-"year_built": null,
+"year_built": 1926,
 "county_sqft": 748.0,
 "county_beds": null,
 "condition": "",
@@ -15615,7 +15660,8 @@
 "listing says \"move-in ready\"",
 "listing says \"new kitchen\"",
 "listing says \"renovated\"",
-"listed at 79% of the ARV"
+"listed at 79% of the ARV",
+"built 1926"
 ],
 "rehab_est": 37400,
 "rehab_rate": 25,
@@ -15647,7 +15693,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $37,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 79% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-46,018 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $33,888 / $19,896 / $5,903; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 151+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
+"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $37,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 79% of the ARV; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-46,018 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $33,888 / $19,896 / $5,903; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 152+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15656,7 +15702,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 12,
@@ -15665,7 +15711,7 @@
 },
 "motivation_reasons": [
 "Down 11% from $131,000 in 3 cuts",
-"168 days on the market",
+"169 days on the market",
 "Owner bought it in 2024 for $30,000 (lots of equity)"
 ]
 },
@@ -15713,9 +15759,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Rum Village",
 "units": 1,
-"year_built": null,
+"year_built": 1950,
 "county_sqft": 720.0,
 "county_beds": null,
 "condition": "",
@@ -15886,7 +15932,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 10 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 151+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
+"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 10 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 152+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15895,13 +15941,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 151,
+"dom": 152,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"151 days on the market"
+"152 days on the market"
 ]
 },
 "94561337": {
@@ -15952,9 +15998,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": true,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Linden Legacy Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1895,
 "county_sqft": 2688.0,
 "county_beds": null,
 "condition": "",
@@ -16131,6 +16177,7 @@
 "listing says \"move-in ready\"",
 "listing says \"renovated\"",
 "listed at 113% of the ARV",
+"built 1895",
 "bought for $67,500 6 months ago, now listed at $125,000 (probably redone)"
 ],
 "rehab_est": 22400,
@@ -16163,7 +16210,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby). Rent used $1,108/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; built 1895; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby). Rent used $1,108/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16172,7 +16219,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 31,
+"dom": 32,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -16224,9 +16271,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Rum Village",
 "units": 1,
-"year_built": null,
+"year_built": 1951,
 "county_sqft": 816.0,
 "county_beds": null,
 "condition": "",
@@ -16397,7 +16444,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 181+ days on market +12. Rent used $938/mo: Rent Zestimate.",
+"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 182+ days on market +12. Rent used $938/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16406,14 +16453,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 21,
 "motivation_points": {
 "days": 15,
 "words": 6
 },
 "motivation_reasons": [
-"181 days on the market",
+"182 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -16538,9 +16585,9 @@
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
 "municipality": "South Bend",
-"neighborhood": "",
+"neighborhood": "Rum Village",
 "units": 1,
-"year_built": null,
+"year_built": 1924,
 "county_sqft": 912.0,
 "county_beds": null,
 "condition": "",
@@ -16698,7 +16745,8 @@
 "no county condition rating",
 "listing says \"move-in ready\"",
 "listing says \"renovated\"",
-"listed at 80% of the ARV"
+"listed at 80% of the ARV",
+"built 1924"
 ],
 "rehab_est": 45600,
 "rehab_rate": 25,
@@ -16730,7 +16778,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 80% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 181+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
+"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 80% of the ARV; built 1924) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 182+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16739,7 +16787,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 181,
+"dom": 182,
 "motivation_score": 37,
 "motivation_points": {
 "cuts": 22,
@@ -16747,7 +16795,7 @@
 },
 "motivation_reasons": [
 "Down 20% from $149,900 in 6 cuts",
-"467 days on the market"
+"468 days on the market"
 ]
 }
 }
