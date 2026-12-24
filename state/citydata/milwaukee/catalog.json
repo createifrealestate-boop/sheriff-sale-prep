@@ -34,7 +34,7 @@
   "url": "https://www.bid4assets.com/robots.txt"
  },
  "school_locations": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "fields": [
    "OBJECTID",
    "Shape",
@@ -71,7 +71,7 @@
  },
  "schools": {
   "coverage": "2025-26 school: 189 of 2648; 2025-26 district: 3 of 421; 2024-25 school: 190 of 2640; 2024-25 district: 3 of 421; 2023-24 school: 193 of 2646; 2023-24 district: 3 of 421",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "file": "schools_report_cards.json",
   "latest": "2025-26",
   "note": "Milwaukee County schools and districts. Wisconsin's 0-100 report card score is not comparable with Pennsylvania's or Indiana's test results without a common scale.",

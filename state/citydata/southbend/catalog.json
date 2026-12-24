@@ -170,7 +170,7 @@
   "url": "https://www.sriservices.com/robots.txt"
  },
  "school_locations": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "fields": [
    "OBJECTID",
    "Shape",
@@ -206,17 +206,18 @@
   "url": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0"
  },
  "schools": {
-  "coverage": "ilearn_school/ELA: 59 of 1881; ilearn_school/Math: 59 of 1881; ilearn_school/ELA & Math: 59 of 1881; ilearn_school/Science: 54 of 1689; ilearn_school/Social Studies: 43 of 1255; ilearn_corp/ELA: 0 of 397; ilearn_corp/Math: 0 of 397; ilearn_corp/ELA & Math: 0 of 397; ilearn_corp/Science: 0 of 388; ilearn_corp/Social Studies: 0 of 378",
-  "fetched": "2026-12-23",
+  "coverage": "ilearn_school/ELA: 59 of 1881; ilearn_school/Math: 59 of 1881; ilearn_school/ELA & Math: 59 of 1881; ilearn_school/Science: 54 of 1689; ilearn_school/Social Studies: 43 of 1255; ilearn_corp/ELA: 10 of 394; ilearn_corp/Math: 10 of 394; ilearn_corp/ELA & Math: 10 of 394; ilearn_corp/Science: 10 of 385; ilearn_corp/Social Studies: 9 of 375; iread/Corporation: 0 of 376; iread/School: 42 of 1368",
+  "fetched": "2026-12-24",
   "file": "schools_test_results.json",
   "files": {
    "directory": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/2026-2027-school-directory-2026-10-22.xlsx",
    "ilearn_corp": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/ILEARN-2026-Grade3-8-Final-Corporation.xlsx",
-   "ilearn_school": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/ILEARN-2026-Grade3-8-Final-School.xlsx"
+   "ilearn_school": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/ILEARN-2026-Grade3-8-Final-School.xlsx",
+   "iread": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/2026-iread-corporation-and-school-results.xlsx"
   },
   "latest": "2026",
   "note": "St. Joseph County corporations and schools. Indiana reports % proficient on new 2026 cut scores; not comparable with earlier Indiana years or with other states without a common scale.",
-  "rows": 274,
+  "rows": 365,
   "source": "Indiana Department of Education 2026 ILEARN and IREAD results",
   "url": "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/"
  },
