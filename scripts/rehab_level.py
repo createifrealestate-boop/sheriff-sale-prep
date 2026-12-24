@@ -6,8 +6,9 @@ guessed level as is; the team can pick the level in the CRM popup, which then wi
 
 Signals (settings and points in reference/rehab_levels.json), added to a 0-3 scale and rounded:
 - county condition rating (stale, but the only house-specific record for most homes)
-- only when the county has none: a condition on the same scale read from the listing photos (photo_cond;
-  state/onmarket_<city>/photo_condition.json, Milwaukee and South Bend)
+- only when the county has none: the listing photos (photo: a state/onmarket_<city>/photo_condition.json entry, Milwaukee
+  and South Bend). A rehab level read from the photos is used as is (user, 2026-12-24: the points below ran heavier than
+  the photos in 19 of 40 test houses). Outside-only photos carry no level: their condition stands in for the county's.
 - words in the Zillow listing ("as-is", "cash only", "fire" push heavier; "renovated", "updated" lighter)
 - list price vs the county ARV (a house listed at 30% of ARV is priced for a big rehab)
 - age (pre-1940 houses lean heavier)
@@ -53,16 +54,20 @@ def wholesale_words(phrases):
 
 
 def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sale_date=None, last_sale_price=None, today=None,
-          price_signal=True, photo_cond=None):
+          price_signal=True, photo=None):
     """price_signal=False (wholesale deals whose email describes the condition): skip the price-vs-ARV points, since a
     wholesale price is set by the wholesaler's margin, not the house (user, 2026-12-16)."""
     why = []
     cond = (cond or "").strip().upper()
     s = C["condition"].get(cond, C["condition_unknown"])
-    photo_cond = (photo_cond or "").strip().upper()
+    photo = photo or {}
+    if not cond and photo.get("rehab_level") in NAMES:
+        n = photo["rehab_level"]
+        return n, RATES[n], [f"{n} from listing photos ({photo.get('date')}, {photo.get('confidence')} confidence): {photo.get('reasons')}"]
+    photo_cond = (photo.get("condition") or "").strip().upper()
     if not cond and photo_cond in C["condition"]:
         s = C["condition"][photo_cond]
-        why.append(f"condition {photo_cond.lower()} from listing photos")
+        why.append(f"condition {photo_cond.lower()} from listing photos (outside only)")
     else:
         why.append(f"county condition {cond.lower()}" if cond else "no county condition rating")
     up = down = 0.0

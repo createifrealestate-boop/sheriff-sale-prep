@@ -8,7 +8,7 @@ State (state/onmarket/):
                     gone listings get sold_* from the county's sales (sold_match); broker_* come from broker.json
   rents.json        Rent Zestimates by zpid
   broker.json       Coldwell Banker listing history by zpid (scripts/broker_cb.py, run right after this script)
-  photo_condition.json  condition read from the listing photos by zpid (other cities only, written in a Claude session);
+  photo_condition.json  condition and rehab level read from the listing photos by zpid (other cities only, written in a Claude session);
                     used for the rehab level when the county record has no condition
   rent_todo.json    listings worth a Rent Zestimate (read by the next Claude run)
   house_details.json  South Bend only: year built, beds, baths, neighborhood by zpid (scripts/house_details.py)
@@ -291,7 +291,7 @@ def score_listing(r, C, rents, offer_pct=None):
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), detail(r, "year_built", p["yr"]),
                                   p["last_sale"], p["last_price"], TODAY,
                                   price_signal=not (r.get("words_from_email") and r.get("listing_words")),
-                                  photo_cond=(PHOTO_COND.get(r["zpid"]) or {}).get("condition"))
+                                  photo=PHOTO_COND.get(r["zpid"]))
     out.update({"rehab_level": lvl, "rehab_level_why": lvl_why})
     uw = underwrite(offer, arv, sqft, rent, p["fmv"], None, tax, tax_note, costs=costs, level=lvl)
     W = DM["scores"]["total_weights"]
