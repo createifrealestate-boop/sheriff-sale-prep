@@ -241,7 +241,8 @@ def job_acs():
 
 
 def A_get(A, geo):
-    url = f"https://api.censusreporter.org/1.0/data/show/latest?table_ids={A.TABLES}&geo_ids={geo}"
+    # B01003 = total population (crime rates per neighborhood); Allegheny's fetch_acs.py doesn't ask for it
+    url = f"https://api.censusreporter.org/1.0/data/show/latest?table_ids={A.TABLES},B01003&geo_ids={geo}"
     d = json.loads(get(url))
     out = {}
     for geoid, tabs in d["data"].items():
@@ -252,6 +253,7 @@ def A_get(A, geo):
         rec = {"name": d["geography"][geoid]["name"].split(",")[0], "geoid": geoid}
         for k, col in A.COLS.items():
             rec[k] = g(col)
+        rec["population"] = g("B01003001")
         t, ren = g("B25003001"), g("B25003003")
         rec["renter_share"] = round(ren / t, 3) if t and ren is not None else None
         u, v = g("B25002001"), g("B25002003")

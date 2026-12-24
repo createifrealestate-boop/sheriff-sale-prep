@@ -1,0 +1,43 @@
+name: Milwaukee city data test (one-off, branch only)
+on:
+  push:
+    branches: [milwaukee-citydata]
+    paths: [".github/workflows/mke-citydata-test.yml"]
+permissions:
+  contents: write
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: wk
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore city records (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: cache_milwaukee
+          key: milwaukee-${{ steps.wk.outputs.week }}
+          restore-keys: milwaukee-
+      - name: Neighborhood per parcel, sales and flips as the build has them (no owner names in the cache)
+        run: |
+          mkdir -p tmp_dump; cat cache_milwaukee/county.built; ls -la cache_milwaukee
+          python3 - <<'PY'
+          import gzip, json, pickle
+          d = pickle.load(gzip.open("cache_milwaukee/county.pkl.gz"))
+          print(d["built"], len(d["P"]), len(d["S"]), len(d["flips"]), max(s[1] for s in d["S"]))
+          out = {"built": d["built"], "nb": {k: p["nbname"] for k, p in d["P"].items()},
+                 "S": [[s[0], s[1].isoformat(), s[2], s[3]] for s in d["S"]],
+                 "flips": [{**f, "buy_d": f["buy_d"].isoformat(), "sale_d": f["sale_d"].isoformat()} for f in d["flips"]]}
+          json.dump(out, gzip.open("tmp_dump/cache.json.gz", "wt"))
+          PY
+      - name: Census with population
+        run: pip install -q pyproj openpyxl && python3 scripts/citydata.py acs
+      - name: Save to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tmp_dump state/citydata/milwaukee/acs.json
+          git commit -q -m "One-off dump for the Milwaukee city data work" && git push -q
