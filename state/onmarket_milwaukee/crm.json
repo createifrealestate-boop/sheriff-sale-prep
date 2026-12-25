@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-25T11:52:39+00:00",
+"updated_at": "2026-12-25T12:01:23+00:00",
 "last_sweep": "2026-12-22",
 "county_data": "2026-12-22",
 "active": 434,
 "gone": 0,
 "scored": 330,
-"new_today": 3
+"new_today": 0
 },
 "listings": [
 {
@@ -17888,7 +17888,7 @@
 "motivation_reasons": [
 "Down 25% from $185,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 10 days ago)",
-"Listing says: as-is, investor special, tlc"
+"Listing says: investor special, as-is, tlc"
 ],
 "address": "2818 N 54th STREET",
 "market": "milwaukee",
@@ -31281,7 +31281,7 @@
 "motivation_reasons": [
 "Down 8% from $120,000 in 1 cut",
 "70 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "3502 W Glendale AVENUE",
 "market": "milwaukee",
@@ -59602,7 +59602,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "1826 W State STREET",
 "market": "milwaukee",
@@ -73177,7 +73177,7 @@
 "motivation_reasons": [
 "Down 6% from $160,000 in 1 cut",
 "78 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2019 for $7,800 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -76133,7 +76133,7 @@
 },
 "motivation_reasons": [
 "146 days on the market",
-"Listing says: as-is, bring all offers, tlc"
+"Listing says: bring all offers, as-is, tlc"
 ],
 "address": "5286 N 28th STREET #5288",
 "market": "milwaukee",
@@ -78882,7 +78882,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1518 W Ring STREET",
 "market": "milwaukee",
@@ -83839,24 +83839,6 @@
 ],
 "dom_floor": 0,
 "dom_floor_date": "2026-12-25",
-"ideal_box": false,
-"hud_rent": 3220,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53204, 4BR $1,610 x 2 units (9 beds total, 2 units assumed). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 3220,
-"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
-"needs_arv": true,
-"motivation_score": 10,
-"motivation_points": {
-"words": 10
-},
-"motivation_reasons": [
-"Listing says: investor special, vacant"
-],
-"address": "2538 W Greenfield AVENUE",
-"market": "milwaukee",
-"list_price": 169900,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2538-w-greenfield-ave/pid_75193976/",
 "broker_checked": "2026-12-25",
 "broker_mls": "1991445",
@@ -83903,7 +83885,25 @@
 ],
 "broker_remarks": "INVESTOR SPECIAL. Welcome to this spacious two unit property located in South Milwaukee! With the lower unit vacant and the upper unit occupied by a long term tenant this property is a unique opportunity for an investor or homeowner. Boasting a chance to add value this is a rare find in a prime location! All offers must include a clause of non assign-ability.",
 "broker_last_sale_date": "2021-01-04",
-"broker_last_sale_price": 115000.0
+"broker_last_sale_price": 115000.0,
+"ideal_box": false,
+"hud_rent": 3220,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53204, 4BR $1,610 x 2 units (9 beds total, 2 units assumed). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 3220,
+"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
+"needs_arv": true,
+"motivation_score": 10,
+"motivation_points": {
+"words": 10
+},
+"motivation_reasons": [
+"Listing says: investor special, vacant"
+],
+"address": "2538 W Greenfield AVENUE",
+"market": "milwaukee",
+"list_price": 169900,
+"price_drop_total": 0
 },
 {
 "zpid": "40432297",
@@ -83935,6 +83935,53 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-25",
 "parid": "2721319000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3641-n-port-washington-ave/pid_75192972/",
+"broker_checked": "2026-12-25",
+"broker_mls": "1991441",
+"broker_status": "Active",
+"broker_list_date": "2026-12-23",
+"broker_original_price": 158900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 24,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1991441/63A2DDA0dA72462/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/821fb07536664B2/full.webp",
+"https://m.cbhomes.com/p/66/1991441/65E29cCfda1D4e7/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/3D3662363E59460/full.webp",
+"https://m.cbhomes.com/p/66/1991441/eF5014ddAD2C4AA/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/fD506ab107A946d/full.webp",
+"https://m.cbhomes.com/p/66/1991441/A3C25E9e7A8c40a/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/B1F7644754B745c/full.webp",
+"https://m.cbhomes.com/p/66/1991441/a8F1eC6D5116466/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/B0aaf26909BB43c/full.webp",
+"https://m.cbhomes.com/p/66/1991441/e378732b7f5B4E9/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/6238F04894B4491/full.webp",
+"https://m.cbhomes.com/p/66/1991441/87A5c13e00404ED/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/3D6152f9419A442/full.webp",
+"https://m.cbhomes.com/p/66/1991441/1B30BC84424f44a/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/d501Badf87874D6/full.webp",
+"https://m.cbhomes.com/p/66/1991441/Ad74ab6d458a423/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/D4aDB2173Ae84bb/full.webp",
+"https://m.cbhomes.com/p/66/1991441/8e2340664D594b6/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/28c796129B5c43C/full.webp",
+"https://m.cbhomes.com/p/66/1991441/E05923Fa9F6F4DD/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/4E385f1589924aB/full.webp",
+"https://m.cbhomes.com/p/66/1991441/c55D1e14548843F/full.webp",
+"https://m1.cbhomes.com/p/66/1991441/81331A1AEa624d8/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 158900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "This spacious 3 bedroom, 1 bath home has been fully updated both inside and out.  New windows, new furnace, new water heater, new flooring, new paint. Everything is new.  This home is only available for owner occupants.  Schedule your showing today.",
+"broker_last_sale_date": "2013-07-01",
+"broker_last_sale_price": 7300.0,
 "ideal_box": false,
 "municipality": "Williamsburg",
 "neighborhood": "Williamsburg",
@@ -84093,54 +84140,7 @@
 "address": "3641 N Port Washington AVENUE",
 "market": "milwaukee",
 "list_price": 158900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3641-n-port-washington-ave/pid_75192972/",
-"broker_checked": "2026-12-25",
-"broker_mls": "1991441",
-"broker_status": "Active",
-"broker_list_date": "2026-12-23",
-"broker_original_price": 158900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 24,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1991441/63A2DDA0dA72462/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/821fb07536664B2/full.webp",
-"https://m.cbhomes.com/p/66/1991441/65E29cCfda1D4e7/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/3D3662363E59460/full.webp",
-"https://m.cbhomes.com/p/66/1991441/eF5014ddAD2C4AA/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/fD506ab107A946d/full.webp",
-"https://m.cbhomes.com/p/66/1991441/A3C25E9e7A8c40a/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/B1F7644754B745c/full.webp",
-"https://m.cbhomes.com/p/66/1991441/a8F1eC6D5116466/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/B0aaf26909BB43c/full.webp",
-"https://m.cbhomes.com/p/66/1991441/e378732b7f5B4E9/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/6238F04894B4491/full.webp",
-"https://m.cbhomes.com/p/66/1991441/87A5c13e00404ED/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/3D6152f9419A442/full.webp",
-"https://m.cbhomes.com/p/66/1991441/1B30BC84424f44a/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/d501Badf87874D6/full.webp",
-"https://m.cbhomes.com/p/66/1991441/Ad74ab6d458a423/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/D4aDB2173Ae84bb/full.webp",
-"https://m.cbhomes.com/p/66/1991441/8e2340664D594b6/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/28c796129B5c43C/full.webp",
-"https://m.cbhomes.com/p/66/1991441/E05923Fa9F6F4DD/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/4E385f1589924aB/full.webp",
-"https://m.cbhomes.com/p/66/1991441/c55D1e14548843F/full.webp",
-"https://m1.cbhomes.com/p/66/1991441/81331A1AEa624d8/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-23",
-"event": "Listed",
-"price": 158900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "This spacious 3 bedroom, 1 bath home has been fully updated both inside and out.  New windows, new furnace, new water heater, new flooring, new paint. Everything is new.  This home is only available for owner occupants.  Schedule your showing today.",
-"broker_last_sale_date": "2013-07-01",
-"broker_last_sale_price": 7300.0
+"price_drop_total": 0
 },
 {
 "zpid": "40416332",
@@ -84172,6 +84172,45 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-25",
 "parid": "2270540000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4524-n-58th-st/pid_75186941/",
+"broker_checked": "2026-12-25",
+"broker_mls": "1991406",
+"broker_status": "Active",
+"broker_list_date": "2026-12-23",
+"broker_original_price": 155000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1991406/Ef08B6E77F5345D/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/3f53b62103bC4e5/full.webp",
+"https://m.cbhomes.com/p/66/1991406/Cdb3036D9820485/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/C706bf6095Ef427/full.webp",
+"https://m.cbhomes.com/p/66/1991406/6dD798375704485/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/0359EbE23Fe7473/full.webp",
+"https://m.cbhomes.com/p/66/1991406/08Cf13D048434d0/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/53772ACFD6EB4F2/full.webp",
+"https://m.cbhomes.com/p/66/1991406/dC2995915919495/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/14Bf5B8e4C7945b/full.webp",
+"https://m.cbhomes.com/p/66/1991406/069f1c7256234a4/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/7650F6a00F3E499/full.webp",
+"https://m.cbhomes.com/p/66/1991406/59bA752447C9414/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/47C2563F81Fd4AB/full.webp",
+"https://m.cbhomes.com/p/66/1991406/985822e2cddF4d7/full.webp",
+"https://m1.cbhomes.com/p/66/1991406/7142d6ce869B463/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-23",
+"event": "Listed",
+"price": 155000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "What if your next home already had some of the bigger improvements taken care of? This well-cared-for 2-bedroom, 1-bath ranch combines classic charm with practical updates. Beautiful hardwood floors, a spacious living room and an inviting eat-in kitchen with ample cabinetry make everyday living comfortable. The bathroom features a modern tiled tub surround. Thoughtful improvements throughout the years include a newer furnace, water heater, drain tile system, sump pump and updated exterior concrete with an additional two-car parking slab. The full basement offers additional space for recreation, hobbies and storage. Enjoy a backyard patio with a pergola, detached garage and additional off-street parking. Conveniently located near shopping, parks and major roadways.",
+"broker_last_sale_date": "2004-09-27",
+"broker_last_sale_price": 71700.0,
 "ideal_box": true,
 "municipality": "Lincoln Creek",
 "neighborhood": "Lincoln Creek",
@@ -84306,46 +84345,7 @@
 "address": "4524 N 58th STREET",
 "market": "milwaukee",
 "list_price": 155000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4524-n-58th-st/pid_75186941/",
-"broker_checked": "2026-12-25",
-"broker_mls": "1991406",
-"broker_status": "Active",
-"broker_list_date": "2026-12-23",
-"broker_original_price": 155000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 16,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1991406/Ef08B6E77F5345D/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/3f53b62103bC4e5/full.webp",
-"https://m.cbhomes.com/p/66/1991406/Cdb3036D9820485/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/C706bf6095Ef427/full.webp",
-"https://m.cbhomes.com/p/66/1991406/6dD798375704485/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/0359EbE23Fe7473/full.webp",
-"https://m.cbhomes.com/p/66/1991406/08Cf13D048434d0/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/53772ACFD6EB4F2/full.webp",
-"https://m.cbhomes.com/p/66/1991406/dC2995915919495/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/14Bf5B8e4C7945b/full.webp",
-"https://m.cbhomes.com/p/66/1991406/069f1c7256234a4/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/7650F6a00F3E499/full.webp",
-"https://m.cbhomes.com/p/66/1991406/59bA752447C9414/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/47C2563F81Fd4AB/full.webp",
-"https://m.cbhomes.com/p/66/1991406/985822e2cddF4d7/full.webp",
-"https://m1.cbhomes.com/p/66/1991406/7142d6ce869B463/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-23",
-"event": "Listed",
-"price": 155000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "What if your next home already had some of the bigger improvements taken care of? This well-cared-for 2-bedroom, 1-bath ranch combines classic charm with practical updates. Beautiful hardwood floors, a spacious living room and an inviting eat-in kitchen with ample cabinetry make everyday living comfortable. The bathroom features a modern tiled tub surround. Thoughtful improvements throughout the years include a newer furnace, water heater, drain tile system, sump pump and updated exterior concrete with an additional two-car parking slab. The full basement offers additional space for recreation, hobbies and storage. Enjoy a backyard patio with a pergola, detached garage and additional off-street parking. Conveniently located near shopping, parks and major roadways.",
-"broker_last_sale_date": "2004-09-27",
-"broker_last_sale_price": 71700.0
+"price_drop_total": 0
 }
 ]
 }
