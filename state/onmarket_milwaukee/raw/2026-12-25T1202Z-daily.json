@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-25T12:02:43+00:00",
+"since": "2026-12-25T12:02:25Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"4524 N 58th STREET, Milwaukee, WI 53218": {
+"rent": 1241,
+"comp_rent": null,
+"date": "2026-12-25",
+"note": null
+},
+"3641 N Port Washington AVENUE, Milwaukee, WI 53212": {
+"rent": 1478,
+"comp_rent": null,
+"date": "2026-12-25",
+"note": null
+}
+}
+}
