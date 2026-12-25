@@ -1,0 +1,431 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-25T11:52:15+00:00",
+"since": "2026-12-25T11:51:13Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-25T11:51:17.040+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:18.700+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:19.994+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:21.644+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:23.294+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:24.945+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:26.444+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:28.094+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:29.745+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:31.244+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:32.894+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:34.544+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 2,
+"shown": 2,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:36.044+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:37.694+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:39.344+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:40.847+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "82221883",
+"line1": "2538 W Greenfield AVENUE",
+"city": "Milwaukee",
+"zip": "53204",
+"lat": 43.01721,
+"lng": -87.94621,
+"beds": 9,
+"baths": 3,
+"sqft": null,
+"lot_sqft": 1742,
+"home_type": "multiFamily",
+"price": 169900,
+"url": "https://www.zillow.com/homedetails/2538-W-Greenfield-Ave-Milwaukee-WI-53204/82221883_zpid",
+"seen_at": "2026-12-25T11:51:19.994+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"investor special"
+]
+},
+{
+"zpid": "40432297",
+"line1": "3641 N Port Washington AVENUE",
+"city": "Milwaukee",
+"zip": "53212",
+"lat": 43.084,
+"lng": -87.91771,
+"beds": 3,
+"baths": 1,
+"sqft": 1263,
+"lot_sqft": 3920,
+"home_type": "singleFamily",
+"price": 158900,
+"url": "https://www.zillow.com/homedetails/3641-N-Port-Washington-Ave-Milwaukee-WI-53212/40432297_zpid",
+"seen_at": "2026-12-25T11:51:36.044+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"fully updated",
+"renovated"
+]
+},
+{
+"zpid": "40416332",
+"line1": "4524 N 58th STREET",
+"city": "Milwaukee",
+"zip": "53218",
+"lat": 43.09979,
+"lng": -87.98504,
+"beds": 2,
+"baths": 1,
+"sqft": 790,
+"lot_sqft": 4356,
+"home_type": "singleFamily",
+"price": 155000,
+"url": "https://www.zillow.com/homedetails/4524-N-58th-St-Milwaukee-WI-53218/40416332_zpid",
+"seen_at": "2026-12-25T11:51:39.344+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"new kitchen",
+"renovated"
+]
+}
+],
+"rents": {}
+}
