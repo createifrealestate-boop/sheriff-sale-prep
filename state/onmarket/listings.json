@@ -2,13 +2,6 @@
 "meta": {
 "pulls": [
 {
-"file": "2026-11-26T1148Z-daily.json",
-"kind": "daily",
-"complete": false,
-"listings": 116,
-"rents": 0
-},
-{
 "file": "2026-11-26T1153Z-daily.json",
 "kind": "daily",
 "complete": false,
@@ -420,6 +413,13 @@
 "complete": false,
 "listings": 83,
 "rents": 0
+},
+{
+"file": "2026-12-25T1202Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 1
 }
 ],
 "processed": [
@@ -501,9 +501,10 @@
 "2026-12-22T2312Z-daily.json",
 "2026-12-23T1150Z-daily.json",
 "2026-12-24T1151Z-sweep.json",
-"2026-12-25T1150Z-daily.json"
+"2026-12-25T1150Z-daily.json",
+"2026-12-25T1202Z-daily.json"
 ],
-"updated_at": "2026-12-25T11:51:13+00:00",
+"updated_at": "2026-12-25T12:03:12+00:00",
 "county_data": "2026-12-21",
 "last_sweep": "2026-12-24",
 "words_backfill": "2026-11-22"
@@ -1409,7 +1410,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "109 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -1609,7 +1610,7 @@
 },
 "motivation_reasons": [
 "178 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ]
 },
 "11478521": {
@@ -3463,7 +3464,7 @@
 },
 "motivation_reasons": [
 "154 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -6479,7 +6480,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ]
 },
 "11576466": {
@@ -20629,7 +20630,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: handyman special, as-is, investor special"
+"Listing says: investor special, handyman special, as-is"
 ]
 },
 "11436838": {
@@ -75898,7 +75899,7 @@
 },
 "motivation_reasons": [
 "66 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -81630,7 +81631,7 @@
 },
 "motivation_reasons": [
 "65 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ]
 },
 "11537049": {
@@ -185806,7 +185807,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 41 days ago)",
 "145 days on the market",
-"Listing says: handyman special, as-is, investor special",
+"Listing says: investor special, handyman special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -216350,7 +216351,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 24 days ago)",
 "183 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ]
 },
 "11531268": {
@@ -285868,7 +285869,7 @@
 },
 "motivation_reasons": [
 "352 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "11291042": {
@@ -322662,7 +322663,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ]
 },
 "11325988": {
@@ -390514,12 +390515,12 @@
 "homestead": false,
 "area_name": "Pittsburgh: Upper Hill",
 "sqft_used": 2479,
-"rent_zestimate": null,
+"rent_zestimate": 2266,
 "rent_comp": null,
 "hud_rent": 2110,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15219, 4BR $2,110. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2110,
+"rent_source": "Rent Zestimate",
+"rent_est": 2266,
 "county_arv": 421100.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -390594,8 +390595,8 @@
 "brrrr_cash_left": null,
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": 69,
-"refi_terms": "no refi reaches $200/mo (best $69/mo at 60% 5yr interest-only)",
+"refi_cash_flow": 173,
+"refi_terms": "no refi reaches $200/mo (best $173/mo at 60% 5yr interest-only)",
 "offer_price": 67500.0,
 "priority_score": 35,
 "dom_bonus": 0,
@@ -390608,7 +390609,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $387,400 (county sales x 92% (medium confidence); $754,133 by size-adjusted price, $88,140 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 158%; CHECK: ARV is 5.6x the list price). Offer $67,500 (90% of $75,000 list); rehab $161,100 (Heavy, $65/sqft: county condition average; listed at 18% of the ARV; built 1910) + $16,110 contingency; closing $2,500 + transfer tax $1,688 (buyer's half of 5.0%). At the offer: flip profit $79,014 (flip score 100); BRRRR: no refi reaches $200/mo (best $69/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $112,180 / $98,507 / $84,833; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $2,110/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $387,400 (county sales x 92% (medium confidence); $754,133 by size-adjusted price, $88,140 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.7 mi away); medium confidence: the two methods differ by 158%; CHECK: ARV is 5.6x the list price). Offer $67,500 (90% of $75,000 list); rehab $161,100 (Heavy, $65/sqft: county condition average; listed at 18% of the ARV; built 1910) + $16,110 contingency; closing $2,500 + transfer tax $1,688 (buyer's half of 5.0%). At the offer: flip profit $79,014 (flip score 100); BRRRR: no refi reaches $200/mo (best $173/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $112,180 / $98,507 / $84,833; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $2,266/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -391969,6 +391970,59 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-25",
 "parid": "0102L00109000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/scott-township-allegheny-county/301-magazine-st/pid_75195942/",
+"broker_checked": "2026-12-25",
+"broker_mls": "1787074",
+"broker_status": "Active",
+"broker_list_date": "2026-12-24",
+"broker_original_price": 169900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1787074/88Ab1284A788482/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/c07099ae6A1B4e9/full.webp",
+"https://m.cbhomes.com/p/716/1787074/Bf035497A5754F9/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/5f42Ce0f2fE34C3/full.webp",
+"https://m.cbhomes.com/p/716/1787074/7E8dcD2454FB4a3/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/0f8A5b9Da2A24E4/full.webp",
+"https://m.cbhomes.com/p/716/1787074/1a225641a58a4FA/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/fCE9Cc160D6249d/full.webp",
+"https://m.cbhomes.com/p/716/1787074/D582238217104Bc/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/d0e9951269944d9/full.webp",
+"https://m.cbhomes.com/p/716/1787074/9b554290075d492/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/CD669B5A97f244F/full.webp",
+"https://m.cbhomes.com/p/716/1787074/a30e788F71894c5/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/515adB20772A492/full.webp",
+"https://m.cbhomes.com/p/716/1787074/73C4B52cB8Df4cD/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/B8F3c5f9BEC44bF/full.webp",
+"https://m.cbhomes.com/p/716/1787074/2CC274556313496/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/80067858B99246D/full.webp",
+"https://m.cbhomes.com/p/716/1787074/1Ee0075b49dB462/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/F8AB29f30771403/full.webp",
+"https://m.cbhomes.com/p/716/1787074/f75E9285Bc51483/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/5c226D90e62a4c7/full.webp",
+"https://m.cbhomes.com/p/716/1787074/6fE917f7e49b4eF/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/13696baE15b54D5/full.webp",
+"https://m.cbhomes.com/p/716/1787074/e8ccb95Ee0eb4ac/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/525e4f62038f4e1/full.webp",
+"https://m.cbhomes.com/p/716/1787074/b17f76d8BA60442/full.webp",
+"https://m1.cbhomes.com/p/716/1787074/225888e2519f429/full.webp",
+"https://m.cbhomes.com/p/716/1787074/abc66fAcf69a4Ad/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-24",
+"event": "Listed",
+"price": 169900.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Solid starter home on a nice corner lot.  Convenient location close to routes 79 and 376.  Minutes to shopping, downtown or airport.  Nice laminate flooring and brand new carpeting in the bedrooms.  Full basement with walk out steps to back yard.  Enclosed \"Pittsburgh Potty\" and shower in the basement.   The basement walls were rebuilt with cement block by a previous owner so no leaking sand stone foundation.   Wood burning stove on first floor.  Covered front and rear porches.  Kitchen appliances and washer/dryer included.  Garden shed and gazebo in back yard.  Char-Valley School District.",
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": true,
 "municipality": "Scott",
 "neighborhood": "SCOTT TOWNSHIP",
@@ -392108,59 +392162,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/scott-township-allegheny-county/301-magazine-st/pid_75195942/",
-"broker_checked": "2026-12-25",
-"broker_mls": "1787074",
-"broker_status": "Active",
-"broker_list_date": "2026-12-24",
-"broker_original_price": 169900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1787074/88Ab1284A788482/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/c07099ae6A1B4e9/full.webp",
-"https://m.cbhomes.com/p/716/1787074/Bf035497A5754F9/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/5f42Ce0f2fE34C3/full.webp",
-"https://m.cbhomes.com/p/716/1787074/7E8dcD2454FB4a3/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/0f8A5b9Da2A24E4/full.webp",
-"https://m.cbhomes.com/p/716/1787074/1a225641a58a4FA/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/fCE9Cc160D6249d/full.webp",
-"https://m.cbhomes.com/p/716/1787074/D582238217104Bc/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/d0e9951269944d9/full.webp",
-"https://m.cbhomes.com/p/716/1787074/9b554290075d492/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/CD669B5A97f244F/full.webp",
-"https://m.cbhomes.com/p/716/1787074/a30e788F71894c5/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/515adB20772A492/full.webp",
-"https://m.cbhomes.com/p/716/1787074/73C4B52cB8Df4cD/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/B8F3c5f9BEC44bF/full.webp",
-"https://m.cbhomes.com/p/716/1787074/2CC274556313496/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/80067858B99246D/full.webp",
-"https://m.cbhomes.com/p/716/1787074/1Ee0075b49dB462/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/F8AB29f30771403/full.webp",
-"https://m.cbhomes.com/p/716/1787074/f75E9285Bc51483/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/5c226D90e62a4c7/full.webp",
-"https://m.cbhomes.com/p/716/1787074/6fE917f7e49b4eF/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/13696baE15b54D5/full.webp",
-"https://m.cbhomes.com/p/716/1787074/e8ccb95Ee0eb4ac/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/525e4f62038f4e1/full.webp",
-"https://m.cbhomes.com/p/716/1787074/b17f76d8BA60442/full.webp",
-"https://m1.cbhomes.com/p/716/1787074/225888e2519f429/full.webp",
-"https://m.cbhomes.com/p/716/1787074/abc66fAcf69a4Ad/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-24",
-"event": "Listed",
-"price": 169900.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Solid starter home on a nice corner lot.  Convenient location close to routes 79 and 376.  Minutes to shopping, downtown or airport.  Nice laminate flooring and brand new carpeting in the bedrooms.  Full basement with walk out steps to back yard.  Enclosed \"Pittsburgh Potty\" and shower in the basement.   The basement walls were rebuilt with cement block by a previous owner so no leaking sand stone foundation.   Wood burning stove on first floor.  Covered front and rear porches.  Kitchen appliances and washer/dryer included.  Garden shed and gazebo in back yard.  Char-Valley School District.",
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
