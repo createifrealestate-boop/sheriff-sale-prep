@@ -42,6 +42,13 @@
 "complete": false,
 "listings": 0,
 "rents": 0
+},
+{
+"file": "2026-12-25T1152Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 0
 }
 ],
 "processed": [
@@ -50,9 +57,10 @@
 "2026-12-22T2324Z-daily.json",
 "2026-12-22T2348Z-daily.json",
 "2026-12-23T1205Z-daily.json",
-"2026-12-24T1259Z-daily.json"
+"2026-12-24T1259Z-daily.json",
+"2026-12-25T1152Z-daily.json"
 ],
-"updated_at": "2026-12-24T12:59:58+00:00",
+"updated_at": "2026-12-25T11:52:37+00:00",
 "county_data": "2026-12-22",
 "last_sweep": "2026-12-22",
 "words_backfill": "2026-12-22"
@@ -124,13 +132,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"182 days on the market"
+"183 days on the market"
 ]
 },
 "77043240": {
@@ -374,7 +382,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 13,
 "motivation_points": {
 "cuts": 8,
@@ -382,7 +390,7 @@
 },
 "motivation_reasons": [
 "Down 13% from $75,000 in 1 cut",
-"1 cut in the last 45 days (latest 22 days ago)"
+"1 cut in the last 45 days (latest 23 days ago)"
 ]
 },
 "77019860": {
@@ -472,13 +480,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"122 days on the market"
+"123 days on the market"
 ]
 },
 "94562249": {
@@ -752,7 +760,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -1035,7 +1043,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 9,
 "motivation_points": {
 "words": 9
@@ -1298,7 +1306,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1537,7 +1545,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1842,18 +1850,18 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
-"motivation_score": 32,
+"dom": 33,
+"motivation_score": 30,
 "motivation_points": {
 "cuts": 7,
-"pace": 5,
+"pace": 3,
 "days": 5,
 "words": 15
 },
 "motivation_reasons": [
 "Down 11% from $89,900 in 2 cuts",
-"1 cut in the last 45 days (latest 30 days ago)",
-"73 days on the market",
+"1 cut in the last 45 days (latest 31 days ago)",
+"74 days on the market",
 "Listing says: as-is, fixer upper, seller will not repair"
 ]
 },
@@ -2120,7 +2128,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 152+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
+"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 153+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2129,14 +2137,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"152 days on the market",
+"153 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -2439,7 +2447,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 10,
@@ -2448,8 +2456,8 @@
 },
 "motivation_reasons": [
 "Down 17% from $120,000 in 2 cuts",
-"1 cut in the last 45 days (latest 15 days ago)",
-"77 days on the market"
+"1 cut in the last 45 days (latest 16 days ago)",
+"78 days on the market"
 ]
 },
 "77053896": {
@@ -2518,7 +2526,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -2784,7 +2792,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 122+ days on market +6. Rent used $1,098/mo: Rent Zestimate.",
+"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 123+ days on market +6. Rent used $1,098/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2793,14 +2801,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"122 days on the market",
+"123 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -3100,7 +3108,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -3407,7 +3415,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -3711,7 +3719,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 15,
 "motivation_points": {
 "cuts": 6,
@@ -3720,7 +3728,7 @@
 },
 "motivation_reasons": [
 "Down 9% from $55,000 in 1 cut",
-"1 cut in the last 45 days (latest 10 days ago)",
+"1 cut in the last 45 days (latest 11 days ago)",
 "Listing says: vacant"
 ]
 },
@@ -3965,7 +3973,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 182+ days on market +12. Rent used $907/mo: Rent Zestimate.",
+"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 183+ days on market +12. Rent used $907/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -3974,13 +3982,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"182 days on the market"
+"183 days on the market"
 ]
 },
 "94566181": {
@@ -4195,7 +4203,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 92+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
+"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 93+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4204,14 +4212,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"92 days on the market",
+"93 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -4451,7 +4459,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 152+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
+"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 153+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4460,13 +4468,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"160 days on the market"
+"161 days on the market"
 ]
 },
 "77021724": {
@@ -4725,7 +4733,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -5009,7 +5017,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 182+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
+"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 183+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5018,7 +5026,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 36,
 "motivation_points": {
 "cuts": 9,
@@ -5027,7 +5035,7 @@
 },
 "motivation_reasons": [
 "Down 15% from $90,000 in 1 cut",
-"209 days on the market",
+"210 days on the market",
 "Owner bought it in 2009 for $14,900 (lots of equity)"
 ]
 },
@@ -5183,7 +5191,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 152+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
+"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 153+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5192,14 +5200,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 16,
 "motivation_points": {
 "days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"152 days on the market",
+"153 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -5491,7 +5499,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 17,
 "motivation_points": {
 "words": 10,
@@ -5741,7 +5749,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 122+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
+"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 123+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5750,15 +5758,15 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 22,
 "motivation_points": {
 "days": 10,
 "words": 12
 },
 "motivation_reasons": [
-"134 days on the market",
-"Listing says: investor special, as-is"
+"135 days on the market",
+"Listing says: as-is, investor special"
 ]
 },
 "94564422": {
@@ -6071,7 +6079,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 182+ days on market +12. Rent used $984/mo: Rent Zestimate.",
+"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 183+ days on market +12. Rent used $984/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6080,7 +6088,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 46,
 "motivation_points": {
 "cuts": 18,
@@ -6090,8 +6098,8 @@
 },
 "motivation_reasons": [
 "Down 21% from $112,000 in 4 cuts",
-"1 cut in the last 45 days (latest 16 days ago)",
-"182 days on the market",
+"1 cut in the last 45 days (latest 17 days ago)",
+"183 days on the market",
 "Listing says: motivated seller"
 ]
 },
@@ -6352,7 +6360,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -6625,7 +6633,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 92+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
+"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 93+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6634,14 +6642,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"113 days on the market",
+"114 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -6946,7 +6954,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 92+ days on market +3. Rent used $958/mo: Rent Zestimate.",
+"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 93+ days on market +3. Rent used $958/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6955,7 +6963,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 26,
 "motivation_points": {
 "cuts": 16,
@@ -6964,8 +6972,8 @@
 },
 "motivation_reasons": [
 "Down 19% from $105,000 in 3 cuts",
-"1 cut in the last 45 days (latest 16 days ago)",
-"106 days on the market"
+"1 cut in the last 45 days (latest 17 days ago)",
+"107 days on the market"
 ]
 },
 "77027061": {
@@ -7242,13 +7250,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"71 days on the market"
+"72 days on the market"
 ]
 },
 "94571983": {
@@ -7521,7 +7529,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -7816,7 +7824,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -8051,7 +8059,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -8313,7 +8321,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 92+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
+"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 93+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8322,13 +8330,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"106 days on the market"
+"107 days on the market"
 ]
 },
 "77022102": {
@@ -8624,7 +8632,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 182+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
+"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 183+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8633,7 +8641,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 25,
 "motivation_points": {
 "cuts": 10,
@@ -8641,7 +8649,7 @@
 },
 "motivation_reasons": [
 "Down 17% from $95,000 in 2 cuts",
-"428 days on the market"
+"429 days on the market"
 ]
 },
 "94563917": {
@@ -8945,16 +8953,16 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
-"motivation_score": 15,
+"dom": 33,
+"motivation_score": 13,
 "motivation_points": {
 "cuts": 4,
-"pace": 5,
+"pace": 3,
 "words": 6
 },
 "motivation_reasons": [
 "Down 7% from $85,000 in 1 cut",
-"1 cut in the last 45 days (latest 30 days ago)",
+"1 cut in the last 45 days (latest 31 days ago)",
 "Listing says: as-is"
 ]
 },
@@ -9207,7 +9215,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 152+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
+"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 153+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9216,13 +9224,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"152 days on the market"
+"153 days on the market"
 ]
 },
 "94572206": {
@@ -9506,7 +9514,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 12,
 "motivation_points": {
 "cuts": 2,
@@ -9515,8 +9523,8 @@
 },
 "motivation_reasons": [
 "Down 3% from $95,000 in 1 cut",
-"1 cut in the last 45 days (latest 22 days ago)",
-"83 days on the market"
+"1 cut in the last 45 days (latest 23 days ago)",
+"84 days on the market"
 ]
 },
 "462768437": {
@@ -9779,7 +9787,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 182+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
+"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 183+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9788,7 +9796,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 16,
 "motivation_points": {
 "cuts": 1,
@@ -9796,7 +9804,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $99,000 in 1 cut",
-"209 days on the market"
+"210 days on the market"
 ]
 },
 "99214802": {
@@ -10051,7 +10059,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 122+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
+"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 123+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10060,13 +10068,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"122 days on the market"
+"123 days on the market"
 ]
 },
 "94562768": {
@@ -10372,7 +10380,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 28,
 "motivation_points": {
 "cuts": 6,
@@ -10382,7 +10390,7 @@
 },
 "motivation_reasons": [
 "Down 10% from $99,900 in 2 cuts",
-"2 cuts in the last 45 days (latest 4 days ago)",
+"2 cuts in the last 45 days (latest 5 days ago)",
 "Owner bought it in 2021 for $26,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -10645,7 +10653,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 92+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 93+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10654,13 +10662,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"92 days on the market"
+"93 days on the market"
 ]
 },
 "444982001": {
@@ -10747,7 +10755,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -10983,7 +10991,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 152+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
+"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 153+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10992,13 +11000,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"153 days on the market"
+"154 days on the market"
 ]
 },
 "77036862": {
@@ -11250,7 +11258,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -11565,7 +11573,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -11814,7 +11822,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 15,
@@ -11822,7 +11830,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 1 cut",
-"1 cut in the last 45 days (latest 17 days ago)"
+"1 cut in the last 45 days (latest 18 days ago)"
 ]
 },
 "77035918": {
@@ -12101,7 +12109,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 8,
 "motivation_points": {
 "cuts": 3,
@@ -12109,7 +12117,7 @@
 },
 "motivation_reasons": [
 "Down 4% from $115,000 in 1 cut",
-"1 cut in the last 45 days (latest 4 days ago)"
+"1 cut in the last 45 days (latest 5 days ago)"
 ]
 },
 "94564623": {
@@ -12389,7 +12397,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 11,
 "motivation_points": {
 "words": 11
@@ -12625,7 +12633,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -12916,7 +12924,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 12,
 "motivation_points": {
 "owner": 7,
@@ -12994,7 +13002,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -13222,7 +13230,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 122+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
+"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 123+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13231,13 +13239,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"122 days on the market"
+"123 days on the market"
 ]
 },
 "94576214": {
@@ -13408,7 +13416,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 92+ days on market +3. Rent used $1,100/mo: Rent Zestimate.",
+"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 93+ days on market +3. Rent used $1,100/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13417,14 +13425,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"92 days on the market",
+"93 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -13682,7 +13690,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 92+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
+"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 93+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13691,7 +13699,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 24,
 "motivation_points": {
 "cuts": 15,
@@ -13700,7 +13708,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 2 cuts",
-"104 days on the market",
+"105 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -13969,7 +13977,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 12,
 "motivation_points": {
 "owner": 7,
@@ -14271,7 +14279,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 182+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
+"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 183+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -14280,7 +14288,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 22,
 "motivation_points": {
 "cuts": 1,
@@ -14289,7 +14297,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $120,000 in 1 cut",
-"196 days on the market",
+"197 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -14585,7 +14593,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 2,
+"dom": 3,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -14861,7 +14869,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -15137,7 +15145,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -15421,13 +15429,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"82 days on the market"
+"83 days on the market"
 ]
 },
 "450583865": {
@@ -15701,7 +15709,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 152+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
+"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 153+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15710,7 +15718,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 12,
@@ -15719,7 +15727,7 @@
 },
 "motivation_reasons": [
 "Down 11% from $131,000 in 3 cuts",
-"169 days on the market",
+"170 days on the market",
 "Owner bought it in 2024 for $30,000 (lots of equity)"
 ]
 },
@@ -15941,7 +15949,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 10 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 152+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
+"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 10 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 153+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15950,13 +15958,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"152 days on the market"
+"153 days on the market"
 ]
 },
 "94561337": {
@@ -16229,7 +16237,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -16455,7 +16463,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 182+ days on market +12. Rent used $938/mo: Rent Zestimate.",
+"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 183+ days on market +12. Rent used $938/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16464,14 +16472,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 21,
 "motivation_points": {
 "days": 15,
 "words": 6
 },
 "motivation_reasons": [
-"182 days on the market",
+"183 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -16786,7 +16794,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 182+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
+"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 183+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16795,7 +16803,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 182,
+"dom": 183,
 "motivation_score": 37,
 "motivation_points": {
 "cuts": 22,
@@ -16803,7 +16811,7 @@
 },
 "motivation_reasons": [
 "Down 20% from $149,900 in 6 cuts",
-"468 days on the market"
+"469 days on the market"
 ]
 }
 }
