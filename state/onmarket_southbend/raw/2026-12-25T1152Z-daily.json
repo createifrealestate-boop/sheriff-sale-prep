@@ -1,0 +1,362 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-25T11:52:15+00:00",
+"since": "2026-12-25T11:51:13Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-25T11:51:42.494+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:44.144+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:45.644+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:47.144+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:48.794+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:50.446+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:51.944+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:53.444+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:55.094+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:56.594+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:58.244+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:51:59.744+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:52:01.394+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:52:03.044+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:52:04.544+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-25T11:52:05.916+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [],
+"rents": {}
+}
