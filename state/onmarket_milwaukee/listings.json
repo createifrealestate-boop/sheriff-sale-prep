@@ -49,6 +49,13 @@
 "complete": false,
 "listings": 38,
 "rents": 0
+},
+{
+"file": "2026-12-25T1202Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 2
 }
 ],
 "processed": [
@@ -58,9 +65,10 @@
 "2026-12-22T2353Z-daily.json",
 "2026-12-23T1202Z-daily.json",
 "2026-12-25T1152Z-daily.json",
-"2026-12-25T1200Z-daily.json"
+"2026-12-25T1200Z-daily.json",
+"2026-12-25T1202Z-daily.json"
 ],
-"updated_at": "2026-12-25T12:01:23+00:00",
+"updated_at": "2026-12-25T12:03:08+00:00",
 "county_data": "2026-12-22",
 "last_sweep": "2026-12-22",
 "words_backfill": "2026-12-22"
@@ -86159,7 +86167,7 @@
 },
 "motivation_reasons": [
 "146 days on the market",
-"Listing says: bring all offers, as-is, tlc"
+"Listing says: as-is, bring all offers, tlc"
 ]
 },
 "40418592": {
@@ -95531,12 +95539,12 @@
 "homestead": false,
 "area_name": "Williamsburg",
 "sqft_used": 1263,
-"rent_zestimate": null,
+"rent_zestimate": 1478,
 "rent_comp": null,
 "hud_rent": 1520,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53212, 3BR $1,520. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1520,
+"rent_source": "Rent Zestimate",
+"rent_est": 1478,
 "county_arv": 176400.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 7,
@@ -95644,15 +95652,15 @@
 "mao_flip_60k": 33994,
 "property_tax": 1516,
 "property_tax_note": "Milwaukee, $20.80 per $1,000 on $72,900 assessed",
-"brrrr_cash_left": 97867,
+"brrrr_cash_left": 99003,
 "brrrr_score": 0,
-"refi_terms": "70% LTV, 5yr interest-only, 4 pts @ 6.2%",
-"refi_cash_flow": 212,
+"refi_terms": "70% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 204,
 "refi_dscr": 1.78,
 "refi_ok": true,
-"mao_brrrr_0k": 51706,
-"mao_brrrr_15k": 65699,
-"mao_brrrr_30k": 79692,
+"mao_brrrr_0k": 50647,
+"mao_brrrr_15k": 64639,
+"mao_brrrr_30k": 78632,
 "offer_price": 143000.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -95665,7 +95673,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $162,300 (county sales x 92% (medium confidence); $230,060 by size-adjusted price, $122,740 by price/assessed (7 flip resales within 1 mi, 18 months, median 0.8 mi away); medium confidence: the two methods differ by 61%). Offer $143,000 (90% of $158,900 list); rehab $31,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"fully updated\"; listing says \"renovated\"; listed at 90% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-56,854 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 4 pts @ 6.2%, $212/mo, $97,867 left (BRRRR score 0). MAO flip $61,979 / $47,987 / $33,994; MAO BRRRR $51,706 / $65,699 / $79,692. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,520/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $162,300 (county sales x 92% (medium confidence); $230,060 by size-adjusted price, $122,740 by price/assessed (7 flip resales within 1 mi, 18 months, median 0.8 mi away); medium confidence: the two methods differ by 61%). Offer $143,000 (90% of $158,900 list); rehab $31,600 (Cosmetic, $25/sqft: no county condition rating; listing says \"fully updated\"; listing says \"renovated\"; listed at 90% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-56,854 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $204/mo, $99,003 left (BRRRR score 0). MAO flip $61,979 / $47,987 / $33,994; MAO BRRRR $50,647 / $64,639 / $78,632. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,478/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -95789,12 +95797,12 @@
 "homestead": true,
 "area_name": "Lincoln Creek",
 "sqft_used": 790,
-"rent_zestimate": null,
+"rent_zestimate": 1241,
 "rent_comp": null,
 "hud_rent": 1210,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53218, 2BR $1,210. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1210,
+"rent_source": "Rent Zestimate",
+"rent_est": 1241,
 "county_arv": 195800.0,
 "county_arv_conf": "high",
 "county_arv_comps": 4,
@@ -95888,8 +95896,8 @@
 "brrrr_cash_left": null,
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -106,
-"refi_terms": "no refi reaches $200/mo (best $-106/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -85,
+"refi_terms": "no refi reaches $200/mo (best $-85/mo at 60% 5yr interest-only)",
 "offer_price": 139500.0,
 "priority_score": 15,
 "dom_bonus": 0,
@@ -95902,7 +95910,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $195,800 (county sales (high confidence); $206,243 by size-adjusted price, $185,419 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $139,500 (90% of $155,000 list); rehab $19,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; listed at 79% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-10,208 (flip score 0); BRRRR: no refi reaches $200/mo (best $-106/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $101,993 / $88,000 / $74,007; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,210/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $195,800 (county sales (high confidence); $206,243 by size-adjusted price, $185,419 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $139,500 (90% of $155,000 list); rehab $19,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; listed at 79% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-10,208 (flip score 0); BRRRR: no refi reaches $200/mo (best $-85/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $101,993 / $88,000 / $74,007; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,241/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
