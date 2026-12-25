@@ -89,7 +89,7 @@ def parse_detail(h):
             t = g.get("@type")
             if isinstance(t, list) and "RealEstateListing" in t:
                 imgs = g.get("image") or []
-                out.update(photos=len(imgs), photo_urls=imgs[:40], date_posted=(g.get("datePosted") or "")[:10] or None,
+                out.update(photos=len(imgs), photo_urls=imgs[:60], date_posted=(g.get("datePosted") or "")[:10] or None,
                            list_price=(g.get("offers") or {}).get("price"))
                 desc = H.unescape(g.get("description") or "")
                 desc = re.sub(r"^Discover the property .*? for sale\.\s*", "", desc).strip()  # site boilerplate
@@ -244,7 +244,7 @@ def fields(b):
     return {"broker_url": b.get("url"), "broker_checked": b.get("checked"), "broker_mls": d.get("mls"), "broker_status": d.get("status"),
             "broker_list_date": d.get("list_date"), "broker_original_price": d.get("original_price"), "broker_price_cuts": d.get("price_cuts"),
             "broker_prior_listings": d.get("prior_listings"), "broker_went_pending": d.get("went_pending"),
-            "broker_photos": d.get("photos"), "broker_photo_urls": d.get("photo_urls") or [],
+            "broker_photos": d.get("photos"), "broker_photo_urls": (d.get("photo_urls") or [])[:40],
             "broker_history": [x for x in (d.get("history") or []) if x.get("source", "").upper() == "MLS"][-30:],
             "broker_note": b.get("note"), "broker_remarks": d.get("description"),
             "broker_last_sale_date": d.get("last_sale_date"), "broker_last_sale_price": d.get("last_sale_price")}

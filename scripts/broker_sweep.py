@@ -20,7 +20,7 @@ Each run:
   so a page is only fetched again for a reason.
 
 State: state/broker_sweep/listings.jsonl, one listing per line (sorted by pid, so git stores small diffs).
-Photos: state/broker_sweep/photos.jsonl keeps each listing's richest gallery (up to 30, short form; photo_url() expands)
+Photos: state/broker_sweep/photos.jsonl keeps each listing's richest gallery (up to 60, short form; photo_url() expands)
 and description, for the comp tool. Listings with no photo record are read after everything else: pending, active, sold.
 Outputs: state/broker_sweep/acceptance.csv (one row per sold listing) and summary.json / summary.md.
 Other cities: MARKET=milwaukee (the city) or southbend (St. Joseph County) uses that entry's "sweep" in reference/markets.json:
@@ -40,7 +40,8 @@ SWEEP = market.M["sweep"]  # {"path": site path, "folder": state folder, "place"
 DIR = ROOT / "state" / SWEEP["folder"]
 FILE = DIR / "listings.jsonl"
 PHOTOS = DIR / "photos.jsonl"   # pid -> gallery + description, for the comp tool (open-work 6)
-MAX_PHOTOS = 30
+MAX_PHOTOS = 60           # was 30 until Dec 25 2026: basements and backs often come last (scripts/photo_copies.py)
+OLD_MAX_PHOTOS = 30
 REFRESH_DAYS = 30
 MAX_PAGES = 400
 MIN_COVERAGE = 0.95  # share of the reported total a sweep must see before missing listings count as off market
@@ -101,7 +102,7 @@ def keep_photos(P, pid, d, today, status):
     urls = [short_url(u) for u in (d.get("photo_urls") or []) if "not-available" not in u][:MAX_PHOTOS]
     old = P.get(pid)
     rec = old or {"pid": pid, "first_photo_read": today}
-    rec["last_photo_read"], rec["photos_now"] = today, len(urls)
+    rec["last_photo_read"], rec["photos_now"], rec["cap"] = today, len(urls), MAX_PHOTOS
     if not old or len(urls) > len(old.get("photos") or []):
         rec.update(photos=urls, photos_from_status=status, photos_date=today)
     if d.get("description") and (not old or not old.get("desc") or status != "Sold"):
@@ -227,6 +228,10 @@ def photo_group(status):
     return PHOTO_ORDER["pending"] if re.search(r"pending|contingent|contract", t) else PHOTO_ORDER["active"]
 
 
+def cut_short(rec):
+    return bool(rec) and len(rec.get("photos") or []) == OLD_MAX_PHOTOS and (rec.get("cap") or OLD_MAX_PHOTOS) <= OLD_MAX_PHOTOS
+
+
 def queue(L, today, P=None):
     t = dt.date.fromisoformat(today)
     out = []
@@ -247,6 +252,8 @@ def queue(L, today, P=None):
             out.append((4, pid))
         elif SWEEP.get("facts") and "facts" not in d:
             out.append((4.5, pid))  # read before house details were kept
+        elif P is not None and s not in ("Sold", "Off market") and 100000 <= (r.get("price") or 0) <= 400000 and cut_short(P.get(pid)):
+            out.append((4.2, pid))  # gallery stopped at the old 30-photo limit: read once more for the rest
         elif P is not None and pid not in P and photo_group(s) is not None:
             out.append((photo_group(s), pid))  # photo backfill: pending first (they sell soonest), then active, then sold
     # Within a group, a fixed pseudo-random order (not newest first), so a partly read backlog is a fair sample:

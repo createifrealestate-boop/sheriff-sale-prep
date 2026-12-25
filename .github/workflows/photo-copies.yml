@@ -1,0 +1,82 @@
+name: Photo copies (all cities)
+# Open-work item 21: our own compressed copies of listing photos, up to 12 per house picked by room, one private file per
+# house in the CRM (scripts/photo_copies.py -> Base44 function photoCopies). Runs after each broker sweep: saves houses that
+# sold or left the market since. This repo is public: no photo is ever written into it.
+on:
+  workflow_run:
+    workflows: ["Broker sweep (Allegheny County)", "Broker sweep (Milwaukee, South Bend)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      city:
+        type: choice
+        options: [all, pittsburgh, milwaukee, southbend]
+        default: all
+      everything:
+        description: "Also save pending and for-sale houses, not only sold and gone"
+        type: boolean
+        default: false
+      limit:
+        description: "At most this many houses per job"
+        type: string
+        default: "100000"
+      shards:
+        description: "Jobs side by side per city (1 or 4)"
+        type: choice
+        options: ["1", "4"]
+        default: "1"
+permissions:
+  contents: read
+concurrency:
+  group: photo-copies
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+      all: ${{ steps.p.outputs.all }}
+    steps:
+      - id: p
+        env:
+          CITY: ${{ inputs.city || (github.event.workflow_run.name == 'Broker sweep (Allegheny County)' && 'pittsburgh' || 'cities') }}
+          SHARDS: ${{ inputs.shards || '1' }}
+          EVERYTHING: ${{ inputs.everything }}
+        run: |
+          # The first weeks also pick up today's for-sale houses whose photo list was being completed (see WAIT_UNTIL)
+          [[ "$EVERYTHING" = "true" || "$(date -u +%F)" < "2026-12-31" && "${{ github.event_name }}" = "workflow_run" ]] && A=--all || A=
+          echo "all=$A" >> "$GITHUB_OUTPUT"
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json, os
+          c, n = os.environ["CITY"], int(os.environ["SHARDS"])
+          cities = {"all": ["pittsburgh", "milwaukee", "southbend"], "cities": ["milwaukee", "southbend"]}.get(c, [c])
+          print("jobs=" + json.dumps([{"city": x, "shard": f"{i}/{n}"} for x in cities for i in range(n)]))
+          P
+  save:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: room-model-1
+      - name: Install
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q open_clip_torch pillow
+      - name: Save photos
+        env:
+          MARKET: ${{ matrix.job.city }}
+          CRM_API_KEY: ${{ secrets.CRM_API_KEY }}
+          LIMIT: ${{ inputs.limit || '100000' }}
+        run: python3 scripts/photo_copies.py ${{ needs.plan.outputs.all }} --limit "$LIMIT" --minutes 310 --shard "${{ matrix.job.shard }}"
