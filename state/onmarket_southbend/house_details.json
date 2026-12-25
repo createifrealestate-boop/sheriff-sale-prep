@@ -1231,6 +1231,28 @@
    "value": 1911
   }
  },
+ "94572481": {
+  "baths": {
+   "date": "2026-12-24",
+   "source": "Coldwell Banker listing page",
+   "value": 1.5
+  },
+  "beds": {
+   "date": "2026-12-24",
+   "source": "Coldwell Banker listing page",
+   "value": 3
+  },
+  "neighborhood": {
+   "date": "2026-12-25",
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Southeast Organized Area Residents"
+  },
+  "year_built": {
+   "date": "2026-12-24",
+   "source": "Coldwell Banker listing page",
+   "value": 1921
+  }
+ },
  "94572816": {
   "baths": {
    "date": "2026-12-22",
