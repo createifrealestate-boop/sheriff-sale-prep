@@ -43,8 +43,7 @@ jobs:
           SHARDS: ${{ inputs.shards || '1' }}
           EVERYTHING: ${{ inputs.everything }}
         run: |
-          # The first weeks also pick up today's for-sale houses whose photo list was being completed (see WAIT_UNTIL)
-          [[ "$EVERYTHING" = "true" || "$(date -u +%F)" < "2026-12-31" && "${{ github.event_name }}" = "workflow_run" ]] && A=--all || A=
+          [[ "$EVERYTHING" = "true" ]] && A=--all || A=
           echo "all=$A" >> "$GITHUB_OUTPUT"
           python3 - <<'P' >> "$GITHUB_OUTPUT"
           import json, os
