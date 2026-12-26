@@ -1356,7 +1356,7 @@
 "zillow_price": 99900
 },
 "2070396232": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-03",
@@ -1373,12 +1373,18 @@
 "event": "Price Reduced",
 "price": 150000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 110000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-12-03",
-"list_price": 150000,
+"list_price": 110000,
 "mls": "1989969",
 "original_price": 160000.0,
 "photo_urls": [
@@ -1386,14 +1392,14 @@
 "https://m1.cbhomes.com/p/66/1989969/74E43CBFB0e0462/full.webp"
 ],
 "photos": 2,
-"price_cuts": 1,
+"price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1666-s-layton-blvd-1668/pid_74977729/",
-"zillow_price": 150000
+"zillow_price": 110000
 },
 "2070396566": {
 "checked": "2026-12-22",
@@ -12140,6 +12146,64 @@
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/620-w-melvina-st/pid_75101907/",
 "zillow_price": 139900
 },
+"40432513": {
+"checked": "2026-12-26",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-09-24",
+"description": "Income-producing duplex with $2,325 in combined monthly rental income! Fully occupied, featuring a 2-bedroom lower unit and a 3-bedroom upper unit, generating $27,900 in annual gross rental income. An excellent value-add opportunity for investors looking to expand their portfolio and build equity through property improvements. Property needs TLC, including repairs and deferred maintenance, and is priced with its current condition in mind. Bring your renovation plans and explore the long-term potential of this investment. The property is being sold AS-IS.",
+"history": [
+{
+"date": "2025-11-03",
+"event": "Sold",
+"price": 105000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-09-24",
+"event": "Listed",
+"price": 145000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-02",
+"event": "Price Reduced",
+"price": 135000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2025-11-03",
+"last_sale_price": 105000.0,
+"list_date": "2026-09-24",
+"list_price": 135000,
+"mls": "1981931",
+"original_price": 145000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/66/1981931/3C1b2F9637A94e7/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/7349f1f35E14428/full.webp",
+"https://m.cbhomes.com/p/66/1981931/e862bdd0Db4647c/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/d4D5077dd49E479/full.webp",
+"https://m.cbhomes.com/p/66/1981931/5178b35CEac843b/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/Ba1D13c2c709404/full.webp",
+"https://m.cbhomes.com/p/66/1981931/F83F3496529D4E1/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/81F65418fd414F6/full.webp",
+"https://m.cbhomes.com/p/66/1981931/c6D28DbEB953456/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/1B02182bd51444D/full.webp",
+"https://m.cbhomes.com/p/66/1981931/3B475C1850884Ce/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/2CA3d8b3EEF04C6/full.webp",
+"https://m.cbhomes.com/p/66/1981931/C326f15959EE4C7/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/D35b00c73ef5498/full.webp"
+],
+"photos": 14,
+"price_cuts": 1,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3611-n-12th-st/pid_73914884/",
+"zillow_price": 135000
+},
 "40432528": {
 "checked": "2026-12-22",
 "detail": {
@@ -12248,6 +12312,67 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1225-w-capitol-dr/pid_73238947/",
 "zillow_price": 140000
+},
+"40432634": {
+"checked": "2026-12-26",
+"detail": {
+"back_on_market": false,
+"date_posted": "2025-10-01",
+"description": "City Tax Foreclosure - 2/1BR Duplex w/over 1,987 square feet, 2 car detached garage  and more.  City Scope of Essential Work is $27,600. Total scope of work is $52,740. Room and lot sizes are estimates & all information should be verified. Property being sold in 'as-is' condition. Bring flashlights & use caution when entering.",
+"history": [
+{
+"date": "2023-01-11",
+"event": "Sold",
+"price": 25000.0,
+"source": "Public Record"
+},
+{
+"date": "2025-10-01",
+"event": "Listed",
+"price": 74700.0,
+"source": "MLS"
+},
+{
+"date": "2026-01-21",
+"event": "Price Reduced",
+"price": 64000.0,
+"source": "MLS"
+},
+{
+"date": "2026-03-25",
+"event": "Price Reduced",
+"price": 39000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 28500.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2023-01-11",
+"last_sale_price": 25000.0,
+"list_date": "2025-10-01",
+"list_price": 28500,
+"mls": "1937449",
+"original_price": 74700.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/66/1937449/EDC72a9bd5574d2/full.webp",
+"https://m1.cbhomes.com/p/66/1937449/7941362B4cE0482/full.webp",
+"https://m.cbhomes.com/p/66/1937449/2660a72e26034c3/full.webp",
+"https://m1.cbhomes.com/p/66/1937449/2a56D020EaC3404/full.webp",
+"https://m.cbhomes.com/p/66/1937449/B0a3dFBf8EB2457/full.webp"
+],
+"photos": 5,
+"price_cuts": 3,
+"prior_listings": 0,
+"status": "Price Reduced",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3729-n-vel-r-phillips-ave/pid_67717572/",
+"zillow_price": 28500
 },
 "40432998": {
 "checked": "2026-12-22",
@@ -18397,7 +18522,7 @@
 "zillow_price": 178000
 },
 "40458488": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-07",
@@ -18408,16 +18533,22 @@
 "event": "Listed",
 "price": 60000.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-23",
+"event": "Price Reduced",
+"price": 45000.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": null,
 "last_sale_price": null,
 "list_date": "2026-10-07",
-"list_price": 60000,
+"list_price": 45000,
 "mls": "1983779",
 "original_price": 60000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/66/1983779/d863bCf4E0AA47B/full.webp",
+"https://m1.cbhomes.com/p/66/1983779/d863bCf4E0AA47B/full.webp",
 "https://m1.cbhomes.com/p/66/1983779/a7844453c4BA498/full.webp",
 "https://m.cbhomes.com/p/66/1983779/4D4EBb43c3A1450/full.webp",
 "https://m1.cbhomes.com/p/66/1983779/5d08CFBeEDE0498/full.webp",
@@ -18438,14 +18569,14 @@
 "https://m.cbhomes.com/p/66/1983779/97523Ec844064d4/full.webp"
 ],
 "photos": 19,
-"price_cuts": 0,
+"price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2625-n-37th-st/pid_74151317/",
-"zillow_price": 60000
+"zillow_price": 45000
 },
 "40458891": {
 "checked": "2026-12-22",
