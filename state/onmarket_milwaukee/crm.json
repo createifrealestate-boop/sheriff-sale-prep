@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-26T11:52:07+00:00",
-"last_sweep": "2026-12-22",
+"updated_at": "2026-12-26T11:56:38+00:00",
+"last_sweep": "2026-12-26",
 "county_data": "2026-12-22",
-"active": 436,
-"gone": 0,
-"scored": 331,
-"new_today": 2
+"active": 416,
+"gone": 20,
+"scored": 321,
+"new_today": 0
 },
 "listings": [
 {
@@ -499,7 +499,7 @@
 "price": 85000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4069 N 24th PLACE",
 "city": "Milwaukee",
 "zip": "53209",
@@ -515,9 +515,9 @@
 "last_seen": "2026-12-22",
 "parid": "2450549000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4069-n-24th-pl/pid_74957957/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1989791",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-12-02",
 "broker_original_price": 85000.0,
 "broker_price_cuts": 0,
@@ -586,10 +586,14 @@
 "motivation_reasons": [
 "Listing says: as-is"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "4069 N 24th PLACE",
 "market": "milwaukee",
 "list_price": 85000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40435474",
@@ -600,7 +604,7 @@
 "price": 95000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "208 E Townsend STREET",
 "city": "Milwaukee",
 "zip": "53212",
@@ -616,9 +620,9 @@
 "last_seen": "2026-12-22",
 "parid": "2820031000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/208-e-townsend-st/pid_74768842/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1988477",
-"broker_status": "Price Reduced",
+"broker_status": "Removed",
 "broker_list_date": "2026-11-14",
 "broker_original_price": 115000.0,
 "broker_price_cuts": 2,
@@ -789,10 +793,14 @@
 "Down 17% from $115,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 11 days ago)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "208 E Townsend STREET",
 "market": "milwaukee",
 "list_price": 95000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40399950",
@@ -4404,7 +4412,7 @@
 "price": 99900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4758 N 49th STREET",
 "city": "Milwaukee",
 "zip": "53218",
@@ -4423,7 +4431,7 @@
 ],
 "parid": "2280184000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4758-n-49th-st/pid_74815749/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1988791",
 "broker_status": "Contingent",
 "broker_list_date": "2026-11-18",
@@ -4496,6 +4504,9 @@
 "motivation_reasons": [
 "Owner bought it in 2024 for $35,000 (lots of equity)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "4758 N 49th STREET",
 "market": "milwaukee",
 "list_price": 99900,
@@ -4906,7 +4917,7 @@
 "price": 75900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "1801 W Meinecke AVENUE",
 "city": "Milwaukee",
 "zip": "53206",
@@ -4918,9 +4929,9 @@
 "price": 75900,
 "last_seen": "2026-12-22",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1801-w-meinecke-ave/pid_74810074/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1988761",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-11-18",
 "broker_original_price": 75900.0,
 "broker_price_cuts": 0,
@@ -4991,10 +5002,13 @@
 "motivation_reasons": [
 "Listing says: vacant"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "1801 W Meinecke AVENUE",
 "market": "milwaukee",
 "list_price": 75900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40431900",
@@ -16135,7 +16149,7 @@
 "price": 128900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2134 N Sherman BOULEVARD",
 "city": "Milwaukee",
 "zip": "53208",
@@ -16153,9 +16167,9 @@
 "renovated"
 ],
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2134-n-sherman-blvd/pid_74560880/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1987002",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-11-02",
 "broker_original_price": 128900.0,
 "broker_price_cuts": 0,
@@ -16200,10 +16214,13 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "2134 N Sherman BOULEVARD",
 "market": "milwaukee",
 "list_price": 128900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "467072035",
@@ -16381,7 +16398,7 @@
 "price": 139000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4320 N 66th STREET",
 "city": "Milwaukee",
 "zip": "53216",
@@ -16397,9 +16414,9 @@
 "last_seen": "2026-12-22",
 "parid": "2261083000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4320-n-66th-st/pid_75146460/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1990870",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-12-18",
 "broker_original_price": 139000.0,
 "broker_price_cuts": 0,
@@ -16577,6 +16594,9 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "4320 N 66th STREET",
 "market": "milwaukee",
 "list_price": 139000,
@@ -24118,7 +24138,7 @@
 "price": 139900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "5426 N 60th STREET",
 "city": "Milwaukee",
 "zip": "53218",
@@ -24134,9 +24154,9 @@
 "last_seen": "2026-12-22",
 "parid": "1909700000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5426-n-60th-st/pid_74342660/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1985377",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-10-19",
 "broker_original_price": 149900.0,
 "broker_price_cuts": 1,
@@ -24144,7 +24164,7 @@
 "broker_went_pending": false,
 "broker_photos": 16,
 "broker_photo_urls": [
-"https://m.cbhomes.com/p/66/1985377/242B96D931e6460/full.webp",
+"https://m1.cbhomes.com/p/66/1985377/242B96D931e6460/full.webp",
 "https://m1.cbhomes.com/p/66/1985377/c1628A6c50CF4f9/full.webp",
 "https://m.cbhomes.com/p/66/1985377/36081682753f400/full.webp",
 "https://m1.cbhomes.com/p/66/1985377/B49Ab8F69BED4eC/full.webp",
@@ -24372,6 +24392,9 @@
 "Owner bought it in 2020 for $47,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "5426 N 60th STREET",
 "market": "milwaukee",
 "list_price": 139900,
@@ -24617,7 +24640,7 @@
 "price": 117000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "5553 N 32nd STREET",
 "city": "Milwaukee",
 "zip": "53209",
@@ -24633,9 +24656,9 @@
 "last_seen": "2026-12-22",
 "parid": "1930271000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5553-n-32nd-st/pid_72632631/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1972661",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-07-21",
 "broker_original_price": 117000.0,
 "broker_price_cuts": 0,
@@ -24829,10 +24852,14 @@
 "motivation_reasons": [
 "158 days on the market"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "5553 N 32nd STREET",
 "market": "milwaukee",
 "list_price": 117000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40405913",
@@ -35365,7 +35392,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/3381-N-21st-St-3383-Milwaukee-WI-53206/461300758_zpid",
 "price": 144900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "parid": "2852154000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3381-n-21st-st-3383/pid_74014832/",
 "broker_checked": "2026-12-22",
@@ -35884,7 +35911,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/2474-S-5th-Pl-Milwaukee-WI-53207/40490178_zpid",
 "price": 129900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "parid": "4980594000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2474-s-5th-pl/pid_74180434/",
 "broker_checked": "2026-12-22",
@@ -36563,7 +36590,7 @@
 "price": 179900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "3431 N 96th STREET",
 "city": "Milwaukee",
 "zip": "53222",
@@ -36579,9 +36606,9 @@
 "last_seen": "2026-12-22",
 "parid": "2610877000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3431-n-96th-st/pid_75148271/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1991152",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-12-18",
 "broker_original_price": 179900.0,
 "broker_price_cuts": 0,
@@ -36768,6 +36795,9 @@
 "motivation_reasons": [
 "Owner bought it in 2016 for $129,000"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "3431 N 96th STREET",
 "market": "milwaukee",
 "list_price": 179900,
@@ -37980,7 +38010,7 @@
 "price": 189000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2563 S 8th STREET",
 "city": "Milwaukee",
 "zip": "53215",
@@ -37996,9 +38026,9 @@
 "last_seen": "2026-12-22",
 "parid": "4970583000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2563-s-8th-st/pid_73802459/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1981186",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-09-18",
 "broker_original_price": 189000.0,
 "broker_price_cuts": 0,
@@ -38185,10 +38215,14 @@
 "Owner bought it in 2005 for $60,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "2563 S 8th STREET",
 "market": "milwaukee",
 "list_price": 189000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40480398",
@@ -45236,7 +45270,7 @@
 "price": 199000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "7722 W Kathryn AVENUE",
 "city": "Milwaukee",
 "zip": "53218",
@@ -45255,9 +45289,9 @@
 ],
 "parid": "2130145000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/7722-w-kathryn-ave/pid_73667156/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1980248",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-09-11",
 "broker_original_price": 199000.0,
 "broker_price_cuts": 0,
@@ -45265,7 +45299,7 @@
 "broker_went_pending": false,
 "broker_photos": 28,
 "broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1980248/76124872f20749d/full.webp",
+"https://m.cbhomes.com/p/66/1980248/76124872f20749d/full.webp",
 "https://m1.cbhomes.com/p/66/1980248/08f55519Fa904f8/full.webp",
 "https://m.cbhomes.com/p/66/1980248/35d15200988045C/full.webp",
 "https://m1.cbhomes.com/p/66/1980248/61A7f281daF843b/full.webp",
@@ -45485,6 +45519,9 @@
 "motivation_reasons": [
 "106 days on the market"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "7722 W Kathryn AVENUE",
 "market": "milwaukee",
 "list_price": 199000,
@@ -48099,7 +48136,7 @@
 "price": 174900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "3143 N 26th STREET",
 "city": "Milwaukee",
 "zip": "53206",
@@ -48120,7 +48157,7 @@
 ],
 "parid": "2850823000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3143-n-14th-st-3143a/pid_74044037/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1982922",
 "broker_status": "Contingent",
 "broker_list_date": "2026-10-01",
@@ -48188,6 +48225,9 @@
 "motivation_reasons": [
 "86 days on the market"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "3143 N 26th STREET",
 "market": "milwaukee",
 "list_price": 174900,
@@ -50269,7 +50309,7 @@
 "price": 199900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "5169 N 63rd STREET",
 "city": "Milwaukee",
 "zip": "53218",
@@ -50285,9 +50325,9 @@
 "last_seen": "2026-12-22",
 "parid": "2110044000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5169-n-63rd-st/pid_74518187/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1986709",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-30",
 "broker_original_price": 209900.0,
 "broker_price_cuts": 1,
@@ -50518,10 +50558,14 @@
 "Down 5% from $209,900 in 1 cut",
 "1 cut in the last 45 days (latest 27 days ago)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "5169 N 63rd STREET",
 "market": "milwaukee",
 "list_price": 199900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "51693957",
@@ -55365,7 +55409,7 @@
 "price": 184900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2163 N 41st STREET #2165",
 "city": "Milwaukee",
 "zip": "53208",
@@ -55384,9 +55428,9 @@
 "renovated"
 ],
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2163-n-41st-st-2165/pid_72278673/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1969770",
-"broker_status": "Price Reduced",
+"broker_status": "Removed",
 "broker_list_date": "2026-07-01",
 "broker_original_price": 209900.0,
 "broker_price_cuts": 3,
@@ -55456,10 +55500,13 @@
 "1 cut in the last 45 days (latest 10 days ago)",
 "178 days on the market"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "2163 N 41st STREET #2165",
 "market": "milwaukee",
 "list_price": 184900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "2065373802",
@@ -58440,7 +58487,7 @@
 "price": 159900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4965 N 55th STREET",
 "city": "Milwaukee",
 "zip": "53218",
@@ -58456,9 +58503,9 @@
 "last_seen": "2026-12-22",
 "parid": "2100375000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4965-n-55th-st/pid_71632694/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1964865",
-"broker_status": "Price Reduced",
+"broker_status": "Removed",
 "broker_list_date": "2026-05-30",
 "broker_original_price": 179900.0,
 "broker_price_cuts": 2,
@@ -58645,10 +58692,14 @@
 "2 cuts in the last 45 days (latest 9 days ago)",
 "210 days on the market"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "4965 N 55th STREET",
 "market": "milwaukee",
 "list_price": 159900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40457379",
@@ -58659,7 +58710,7 @@
 "price": 159900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2545 N 21st STREET",
 "city": "Milwaukee",
 "zip": "53206",
@@ -58676,8 +58727,8 @@
 "renovated"
 ],
 "parid": "3250806000",
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2545-n-21st-st/pid_75160652/",
-"broker_checked": "2026-12-22",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2545-n-21st-st-2547/pid_75160652/",
+"broker_checked": "2026-12-26",
 "broker_mls": "1991252",
 "broker_status": "Active",
 "broker_list_date": "2026-12-19",
@@ -58828,6 +58879,9 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "2545 N 21st STREET",
 "market": "milwaukee",
 "list_price": 159900,
@@ -60901,7 +60955,7 @@
 "price": 165000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2619 W Linwal LANE",
 "city": "Milwaukee",
 "zip": "53209",
@@ -60919,9 +60973,9 @@
 "renovated"
 ],
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2619-w-linwal-ln/pid_74908120/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1989415",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-11-26",
 "broker_original_price": 165000.0,
 "broker_price_cuts": 0,
@@ -60982,10 +61036,13 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "2619 W Linwal LANE",
 "market": "milwaukee",
 "list_price": 165000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40450619",
@@ -67770,7 +67827,7 @@
 "price": 164900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "1630 N 28th STREET",
 "city": "Milwaukee",
 "zip": "53208",
@@ -67790,9 +67847,9 @@
 ],
 "parid": "3650711000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1630-n-28th-st/pid_74524300/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1986777",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-30",
 "broker_original_price": 169900.0,
 "broker_price_cuts": 1,
@@ -67897,10 +67954,14 @@
 "Owner bought it in 2026 for $35,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "1630 N 28th STREET",
 "market": "milwaukee",
 "list_price": 164900,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40420503",
@@ -75780,7 +75841,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/2630-N-24th-Pl-2632-Milwaukee-WI-53206/2082200368_zpid",
 "price": 157000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "parid": "3251326000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2630-n-24th-pl-2632/pid_74206693/",
 "broker_checked": "2026-12-22",
@@ -76965,7 +77026,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/6312-W-Leon-Ter-Milwaukee-WI-53218/40415380_zpid",
 "price": 155000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/6312-w-leon-terrace/pid_74311234/",
 "broker_checked": "2026-12-22",
 "broker_mls": "1985172",
@@ -77038,7 +77099,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/3322-W-Juneau-Ave-Milwaukee-WI-53208/40467463_zpid",
 "price": 149999,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "parid": "3651406000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3322-w-juneau-ave/pid_74060605/",
 "broker_checked": "2026-12-22",
@@ -77163,7 +77224,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/2123-N-33rd-St-A-Milwaukee-WI-53208/465895125_zpid",
 "price": 200000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "listing_words": [
 "new kitchen",
 "renovated"
@@ -79811,7 +79872,7 @@
 "price": 35000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "3521 N 8th STREET",
 "city": "Milwaukee",
 "zip": "53206",
@@ -79829,9 +79890,9 @@
 "dom_floor_date": "2026-12-22",
 "parid": "2721623000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3521-n-8th-st/pid_74149656/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1983771",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-07",
 "broker_original_price": 35000.0,
 "broker_price_cuts": 0,
@@ -79910,10 +79971,14 @@
 "Owner bought it in 2022 for $10,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "3521 N 8th STREET",
 "market": "milwaukee",
 "list_price": 35000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40432528",
@@ -82134,7 +82199,7 @@
 "price": 20000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2466 N 33rd STREET",
 "city": "Milwaukee",
 "zip": "53210",
@@ -82154,9 +82219,9 @@
 "dom_floor_date": "2026-12-22",
 "parid": "3260886000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2466-n-33rd-st/pid_69976951/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "1952894",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-03-06",
 "broker_original_price": 40950.0,
 "broker_price_cuts": 2,
@@ -82241,10 +82306,14 @@
 "295 days on the market",
 "Listing says: tlc"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "2466 N 33rd STREET",
 "market": "milwaukee",
 "list_price": 20000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "2121554735",
@@ -84407,6 +84476,49 @@
 "dom_floor": 90,
 "dom_floor_date": "2026-12-26",
 "parid": "2722746000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3611-n-12th-st/pid_73914884/",
+"broker_checked": "2026-12-26",
+"broker_mls": "1981931",
+"broker_status": "Active",
+"broker_list_date": "2026-09-24",
+"broker_original_price": 145000.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 14,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1981931/3C1b2F9637A94e7/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/7349f1f35E14428/full.webp",
+"https://m.cbhomes.com/p/66/1981931/e862bdd0Db4647c/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/d4D5077dd49E479/full.webp",
+"https://m.cbhomes.com/p/66/1981931/5178b35CEac843b/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/Ba1D13c2c709404/full.webp",
+"https://m.cbhomes.com/p/66/1981931/F83F3496529D4E1/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/81F65418fd414F6/full.webp",
+"https://m.cbhomes.com/p/66/1981931/c6D28DbEB953456/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/1B02182bd51444D/full.webp",
+"https://m.cbhomes.com/p/66/1981931/3B475C1850884Ce/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/2CA3d8b3EEF04C6/full.webp",
+"https://m.cbhomes.com/p/66/1981931/C326f15959EE4C7/full.webp",
+"https://m1.cbhomes.com/p/66/1981931/D35b00c73ef5498/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-09-24",
+"event": "Listed",
+"price": 145000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-02",
+"event": "Price Reduced",
+"price": 135000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Income-producing duplex with $2,325 in combined monthly rental income! Fully occupied, featuring a 2-bedroom lower unit and a 3-bedroom upper unit, generating $27,900 in annual gross rental income. An excellent value-add opportunity for investors looking to expand their portfolio and build equity through property improvements. Property needs TLC, including repairs and deferred maintenance, and is priced with its current condition in mind. Bring your renovation plans and explore the long-term potential of this investment. The property is being sold AS-IS.",
+"broker_last_sale_date": "2025-11-03",
+"broker_last_sale_price": 105000.0,
 "ideal_box": false,
 "municipality": "Arlington Heights",
 "neighborhood": "Arlington Heights",
@@ -84562,50 +84674,7 @@
 "address": "3611 N 12th STREET",
 "market": "milwaukee",
 "list_price": 135000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3611-n-12th-st/pid_73914884/",
-"broker_checked": "2026-12-26",
-"broker_mls": "1981931",
-"broker_status": "Active",
-"broker_list_date": "2026-09-24",
-"broker_original_price": 145000.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 14,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1981931/3C1b2F9637A94e7/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/7349f1f35E14428/full.webp",
-"https://m.cbhomes.com/p/66/1981931/e862bdd0Db4647c/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/d4D5077dd49E479/full.webp",
-"https://m.cbhomes.com/p/66/1981931/5178b35CEac843b/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/Ba1D13c2c709404/full.webp",
-"https://m.cbhomes.com/p/66/1981931/F83F3496529D4E1/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/81F65418fd414F6/full.webp",
-"https://m.cbhomes.com/p/66/1981931/c6D28DbEB953456/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/1B02182bd51444D/full.webp",
-"https://m.cbhomes.com/p/66/1981931/3B475C1850884Ce/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/2CA3d8b3EEF04C6/full.webp",
-"https://m.cbhomes.com/p/66/1981931/C326f15959EE4C7/full.webp",
-"https://m1.cbhomes.com/p/66/1981931/D35b00c73ef5498/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-09-24",
-"event": "Listed",
-"price": 145000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-02",
-"event": "Price Reduced",
-"price": 135000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Income-producing duplex with $2,325 in combined monthly rental income! Fully occupied, featuring a 2-bedroom lower unit and a 3-bedroom upper unit, generating $27,900 in annual gross rental income. An excellent value-add opportunity for investors looking to expand their portfolio and build equity through property improvements. Property needs TLC, including repairs and deferred maintenance, and is priced with its current condition in mind. Bring your renovation plans and explore the long-term potential of this investment. The property is being sold AS-IS.",
-"broker_last_sale_date": "2025-11-03",
-"broker_last_sale_price": 105000.0
+"price_drop_total": 0
 },
 {
 "zpid": "40432634",
@@ -84632,49 +84701,6 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-26",
 "parid": "2730110000",
-"ideal_box": false,
-"municipality": "Williamsburg",
-"neighborhood": "Williamsburg",
-"units": 2,
-"year_built": 1925.0,
-"county_sqft": 1987.0,
-"county_beds": 3.0,
-"condition": "",
-"last_sale_date": "2024-11-18",
-"homestead": false,
-"area_name": "Williamsburg",
-"sqft_used": 1987.0,
-"hud_rent": 2480,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53212, 2BR $1,240 x 2 units (3 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2480,
-"county_arv_note": "county record has no living area or assessment",
-"danger_points": 0,
-"danger_reasons": [],
-"area_flip_rate": 0.0465,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (county record has no living area or assessment): needs your ARV.",
-"needs_arv": true,
-"property_tax_note": "no city assessment",
-"motivation_score": 51,
-"motivation_points": {
-"cuts": 25,
-"pace": 5,
-"days": 15,
-"words": 6
-},
-"motivation_reasons": [
-"Down 62% from $74,700 in 3 cuts",
-"1 cut in the last 45 days (latest 3 days ago)",
-"451 days on the market",
-"Listing says: as-is"
-],
-"address": "3729 N Vel R Phillips AVENUE",
-"market": "milwaukee",
-"list_price": 28500,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3729-n-vel-r-phillips-ave/pid_67717572/",
 "broker_checked": "2026-12-26",
 "broker_mls": "1937449",
@@ -84720,7 +84746,50 @@
 ],
 "broker_remarks": "City Tax Foreclosure - 2/1BR Duplex w/over 1,987 square feet, 2 car detached garage  and more.  City Scope of Essential Work is $27,600. Total scope of work is $52,740. Room and lot sizes are estimates & all information should be verified. Property being sold in 'as-is' condition. Bring flashlights & use caution when entering.",
 "broker_last_sale_date": "2023-01-11",
-"broker_last_sale_price": 25000.0
+"broker_last_sale_price": 25000.0,
+"ideal_box": false,
+"municipality": "Williamsburg",
+"neighborhood": "Williamsburg",
+"units": 2,
+"year_built": 1925.0,
+"county_sqft": 1987.0,
+"county_beds": 3.0,
+"condition": "",
+"last_sale_date": "2024-11-18",
+"homestead": false,
+"area_name": "Williamsburg",
+"sqft_used": 1987.0,
+"hud_rent": 2480,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53212, 2BR $1,240 x 2 units (3 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 2480,
+"county_arv_note": "county record has no living area or assessment",
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.0465,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (county record has no living area or assessment): needs your ARV.",
+"needs_arv": true,
+"property_tax_note": "no city assessment",
+"motivation_score": 51,
+"motivation_points": {
+"cuts": 25,
+"pace": 5,
+"days": 15,
+"words": 6
+},
+"motivation_reasons": [
+"Down 62% from $74,700 in 3 cuts",
+"1 cut in the last 45 days (latest 3 days ago)",
+"451 days on the market",
+"Listing says: as-is"
+],
+"address": "3729 N Vel R Phillips AVENUE",
+"market": "milwaukee",
+"list_price": 28500,
+"price_drop_total": 0
 }
 ]
 }

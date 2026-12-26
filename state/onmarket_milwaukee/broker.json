@@ -2752,7 +2752,8 @@
 "zillow_price": 19000
 },
 "2115878055": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-01",
@@ -2811,10 +2812,10 @@
 "photos": 11,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2163-n-41st-st-2165/pid_72278673/",
 "zillow_price": 184900
 },
@@ -4969,7 +4970,8 @@
 "zillow_price": 179900
 },
 "40404771": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-19",
@@ -5001,7 +5003,7 @@
 "mls": "1985377",
 "original_price": 149900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/66/1985377/242B96D931e6460/full.webp",
+"https://m1.cbhomes.com/p/66/1985377/242B96D931e6460/full.webp",
 "https://m1.cbhomes.com/p/66/1985377/c1628A6c50CF4f9/full.webp",
 "https://m.cbhomes.com/p/66/1985377/36081682753f400/full.webp",
 "https://m1.cbhomes.com/p/66/1985377/B49Ab8F69BED4eC/full.webp",
@@ -5021,7 +5023,7 @@
 "photos": 16,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -5569,7 +5571,8 @@
 "zillow_price": 159000
 },
 "40406223": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-21",
@@ -5623,10 +5626,10 @@
 "photos": 24,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5553-n-32nd-st/pid_72632631/",
 "zillow_price": 117000
 },
@@ -6042,7 +6045,8 @@
 "zillow_price": 194000
 },
 "40407484": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-26",
@@ -6102,10 +6106,10 @@
 "photos": 30,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2619-w-linwal-ln/pid_74908120/",
 "zillow_price": 165000
 },
@@ -7032,7 +7036,8 @@
 "zillow_price": 114900
 },
 "40409594": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-30",
@@ -7085,10 +7090,10 @@
 "photos": 17,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4965-n-55th-st/pid_71632694/",
 "zillow_price": 159900
 },
@@ -7223,7 +7228,8 @@
 "zillow_price": 199900
 },
 "40409965": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-30",
@@ -7281,10 +7287,10 @@
 "photos": 22,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5169-n-63rd-st/pid_74518187/",
 "zillow_price": 199900
 },
@@ -7341,7 +7347,8 @@
 "zillow_price": 179900
 },
 "40411224": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-11",
@@ -7361,7 +7368,7 @@
 "mls": "1980248",
 "original_price": 199000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/66/1980248/76124872f20749d/full.webp",
+"https://m.cbhomes.com/p/66/1980248/76124872f20749d/full.webp",
 "https://m1.cbhomes.com/p/66/1980248/08f55519Fa904f8/full.webp",
 "https://m.cbhomes.com/p/66/1980248/35d15200988045C/full.webp",
 "https://m1.cbhomes.com/p/66/1980248/61A7f281daF843b/full.webp",
@@ -7393,7 +7400,7 @@
 "photos": 28,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -7754,7 +7761,8 @@
 "zillow_price": 165000
 },
 "40415844": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-18",
@@ -7802,7 +7810,7 @@
 "photos": 24,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -7913,7 +7921,8 @@
 "zillow_price": 89900
 },
 "40416633": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-18",
@@ -9494,7 +9503,8 @@
 "zillow_price": 150000
 },
 "40420542": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -9536,10 +9546,10 @@
 "photos": 18,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4069-n-24th-pl/pid_74957957/",
 "zillow_price": 85000
 },
@@ -10341,7 +10351,8 @@
 "zillow_price": 164900
 },
 "40425323": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-18",
@@ -10390,7 +10401,7 @@
 "photos": 19,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -12005,7 +12016,8 @@
 "zillow_price": 158900
 },
 "40432333": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-07",
@@ -12057,10 +12069,10 @@
 "photos": 22,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3521-n-8th-st/pid_74149656/",
 "zillow_price": 35000
 },
@@ -12500,7 +12512,8 @@
 "zillow_price": 154900
 },
 "40435474": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-14",
@@ -12559,10 +12572,10 @@
 "photos": 17,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/208-e-townsend-st/pid_74768842/",
 "zillow_price": 95000
 },
@@ -13786,7 +13799,8 @@
 "zillow_price": 93900
 },
 "40437597": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-01",
@@ -17779,7 +17793,8 @@
 "zillow_price": 54000
 },
 "40456852": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-18",
@@ -17849,10 +17864,10 @@
 "photos": 41,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1801-w-meinecke-ave/pid_74810074/",
 "zillow_price": 75900
 },
@@ -17918,7 +17933,8 @@
 "zillow_price": 115000
 },
 "40457379": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-19",
@@ -17975,7 +17991,7 @@
 "went_pending": false
 },
 "note": null,
-"url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2545-n-21st-st/pid_75160652/",
+"url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2545-n-21st-st-2547/pid_75160652/",
 "zillow_price": 159900
 },
 "40457509": {
@@ -18118,7 +18134,8 @@
 "zillow_price": 35000
 },
 "40457675": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-03-06",
@@ -18172,10 +18189,10 @@
 "photos": 18,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2466-n-33rd-st/pid_69976951/",
 "zillow_price": 20000
 },
@@ -19164,7 +19181,8 @@
 "zillow_price": 9000
 },
 "40462494": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-02",
@@ -19202,10 +19220,10 @@
 "photos": 14,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2134-n-sherman-blvd/pid_74560880/",
 "zillow_price": 128900
 },
@@ -19440,7 +19458,8 @@
 "zillow_price": 150000
 },
 "40467104": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-30",
@@ -19498,10 +19517,10 @@
 "photos": 22,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1630-n-28th-st/pid_74524300/",
 "zillow_price": 164900
 },
@@ -20970,7 +20989,8 @@
 "zillow_price": 164900
 },
 "40489513": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-18",
@@ -21040,10 +21060,10 @@
 "photos": 43,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2563-s-8th-st/pid_73802459/",
 "zillow_price": 189000
 },
