@@ -1,5 +1,5 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
-74256473,"2080 N Commerce St, Milwaukee 53212",53212,SingleFamilyResidence,2,Sold,2026-10-14,219900.0,199900.0,2,0.091,,False,71,,190000,0.9505,0.864
+74256473,"2080 N Commerce St, Milwaukee 53212",53212,SingleFamilyResidence,2,Sold,2026-10-14,219900.0,199900.0,2,0.091,,False,72,,190000,0.9505,0.864
 74272939,"4447 N Hopkins St, Milwaukee 53209",53209,SingleFamilyResidence,5,Sold,2026-10-14,150000.0,150000.0,0,0.0,2026-12-23,False,70,,150000,1.0,1.0
 74303007,"1618 E Newport Ave, Milwaukee 53211",53211,SingleFamilyResidence,3,Sold,2026-10-16,319900.0,319900.0,0,0.0,2026-12-23,False,68,,285000,0.8909,0.8909
 74588899,"1915 N Water St, Milwaukee 53202",53202,SingleFamilyResidence,2,Sold,2026-11-03,289000.0,269000.0,1,0.0692,2026-12-23,False,50,,240000,0.8922,0.8304
