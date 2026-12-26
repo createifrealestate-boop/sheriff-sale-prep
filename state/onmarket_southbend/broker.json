@@ -949,7 +949,8 @@
 "zillow_price": 119000
 },
 "77036862": {
-"checked": "2026-12-22",
+"checked": "2026-12-26",
+"checked_gone": "2026-12-26",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-22",
@@ -969,7 +970,7 @@
 "mls": "202650409",
 "original_price": 109900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
+"https://m.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
 "https://m1.cbhomes.com/p/275/202650409/8df7662Cc5B545D/full.webp",
 "https://m.cbhomes.com/p/275/202650409/Ecb77B1cac3b409/full.webp",
 "https://m1.cbhomes.com/p/275/202650409/e9A882d0eae7426/full.webp",
@@ -998,8 +999,8 @@
 "photos": 25,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/1709-swygart-ave/pid_75182926/",

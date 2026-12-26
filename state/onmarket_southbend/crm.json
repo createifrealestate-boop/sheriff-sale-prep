@@ -1,11 +1,11 @@
 {
 "run": {
-"updated_at": "2026-12-25T12:03:06+00:00",
-"last_sweep": "2026-12-22",
+"updated_at": "2026-12-26T11:53:02+00:00",
+"last_sweep": "2026-12-26",
 "county_data": "2026-12-22",
-"active": 65,
-"gone": 0,
-"scored": 60,
+"active": 63,
+"gone": 2,
+"scored": 58,
 "new_today": 0
 },
 "listings": [
@@ -30,7 +30,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2830-Locust-Ln-South-Bend-IN-46615/459789752_zpid",
 "price": 36000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -57,7 +57,7 @@
 "days": 15
 },
 "motivation_reasons": [
-"183 days on the market"
+"184 days on the market"
 ],
 "address": "2830 Locust Ln",
 "market": "southbend",
@@ -86,7 +86,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/51583-Kenilworth-Rd-South-Bend-IN-46637/77043240_zpid",
 "price": 65000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/51583-kenilworth-rd/pid_74869528/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202647786",
@@ -124,8 +124,8 @@
 ],
 "broker_remarks": "INVESTMENT OPPORTUNITY - BRING YOUR VISION AND MAKE IT YOUR OWN!  Are you looking for your next investment opportunity, or are you a handyman or DIY enthusiast ready for your next project? This two-bedroom home, located in Clay Township, offers plenty of potential and the opportunity to transform a diamond in the rough into a true gem!  The property features a two-car garage, family room, and a nice-sized yard, offering plenty of room for outdoor entertaining, gatherings, and enjoying the outdoors.   Whether you're looking to add another property to your investment portfolio or searching for an affordable home you can renovate and make your own, this property is full of possibilities!  Bring your vision, roll up your sleeves, and unlock the potential this property has to offer!",
 "parid": "710314428018000003",
-"dom_floor": 0,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 30,
+"dom_floor_date": "2026-12-26",
 "ideal_box": true,
 "municipality": "Clay Township",
 "neighborhood": "Clay Township",
@@ -297,7 +297,7 @@
 },
 "motivation_reasons": [
 "Down 13% from $75,000 in 1 cut",
-"1 cut in the last 45 days (latest 23 days ago)"
+"1 cut in the last 45 days (latest 24 days ago)"
 ],
 "address": "51583 Kenilworth Rd",
 "market": "southbend",
@@ -326,7 +326,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/55452-Mayflower-Rd-South-Bend-IN-46628/77019860_zpid",
 "price": 89995,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -370,7 +370,7 @@
 "days": 10
 },
 "motivation_reasons": [
-"123 days on the market"
+"124 days on the market"
 ],
 "address": "55452 Mayflower Rd",
 "market": "southbend",
@@ -399,7 +399,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/821-Diamond-Ave-South-Bend-IN-46628/94562249_zpid",
 "price": 100000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -647,7 +647,7 @@
 "price": 50000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "529 Euclid Ave",
 "city": "South Bend",
 "zip": "46628",
@@ -895,6 +895,9 @@
 "motivation_reasons": [
 "Listing says: needs work, tlc"
 ],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "529 Euclid Ave",
 "market": "southbend",
 "list_price": 50000,
@@ -922,7 +925,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/522-S-26th-St-South-Bend-IN-46615/77032276_zpid",
 "price": 99900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -1161,7 +1164,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1309-E-Fox-St-South-Bend-IN-46613/77035944_zpid",
 "price": 59000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -1379,7 +1382,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/822-E-Bowman-St-South-Bend-IN-46613/94572348_zpid",
 "price": 79900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/822-e-bowman-st/pid_74230256/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202642347",
@@ -1653,8 +1656,8 @@
 },
 "motivation_reasons": [
 "Down 11% from $89,900 in 2 cuts",
-"1 cut in the last 45 days (latest 31 days ago)",
-"74 days on the market",
+"1 cut in the last 45 days (latest 32 days ago)",
+"75 days on the market",
 "Listing says: as-is, fixer upper, seller will not repair"
 ],
 "address": "822 E Bowman St",
@@ -1684,7 +1687,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/816-Allen-St-South-Bend-IN-46616/77020948_zpid",
 "price": 50000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -1909,14 +1912,14 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 153+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
+"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 154+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"153 days on the market",
+"154 days on the market",
 "Listing says: tlc"
 ],
 "address": "816 Allen St",
@@ -1946,7 +1949,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1722-Obrien-St-South-Bend-IN-46628/77021442_zpid",
 "price": 100000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-obrien-st/pid_74180642/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202641885",
@@ -2215,8 +2218,8 @@
 },
 "motivation_reasons": [
 "Down 17% from $120,000 in 2 cuts",
-"1 cut in the last 45 days (latest 16 days ago)",
-"78 days on the market"
+"1 cut in the last 45 days (latest 17 days ago)",
+"79 days on the market"
 ],
 "address": "1722 Obrien St",
 "market": "southbend",
@@ -2245,7 +2248,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/52758-Lynnwood-Ave-South-Bend-IN-46628/77053896_zpid",
 "price": 79500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -2296,7 +2299,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1810-Werwinski-St-South-Bend-IN-46628/94562875_zpid",
 "price": 49000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -2305,8 +2308,8 @@
 "listing_words": [
 "tlc"
 ],
-"dom_floor": 120,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 150,
+"dom_floor_date": "2026-12-26",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "Linden Legacy Neighborhood",
@@ -2508,25 +2511,25 @@
 "mao_brrrr_15k": -8269,
 "mao_brrrr_30k": 5723,
 "offer_price": 44100.0,
-"priority_score": 38,
-"dom_bonus": 6,
+"priority_score": 41,
+"dom_bonus": 9,
 "flip_area_bonus": 20,
 "score_points": {
 "brrrr": 2.2,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 20,
-"days_on_market": 6,
+"days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 123+ days on market +6. Rent used $1,098/mo: Rent Zestimate.",
+"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 150+ days on market +9. Rent used $1,098/mo: Rent Zestimate.",
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"123 days on the market",
+"150 days on the market",
 "Listing says: tlc"
 ],
 "address": "1810 Werwinski St",
@@ -2556,7 +2559,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/3617-W-Washington-St-South-Bend-IN-46619/94565438_zpid",
 "price": 75000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/3617-w-washington-st/pid_74722726/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202646458",
@@ -2849,7 +2852,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1109-Diamond-Ave-South-Bend-IN-46628/77021141_zpid",
 "price": 84900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1109-diamond-ave/pid_74621888/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202645658",
@@ -3143,7 +3146,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1604-Fassnacht-Ave-South-Bend-IN-46628/77021675_zpid",
 "price": 49900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1604-fassnacht-ave/pid_75009804/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202648884",
@@ -3409,7 +3412,7 @@
 },
 "motivation_reasons": [
 "Down 9% from $55,000 in 1 cut",
-"1 cut in the last 45 days (latest 11 days ago)",
+"1 cut in the last 45 days (latest 12 days ago)",
 "Listing says: vacant"
 ],
 "address": "1604 Fassnacht Ave",
@@ -3439,7 +3442,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1910-Johnson-St-South-Bend-IN-46628/94562428_zpid",
 "price": 64900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -3641,13 +3644,13 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 183+ days on market +12. Rent used $907/mo: Rent Zestimate.",
+"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 184+ days on market +12. Rent used $907/mo: Rent Zestimate.",
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"183 days on the market"
+"184 days on the market"
 ],
 "address": "1910 Johnson St",
 "market": "southbend",
@@ -3676,7 +3679,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2502-Poland-St-South-Bend-IN-46619/94566181_zpid",
 "price": 100000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -3849,14 +3852,14 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 93+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
+"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 94+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"93 days on the market",
+"94 days on the market",
 "Listing says: as-is"
 ],
 "address": "2502 Poland St",
@@ -3886,7 +3889,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/819-Pulaski-St-South-Bend-IN-46619/99218588_zpid",
 "price": 85000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/819-pulaski-st/pid_72572835/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202628797",
@@ -4093,13 +4096,13 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 153+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
+"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 154+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"161 days on the market"
+"162 days on the market"
 ],
 "address": "819 Pulaski St",
 "market": "southbend",
@@ -4128,7 +4131,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1861-N-Olive-St-South-Bend-IN-46628/77021724_zpid",
 "price": 75000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -4369,7 +4372,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/753-Cleveland-Ave-South-Bend-IN-46628/94562084_zpid",
 "price": 76500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/753-cleveland-ave/pid_71637787/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202620745",
@@ -4622,7 +4625,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 183+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
+"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 184+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
 "motivation_score": 36,
 "motivation_points": {
 "cuts": 9,
@@ -4631,7 +4634,7 @@
 },
 "motivation_reasons": [
 "Down 15% from $90,000 in 1 cut",
-"210 days on the market",
+"211 days on the market",
 "Owner bought it in 2009 for $14,900 (lots of equity)"
 ],
 "address": "753 Cleveland Ave",
@@ -4661,7 +4664,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/26408-Tyris-Ave-South-Bend-IN-46619/77038482_zpid",
 "price": 84900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -4776,14 +4779,14 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 153+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
+"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 154+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
 "motivation_score": 16,
 "motivation_points": {
 "days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"153 days on the market",
+"154 days on the market",
 "Listing says: as-is"
 ],
 "address": "26408 Tyris Ave",
@@ -4813,7 +4816,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1534-Dunham-St-South-Bend-IN-46619/77024783_zpid",
 "price": 95000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1534-dunham-st/pid_74871611/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202647817",
@@ -4871,8 +4874,8 @@
 "as-is",
 "tlc"
 ],
-"dom_floor": 0,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 30,
+"dom_floor_date": "2026-12-26",
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "Oliver Gateway",
@@ -5102,7 +5105,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/510-S-Ironwood-Dr-South-Bend-IN-46615/94570064_zpid",
 "price": 89500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/510-s-ironwood-dr/pid_73031579/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202632845",
@@ -5311,14 +5314,14 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 123+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
+"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 124+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
 "motivation_score": 22,
 "motivation_points": {
 "days": 10,
 "words": 12
 },
 "motivation_reasons": [
-"135 days on the market",
+"136 days on the market",
 "Listing says: as-is, investor special"
 ],
 "address": "510 S Ironwood Dr",
@@ -5348,7 +5351,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1214-N-Olive-St-South-Bend-IN-46628/94564422_zpid",
 "price": 88000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1214-n-olive-st/pid_72158878/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202625002",
@@ -5632,7 +5635,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 183+ days on market +12. Rent used $984/mo: Rent Zestimate.",
+"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 184+ days on market +12. Rent used $984/mo: Rent Zestimate.",
 "motivation_score": 46,
 "motivation_points": {
 "cuts": 18,
@@ -5642,8 +5645,8 @@
 },
 "motivation_reasons": [
 "Down 21% from $112,000 in 4 cuts",
-"1 cut in the last 45 days (latest 17 days ago)",
-"183 days on the market",
+"1 cut in the last 45 days (latest 18 days ago)",
+"184 days on the market",
 "Listing says: motivated seller"
 ],
 "address": "1214 N Olive St",
@@ -5673,7 +5676,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/809-Camden-St-South-Bend-IN-46619/455303057_zpid",
 "price": 96800,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -5684,8 +5687,8 @@
 "new kitchen",
 "renovated"
 ],
-"dom_floor": 0,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 30,
+"dom_floor_date": "2026-12-26",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "Westside",
@@ -5914,7 +5917,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1626-Johnson-St-South-Bend-IN-46628/77022036_zpid",
 "price": 95000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1626-johnson-st/pid_73399301/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202636268",
@@ -6153,14 +6156,14 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 93+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
+"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 94+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"114 days on the market",
+"115 days on the market",
 "Listing says: as-is"
 ],
 "address": "1626 Johnson St",
@@ -6190,7 +6193,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1131-Johnson-St-South-Bend-IN-46628/99219216_zpid",
 "price": 85000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1131-johnson-st/pid_73578977/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202637063",
@@ -6466,7 +6469,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 93+ days on market +3. Rent used $958/mo: Rent Zestimate.",
+"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 94+ days on market +3. Rent used $958/mo: Rent Zestimate.",
 "motivation_score": 26,
 "motivation_points": {
 "cuts": 16,
@@ -6475,8 +6478,8 @@
 },
 "motivation_reasons": [
 "Down 19% from $105,000 in 3 cuts",
-"1 cut in the last 45 days (latest 17 days ago)",
-"107 days on the market"
+"1 cut in the last 45 days (latest 18 days ago)",
+"108 days on the market"
 ],
 "address": "1131 Johnson St",
 "market": "southbend",
@@ -6505,7 +6508,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/713-S-Edison-Ave-South-Bend-IN-46619/77027061_zpid",
 "price": 80000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/713-s-edison-ave/pid_74264977/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202642635",
@@ -6749,7 +6752,7 @@
 "days": 5
 },
 "motivation_reasons": [
-"72 days on the market"
+"73 days on the market"
 ],
 "address": "713 S Edison Ave",
 "market": "southbend",
@@ -6778,7 +6781,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/403-E-Bowman-St-South-Bend-IN-46613/94571983_zpid",
 "price": 90000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -7036,7 +7039,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1142-Johnson-St-South-Bend-IN-46628/94564304_zpid",
 "price": 99500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1142-johnson-st/pid_75063491/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202649332",
@@ -7315,7 +7318,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1322-E-Indiana-Ave-South-Bend-IN-46613/94572816_zpid",
 "price": 83750,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -7529,7 +7532,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1414-E-Bowman-St-South-Bend-IN-46613/77035915_zpid",
 "price": 75000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1414-bowman-st/pid_73618754/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202637221",
@@ -7758,13 +7761,13 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 93+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
+"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 94+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"107 days on the market"
+"108 days on the market"
 ],
 "address": "1414 E Bowman St",
 "market": "southbend",
@@ -7793,7 +7796,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1649-N-Adams-St-South-Bend-IN-46628/77022102_zpid",
 "price": 79000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1649-n-adams-st/pid_68115168/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202542922",
@@ -8059,7 +8062,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 183+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
+"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 184+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
 "motivation_score": 25,
 "motivation_points": {
 "cuts": 10,
@@ -8067,7 +8070,7 @@
 },
 "motivation_reasons": [
 "Down 17% from $95,000 in 2 cuts",
-"429 days on the market"
+"430 days on the market"
 ],
 "address": "1649 N Adams St",
 "market": "southbend",
@@ -8096,7 +8099,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1150-Fremont-St-South-Bend-IN-46628/94563917_zpid",
 "price": 79000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1150-fremont-st/pid_74711484/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202646426",
@@ -8368,7 +8371,7 @@
 },
 "motivation_reasons": [
 "Down 7% from $85,000 in 1 cut",
-"1 cut in the last 45 days (latest 31 days ago)",
+"1 cut in the last 45 days (latest 32 days ago)",
 "Listing says: as-is"
 ],
 "address": "1150 Fremont St",
@@ -8398,7 +8401,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/825-Camden-St-South-Bend-IN-46619/450568497_zpid",
 "price": 89900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -8611,13 +8614,13 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 153+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
+"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 154+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"153 days on the market"
+"154 days on the market"
 ],
 "address": "825 Camden St",
 "market": "southbend",
@@ -8646,7 +8649,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/516-E-Dayton-St-South-Bend-IN-46613/94572206_zpid",
 "price": 92000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/516-e-dayton-st/pid_74079853/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202640995",
@@ -8897,8 +8900,8 @@
 },
 "motivation_reasons": [
 "Down 3% from $95,000 in 1 cut",
-"1 cut in the last 45 days (latest 23 days ago)",
-"84 days on the market"
+"1 cut in the last 45 days (latest 24 days ago)",
+"85 days on the market"
 ],
 "address": "516 E Dayton St",
 "market": "southbend",
@@ -8927,7 +8930,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2022-Roger-St-South-Bend-IN-46628/462768437_zpid",
 "price": 97000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2022-roger-st/pid_71637777/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202620636",
@@ -9157,7 +9160,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 183+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
+"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 184+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
 "motivation_score": 16,
 "motivation_points": {
 "cuts": 1,
@@ -9165,7 +9168,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $99,000 in 1 cut",
-"210 days on the market"
+"211 days on the market"
 ],
 "address": "2022 Roger St",
 "market": "southbend",
@@ -9194,7 +9197,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1634-N-Olive-St-South-Bend-IN-46628/99214802_zpid",
 "price": 85000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -9408,13 +9411,13 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 123+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
+"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 124+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"123 days on the market"
+"124 days on the market"
 ],
 "address": "1634 N Olive St",
 "market": "southbend",
@@ -9443,7 +9446,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1506-N-Olive-St-South-Bend-IN-46628/94562768_zpid",
 "price": 89900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1506-n-olive-st/pid_74478376/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202644502",
@@ -9711,16 +9714,18 @@
 "danger": 0
 },
 "score_notes": "ARV $89,100 (county sales x 92% (medium confidence); $125,747 by size-adjusted price, $67,842 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 60%, under $100k, where it tends to read high). Offer $80,900 (90% of $89,900 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): new roof, kitchen, bath, floors and paint) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $68,404 left (BRRRR score 9). MAO flip $14,226 / $233 / $-13,759; MAO BRRRR $17,090 / $31,083 / $45,076. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby). Rent used $999/mo: Rent Zestimate.",
-"motivation_score": 28,
+"motivation_score": 33,
 "motivation_points": {
 "cuts": 6,
 "pace": 10,
+"days": 5,
 "owner": 7,
 "absentee": 5
 },
 "motivation_reasons": [
 "Down 10% from $99,900 in 2 cuts",
-"2 cuts in the last 45 days (latest 5 days ago)",
+"2 cuts in the last 45 days (latest 6 days ago)",
+"60 days on the market",
 "Owner bought it in 2021 for $26,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -9751,7 +9756,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/807-Allen-St-South-Bend-IN-46616/94561971_zpid",
 "price": 99900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -9970,13 +9975,13 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 93+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 94+ days on market +3. Rent used $1,070/mo: Rent Zestimate.",
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"93 days on the market"
+"94 days on the market"
 ],
 "address": "807 Allen St",
 "market": "southbend",
@@ -10005,7 +10010,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1306-N-Johnson-St-South-Bend-IN-46628/444982001_zpid",
 "price": 49900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1306-n-johnson-st/pid_74595756/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202645425",
@@ -10087,7 +10092,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1942-Johnson-St-South-Bend-IN-46628/94562425_zpid",
 "price": 75000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1942-n-johnson-st/pid_72697246/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202629912",
@@ -10286,13 +10291,13 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 153+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
+"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 154+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"154 days on the market"
+"155 days on the market"
 ],
 "address": "1942 Johnson St",
 "market": "southbend",
@@ -10308,7 +10313,7 @@
 "price": 109900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "1709 Swygart Ave",
 "city": "South Bend",
 "zip": "46613",
@@ -10323,17 +10328,17 @@
 "price": 109900,
 "last_seen": "2026-12-23",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1709-swygart-ave/pid_75182926/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-26",
 "broker_mls": "202650409",
-"broker_status": "Active",
+"broker_status": "Sale Pending",
 "broker_list_date": "2026-12-22",
 "broker_original_price": 109900.0,
 "broker_price_cuts": 0,
 "broker_prior_listings": 0,
-"broker_went_pending": false,
+"broker_went_pending": true,
 "broker_photos": 25,
 "broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
+"https://m.cbhomes.com/p/275/202650409/6D9341d5104c4e8/full.webp",
 "https://m1.cbhomes.com/p/275/202650409/8df7662Cc5B545D/full.webp",
 "https://m.cbhomes.com/p/275/202650409/Ecb77B1cac3b409/full.webp",
 "https://m1.cbhomes.com/p/275/202650409/e9A882d0eae7426/full.webp",
@@ -10537,6 +10542,9 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-26",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-22)",
 "address": "1709 Swygart Ave",
 "market": "southbend",
 "list_price": 109900,
@@ -10564,7 +10572,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/511-S-Grant-St-South-Bend-IN-46619/77026084_zpid",
 "price": 110000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/511-s-grant-st/pid_75105742/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202649751",
@@ -10871,7 +10879,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/319-Kunstman-Ct-South-Bend-IN-46601/94561043_zpid",
 "price": 115000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/319-kunstman-ct/pid_74678706/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202646156",
@@ -11082,7 +11090,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 1 cut",
-"1 cut in the last 45 days (latest 18 days ago)"
+"1 cut in the last 45 days (latest 19 days ago)"
 ],
 "address": "319 Kunstman Ct",
 "market": "southbend",
@@ -11111,7 +11119,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1344-E-Bowman-St-South-Bend-IN-46613/77035918_zpid",
 "price": 109900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1344-e-bowman-st/pid_74767672/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202646874",
@@ -11358,7 +11366,7 @@
 },
 "motivation_reasons": [
 "Down 4% from $115,000 in 1 cut",
-"1 cut in the last 45 days (latest 5 days ago)"
+"1 cut in the last 45 days (latest 6 days ago)"
 ],
 "address": "1344 E Bowman St",
 "market": "southbend",
@@ -11387,7 +11395,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2506-Bergan-St-South-Bend-IN-46628/94564623_zpid",
 "price": 119000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2506-bergan-st/pid_75085341/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202649565",
@@ -11660,7 +11668,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/3006-Hartzer-St-South-Bend-IN-46628/94563965_zpid",
 "price": 124900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -11872,7 +11880,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/518-E-Irvington-Ave-South-Bend-IN-46614/77033950_zpid",
 "price": 124900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/518-e-irvington-ave/pid_74507978/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202644696",
@@ -12160,7 +12168,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/817-Adams-Rd-South-Bend-IN-46628/466252425_zpid",
 "price": 115000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -12212,7 +12220,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1618-Webster-St-South-Bend-IN-46613/94573899_zpid",
 "price": 123000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -12397,13 +12405,13 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 123+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
+"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 124+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"123 days on the market"
+"124 days on the market"
 ],
 "address": "1618 Webster St",
 "market": "southbend",
@@ -12432,7 +12440,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/19952-Jane-St-South-Bend-IN-46637/94576214_zpid",
 "price": 119000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -12442,8 +12450,8 @@
 "as-is",
 "move-in ready"
 ],
-"dom_floor": 90,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 120,
+"dom_floor_date": "2026-12-26",
 "ideal_box": true,
 "municipality": "Clay Township",
 "neighborhood": "Clay Township",
@@ -12551,25 +12559,25 @@
 "mao_brrrr_15k": 18247,
 "mao_brrrr_30k": 32239,
 "offer_price": 107100.0,
-"priority_score": 13,
-"dom_bonus": 3,
+"priority_score": 16,
+"dom_bonus": 6,
 "flip_area_bonus": 0,
 "score_points": {
 "brrrr": 0.0,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 0,
-"days_on_market": 3,
+"days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 93+ days on market +3. Rent used $1,100/mo: Rent Zestimate.",
-"motivation_score": 11,
+"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 120+ days on market +6. Rent used $1,100/mo: Rent Zestimate.",
+"motivation_score": 16,
 "motivation_points": {
-"days": 5,
+"days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"93 days on the market",
+"120 days on the market",
 "Listing says: as-is"
 ],
 "address": "19952 Jane St",
@@ -12599,7 +12607,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1305-N-Kaley-St-South-Bend-IN-46628/77023796_zpid",
 "price": 115000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1305-n-kaley-st/pid_73695095/",
 "broker_checked": "2026-12-22",
 "broker_mls": "845189",
@@ -12825,7 +12833,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 93+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
+"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 94+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
 "motivation_score": 24,
 "motivation_points": {
 "cuts": 15,
@@ -12834,7 +12842,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 2 cuts",
-"105 days on the market",
+"106 days on the market",
 "Listing says: tlc"
 ],
 "address": "1305 N Kaley St",
@@ -12864,7 +12872,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1125-W-Rose-St-South-Bend-IN-46616/94562667_zpid",
 "price": 124900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1125-w-rose-st/pid_75052810/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202649252",
@@ -13130,7 +13138,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1419-Van-Buren-St-South-Bend-IN-46628/94562068_zpid",
 "price": 117500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1419-van-buren-st/pid_71924906/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202622811",
@@ -13395,7 +13403,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 183+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
+"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 184+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
 "motivation_score": 22,
 "motivation_points": {
 "cuts": 1,
@@ -13404,7 +13412,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $120,000 in 1 cut",
-"197 days on the market",
+"198 days on the market",
 "Listing says: as-is"
 ],
 "address": "1419 Van Buren St",
@@ -13434,7 +13442,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2017-N-Brookfield-St-South-Bend-IN-46628/148075883_zpid",
 "price": 119900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2017-n-brookfield-st/pid_74993505/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202648760",
@@ -13723,7 +13731,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1213-Huey-St-South-Bend-IN-46628/94564448_zpid",
 "price": 104900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -13978,7 +13986,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/235-E-Fox-St-South-Bend-IN-46613/94572073_zpid",
 "price": 110000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -14235,7 +14243,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1733-Caroline-St-South-Bend-IN-46613/99220553_zpid",
 "price": 110000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1733-caroline-st/pid_74086592/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202641047",
@@ -14483,7 +14491,7 @@
 "days": 5
 },
 "motivation_reasons": [
-"83 days on the market"
+"84 days on the market"
 ],
 "address": "1733 Caroline St",
 "market": "southbend",
@@ -14512,7 +14520,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/801-Dundee-St-South-Bend-IN-46619/450583865_zpid",
 "price": 116500,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/801-dundee-st/pid_72385045/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202627045",
@@ -14757,7 +14765,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 153+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
+"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 154+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 12,
@@ -14766,7 +14774,7 @@
 },
 "motivation_reasons": [
 "Down 11% from $131,000 in 3 cuts",
-"170 days on the market",
+"171 days on the market",
 "Owner bought it in 2024 for $30,000 (lots of equity)"
 ],
 "address": "801 Dundee St",
@@ -14796,7 +14804,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1818-W-Indiana-Ave-South-Bend-IN-46613/94574122_zpid",
 "price": 119900,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -14946,7 +14954,7 @@
 "rehab_level_why": [
 "no county condition rating",
 "listed at 113% of the ARV",
-"bought for $75,000 10 months ago, now listed at $119,900 (probably redone)"
+"bought for $75,000 11 months ago, now listed at $119,900 (probably redone)"
 ],
 "rehab_est": 18000,
 "rehab_rate": 25,
@@ -14977,13 +14985,13 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 10 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 153+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
+"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 11 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 154+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"153 days on the market"
+"154 days on the market"
 ],
 "address": "1818 W Indiana Ave",
 "market": "southbend",
@@ -15012,7 +15020,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/710-Laporte-Ave-South-Bend-IN-46628/94561337_zpid",
 "price": 125000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -15022,8 +15030,8 @@
 "move-in ready",
 "renovated"
 ],
-"dom_floor": 30,
-"dom_floor_date": "2026-12-22",
+"dom_floor": 90,
+"dom_floor_date": "2026-12-26",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "Linden Legacy Neighborhood",
@@ -15225,21 +15233,25 @@
 "refi_cash_flow": 179,
 "refi_terms": "no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only)",
 "offer_price": 112500.0,
-"priority_score": 35,
-"dom_bonus": 0,
+"priority_score": 38,
+"dom_bonus": 3,
 "flip_area_bonus": 20,
 "score_points": {
 "brrrr": 0.0,
 "flip": 0.0,
 "confidence": 15,
 "flips_work": 20,
-"days_on_market": 0,
+"days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; built 1895; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby). Rent used $1,108/mo: Rent Zestimate.",
-"motivation_score": 0,
-"motivation_points": {},
-"motivation_reasons": [],
+"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; built 1895; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby), 90+ days on market +3. Rent used $1,108/mo: Rent Zestimate.",
+"motivation_score": 5,
+"motivation_points": {
+"days": 5
+},
+"motivation_reasons": [
+"90 days on the market"
+],
 "address": "710 Laporte Ave",
 "market": "southbend",
 "list_price": 125000,
@@ -15267,7 +15279,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/2215-S-William-St-South-Bend-IN-46613/77036722_zpid",
 "price": 119000,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_checked": "2026-12-22",
 "broker_photo_urls": [],
 "broker_history": [],
@@ -15449,14 +15461,14 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 183+ days on market +12. Rent used $938/mo: Rent Zestimate.",
+"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 184+ days on market +12. Rent used $938/mo: Rent Zestimate.",
 "motivation_score": 21,
 "motivation_points": {
 "days": 15,
 "words": 6
 },
 "motivation_reasons": [
-"183 days on the market",
+"184 days on the market",
 "Listing says: as-is"
 ],
 "address": "2215 S William St",
@@ -15486,7 +15498,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/1722-Nash-St-South-Bend-IN-46613/77037038_zpid",
 "price": 119999,
-"last_seen": "2026-12-22",
+"last_seen": "2026-12-26",
 "broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-nash-st/pid_67408979/",
 "broker_checked": "2026-12-22",
 "broker_mls": "202536839",
@@ -15769,7 +15781,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 183+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
+"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 184+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
 "motivation_score": 37,
 "motivation_points": {
 "cuts": 22,
@@ -15777,7 +15789,7 @@
 },
 "motivation_reasons": [
 "Down 20% from $149,900 in 6 cuts",
-"469 days on the market"
+"470 days on the market"
 ],
 "address": "1722 Nash St",
 "market": "southbend",
@@ -15806,7 +15818,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/918-E-Fox-St-South-Bend-IN-46613/94572481_zpid",
 "price": 113000,
-"last_seen": "2026-12-25",
+"last_seen": "2026-12-26",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-25",
 "parid": "710813479016000026",
