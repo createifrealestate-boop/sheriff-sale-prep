@@ -1,6 +1,6 @@
 {
 "run": {
-"updated_at": "2026-12-26T11:56:38+00:00",
+"updated_at": "2026-12-26T12:01:53+00:00",
 "last_sweep": "2026-12-26",
 "county_data": "2026-12-22",
 "active": 416,
@@ -552,6 +552,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "City Tax Foreclosure - 3BR Single Family w/1,405 square feet, and more. City Scope of Essential Work is $1,775 Total scope of work is $8,700. Room and lot sizes are estimates & all information should be verified. Property being sold in 'as-is' condition. Bring flashlights & use caution when entering. NOTE: Property open to owner-occupant offers only first 30 days of listing",
 "ideal_box": false,
 "municipality": "Garden Homes",
@@ -592,8 +593,7 @@
 "address": "4069 N 24th PLACE",
 "market": "milwaukee",
 "list_price": 85000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40435474",
@@ -668,6 +668,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This property can be sold individually or as part of an assemblage/portfolio of two different, neighboring lots with this listing having a single family four bedroom one bathroom home and partially fenced-in backyard. The additional parcel, a fire-damaged house next door, can be sold to a buyer interested in using both lots for new development or restoring to habitability. Get both parcels for $147,500 or just this listing for $115,000. Open to cash buyers, conventional, or commercial financing. Buyer is responsible for all due diligence. Submit proof of funds or letter of pre-approval with submission of offer to purchase.",
 "broker_last_sale_date": "2024-04-30",
 "broker_last_sale_price": 84700.0,
@@ -799,8 +800,7 @@
 "address": "208 E Townsend STREET",
 "market": "milwaukee",
 "list_price": 95000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40399950",
@@ -4988,6 +4988,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Investment opportunity in Lindsay Heights - a refreshed triplex offering over 3,200 square feet across three vacant two-bedroom units, ready for immediate lease-up. Fresh finishes throughout create a clean, fresh feel for future tenants, while the vacant status lets an investor set rents at market from day one. Steps from Feeding America, North Division High School, the American Black Holocaust Museum, and James W Beckum Park, this property combines location with upside potential. Basement will need some repair work, priced accordingly -- a great value-add for the right buyer. Bring your offer today!",
 "broker_last_sale_date": "2023-01-09",
 "broker_last_sale_price": 55000.0,
@@ -5007,8 +5008,7 @@
 "address": "1801 W Meinecke AVENUE",
 "market": "milwaukee",
 "list_price": 75900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40431900",
@@ -16200,6 +16200,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This bungalow style home offers three bedrooms and two bathrooms. The property is offered in its current condition and presents renovation potential for buyers seeking a project in the Milwaukee area. The home's layout provides a foundation for updates and improvements. Its existing structure and room configuration allow flexibility for future work based on individual needs and preferences. Schedule a showing to view the property in person and evaluate its condition and potential. This is a Fannie Mae property.",
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
@@ -16219,8 +16220,7 @@
 "address": "2134 N Sherman BOULEVARD",
 "market": "milwaukee",
 "list_price": 128900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "467072035",
@@ -17922,7 +17922,7 @@
 "motivation_reasons": [
 "Down 25% from $185,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 11 days ago)",
-"Listing says: as-is, investor special, tlc"
+"Listing says: investor special, as-is, tlc"
 ],
 "address": "2818 N 54th STREET",
 "market": "milwaukee",
@@ -24699,6 +24699,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Charming 2-story home features 3 bedrooms and 1 bathroom, blending historic appeal with everyday functionality. The main level flows from a spacious living room centered around a fireplace into a modern kitchen. Outside, the property boasts a fully fenced yard and a detached garage, providing extra storage and protection from the elements. Situated in a pocket of Old North Milwaukee, this home offers access to Interstate 43 (under 2 miles away), which provides a swift, direct route into downtown Milwaukee. The property is within walking distance of local schools and is a short drive from Lincoln Park, which features a public golf course, swimming pool, and scenic riverfront trails. Seller does not pay customary closing costs:title policy, escrow fees,survey, or transfer fees.",
 "broker_last_sale_date": "2026-03-11",
 "broker_last_sale_price": 103400.0,
@@ -24858,8 +24859,7 @@
 "address": "5553 N 32nd STREET",
 "market": "milwaukee",
 "list_price": 117000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40405913",
@@ -31322,7 +31322,7 @@
 "motivation_reasons": [
 "Down 8% from $120,000 in 1 cut",
 "71 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "3502 W Glendale AVENUE",
 "market": "milwaukee",
@@ -38085,6 +38085,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Well maintained Single family home Looking for new owner. This property offers a great deal of space and inspiration for you to create your perfect space. This home has a detached 2 car garage that also has a an upper floor for storage or anything you can come up with, great fenced yard for all your outdoor activities a dry awesome basement full of potential to take advantage of the space. 2 bedrooms on the upper level Bathroom, Living Room and kitchen on the main level. It is  very well maintained property ready to be taken to the next step with your ideas and decorations. Make it your own come and see it. If you don't have an agent to show it to you Call me so we can arrange a private showing. this one wont be long in the market. All financing types are welcome",
 "broker_last_sale_date": "2005-04-01",
 "broker_last_sale_price": 60000.0,
@@ -38221,8 +38222,7 @@
 "address": "2563 S 8th STREET",
 "market": "milwaukee",
 "list_price": 189000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40480398",
@@ -50372,6 +50372,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Welcome to this inviting brick Cape Cod offering 4 bedrooms, 1 full bath, and a 2 car detached garage. The home combines timeless curb appeal with a practical layout and updated finishes, providing comfortable space and flexibility for a variety of needs. The detached garage offers convenient parking and additional storage. Ideally situated near parks, schools, shopping, dining, and major roadways, this home offers easy access to everyday amenities and commuting routes. Whether you're looking for a place to call home or an addition to your investment portfolio, this property is ready to be discovered.",
 "broker_last_sale_date": "2026-02-12",
 "broker_last_sale_price": 105000.0,
@@ -50564,8 +50565,7 @@
 "address": "5169 N 63rd STREET",
 "market": "milwaukee",
 "list_price": 199900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "51693957",
@@ -55476,6 +55476,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Beautifully renovated and move-in ready, this spacious duplex is an outstanding opportunity for an owner-occupant! Each unit offers 3 bedrooms and 1 full bath with updated kitchens, remodeled bathrooms, new flooring, fresh paint, modern lighting, and stylish finishes throughout.Property must be owner-occupied in one unit, making it an ideal option for FHA or conventional buyers looking to build equity while generating rental income. Live in one unit and let the rental income from the second unit help offset your monthly mortgage payment.With separate entrances, spacious layouts, and quality renovations, this turnkey property offers low-maintenance living and excellent income potential.",
 "broker_last_sale_date": "2025-11-14",
 "broker_last_sale_price": 95000.0,
@@ -55505,8 +55506,7 @@
 "address": "2163 N 41st STREET #2165",
 "market": "milwaukee",
 "list_price": 184900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "2065373802",
@@ -58551,6 +58551,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Located in Milwaukee's Hampton Heights neighborhood, this upper-unit residence at 4965 N 55th St offers a well-designed layout with bright and inviting living spaces. The property features a spacious kitchen, generously sized bedrooms, and a functional floor plan suited for comfortable everyday living. Conveniently situated near schools, parks, shopping, and major transportation routes, it provides excellent access to essential amenities while maintaining a quiet residential setting within an established community.",
 "dom_floor": 180,
 "dom_floor_date": "2026-12-22",
@@ -58698,8 +58699,7 @@
 "address": "4965 N 55th STREET",
 "market": "milwaukee",
 "list_price": 159900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40457379",
@@ -59699,7 +59699,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "1826 W State STREET",
 "market": "milwaukee",
@@ -61022,6 +61022,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Step inside this renovated 3-bedroom, 1-bath home with an open layout, brand-new natural hickory LVP flooring, warm greige tones, and crisp trim throughout. The reimagined kitchen shines with sleek white cabinets, glossy white subway tile backsplash, matte black hardware, and a stained birch butcher block island. Major updates include a newer roof, fresh interior/exterior paint, modern lighting and fandeliers, a 2-year-old 2-car garage, and a finished basement with painted floor and matte black ceiling. Turnkey and stylish--schedule your private showing today! Seller offering closing cost credit to the buyer, subject to lender approval.",
 "broker_last_sale_date": "2026-07-10",
 "broker_last_sale_price": 105000.0,
@@ -61041,8 +61042,7 @@
 "address": "2619 W Linwal LANE",
 "market": "milwaukee",
 "list_price": 165000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40450619",
@@ -67894,6 +67894,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "Fully renovated up/down duplex close to downtown -- live in one unit and let the other help pay the mortgage, or add a turnkey rental to your portfolio. The upper unit offers 3 bedrooms and 1 bath with a classic clawfoot tub. The lower unit offers 2 bedrooms, 1 bath, and a kitchen with, gas range, and refrigerator. Updates include new vinyl siding, 23 new windows, new interior and exterior doors, luxury vinyl plank flooring and fresh paint throughout, updated baths, and rebuilt rear stairs. Separate gas and electric meters, full basement with outside entrance, and a fenced backyard. Both units are vacant and ready for immediate occupancy.",
 "broker_last_sale_date": "2026-07-02",
 "broker_last_sale_price": 35000.0,
@@ -67960,8 +67961,7 @@
 "address": "1630 N 28th STREET",
 "market": "milwaukee",
 "list_price": 164900,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40420503",
@@ -73275,7 +73275,7 @@
 "motivation_reasons": [
 "Down 6% from $160,000 in 1 cut",
 "79 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2019 for $7,800 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -76231,7 +76231,7 @@
 },
 "motivation_reasons": [
 "147 days on the market",
-"Listing says: as-is, bring all offers, tlc"
+"Listing says: bring all offers, as-is, tlc"
 ],
 "address": "5286 N 28th STREET #5288",
 "market": "milwaukee",
@@ -78980,7 +78980,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1518 W Ring STREET",
 "market": "milwaukee",
@@ -79931,6 +79931,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This is a City Of Milwaukee owned Tax Foreclosure. Buyers must show proof of funds or financing to cover purchase price & essential repairs. Essential Repairs:$80,050 (Total Scope Of Work:$112,550)",
 "broker_last_sale_date": "2022-05-13",
 "broker_last_sale_price": 10500.0,
@@ -79977,8 +79978,7 @@
 "address": "3521 N 8th STREET",
 "market": "milwaukee",
 "list_price": 35000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "40432528",
@@ -82268,6 +82268,7 @@
 "source": "MLS"
 }
 ],
+"broker_note": "the broker page is gone (listing removed)",
 "broker_remarks": "This is a City Of Milwaukee Tax Foreclosure. Discover the opportunity to own this 2/1 Duplex. With a little TLC, this house can be made a home! Buyers must show proof of funds or financing to cover purchase price & essential repairs. Essential Repairs:$77,550 (Total Scope Of Work:$117,520)",
 "ideal_box": false,
 "municipality": "Metcalfe Park",
@@ -82312,8 +82313,7 @@
 "address": "2466 N 33rd STREET",
 "market": "milwaukee",
 "list_price": 20000,
-"price_drop_total": 0,
-"broker_note": "the broker page is gone (listing removed)"
+"price_drop_total": 0
 },
 {
 "zpid": "2121554735",
@@ -84533,10 +84533,11 @@
 "homestead": false,
 "area_name": "Arlington Heights",
 "sqft_used": 1933.0,
+"rent_zestimate": 1306,
 "hud_rent": 2420,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53206, 2BR $1,210 x 2 units (5 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2420,
+"rent_source": "Rent Zestimate",
+"rent_est": 1306,
 "county_arv": 182100.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -84636,15 +84637,10 @@
 "mao_flip_60k": -5196,
 "property_tax": 2215,
 "property_tax_note": "Milwaukee, $20.80 per $1,000 on $106,500 assessed",
-"brrrr_cash_left": 107830,
 "brrrr_score": 0,
-"refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
-"refi_cash_flow": 435,
-"refi_dscr": 1.92,
-"refi_ok": true,
-"mao_brrrr_0k": 20912,
-"mao_brrrr_15k": 34905,
-"mao_brrrr_30k": 48897,
+"refi_ok": false,
+"refi_cash_flow": 52,
+"refi_terms": "no refi reaches $200/mo (best $52/mo at 60% 5yr interest-only)",
 "offer_price": 121500.0,
 "priority_score": 38,
 "dom_bonus": 3,
@@ -84657,7 +84653,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $182,100 (county sales (high confidence); $162,958 by size-adjusted price, $201,289 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $121,500 (90% of $135,000 list); rehab $87,000 (Medium, $45/sqft: no county condition rating; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,818 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $435/mo, $107,830 left (BRRRR score 0). MAO flip $22,789 / $8,797 / $-5,196; MAO BRRRR $20,912 / $34,905 / $48,897. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), 90+ days on market +3. Rent used $2,420/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $182,100 (county sales (high confidence); $162,958 by size-adjusted price, $201,289 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $121,500 (90% of $135,000 list); rehab $87,000 (Medium, $45/sqft: no county condition rating; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,818 (flip score 0); BRRRR: no refi reaches $200/mo (best $52/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,789 / $8,797 / $-5,196; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), 90+ days on market +3. Rent used $1,306/mo: Rent Zestimate.",
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 4,

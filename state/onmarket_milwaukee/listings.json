@@ -70,6 +70,13 @@
 "complete": true,
 "listings": 432,
 "rents": 0
+},
+{
+"file": "2026-12-26T1201Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 1
 }
 ],
 "processed": [
@@ -82,9 +89,10 @@
 "2026-12-25T1200Z-daily.json",
 "2026-12-25T1202Z-daily.json",
 "2026-12-26T1151Z-sweep.json",
-"2026-12-26T1152Z-sweep.json"
+"2026-12-26T1152Z-sweep.json",
+"2026-12-26T1201Z-daily.json"
 ],
-"updated_at": "2026-12-26T11:56:38+00:00",
+"updated_at": "2026-12-26T12:01:53+00:00",
 "county_data": "2026-12-22",
 "last_sweep": "2026-12-26",
 "words_backfill": "2026-12-22"
@@ -20800,7 +20808,7 @@
 "motivation_reasons": [
 "Down 25% from $185,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 11 days ago)",
-"Listing says: as-is, investor special, tlc"
+"Listing says: investor special, as-is, tlc"
 ]
 },
 "40416725": {
@@ -35809,7 +35817,7 @@
 "motivation_reasons": [
 "Down 8% from $120,000 in 1 cut",
 "71 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "40409386": {
@@ -67724,7 +67732,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ]
 },
 "40418207": {
@@ -82931,7 +82939,7 @@
 "motivation_reasons": [
 "Down 6% from $160,000 in 1 cut",
 "79 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2019 for $7,800 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -86270,7 +86278,7 @@
 },
 "motivation_reasons": [
 "147 days on the market",
-"Listing says: as-is, bring all offers, tlc"
+"Listing says: bring all offers, as-is, tlc"
 ]
 },
 "40418592": {
@@ -89494,7 +89502,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "40449967": {
@@ -96133,12 +96141,12 @@
 "homestead": false,
 "area_name": "Arlington Heights",
 "sqft_used": 1933.0,
-"rent_zestimate": null,
+"rent_zestimate": 1306,
 "rent_comp": null,
 "hud_rent": 2420,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53206, 2BR $1,210 x 2 units (5 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2420,
+"rent_source": "Rent Zestimate",
+"rent_est": 1306,
 "county_arv": 182100.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -96238,15 +96246,11 @@
 "mao_flip_60k": -5196,
 "property_tax": 2215,
 "property_tax_note": "Milwaukee, $20.80 per $1,000 on $106,500 assessed",
-"brrrr_cash_left": 107830,
+"brrrr_cash_left": null,
 "brrrr_score": 0,
-"refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
-"refi_cash_flow": 435,
-"refi_dscr": 1.92,
-"refi_ok": true,
-"mao_brrrr_0k": 20912,
-"mao_brrrr_15k": 34905,
-"mao_brrrr_30k": 48897,
+"refi_ok": false,
+"refi_cash_flow": 52,
+"refi_terms": "no refi reaches $200/mo (best $52/mo at 60% 5yr interest-only)",
 "offer_price": 121500.0,
 "priority_score": 38,
 "dom_bonus": 3,
@@ -96259,7 +96263,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $182,100 (county sales (high confidence); $162,958 by size-adjusted price, $201,289 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $121,500 (90% of $135,000 list); rehab $87,000 (Medium, $45/sqft: no county condition rating; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,818 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $435/mo, $107,830 left (BRRRR score 0). MAO flip $22,789 / $8,797 / $-5,196; MAO BRRRR $20,912 / $34,905 / $48,897. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), 90+ days on market +3. Rent used $2,420/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $182,100 (county sales (high confidence); $162,958 by size-adjusted price, $201,289 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.6 mi away); high confidence). Offer $121,500 (90% of $135,000 list); rehab $87,000 (Medium, $45/sqft: no county condition rating; built 1922) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-75,818 (flip score 0); BRRRR: no refi reaches $200/mo (best $52/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,789 / $8,797 / $-5,196; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby), 90+ days on market +3. Rent used $1,306/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
