@@ -1,17 +1,17 @@
 # Acceptance model (first version) — 2026-12-26
 
-2,509 City of Milwaukee house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
+2,510 City of Milwaukee house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
 
 ## All sales
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
-| all sales | 2509 | 100% | 95%–102% | 3% | 5% | 10% | 24% |
+| all sales | 2510 | 100% | 95%–102% | 3% | 5% | 10% | 24% |
 
 ## By asking price
 | Group | Sales | Typical sale ÷ asking | Middle half | Sold ≤80% | ≤85% | ≤90% | ≤95% |
 |---|---|---|---|---|---|---|---|
 | under $50k | 32 | 100% | 86%–109% | 16% | 22% | 38% | 47% |
-| $50-100k | 149 | 94% | 89%–100% | 11% | 18% | 29% | 54% |
+| $50-100k | 150 | 94% | 89%–100% | 11% | 18% | 29% | 53% |
 | $100-200k | 754 | 97% | 92%–100% | 4% | 8% | 19% | 37% |
 | $200-350k | 1134 | 100% | 97%–104% | 1% | 2% | 3% | 13% |
 | $350k+ | 440 | 99% | 96%–101% | 2% | 3% | 6% | 18% |
@@ -22,7 +22,7 @@
 | under $50k / under 30 days | 16 | 100% | 86%–115% | 19% | 25% | 38% | 44% |
 | under $50k / 30-90 days | 10 | 97% | 84%–108% | 10% | 20% | 40% | 50% |
 | $50-100k / under 30 days | 93 | 95% | 89%–101% | 10% | 17% | 27% | 54% |
-| $50-100k / 30-90 days | 36 | 94% | 88%–100% | 11% | 17% | 28% | 53% |
+| $50-100k / 30-90 days | 37 | 94% | 88%–100% | 11% | 16% | 27% | 51% |
 | $50-100k / 90-180 days | 16 | 93% | 84%–109% | 12% | 25% | 44% | 56% |
 | $100-200k / under 30 days | 384 | 99% | 93%–103% | 4% | 7% | 15% | 30% |
 | $100-200k / 30-90 days | 250 | 97% | 91%–100% | 4% | 7% | 20% | 37% |
@@ -55,7 +55,7 @@
 | $100-200k / 90-180 days / no cuts | 29 | 94% | 85%–99% | 3% | 24% | 31% | 59% |
 | $100-200k / 30-90 days / 2+ cuts | 41 | 97% | 90%–100% | 5% | 12% | 27% | 44% |
 
-## On-Market listings where sellers have taken the deepest discounts (434 active listings scored)
+## On-Market listings where sellers have taken the deepest discounts (416 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
 | 3956 N 41st STREET, 53216 | $130,000 | 329 | 7 | 90% | $110,760–$120,640 | $100-200k / 180+ days (28) |
@@ -72,4 +72,4 @@
 | 3202 N 11th STREET, 53206 | $139,900 | 189 | 3 | 90% | $119,195–$129,827 | $100-200k / 180+ days (28) |
 | 3336 N 26th STREET, 53206 | $119,900 | 189 | 3 | 90% | $102,155–$111,267 | $100-200k / 180+ days (28) |
 | 3525 W Center STREET #3531, 53210 | $119,900 | 189 | 4 | 90% | $102,155–$111,267 | $100-200k / 180+ days (28) |
-| 1908 S 28th St, 53215 | $175,000 | 183 | None | 90% | $149,100–$162,400 | $100-200k / 180+ days (28) |
+| 1908 S 28th St, 53215 | $175,000 | 184 | None | 90% | $149,100–$162,400 | $100-200k / 180+ days (28) |
