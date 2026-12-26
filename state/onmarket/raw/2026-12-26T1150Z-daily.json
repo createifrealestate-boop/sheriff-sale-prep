@@ -1,0 +1,1288 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-26T11:50:52+00:00",
+"since": "2026-12-26T11:50:08Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-26T11:50:14.421+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 0,
+"max": 100000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:15.920+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 100001,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"kw": null,
+"price": {
+"min": 0,
+"max": 250000
+},
+"dom": {
+"max": 7
+},
+"total": 42,
+"shown": 42,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"recentlySold"
+]
+},
+{
+"at": "2026-12-26T11:50:22.830+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:24.480+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:25.982+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:27.631+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:29.280+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:30.782+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:32.431+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:33.930+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:35.581+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:37.230+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:38.881+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:40.380+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:42.031+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:43.680+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:45.180+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-26T11:50:46.831+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "11254655",
+"line1": "301 Magazine St",
+"city": "Carnegie",
+"zip": "15106",
+"lat": 40.398922,
+"lng": -80.09071,
+"beds": 2,
+"baths": 2,
+"sqft": 1136,
+"lot_sqft": 2722,
+"home_type": "singleFamily",
+"price": 169900,
+"url": "https://www.zillow.com/homedetails/301-Magazine-St-Carnegie-PA-15106/11254655_zpid",
+"seen_at": "2026-12-26T11:50:15.920+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": []
+},
+{
+"zpid": "11352411",
+"line1": "5164 Glenhurst Rd",
+"city": "Pittsburgh",
+"zip": "15207",
+"lat": 40.37332,
+"lng": -79.91766,
+"beds": 3,
+"baths": 2,
+"sqft": 1202,
+"lot_sqft": 8059,
+"home_type": "singleFamily",
+"price": 190000,
+"url": "https://www.zillow.com/homedetails/5164-Glenhurst-Rd-Pittsburgh-PA-15207/11352411_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "164690951",
+"line1": "3202 Spring Garden Rd",
+"city": "Pittsburgh",
+"zip": "15212",
+"lat": 40.47704,
+"lng": -79.99363,
+"beds": 2,
+"baths": 2,
+"sqft": 980,
+"lot_sqft": 8433,
+"home_type": "singleFamily",
+"price": 175000,
+"url": "https://www.zillow.com/homedetails/3202-Spring-Garden-Rd-Pittsburgh-PA-15212/164690951_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11301453",
+"line1": "925 Roup Ave",
+"city": "Brackenridge",
+"zip": "15014",
+"lat": 40.610172,
+"lng": -79.744354,
+"beds": 4,
+"baths": 1,
+"sqft": 1597,
+"lot_sqft": 4251,
+"home_type": "singleFamily",
+"price": 145000,
+"url": "https://www.zillow.com/homedetails/925-Roup-Ave-Brackenridge-PA-15014/11301453_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11305963",
+"line1": "121 Odette St",
+"city": "Pittsburgh",
+"zip": "15227",
+"lat": 40.38149,
+"lng": -79.99264,
+"beds": 3,
+"baths": 1,
+"sqft": 1061,
+"lot_sqft": 3001,
+"home_type": "singleFamily",
+"price": 219900,
+"url": "https://www.zillow.com/homedetails/121-Odette-St-Pittsburgh-PA-15227/11305963_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11327478",
+"line1": "94 York Dr",
+"city": "Pittsburgh",
+"zip": "15214",
+"lat": 40.497078,
+"lng": -80.0326,
+"beds": 3,
+"baths": 2,
+"sqft": 1172,
+"lot_sqft": 19528,
+"home_type": "singleFamily",
+"price": 235800,
+"url": "https://www.zillow.com/homedetails/94-York-Dr-Pittsburgh-PA-15214/11327478_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11417676",
+"line1": "2332 Meadow Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"lat": 40.44861,
+"lng": -79.855576,
+"beds": 3,
+"baths": 2,
+"sqft": 1632,
+"lot_sqft": 9191,
+"home_type": "singleFamily",
+"price": 115000,
+"url": "https://www.zillow.com/homedetails/2332-Meadow-Dr-Pittsburgh-PA-15235/11417676_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11418810",
+"line1": "225 Woodside Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"lat": 40.4353,
+"lng": -79.858376,
+"beds": 3,
+"baths": 1,
+"sqft": null,
+"lot_sqft": 18949,
+"home_type": "singleFamily",
+"price": 178747,
+"url": "https://www.zillow.com/homedetails/225-Woodside-Rd-Pittsburgh-PA-15221/11418810_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11476974",
+"line1": "236 Havenwood Dr",
+"city": "Coraopolis",
+"zip": "15108",
+"lat": 40.48171,
+"lng": -80.16966,
+"beds": 3,
+"baths": 2,
+"sqft": null,
+"lot_sqft": 15782,
+"home_type": "singleFamily",
+"price": 238000,
+"url": "https://www.zillow.com/homedetails/236-Havenwood-Dr-Coraopolis-PA-15108/11476974_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11548671",
+"line1": "241 Patterson Rd",
+"city": "Bethel Park",
+"zip": "15102",
+"lat": 40.32355,
+"lng": -80.05882,
+"beds": 2,
+"baths": 2,
+"sqft": 856,
+"lot_sqft": 10341,
+"home_type": "singleFamily",
+"price": 215000,
+"url": "https://www.zillow.com/homedetails/241-Patterson-Rd-Bethel-Park-PA-15102/11548671_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11567587",
+"line1": "1544 Loretta Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"lat": 40.49293,
+"lng": -79.79817,
+"beds": 2,
+"baths": 1,
+"sqft": 1026,
+"lot_sqft": 5885,
+"home_type": "singleFamily",
+"price": 168900,
+"url": "https://www.zillow.com/homedetails/1544-Loretta-Dr-Pittsburgh-PA-15235/11567587_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11569393",
+"line1": "829 Cottonwood Dr",
+"city": "Monroeville",
+"zip": "15146",
+"lat": 40.450478,
+"lng": -79.79186,
+"beds": 3,
+"baths": 2,
+"sqft": null,
+"lot_sqft": 16553,
+"home_type": "singleFamily",
+"price": 219900,
+"url": "https://www.zillow.com/homedetails/829-Cottonwood-Dr-Monroeville-PA-15146/11569393_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11641938",
+"line1": "102 Main St",
+"city": "Ambridge",
+"zip": "15003",
+"lat": 40.580635,
+"lng": -80.216194,
+"beds": 5,
+"baths": 2,
+"sqft": 2160,
+"lot_sqft": 5040,
+"home_type": "singleFamily",
+"price": 145000,
+"url": "https://www.zillow.com/homedetails/102-Main-St-Ambridge-PA-15003/11641938_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11348620",
+"line1": "304 Division St",
+"city": "West Mifflin",
+"zip": "15122",
+"lat": 40.392754,
+"lng": -79.88322,
+"beds": 2,
+"baths": 2,
+"sqft": 663,
+"lot_sqft": 6512,
+"home_type": "singleFamily",
+"price": 42500,
+"url": "https://www.zillow.com/homedetails/304-Division-St-West-Mifflin-PA-15122/11348620_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11408337",
+"line1": "141 Mount Vernon Ave",
+"city": "Pittsburgh",
+"zip": "15229",
+"lat": 40.517918,
+"lng": -80.02564,
+"beds": 2,
+"baths": 2,
+"sqft": 1127,
+"lot_sqft": 3537,
+"home_type": "singleFamily",
+"price": 67000,
+"url": "https://www.zillow.com/homedetails/141-Mount-Vernon-Ave-Pittsburgh-PA-15229/11408337_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11419966",
+"line1": "8 Edith Pl",
+"city": "Pittsburgh",
+"zip": "15213",
+"lat": 40.433144,
+"lng": -79.95439,
+"beds": 2,
+"baths": 1,
+"sqft": 1102,
+"lot_sqft": 871,
+"home_type": "singleFamily",
+"price": 145000,
+"url": "https://www.zillow.com/homedetails/8-Edith-Pl-Pittsburgh-PA-15213/11419966_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11478177",
+"line1": "724 6th Ave",
+"city": "Coraopolis",
+"zip": "15108",
+"lat": 40.518867,
+"lng": -80.17149,
+"beds": 3,
+"baths": 3,
+"sqft": 2050,
+"lot_sqft": 5624,
+"home_type": "singleFamily",
+"price": 240000,
+"url": "https://www.zillow.com/homedetails/724-6th-Ave-Coraopolis-PA-15108/11478177_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11493263",
+"line1": "123 Key Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"lat": 40.46016,
+"lng": -79.81641,
+"beds": 3,
+"baths": 2,
+"sqft": 948,
+"lot_sqft": 6573,
+"home_type": "singleFamily",
+"price": 148900,
+"url": "https://www.zillow.com/homedetails/123-Key-Dr-Pittsburgh-PA-15235/11493263_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11518221",
+"line1": "115 Fern Hollow Rd",
+"city": "Coraopolis",
+"zip": "15108",
+"lat": 40.52157,
+"lng": -80.19339,
+"beds": 3,
+"baths": 2,
+"sqft": 1176,
+"lot_sqft": 10759,
+"home_type": "singleFamily",
+"price": 235000,
+"url": "https://www.zillow.com/homedetails/115-Fern-Hollow-Rd-Coraopolis-PA-15108/11518221_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11536246",
+"line1": "865 Hamilton Ave",
+"city": "Monroeville",
+"zip": "15146",
+"lat": 40.408443,
+"lng": -79.799995,
+"beds": 3,
+"baths": 2,
+"sqft": 1523,
+"lot_sqft": 13795,
+"home_type": "singleFamily",
+"price": 247900,
+"url": "https://www.zillow.com/homedetails/865-Hamilton-Ave-Monroeville-PA-15146/11536246_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11573252",
+"line1": "158 Maryellen Dr",
+"city": "North Versailles",
+"zip": "15137",
+"lat": 40.364346,
+"lng": -79.798,
+"beds": 3,
+"baths": 2,
+"sqft": 1352,
+"lot_sqft": 9217,
+"home_type": "singleFamily",
+"price": 175000,
+"url": "https://www.zillow.com/homedetails/158-Maryellen-Dr-North-Versailles-PA-15137/11573252_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11583601",
+"line1": "28 Cannon St",
+"city": "Pittsburgh",
+"zip": "15205",
+"lat": 40.4276,
+"lng": -80.06775,
+"beds": 3,
+"baths": 2,
+"sqft": 1274,
+"lot_sqft": 2701,
+"home_type": "singleFamily",
+"price": 179000,
+"url": "https://www.zillow.com/homedetails/28-Cannon-St-Pittsburgh-PA-15205/11583601_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11638889",
+"line1": "1140 Clifton Rd",
+"city": "Bethel Park",
+"zip": "15102",
+"lat": 40.295895,
+"lng": -80.040245,
+"beds": 3,
+"baths": 2,
+"sqft": 1118,
+"lot_sqft": 23827,
+"home_type": "singleFamily",
+"price": 250000,
+"url": "https://www.zillow.com/homedetails/1140-Clifton-Rd-Bethel-Park-PA-15102/11638889_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "465767006",
+"line1": "2542 Mohawk St",
+"city": "McKeesport",
+"zip": "15131",
+"lat": 40.320087,
+"lng": -79.79188,
+"beds": 2,
+"baths": 2,
+"sqft": 1210,
+"lot_sqft": 8995,
+"home_type": "singleFamily",
+"price": 75000,
+"url": "https://www.zillow.com/homedetails/2542-Mohawk-St-McKeesport-PA-15131/465767006_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11304822",
+"line1": "3105 Kestner Ave",
+"city": "Pittsburgh",
+"zip": "15227",
+"lat": 40.378258,
+"lng": -79.979965,
+"beds": 3,
+"baths": 2,
+"sqft": 1056,
+"lot_sqft": 5667,
+"home_type": "singleFamily",
+"price": 199900,
+"url": "https://www.zillow.com/homedetails/3105-Kestner-Ave-Pittsburgh-PA-15227/11304822_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11307873",
+"line1": "1721 Marcus Way",
+"city": "Pittsburgh",
+"zip": "15210",
+"lat": 40.42003,
+"lng": -79.981514,
+"beds": 2,
+"baths": 2,
+"sqft": null,
+"lot_sqft": 15067,
+"home_type": "singleFamily",
+"price": 38500,
+"url": "https://www.zillow.com/homedetails/1721-Marcus-Way-Pittsburgh-PA-15210/11307873_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11355689",
+"line1": "1135 Jerome St",
+"city": "Pittsburgh",
+"zip": "15220",
+"lat": 40.432114,
+"lng": -80.0465,
+"beds": 3,
+"baths": 2,
+"sqft": 1469,
+"lot_sqft": 6913,
+"home_type": "singleFamily",
+"price": 250000,
+"url": "https://www.zillow.com/homedetails/1135-Jerome-St-Pittsburgh-PA-15220/11355689_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11369430",
+"line1": "316 Glaser Ave",
+"city": "Pittsburgh",
+"zip": "15202",
+"lat": 40.503487,
+"lng": -80.06024,
+"beds": 2,
+"baths": 2,
+"sqft": 972,
+"lot_sqft": 7139,
+"home_type": "singleFamily",
+"price": 220000,
+"url": "https://www.zillow.com/homedetails/316-Glaser-Ave-Pittsburgh-PA-15202/11369430_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11370843",
+"line1": "1004 Walnut St",
+"city": "Tarentum",
+"zip": "15084",
+"lat": 40.65748,
+"lng": -79.82808,
+"beds": 2,
+"baths": 1,
+"sqft": 756,
+"lot_sqft": 6103,
+"home_type": "singleFamily",
+"price": 115001,
+"url": "https://www.zillow.com/homedetails/1004-Walnut-St-Tarentum-PA-15084/11370843_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11385948",
+"line1": "401 Division St",
+"city": "West Mifflin",
+"zip": "15122",
+"lat": 40.393806,
+"lng": -79.882225,
+"beds": 3,
+"baths": 1,
+"sqft": 1425,
+"lot_sqft": 13721,
+"home_type": "singleFamily",
+"price": 155000,
+"url": "https://www.zillow.com/homedetails/401-Division-St-West-Mifflin-PA-15122/11385948_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11389976",
+"line1": "2514 Alberta Cir",
+"city": "West Mifflin",
+"zip": "15122",
+"lat": 40.35881,
+"lng": -79.873116,
+"beds": 3,
+"baths": 2,
+"sqft": null,
+"lot_sqft": 9108,
+"home_type": "singleFamily",
+"price": 175000,
+"url": "https://www.zillow.com/homedetails/2514-Alberta-Cir-West-Mifflin-PA-15122/11389976_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11390972",
+"line1": "1657 Dunluce Dr",
+"city": "Pittsburgh",
+"zip": "15227",
+"lat": 40.362602,
+"lng": -79.95789,
+"beds": 3,
+"baths": 1,
+"sqft": 875,
+"lot_sqft": 7148,
+"home_type": "singleFamily",
+"price": 169900,
+"url": "https://www.zillow.com/homedetails/1657-Dunluce-Dr-Pittsburgh-PA-15227/11390972_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11426562",
+"line1": "707 Clearview Dr",
+"city": "Dravosburg",
+"zip": "15034",
+"lat": 40.35484,
+"lng": -79.893005,
+"beds": 2,
+"baths": 2,
+"sqft": 1156,
+"lot_sqft": 7492,
+"home_type": "singleFamily",
+"price": 150000,
+"url": "https://www.zillow.com/homedetails/707-Clearview-Dr-Dravosburg-PA-15034/11426562_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11427868",
+"line1": "385 Bost Dr",
+"city": "West Mifflin",
+"zip": "15122",
+"lat": 40.346146,
+"lng": -79.927185,
+"beds": 3,
+"baths": 2,
+"sqft": 900,
+"lot_sqft": 6250,
+"home_type": "singleFamily",
+"price": 138750,
+"url": "https://www.zillow.com/homedetails/385-Bost-Dr-West-Mifflin-PA-15122/11427868_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11469533",
+"line1": "428 Lucy Dr",
+"city": "Pittsburgh",
+"zip": "15236",
+"lat": 40.341873,
+"lng": -79.99921,
+"beds": 3,
+"baths": 2,
+"sqft": 1247,
+"lot_sqft": 7510,
+"home_type": "singleFamily",
+"price": 225000,
+"url": "https://www.zillow.com/homedetails/428-Lucy-Dr-Pittsburgh-PA-15236/11469533_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11484042",
+"line1": "993 Homer Ave",
+"city": "Pittsburgh",
+"zip": "15237",
+"lat": 40.535828,
+"lng": -80.032265,
+"beds": 3,
+"baths": 2,
+"sqft": 1162,
+"lot_sqft": 7810,
+"home_type": "singleFamily",
+"price": 225000,
+"url": "https://www.zillow.com/homedetails/993-Homer-Ave-Pittsburgh-PA-15237/11484042_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11491376",
+"line1": "429 Earlwood Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"lat": 40.479504,
+"lng": -79.833,
+"beds": 3,
+"baths": 1,
+"sqft": 1242,
+"lot_sqft": 16988,
+"home_type": "singleFamily",
+"price": 170000,
+"url": "https://www.zillow.com/homedetails/429-Earlwood-Rd-Pittsburgh-PA-15235/11491376_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11496936",
+"line1": "223 Kline Ave",
+"city": "North Versailles",
+"zip": "15137",
+"lat": 40.39691,
+"lng": -79.81915,
+"beds": 3,
+"baths": 1,
+"sqft": 1188,
+"lot_sqft": 3106,
+"home_type": "singleFamily",
+"price": 53500,
+"url": "https://www.zillow.com/homedetails/223-Kline-Ave-North-Versailles-PA-15137/11496936_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11567937",
+"line1": "6729 Leechburg Rd",
+"city": "Verona",
+"zip": "15147",
+"lat": 40.490234,
+"lng": -79.79457,
+"beds": 3,
+"baths": 1,
+"sqft": 1604,
+"lot_sqft": 17624,
+"home_type": "singleFamily",
+"price": 68000,
+"url": "https://www.zillow.com/homedetails/6729-Leechburg-Rd-Verona-PA-15147/11567937_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "11613405",
+"line1": "152 Home St",
+"city": "Pittsburgh",
+"zip": "15201",
+"lat": 40.47455,
+"lng": -79.96009,
+"beds": 2,
+"baths": 2,
+"sqft": 1200,
+"lot_sqft": 910,
+"home_type": "singleFamily",
+"price": 194150,
+"url": "https://www.zillow.com/homedetails/152-Home-St-Pittsburgh-PA-15201/11613405_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "87993492",
+"line1": "7300 Hutchinson Rd",
+"city": "Elizabeth",
+"zip": "15037",
+"lat": 40.241215,
+"lng": -79.87109,
+"beds": 3,
+"baths": 3,
+"sqft": null,
+"lot_sqft": 70132,
+"home_type": "singleFamily",
+"price": 175000,
+"url": "https://www.zillow.com/homedetails/7300-Hutchinson-Rd-Elizabeth-PA-15037/87993492_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "333136407",
+"line1": "97 Wyoming St",
+"city": "Pittsburgh",
+"zip": "15211",
+"lat": 40.42741,
+"lng": -80.00615,
+"beds": 3,
+"baths": 2,
+"sqft": 1600,
+"lot_sqft": 1612,
+"home_type": "singleFamily",
+"price": 230000,
+"url": "https://www.zillow.com/homedetails/97-Wyoming-St-Pittsburgh-PA-15211/333136407_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "465662722",
+"line1": "3207 Shady Ave",
+"city": "Pittsburgh",
+"zip": "15217",
+"lat": 40.4198,
+"lng": -79.92359,
+"beds": 4,
+"baths": 2,
+"sqft": 1713,
+"lot_sqft": 3851,
+"home_type": "singleFamily",
+"price": 227500,
+"url": "https://www.zillow.com/homedetails/3207-Shady-Ave-Pittsburgh-PA-15217/465662722_zpid",
+"seen_at": "2026-12-26T11:50:17.120+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+}
+],
+"rents": {}
+}
