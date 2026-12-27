@@ -1,4 +1,4 @@
-# Acceptance model (first version) — 2026-12-26
+# Acceptance model (first version) — 2026-12-27
 
 1,449 St. Joseph County house sales with full MLS history (Coldwell Banker sweep). "Asking" is the last list price before the deal. "Sold ≤90%" = share of these sales that closed at 90% of asking or less: a rough guide to how often a 90% offer is in range. Mostly regular buyers with loans; lower offers the seller turned down are not visible.
 
@@ -53,21 +53,21 @@
 | $100-200k / under 30 days / 1 cut | 25 | 99% | 94%–100% | 8% | 8% | 16% | 36% |
 | $350k+ / 30-90 days / 1 cut | 34 | 97% | 95%–99% | 0% | 0% | 9% | 24% |
 
-## On-Market listings where sellers have taken the deepest discounts (63 active listings scored)
+## On-Market listings where sellers have taken the deepest discounts (65 active listings scored)
 | Listing | Asking | Days listed | Cuts | Typical sale | Typical range | Based on |
 |---|---|---|---|---|---|---|
-| 51583 Kenilworth Rd, 46637 | $65,000 | 33 | 1 | 94% | $56,940–$65,000 | $50-100k (69) |
-| 55452 Mayflower Rd, 46628 | $89,995 | 124 | None | 94% | $78,836–$89,995 | $50-100k (69) |
-| 522 S 26th St, 46615 | $99,900 | 34 | None | 94% | $87,512–$99,900 | $50-100k (69) |
-| 822 E Bowman St, 46613 | $79,900 | 75 | 2 | 94% | $69,992–$79,900 | $50-100k (69) |
-| 816 Allen St, 46616 | $50,000 | 154 | None | 94% | $43,800–$50,000 | $50-100k (69) |
-| 52758 Lynnwood Ave, 46628 | $79,500 | 34 | None | 94% | $69,642–$79,500 | $50-100k (69) |
-| 3617 W Washington St, 46619 | $75,000 | 45 | 0 | 94% | $65,700–$75,000 | $50-100k (69) |
-| 1109 Diamond Ave, 46628 | $84,900 | 51 | 0 | 94% | $74,372–$84,900 | $50-100k (69) |
-| 1910 Johnson St, 46628 | $64,900 | 184 | None | 94% | $56,852–$64,900 | $50-100k (69) |
-| 819 Pulaski St, 46619 | $85,000 | 162 | 0 | 94% | $74,460–$85,000 | $50-100k (69) |
-| 1861 N Olive St, 46628 | $75,000 | 34 | None | 94% | $65,700–$75,000 | $50-100k (69) |
-| 753 Cleveland Ave, 46628 | $76,500 | 211 | 1 | 94% | $67,014–$76,500 | $50-100k (69) |
-| 26408 Tyris Ave, 46619 | $84,900 | 154 | None | 94% | $74,372–$84,900 | $50-100k (69) |
-| 1534 Dunham St, 46619 | $95,000 | 33 | 0 | 94% | $83,220–$95,000 | $50-100k (69) |
-| 510 S Ironwood Dr, 46615 | $89,500 | 136 | 0 | 94% | $78,402–$89,500 | $50-100k (69) |
+| 51583 Kenilworth Rd, 46637 | $65,000 | 34 | 1 | 94% | $56,940–$65,000 | $50-100k (69) |
+| 55452 Mayflower Rd, 46628 | $89,995 | 125 | None | 94% | $78,836–$89,995 | $50-100k (69) |
+| 522 S 26th St, 46615 | $99,900 | 35 | None | 94% | $87,512–$99,900 | $50-100k (69) |
+| 822 E Bowman St, 46613 | $79,900 | 76 | 2 | 94% | $69,992–$79,900 | $50-100k (69) |
+| 816 Allen St, 46616 | $50,000 | 155 | None | 94% | $43,800–$50,000 | $50-100k (69) |
+| 52758 Lynnwood Ave, 46628 | $79,500 | 35 | None | 94% | $69,642–$79,500 | $50-100k (69) |
+| 3617 W Washington St, 46619 | $75,000 | 46 | 0 | 94% | $65,700–$75,000 | $50-100k (69) |
+| 1109 Diamond Ave, 46628 | $84,900 | 52 | 0 | 94% | $74,372–$84,900 | $50-100k (69) |
+| 1910 Johnson St, 46628 | $64,900 | 185 | None | 94% | $56,852–$64,900 | $50-100k (69) |
+| 819 Pulaski St, 46619 | $85,000 | 163 | 0 | 94% | $74,460–$85,000 | $50-100k (69) |
+| 1861 N Olive St, 46628 | $75,000 | 35 | None | 94% | $65,700–$75,000 | $50-100k (69) |
+| 753 Cleveland Ave, 46628 | $76,500 | 212 | 1 | 94% | $67,014–$76,500 | $50-100k (69) |
+| 26408 Tyris Ave, 46619 | $84,900 | 155 | None | 94% | $74,372–$84,900 | $50-100k (69) |
+| 1534 Dunham St, 46619 | $95,000 | 34 | 0 | 94% | $83,220–$95,000 | $50-100k (69) |
+| 510 S Ironwood Dr, 46615 | $89,500 | 137 | 0 | 94% | $78,402–$89,500 | $50-100k (69) |
