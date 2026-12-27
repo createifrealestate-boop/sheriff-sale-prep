@@ -19,6 +19,17 @@
     "HOA/condo": 0.55,
     "other": 0.46
   },
+  "good_deal_pattern": {
+    "_note": "Sheriff page filter 'Good-deal pattern' (user, 2026-12-27; scripts/county.py good_fit). From the look-back at resold sheriff houses Jan 2025 to Dec 2026: 16 of 36 that fit made $30k+ at our cost rules, against 7 of 85 others. All must hold, from county records: one parcel, one unit, and the values here. near = ordinary single-unit sales within near_miles in the last near_months: at least near_min_sales, median price per sqft at or above near_ppsf. A filter only: no effect on the score or the max bid.",
+    "min_sqft": 900,
+    "max_sqft": 1500,
+    "min_year": 1925,
+    "conditions": ["AVERAGE", "GOOD", "VERY GOOD", "EXCELLENT"],
+    "near_miles": 0.5,
+    "near_months": 24,
+    "near_min_sales": 5,
+    "near_ppsf": 105
+  },
   "penalties": {
     "hoa_condo_judgment": 12,
     "federal_tax_lien": 8,

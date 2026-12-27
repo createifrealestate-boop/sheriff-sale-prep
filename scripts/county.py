@@ -497,6 +497,21 @@ class County:
 
 
 # ---------------------------------------------------------------- sheriff
+def good_fit(C, pid, when=None, cfg=None):
+    """Does a house fit the pattern of the past good sheriff deals? reference/scoring_config.json good_deal_pattern.
+    (fits, median $/sqft of ordinary sales nearby); (None, None) when the county doesn't know the house."""
+    G = cfg or json.load(open(ROOT / "reference" / "scoring_config.json"))["good_deal_pattern"]
+    p = C.P.get(pid)
+    if not p:
+        return None, None
+    near = [c["ppsf"] for c, d in C._pool(p, pid, when or dt.date.today(), max(1.0, G["near_miles"]), G["near_months"])
+            if d is not None and d <= G["near_miles"] and c["units"] == 1]
+    med = st.median(near) if len(near) >= G["near_min_sales"] else None
+    fits = (p["units"] == 1 and G["min_sqft"] <= (p["sqft"] or 0) <= G["max_sqft"] and (p["yr"] or 0) >= G["min_year"]
+            and p["cond"] in G["conditions"] and med is not None and med >= G["near_ppsf"])
+    return bool(fits), round(med) if med is not None else None
+
+
 def sheriff(payload_path):
     """County ARV on every Sheriff Sale property (first parcel), plus the county's size, beds and year. scripts/score.py turns it
     into the ARV used. Takes the CRM payload or a plain list of classified cases."""
@@ -505,9 +520,10 @@ def sheriff(payload_path):
     props = payload["properties"] if isinstance(payload, dict) else [c for c in payload if c.get("bucket") != "excluded"]
     n = 0
     for p in props:
-        for k in [k for k in p if k.startswith("county_arv")]:
+        for k in [k for k in p if k.startswith("county_arv") or k in ("good_fit", "near_ppsf")]:
             del p[k]
-        pid = (p.get("portal_parcel") or "").split(";")[0].strip().replace("-", "")
+        parcels = [x.strip() for x in (p.get("portal_parcel") or "").split(";") if x.strip()]
+        pid = parcels[0].replace("-", "") if parcels else ""
         if not pid:
             continue
         r = C.arv(pid)
@@ -515,11 +531,15 @@ def sheriff(payload_path):
         p.update({k: v for k, v in r.items()})
         h = C.P.get(pid) or {}
         p.update({k: v for k, v in (("county_sqft", h.get("sqft")), ("county_beds", h.get("beds")), ("county_year", h.get("yr"))) if v})
+        fits, near = good_fit(C, pid)
+        if fits is not None:
+            p["good_fit"], p["near_ppsf"] = bool(fits and len(parcels) == 1), near
         n += bool(r.get("county_arv"))
     json.dump(payload, open(payload_path, "w"), indent=1, default=str)
     if isinstance(payload, dict):
         json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
-    print(f"county ARV on {n} of {len(props)} sheriff properties (county data as of {C.built})")
+    print(f"county ARV on {n} of {len(props)} sheriff properties, {sum(bool(p.get('good_fit')) for p in props)} fit the good-deal pattern "
+          f"(county data as of {C.built})")
 
 
 if __name__ == "__main__":
