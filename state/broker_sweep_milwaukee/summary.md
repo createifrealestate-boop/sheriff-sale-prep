@@ -1,7 +1,7 @@
-# Broker sweep, City of Milwaukee (Coldwell Banker) — 2026-12-26
+# Broker sweep, City of Milwaukee (Coldwell Banker) — 2026-12-27
 
-- Listings tracked: 3,898; active now 1,234 (pending/contingent 212, with price cuts 504 of 1,234 read)
-- Back on market after pending (seen so far): 3; went off market unsold: 29
+- Listings tracked: 3,906; active now 1,237 (pending/contingent 214, with price cuts 506 of 1,237 read)
+- Back on market after pending (seen so far): 3; went off market unsold: 34
 - Sold tracked: 2,635; with full MLS history: 2,521
 
 "Asking" is the last list price before the sale.

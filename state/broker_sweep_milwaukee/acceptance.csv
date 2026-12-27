@@ -1,5 +1,5 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
-74256473,"2080 N Commerce St, Milwaukee 53212",53212,SingleFamilyResidence,2,Sold,2026-10-14,219900.0,199900.0,2,0.091,,False,73,,190000,0.9505,0.864
+74256473,"2080 N Commerce St, Milwaukee 53212",53212,SingleFamilyResidence,2,Sold,2026-10-14,219900.0,199900.0,2,0.091,,False,74,,190000,0.9505,0.864
 74272939,"4447 N Hopkins St, Milwaukee 53209",53209,SingleFamilyResidence,5,Sold,2026-10-14,150000.0,150000.0,0,0.0,2026-12-23,False,70,,150000,1.0,1.0
 74303007,"1618 E Newport Ave, Milwaukee 53211",53211,SingleFamilyResidence,3,Sold,2026-10-16,319900.0,319900.0,0,0.0,2026-12-23,False,68,,285000,0.8909,0.8909
 74588899,"1915 N Water St, Milwaukee 53202",53202,SingleFamilyResidence,2,Sold,2026-11-03,289000.0,269000.0,1,0.0692,2026-12-23,False,50,,240000,0.8922,0.8304
@@ -2588,6 +2588,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74163513,"3156 S California St, Milwaukee 53207",53207,SingleFamilyResidence,3,Sold,2026-10-08,365000.0,355000.0,1,0.0274,,False,71,2026-12-18,337500.0,0.9507,0.9247
 74182228,"7925 W Denver Ave, Milwaukee 53223",53223,SingleFamilyResidence,4,Sold,2026-10-09,249900.0,234900.0,1,0.06,,False,70,2026-12-18,225000.0,0.9579,0.9004
 74249273,"8525 N 107th St, Milwaukee 53224",53224,SingleFamilyResidence,2,Sold,2026-10-13,90000.0,90000.0,0,0.0,,False,66,2026-12-18,90000.0,1.0,1.0
+74309211,"6118 W Port Ave, Milwaukee 53223",53223,SingleFamilyResidence,2,Sold,2026-10-16,74900.0,67900.0,2,0.0935,,False,63,2026-12-18,71000.0,1.0457,0.9479
 74380943,"4039 W Cheyenne St, Milwaukee 53209",53209,SingleFamilyResidence,3,Sold,2026-10-21,240000.0,240000.0,0,0.0,,False,58,2026-12-18,230000.0,0.9583,0.9583
 74414069,"5930 N 67th St, Milwaukee 53218",53218,SingleFamilyResidence,3,Sold,2026-10-23,160000.0,160000.0,0,0.0,,False,56,2026-12-18,160000.0,1.0,1.0
 74417087,"3618 W Parnell Ave, Milwaukee 53221",53221,SingleFamilyResidence,3,Sold,2026-10-23,319900.0,319900.0,0,0.0,,False,56,2026-12-18,320000.0,1.0003,1.0003
@@ -2609,7 +2610,6 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 75007194,"4215 N 100th St, Milwaukee 53222",53222,SingleFamilyResidence,2,Sold,2026-12-05,99900.0,99900.0,0,0.0,,False,13,2026-12-18,92000.0,0.9209,0.9209
 75151568,"10948 W Hampton Ave, Milwaukee 53225",53225,SingleFamilyResidence,4,Sold,2026-12-18,315000.0,,0,,,False,0,2026-12-18,315000.0,,1.0
 75190416,"4426 W Melvina St, Milwaukee 53216",53216,SingleFamilyResidence,3,Sold,2026-12-18,285000.0,,0,,,False,0,2026-12-18,285000.0,,1.0
-74309211,"6118 W Port Ave, Milwaukee 53223",53223,SingleFamilyResidence,2,Sold,2026-10-16,74900.0,67900.0,2,0.0935,,False,63,2026-12-18,71000.0,1.0457,0.9479
 72371051,"8551 N Servite Dr #215, Milwaukee 53223",53223,SingleFamilyResidence,2,Sold,2026-07-07,70000.0,54900.0,1,0.2157,,False,167,2026-12-21,50500.0,0.9199,0.7214
 73803503,"4169 N 14th St, Milwaukee 53209",53209,SingleFamilyResidence,3,Sold,2026-09-18,199900.0,199900.0,0,0.0,,False,94,2026-12-21,195700.0,0.979,0.979
 74029493,"191 N Broadway, Milwaukee 53202",53202,SingleFamilyResidence,2,Sold,2026-10-01,484900.0,469900.0,1,0.0309,,False,81,2026-12-21,447000.0,0.9513,0.9218
