@@ -1,0 +1,52 @@
+name: Room labels (photo game)
+# Open-work item 19: room labels for sold houses below the photo saving band (scripts/room_labels.py), so the rating game can
+# load them. Runs after "Photo copies". Writes links and room names only: this repo is public, no photo goes into it.
+on:
+  workflow_run:
+    workflows: ["Photo copies (all cities)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "At most this many houses"
+        type: string
+        default: "100000"
+permissions:
+  contents: write
+concurrency:
+  group: room-labels
+  cancel-in-progress: false
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: room-model-1
+      - name: Install
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q open_clip_torch pillow
+      - name: Label
+        env:
+          MARKET: pittsburgh
+          LIMIT: ${{ inputs.limit || '100000' }}
+        run: python3 scripts/room_labels.py --limit "$LIMIT" --minutes 60
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/room_labels
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "Room labels: sold houses for the photo rating game"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
