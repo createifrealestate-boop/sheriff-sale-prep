@@ -439,6 +439,28 @@
    "value": 1909
   }
  },
+ "77026417": {
+  "baths": {
+   "date": "2026-12-26",
+   "source": "Coldwell Banker listing page",
+   "value": 1.0
+  },
+  "beds": {
+   "date": "2026-12-26",
+   "source": "Coldwell Banker listing page",
+   "value": 2
+  },
+  "neighborhood": {
+   "date": "2026-12-27",
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Westside"
+  },
+  "year_built": {
+   "date": "2026-12-26",
+   "source": "Coldwell Banker listing page",
+   "value": 1952
+  }
+ },
  "77027061": {
   "baths": {
    "date": "2026-12-23",
@@ -833,6 +855,18 @@
    "date": "2026-12-24",
    "source": "Zillow (connector search by year built)",
    "value": 1921
+  }
+ },
+ "94562344": {
+  "beds": {
+   "date": "2026-12-27",
+   "source": "Zillow listing",
+   "value": 1
+  },
+  "neighborhood": {
+   "date": "2026-12-27",
+   "source": "township or city: outside the neighborhood associations (Zillow location)",
+   "value": "South Bend"
   }
  },
  "94562425": {
