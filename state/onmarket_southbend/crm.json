@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-27T12:02:26+00:00",
+"updated_at": "2026-12-27T12:06:23+00:00",
 "last_sweep": "2026-12-26",
 "county_data": "2026-12-22",
 "active": 65,
 "gone": 2,
 "scored": 59,
-"new_today": 2
+"new_today": 0
 },
 "listings": [
 {
@@ -5322,7 +5322,7 @@
 },
 "motivation_reasons": [
 "137 days on the market",
-"Listing says: investor special, as-is"
+"Listing says: as-is, investor special"
 ],
 "address": "510 S Ironwood Dr",
 "market": "southbend",
@@ -16123,8 +16123,13 @@
 "last_seen": "2026-12-27",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-27",
+"broker_checked": "2026-12-27",
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
 "ideal_box": false,
 "neighborhood": "South Bend",
+"year_built": 1952,
 "sqft_used": 672,
 "hud_rent": 1120,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 46628, 1BR $1,120. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
@@ -16138,11 +16143,7 @@
 "address": "2025 N Elmer St",
 "market": "southbend",
 "list_price": 85000,
-"price_drop_total": 0,
-"broker_checked": "2026-12-27",
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker"
+"price_drop_total": 0
 },
 {
 "zpid": "77026417",
@@ -16173,6 +16174,46 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-27",
 "parid": "710810378007000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2630-w-dunham-station/pid_75199202/",
+"broker_checked": "2026-12-27",
+"broker_mls": "202650557",
+"broker_status": "Active",
+"broker_list_date": "2026-12-26",
+"broker_original_price": 110000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 19,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/275/202650557/84cF802872E8466/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/5B5A8b20387948C/full.webp",
+"https://m.cbhomes.com/p/275/202650557/De9E683f2092457/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/9E08C8F2a253451/full.webp",
+"https://m.cbhomes.com/p/275/202650557/708320D419554c5/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/bD7D2BD510c344F/full.webp",
+"https://m.cbhomes.com/p/275/202650557/FeE3f41912ED474/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/D81fFAFfd8c64a9/full.webp",
+"https://m.cbhomes.com/p/275/202650557/0138d09fff0a4fD/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/2786B141F7dC406/full.webp",
+"https://m.cbhomes.com/p/275/202650557/0d77Aad65d9b461/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/6adBD97B7163411/full.webp",
+"https://m.cbhomes.com/p/275/202650557/e44434c808ca4a7/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/d9C56C871a264cC/full.webp",
+"https://m.cbhomes.com/p/275/202650557/1A81c6fDf40f496/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/DAf50C7415094e1/full.webp",
+"https://m.cbhomes.com/p/275/202650557/741Be33816d5460/full.webp",
+"https://m1.cbhomes.com/p/275/202650557/8e00f3c4bc9B408/full.webp",
+"https://m.cbhomes.com/p/275/202650557/cf3a61ebb4604aA/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-26",
+"event": "Listed",
+"price": 110000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Affordable South Bend home with plenty of potential! This two-bedroom, one-bath ranch offers single-level living, a full basement providing ample storage space, and an attached 1.5-car garage. Additional features include central air, vinyl siding, and a roof that is only a few years old. Whether you're looking for an affordable place to call home or your next investment opportunity, this property offers a great chance to build equity and make it your own. Home is being sold as-is.",
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "Westside",
@@ -16184,10 +16225,11 @@
 "homestead": true,
 "area_name": "South Bend: Westside",
 "sqft_used": 725,
+"rent_zestimate": 1073,
 "hud_rent": 1190,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 46619, 2BR $1,190. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1190,
+"rent_source": "Rent Zestimate",
+"rent_est": 1073,
 "county_arv": 93800.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 4,
@@ -16317,15 +16359,15 @@
 "mao_flip_60k": -30819,
 "property_tax": 1680,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $71,600 assessed",
-"brrrr_cash_left": 95947,
+"brrrr_cash_left": 105829,
 "brrrr_score": 0,
-"refi_terms": "75% LTV, 5yr interest-only, 2 pts @ 6.6%",
-"refi_cash_flow": 208,
-"refi_dscr": 1.91,
+"refi_terms": "65% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 206,
+"refi_dscr": 1.97,
 "refi_ok": true,
-"mao_brrrr_0k": 9497,
-"mao_brrrr_15k": 23490,
-"mao_brrrr_30k": 37482,
+"mao_brrrr_0k": 279,
+"mao_brrrr_15k": 14272,
+"mao_brrrr_30k": 28264,
 "offer_price": 99000.0,
 "priority_score": 30,
 "dom_bonus": 0,
@@ -16338,7 +16380,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $86,300 (county sales x 92% (medium confidence); $99,235 by size-adjusted price, $88,291 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); medium confidence: under $100k, where it tends to read high). Offer $99,000 (90% of $110,000 list); rehab $32,600 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 117% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-79,166 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $208/mo, $95,947 left (BRRRR score 0). MAO flip $-2,834 / $-16,826 / $-30,819; MAO BRRRR $9,497 / $23,490 / $37,482. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (5 similar flips nearby). Rent used $1,190/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $86,300 (county sales x 92% (medium confidence); $99,235 by size-adjusted price, $88,291 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); medium confidence: under $100k, where it tends to read high). Offer $99,000 (90% of $110,000 list); rehab $32,600 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 117% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-79,166 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 5 pts @ 6.0%, $206/mo, $105,829 left (BRRRR score 0). MAO flip $-2,834 / $-16,826 / $-30,819; MAO BRRRR $279 / $14,272 / $28,264. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (5 similar flips nearby). Rent used $1,073/mo: Rent Zestimate.",
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -16349,47 +16391,7 @@
 "address": "2630 Dunham St",
 "market": "southbend",
 "list_price": 110000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/2630-w-dunham-station/pid_75199202/",
-"broker_checked": "2026-12-27",
-"broker_mls": "202650557",
-"broker_status": "Active",
-"broker_list_date": "2026-12-26",
-"broker_original_price": 110000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 19,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/275/202650557/84cF802872E8466/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/5B5A8b20387948C/full.webp",
-"https://m.cbhomes.com/p/275/202650557/De9E683f2092457/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/9E08C8F2a253451/full.webp",
-"https://m.cbhomes.com/p/275/202650557/708320D419554c5/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/bD7D2BD510c344F/full.webp",
-"https://m.cbhomes.com/p/275/202650557/FeE3f41912ED474/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/D81fFAFfd8c64a9/full.webp",
-"https://m.cbhomes.com/p/275/202650557/0138d09fff0a4fD/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/2786B141F7dC406/full.webp",
-"https://m.cbhomes.com/p/275/202650557/0d77Aad65d9b461/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/6adBD97B7163411/full.webp",
-"https://m.cbhomes.com/p/275/202650557/e44434c808ca4a7/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/d9C56C871a264cC/full.webp",
-"https://m.cbhomes.com/p/275/202650557/1A81c6fDf40f496/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/DAf50C7415094e1/full.webp",
-"https://m.cbhomes.com/p/275/202650557/741Be33816d5460/full.webp",
-"https://m1.cbhomes.com/p/275/202650557/8e00f3c4bc9B408/full.webp",
-"https://m.cbhomes.com/p/275/202650557/cf3a61ebb4604aA/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-26",
-"event": "Listed",
-"price": 110000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Affordable South Bend home with plenty of potential! This two-bedroom, one-bath ranch offers single-level living, a full basement providing ample storage space, and an attached 1.5-car garage. Additional features include central air, vinyl siding, and a roof that is only a few years old. Whether you're looking for an affordable place to call home or your next investment opportunity, this property offers a great chance to build equity and make it your own. Home is being sold as-is."
+"price_drop_total": 0
 }
 ]
 }

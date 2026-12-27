@@ -867,6 +867,11 @@
    "date": "2026-12-27",
    "source": "township or city: outside the neighborhood associations (Zillow location)",
    "value": "South Bend"
+  },
+  "year_built": {
+   "date": "2026-12-27",
+   "source": "Zillow (connector search by year built)",
+   "value": 1952
   }
  },
  "94562425": {
