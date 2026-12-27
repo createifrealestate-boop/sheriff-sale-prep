@@ -724,11 +724,11 @@
   }
  },
  "live": {
-  "n": 1653,
+  "n": 1654,
   "v1_arv_over_list_by_size": {
    "1,200-1,599": {
     "n": 508,
-    "median": 1.28
+    "median": 1.29
    },
    "1,600-1,999": {
     "n": 221,
@@ -739,19 +739,19 @@
     "median": 1.48
    },
    "<1,200": {
-    "n": 557,
+    "n": 558,
     "median": 1.16
    }
   },
   "v1_paths": {
    "none": 155,
-   "fallback": 1187,
-   "flips": 311
+   "fallback": 1189,
+   "flips": 310
   },
   "v1_conf": {
-   "high": 596,
+   "high": 602,
    "medium": 0,
-   "low": 902,
+   "low": 897,
    "null": 155
   },
   "v2_arv_over_list_by_size": {
@@ -768,22 +768,22 @@
     "median": 1.51
    },
    "<1,200": {
-    "n": 563,
+    "n": 564,
     "median": 1.19
    }
   },
   "v2_paths": {
    "none": 141,
-   "flips": 1260,
-   "fallback": 252
+   "flips": 1259,
+   "fallback": 254
   },
   "v2_conf": {
-   "high": 386,
-   "medium": 874,
-   "low": 252,
+   "high": 388,
+   "medium": 871,
+   "low": 254,
    "null": 141
   },
-  "v2_check_flags": 95,
+  "v2_check_flags": 93,
   "spot": [
    {
     "addr": "938 Greenfield Ave",

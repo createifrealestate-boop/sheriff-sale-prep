@@ -113,20 +113,20 @@
 | fallback_pct 0.6 (no flips) | 484 | 14.7% | 66% | -10.5% |
 | fallback_pct 0.7 (no flips) | 484 | 12.2% | 72% | -6.0% |
 
-## Current On Market listings (1653)
+## Current On Market listings (1654)
 
 ARV / list price (median, listings $40k+):
 
 | size | v1 | v2 |
 |---|---|---|
-| 1,200-1,599 | 1.28 (n 508) | 1.32 (n 512) |
+| 1,200-1,599 | 1.29 (n 508) | 1.32 (n 512) |
 | 1,600-1,999 | 1.4 (n 221) | 1.41 (n 226) |
 | 2,000+ | 1.48 (n 109) | 1.51 (n 109) |
-| <1,200 | 1.16 (n 557) | 1.19 (n 563) |
+| <1,200 | 1.16 (n 558) | 1.19 (n 564) |
 
-Paths v1: {'none': 155, 'fallback': 1187, 'flips': 311}; v2: {'none': 141, 'flips': 1260, 'fallback': 252}
-Confidence v1: {'high': 596, 'medium': 0, 'low': 902, None: 155}; v2: {'high': 386, 'medium': 874, 'low': 252, None: 141}
-v2 'check' flags (ARV over arv.check_multiple x list, $40k+ listings): 95
+Paths v1: {'none': 155, 'fallback': 1189, 'flips': 310}; v2: {'none': 141, 'flips': 1259, 'fallback': 254}
+Confidence v1: {'high': 602, 'medium': 0, 'low': 897, None: 155}; v2: {'high': 388, 'medium': 871, 'low': 254, None: 141}
+v2 'check' flags (ARV over arv.check_multiple x list, $40k+ listings): 93
 
 Spot checks:
 
