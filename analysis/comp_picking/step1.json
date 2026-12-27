@@ -1,0 +1,1294 @@
+{
+ "cleveland": {
+  "Under $100k": {
+   "appraisals": 113,
+   "comps": 365,
+   "miles": {
+    "median": 0.32,
+    "80%": 0.74,
+    "90%": 0.99,
+    "n": 348,
+    "appraisals": 109
+   },
+   "months behind newest comp": {
+    "median": 2.0,
+    "80%": 9.0,
+    "90%": 12.0,
+    "n": 340,
+    "appraisals": 107
+   },
+   "size gap": {
+    "median": 0.095,
+    "80%": 0.209,
+    "90%": 0.286,
+    "n": 338,
+    "appraisals": 105
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 245,
+    "appraisals": 69
+   },
+   "bath gap": {
+    "median": 0,
+    "80%": 0.5,
+    "90%": 1,
+    "n": 245,
+    "appraisals": 69
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 1.0,
+    "90%": 1,
+    "n": 245,
+    "appraisals": 79
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 365,
+    "appraisals": 113
+   },
+   "same beds": {
+    "share": 0.632,
+    "n": 245
+   },
+   "beds within 1": {
+    "share": 0.97,
+    "n": 245
+   },
+   "same baths": {
+    "share": 0.588,
+    "n": 245
+   },
+   "baths within 1": {
+    "share": 0.979,
+    "n": 245
+   },
+   "within 0.5 mi": {
+    "share": 0.672,
+    "n": 348
+   },
+   "within 1 mi": {
+    "share": 0.904,
+    "n": 348
+   },
+   "size within 20%": {
+    "share": 0.788,
+    "n": 338
+   },
+   "size within 30%": {
+    "share": 0.906,
+    "n": 338
+   },
+   "same condition word": {
+    "share": 0.636,
+    "n": 245
+   },
+   "comp in better condition": {
+    "share": 0.325,
+    "n": 245
+   },
+   "no condition adj": {
+    "share": 0.688,
+    "n": 365
+   },
+   "no age adj": {
+    "share": 0.976,
+    "n": 365
+   },
+   "no design/quality adj": {
+    "share": 0.989,
+    "n": 365
+   },
+   "same town (if printed)": {
+    "share": 0.839,
+    "n": 48
+   },
+   "size signed median": -0.023
+  },
+  "$100-250k": {
+   "appraisals": 239,
+   "comps": 785,
+   "miles": {
+    "median": 0.41,
+    "80%": 0.91,
+    "90%": 1.3,
+    "n": 744,
+    "appraisals": 227
+   },
+   "months behind newest comp": {
+    "median": 2.0,
+    "80%": 8.0,
+    "90%": 11.0,
+    "n": 734,
+    "appraisals": 228
+   },
+   "size gap": {
+    "median": 0.111,
+    "80%": 0.221,
+    "90%": 0.294,
+    "n": 765,
+    "appraisals": 235
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 564,
+    "appraisals": 173
+   },
+   "bath gap": {
+    "median": 0,
+    "80%": 0.5,
+    "90%": 1,
+    "n": 564,
+    "appraisals": 173
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 0.5,
+    "90%": 1.0,
+    "n": 578,
+    "appraisals": 189
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 785,
+    "appraisals": 239
+   },
+   "same beds": {
+    "share": 0.639,
+    "n": 564
+   },
+   "beds within 1": {
+    "share": 0.959,
+    "n": 564
+   },
+   "same baths": {
+    "share": 0.5,
+    "n": 564
+   },
+   "baths within 1": {
+    "share": 0.971,
+    "n": 564
+   },
+   "within 0.5 mi": {
+    "share": 0.605,
+    "n": 744
+   },
+   "within 1 mi": {
+    "share": 0.837,
+    "n": 744
+   },
+   "size within 20%": {
+    "share": 0.752,
+    "n": 765
+   },
+   "size within 30%": {
+    "share": 0.912,
+    "n": 765
+   },
+   "same condition word": {
+    "share": 0.788,
+    "n": 578
+   },
+   "comp in better condition": {
+    "share": 0.188,
+    "n": 578
+   },
+   "no condition adj": {
+    "share": 0.661,
+    "n": 785
+   },
+   "no age adj": {
+    "share": 0.98,
+    "n": 785
+   },
+   "no design/quality adj": {
+    "share": 0.953,
+    "n": 785
+   },
+   "same town (if printed)": {
+    "share": 0.812,
+    "n": 112
+   },
+   "size signed median": -0.031
+  },
+  "$250k+": {
+   "appraisals": 249,
+   "comps": 880,
+   "miles": {
+    "median": 0.62,
+    "80%": 1.63,
+    "90%": 2.74,
+    "n": 826,
+    "appraisals": 234
+   },
+   "months behind newest comp": {
+    "median": 3.0,
+    "80%": 9.0,
+    "90%": 13.0,
+    "n": 833,
+    "appraisals": 237
+   },
+   "size gap": {
+    "median": 0.127,
+    "80%": 0.241,
+    "90%": 0.313,
+    "n": 844,
+    "appraisals": 246
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 598,
+    "appraisals": 171
+   },
+   "bath gap": {
+    "median": 0.5,
+    "80%": 1.0,
+    "90%": 1.5,
+    "n": 598,
+    "appraisals": 171
+   },
+   "condition steps": {
+    "median": 0.0,
+    "80%": 0.5,
+    "90%": 1.0,
+    "n": 651,
+    "appraisals": 192
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 880,
+    "appraisals": 249
+   },
+   "same beds": {
+    "share": 0.557,
+    "n": 598
+   },
+   "beds within 1": {
+    "share": 0.924,
+    "n": 598
+   },
+   "same baths": {
+    "share": 0.399,
+    "n": 598
+   },
+   "baths within 1": {
+    "share": 0.882,
+    "n": 598
+   },
+   "within 0.5 mi": {
+    "share": 0.438,
+    "n": 826
+   },
+   "within 1 mi": {
+    "share": 0.675,
+    "n": 826
+   },
+   "size within 20%": {
+    "share": 0.722,
+    "n": 844
+   },
+   "size within 30%": {
+    "share": 0.877,
+    "n": 844
+   },
+   "same condition word": {
+    "share": 0.766,
+    "n": 651
+   },
+   "comp in better condition": {
+    "share": 0.18,
+    "n": 651
+   },
+   "no condition adj": {
+    "share": 0.69,
+    "n": 880
+   },
+   "no age adj": {
+    "share": 0.954,
+    "n": 880
+   },
+   "no design/quality adj": {
+    "share": 0.927,
+    "n": 880
+   },
+   "same town (if printed)": {
+    "share": 0.832,
+    "n": 222
+   },
+   "size signed median": -0.042
+  },
+  "All": {
+   "appraisals": 601,
+   "comps": 2030,
+   "miles": {
+    "median": 0.45,
+    "80%": 1.09,
+    "90%": 1.81,
+    "n": 1918,
+    "appraisals": 570
+   },
+   "months behind newest comp": {
+    "median": 2.0,
+    "80%": 8.0,
+    "90%": 12.0,
+    "n": 1907,
+    "appraisals": 572
+   },
+   "size gap": {
+    "median": 0.116,
+    "80%": 0.227,
+    "90%": 0.302,
+    "n": 1947,
+    "appraisals": 586
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 1407,
+    "appraisals": 413
+   },
+   "bath gap": {
+    "median": 0.5,
+    "80%": 1.0,
+    "90%": 1.0,
+    "n": 1407,
+    "appraisals": 413
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 1474,
+    "appraisals": 460
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 2030,
+    "appraisals": 601
+   },
+   "same beds": {
+    "share": 0.604,
+    "n": 1407
+   },
+   "beds within 1": {
+    "share": 0.947,
+    "n": 1407
+   },
+   "same baths": {
+    "share": 0.473,
+    "n": 1407
+   },
+   "baths within 1": {
+    "share": 0.936,
+    "n": 1407
+   },
+   "within 0.5 mi": {
+    "share": 0.549,
+    "n": 1918
+   },
+   "within 1 mi": {
+    "share": 0.783,
+    "n": 1918
+   },
+   "size within 20%": {
+    "share": 0.746,
+    "n": 1947
+   },
+   "size within 30%": {
+    "share": 0.896,
+    "n": 1947
+   },
+   "same condition word": {
+    "share": 0.753,
+    "n": 1474
+   },
+   "comp in better condition": {
+    "share": 0.208,
+    "n": 1474
+   },
+   "no condition adj": {
+    "share": 0.678,
+    "n": 2030
+   },
+   "no age adj": {
+    "share": 0.968,
+    "n": 2030
+   },
+   "no design/quality adj": {
+    "share": 0.949,
+    "n": 2030
+   },
+   "same town (if printed)": {
+    "share": 0.827,
+    "n": 382
+   },
+   "size signed median": -0.033
+  }
+ },
+ "cleveland_giveup": {
+  "Under $100k": {
+   "n": 92,
+   "any": {
+    "distance >1 mi": 0.13,
+    "sale >12 mo behind newest": 0.196,
+    "size >20%": 0.424,
+    "condition adj": 0.511
+   },
+   "only": {
+    "condition adj": 18,
+    "none": 16,
+    "size >20%": 13,
+    "distance >1 mi": 4,
+    "sale >12 mo behind newest": 6
+   }
+  },
+  "$100-250k": {
+   "n": 212,
+   "any": {
+    "distance >1 mi": 0.302,
+    "sale >12 mo behind newest": 0.208,
+    "size >20%": 0.533,
+    "condition adj": 0.599
+   },
+   "only": {
+    "size >20%": 24,
+    "condition adj": 35,
+    "distance >1 mi": 13,
+    "none": 22,
+    "sale >12 mo behind newest": 6
+   }
+  },
+  "$250k+": {
+   "n": 216,
+   "any": {
+    "distance >1 mi": 0.519,
+    "sale >12 mo behind newest": 0.25,
+    "size >20%": 0.546,
+    "condition adj": 0.616
+   },
+   "only": {
+    "size >20%": 16,
+    "distance >1 mi": 22,
+    "none": 14,
+    "condition adj": 18,
+    "sale >12 mo behind newest": 5
+   }
+  },
+  "All": {
+   "n": 520,
+   "any": {
+    "distance >1 mi": 0.362,
+    "sale >12 mo behind newest": 0.223,
+    "size >20%": 0.519,
+    "condition adj": 0.59
+   },
+   "only": {
+    "condition adj": 71,
+    "none": 52,
+    "size >20%": 53,
+    "distance >1 mi": 39,
+    "sale >12 mo behind newest": 17
+   }
+  }
+ },
+ "cleveland_scarce": {
+  "plenty": {
+   "scarcity": [
+    0.0,
+    0.13
+   ],
+   "n": 190,
+   "months behind newest": [
+    3.0,
+    9.0
+   ],
+   "size gap": [
+    0.109,
+    0.221
+   ],
+   "condition steps": [
+    0.0,
+    1
+   ],
+   "cond adj share": [
+    0.0,
+    0.098
+   ],
+   "bath gap": [
+    0.5,
+    1
+   ]
+  },
+  "middle": {
+   "scarcity": [
+    0.13,
+    0.33
+   ],
+   "n": 190,
+   "months behind newest": [
+    3.0,
+    8.0
+   ],
+   "size gap": [
+    0.119,
+    0.224
+   ],
+   "condition steps": [
+    0,
+    0.5
+   ],
+   "cond adj share": [
+    0.0,
+    0.079
+   ],
+   "bath gap": [
+    0.5,
+    0.5
+   ]
+  },
+  "scarce": {
+   "scarcity": [
+    0.34,
+    29.0
+   ],
+   "n": 190,
+   "months behind newest": [
+    2.0,
+    8.0
+   ],
+   "size gap": [
+    0.121,
+    0.241
+   ],
+   "condition steps": [
+    0,
+    1
+   ],
+   "cond adj share": [
+    0.0,
+    0.077
+   ],
+   "bath gap": [
+    0.5,
+    1.0
+   ]
+  }
+ },
+ "cleveland_robust": {
+  "miles": {
+   "drop one town": [
+    0.44,
+    0.51
+   ],
+   "resampled 95%": [
+    0.41,
+    0.49
+   ]
+  },
+  "size": {
+   "drop one town": [
+    0.115,
+    0.119
+   ],
+   "resampled 95%": [
+    0.11,
+    0.125
+   ]
+  }
+ },
+ "pittsburgh": {
+  "Under $100k": {
+   "appraisals": 1,
+   "comps": 3,
+   "miles": {
+    "median": 0.69,
+    "80%": 1.0,
+    "90%": 1.0,
+    "n": 3,
+    "appraisals": 1
+   },
+   "size gap": {
+    "median": 0.24,
+    "80%": 0.309,
+    "90%": 0.309,
+    "n": 3,
+    "appraisals": 1
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 3,
+    "appraisals": 1
+   },
+   "bath gap": {
+    "median": 0,
+    "80%": 0.5,
+    "90%": 0.5,
+    "n": 3,
+    "appraisals": 1
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 0,
+    "90%": 0,
+    "n": 3,
+    "appraisals": 1
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 3,
+    "appraisals": 1
+   },
+   "months before value date": {
+    "median": 7.0,
+    "80%": 9.0,
+    "90%": 9.0,
+    "n": 3,
+    "appraisals": 1
+   },
+   "age gap yrs": {
+    "median": 14.0,
+    "80%": 14.0,
+    "90%": 14.0,
+    "n": 3,
+    "appraisals": 1
+   },
+   "same beds": {
+    "share": 0.667,
+    "n": 3
+   },
+   "beds within 1": {
+    "share": 1.0,
+    "n": 3
+   },
+   "same baths": {
+    "share": 0.667,
+    "n": 3
+   },
+   "baths within 1": {
+    "share": 1.0,
+    "n": 3
+   },
+   "within 0.5 mi": {
+    "share": 0.333,
+    "n": 3
+   },
+   "within 1 mi": {
+    "share": 1.0,
+    "n": 3
+   },
+   "size within 20%": {
+    "share": 0.333,
+    "n": 3
+   },
+   "size within 30%": {
+    "share": 0.667,
+    "n": 3
+   },
+   "same condition word": {
+    "share": 1.0,
+    "n": 3
+   },
+   "comp in better condition": {
+    "share": 0.0,
+    "n": 3
+   },
+   "no condition adj": {
+    "share": 1.0,
+    "n": 3
+   },
+   "no age adj": {
+    "share": 1.0,
+    "n": 3
+   },
+   "no design/quality adj": {
+    "share": 1.0,
+    "n": 3
+   },
+   "within 12 mo": {
+    "share": 1.0,
+    "n": 3
+   },
+   "same style": {
+    "share": 1.0,
+    "n": 3
+   },
+   "same school district": {
+    "share": 1.0,
+    "n": 3
+   },
+   "same municipality": {
+    "share": 1.0,
+    "n": 3
+   },
+   "same assessor nbhd": {
+    "share": 0.0,
+    "n": 3
+   },
+   "size signed median": 0.24
+  },
+  "$100-250k": {
+   "appraisals": 2,
+   "comps": 6,
+   "miles": {
+    "median": 0.99,
+    "80%": 1.43,
+    "90%": 3.04,
+    "n": 6,
+    "appraisals": 2
+   },
+   "size gap": {
+    "median": 0.098,
+    "80%": 0.177,
+    "90%": 0.189,
+    "n": 6,
+    "appraisals": 2
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 6,
+    "appraisals": 2
+   },
+   "bath gap": {
+    "median": 0,
+    "80%": 1.0,
+    "90%": 1.5,
+    "n": 6,
+    "appraisals": 2
+   },
+   "condition steps": {
+    "median": 1,
+    "80%": 1,
+    "90%": 2,
+    "n": 6,
+    "appraisals": 2
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.0,
+    "n": 6,
+    "appraisals": 2
+   },
+   "months before value date": {
+    "median": 6.0,
+    "80%": 8.0,
+    "90%": 9.0,
+    "n": 6,
+    "appraisals": 2
+   },
+   "age gap yrs": {
+    "median": 4.0,
+    "80%": 12.0,
+    "90%": 16.0,
+    "n": 6,
+    "appraisals": 2
+   },
+   "same beds": {
+    "share": 0.5,
+    "n": 6
+   },
+   "beds within 1": {
+    "share": 1.0,
+    "n": 6
+   },
+   "same baths": {
+    "share": 0.5,
+    "n": 6
+   },
+   "baths within 1": {
+    "share": 0.833,
+    "n": 6
+   },
+   "within 0.5 mi": {
+    "share": 0.167,
+    "n": 6
+   },
+   "within 1 mi": {
+    "share": 0.5,
+    "n": 6
+   },
+   "size within 20%": {
+    "share": 1.0,
+    "n": 6
+   },
+   "size within 30%": {
+    "share": 1.0,
+    "n": 6
+   },
+   "same condition word": {
+    "share": 0.333,
+    "n": 6
+   },
+   "comp in better condition": {
+    "share": 0.5,
+    "n": 6
+   },
+   "no condition adj": {
+    "share": 0.333,
+    "n": 6
+   },
+   "no age adj": {
+    "share": 1.0,
+    "n": 6
+   },
+   "no design/quality adj": {
+    "share": 1.0,
+    "n": 6
+   },
+   "within 12 mo": {
+    "share": 1.0,
+    "n": 6
+   },
+   "same style": {
+    "share": 0.5,
+    "n": 6
+   },
+   "same school district": {
+    "share": 1.0,
+    "n": 6
+   },
+   "same municipality": {
+    "share": 1.0,
+    "n": 6
+   },
+   "same assessor nbhd": {
+    "share": 0.5,
+    "n": 6
+   },
+   "size signed median": -0.138
+  },
+  "$250k+": {
+   "appraisals": 24,
+   "comps": 96,
+   "miles": {
+    "median": 0.48,
+    "80%": 1.85,
+    "90%": 2.92,
+    "n": 96,
+    "appraisals": 24
+   },
+   "size gap": {
+    "median": 0.088,
+    "80%": 0.21,
+    "90%": 0.251,
+    "n": 96,
+    "appraisals": 24
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 94,
+    "appraisals": 24
+   },
+   "bath gap": {
+    "median": 0.0,
+    "80%": 1.0,
+    "90%": 1.0,
+    "n": 94,
+    "appraisals": 24
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 94,
+    "appraisals": 24
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.018,
+    "n": 96,
+    "appraisals": 24
+   },
+   "months before value date": {
+    "median": 6.0,
+    "80%": 11.0,
+    "90%": 12.0,
+    "n": 94,
+    "appraisals": 24
+   },
+   "age gap yrs": {
+    "median": 7.0,
+    "80%": 17.0,
+    "90%": 26.0,
+    "n": 67,
+    "appraisals": 17
+   },
+   "same beds": {
+    "share": 0.774,
+    "n": 94
+   },
+   "beds within 1": {
+    "share": 0.985,
+    "n": 94
+   },
+   "same baths": {
+    "share": 0.631,
+    "n": 94
+   },
+   "baths within 1": {
+    "share": 0.936,
+    "n": 94
+   },
+   "within 0.5 mi": {
+    "share": 0.515,
+    "n": 96
+   },
+   "within 1 mi": {
+    "share": 0.675,
+    "n": 96
+   },
+   "size within 20%": {
+    "share": 0.761,
+    "n": 96
+   },
+   "size within 30%": {
+    "share": 0.94,
+    "n": 96
+   },
+   "same condition word": {
+    "share": 0.741,
+    "n": 94
+   },
+   "comp in better condition": {
+    "share": 0.042,
+    "n": 94
+   },
+   "no condition adj": {
+    "share": 0.765,
+    "n": 96
+   },
+   "no age adj": {
+    "share": 0.807,
+    "n": 96
+   },
+   "no design/quality adj": {
+    "share": 0.92,
+    "n": 96
+   },
+   "within 12 mo": {
+    "share": 0.939,
+    "n": 94
+   },
+   "same style": {
+    "share": 0.784,
+    "n": 67
+   },
+   "same school district": {
+    "share": 1.0,
+    "n": 67
+   },
+   "same municipality": {
+    "share": 0.953,
+    "n": 90
+   },
+   "same assessor nbhd": {
+    "share": 0.69,
+    "n": 67
+   },
+   "size signed median": 0.0
+  },
+  "All": {
+   "appraisals": 27,
+   "comps": 105,
+   "miles": {
+    "median": 0.56,
+    "80%": 1.68,
+    "90%": 2.92,
+    "n": 105,
+    "appraisals": 27
+   },
+   "size gap": {
+    "median": 0.098,
+    "80%": 0.21,
+    "90%": 0.251,
+    "n": 105,
+    "appraisals": 27
+   },
+   "bed gap": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 103,
+    "appraisals": 27
+   },
+   "bath gap": {
+    "median": 0.0,
+    "80%": 1.0,
+    "90%": 1.0,
+    "n": 103,
+    "appraisals": 27
+   },
+   "condition steps": {
+    "median": 0,
+    "80%": 1,
+    "90%": 1,
+    "n": 103,
+    "appraisals": 27
+   },
+   "age adj share": {
+    "median": 0.0,
+    "80%": 0.0,
+    "90%": 0.017,
+    "n": 105,
+    "appraisals": 27
+   },
+   "months before value date": {
+    "median": 7.0,
+    "80%": 10.0,
+    "90%": 12.0,
+    "n": 103,
+    "appraisals": 27
+   },
+   "age gap yrs": {
+    "median": 7.0,
+    "80%": 16.0,
+    "90%": 25.0,
+    "n": 76,
+    "appraisals": 20
+   },
+   "same beds": {
+    "share": 0.75,
+    "n": 103
+   },
+   "beds within 1": {
+    "share": 0.986,
+    "n": 103
+   },
+   "same baths": {
+    "share": 0.623,
+    "n": 103
+   },
+   "baths within 1": {
+    "share": 0.931,
+    "n": 103
+   },
+   "within 0.5 mi": {
+    "share": 0.483,
+    "n": 105
+   },
+   "within 1 mi": {
+    "share": 0.674,
+    "n": 105
+   },
+   "size within 20%": {
+    "share": 0.763,
+    "n": 105
+   },
+   "size within 30%": {
+    "share": 0.934,
+    "n": 105
+   },
+   "same condition word": {
+    "share": 0.72,
+    "n": 103
+   },
+   "comp in better condition": {
+    "share": 0.074,
+    "n": 103
+   },
+   "no condition adj": {
+    "share": 0.742,
+    "n": 105
+   },
+   "no age adj": {
+    "share": 0.828,
+    "n": 105
+   },
+   "no design/quality adj": {
+    "share": 0.929,
+    "n": 105
+   },
+   "within 12 mo": {
+    "share": 0.946,
+    "n": 103
+   },
+   "same style": {
+    "share": 0.767,
+    "n": 76
+   },
+   "same school district": {
+    "share": 1.0,
+    "n": 76
+   },
+   "same municipality": {
+    "share": 0.959,
+    "n": 99
+   },
+   "same assessor nbhd": {
+    "share": 0.636,
+    "n": 76
+   },
+   "size signed median": 0.0
+  }
+ },
+ "pittsburgh_giveup": {
+  "n": 27,
+  "any": {
+   "distance >1 mi": 0.63,
+   "sale >12 mo": 0.222,
+   "size >20%": 0.593,
+   "condition adj": 0.481
+  },
+  "only": {
+   "sale >12 mo": 1,
+   "distance >1 mi": 3,
+   "condition adj": 3,
+   "size >20%": 3,
+   "none": 1
+  }
+ },
+ "pittsburgh without C. M. Fleck": {
+  "n": 17,
+  "miles": [
+   0.48,
+   1.68,
+   2.96
+  ],
+  "size gap": [
+   0.088,
+   0.208,
+   0.228
+  ],
+  "bed gap": [
+   0,
+   1,
+   1
+  ],
+  "bath gap": [
+   0.0,
+   1.0,
+   1.0
+  ],
+  "condition steps": [
+   0,
+   1,
+   2
+  ],
+  "age adj share": [
+   0.0,
+   0.004,
+   0.022
+  ],
+  "months before value date": [
+   6.0,
+   10.0,
+   11.0
+  ],
+  "age gap yrs": [
+   7.0,
+   16.0,
+   26.0
+  ]
+ },
+ "pittsburgh only Fleck": {
+  "n": 10,
+  "miles": [
+   0.69,
+   1.51,
+   2.48
+  ],
+  "size gap": [
+   0.098,
+   0.214,
+   0.251
+  ],
+  "bed gap": [
+   0,
+   1,
+   1
+  ],
+  "bath gap": [
+   0,
+   0.5,
+   1.0
+  ],
+  "condition steps": [
+   0.0,
+   0,
+   0.0
+  ],
+  "age adj share": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "months before value date": [
+   7.0,
+   11.0,
+   12.0
+  ],
+  "age gap yrs": [
+   9.0,
+   14.0,
+   17.0
+  ]
+ },
+ "pittsburgh existing homes (not C1)": {
+  "n": 18,
+  "miles": [
+   0.57,
+   1.34,
+   2.0
+  ],
+  "size gap": [
+   0.115,
+   0.214,
+   0.251
+  ],
+  "bed gap": [
+   0,
+   1,
+   1
+  ],
+  "bath gap": [
+   0,
+   1.0,
+   1.0
+  ],
+  "condition steps": [
+   0,
+   0.0,
+   1
+  ],
+  "age adj share": [
+   0.0,
+   0.0,
+   0.004
+  ],
+  "months before value date": [
+   6.0,
+   10.0,
+   12.0
+  ],
+  "age gap yrs": [
+   8.0,
+   15.0,
+   18.0
+  ]
+ }
+}
