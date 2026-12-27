@@ -10,11 +10,15 @@ Two-pass flow (Zillow lookups happen between the passes, done by the calling ses
   pass 2: --reuse      reuse <work>/cases.json etc. from pass 1, score, build workbook, write state
 Without either flag it does everything in one go using whatever is already cached.
 
+The scores use the county ARV (scripts/county.py). Its data (about 330 MB, 1-2 minutes) downloads in the background during
+pass 1. If it isn't ready or can't be reached, this workbook falls back to the Zestimate and says so ("arv_basis" in the
+summary); the CRM still gets the county ARV, because the GitHub workflow scores every property again before sending it.
+
 Reads/writes state/<sale-date>.xlsx in the repo (the previous version, used for the Changes view).
 Prints a JSON summary on the last line; writes the workbook to <work>/Sheriff Sale <date> Prep.xlsx.
 Exit codes: 0 ok · 2 Sheriff site unreachable · 3 listing link/PDF problem · 4 parse self-check failed · 5 Sheriff still shows a past sale's list
 """
-import argparse, datetime as dt, json, re, shutil, subprocess, sys
+import argparse, datetime as dt, json, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +27,43 @@ S = ROOT / "scripts"
 
 def run(args, **kw):
     return subprocess.run([sys.executable, "-I", *map(str, args)], capture_output=True, text=True, **kw)
+
+
+COUNTY = [ROOT / "cache" / "county.pkl.gz", ROOT / "cache" / "county.built"]  # county.built is written last: the data is complete
+
+
+def county_ready():
+    try:
+        return COUNTY[0].exists() and (dt.date.today() - dt.date.fromisoformat(COUNTY[1].read_text().strip())).days < 7
+    except (OSError, ValueError):
+        return False
+
+
+def start_county(work):
+    """Download the county data in the background; never holds up or fails the update."""
+    if county_ready():
+        return
+    COUNTY[1].parent.mkdir(exist_ok=True)
+    COUNTY[1].unlink(missing_ok=True)
+    code = (f"import subprocess, sys, datetime; "
+            f"r = subprocess.run([sys.executable, '-I', {str(S / 'county.py')!r}, 'build', {str(work / 'county')!r}]); "
+            f"r.returncode or open({str(COUNTY[1])!r}, 'w').write(datetime.date.today().isoformat())")
+    with open(work / "county.log", "w") as log:
+        subprocess.Popen([sys.executable, "-I", "-c", code], stdout=log, stderr=log, stdin=subprocess.DEVNULL, start_new_session=True)
+
+
+def add_county(cls, work, wait=45):
+    """County ARVs onto the classified cases. Returns what the scores will be based on."""
+    if not county_ready() and not (work / "county.log").exists():
+        start_county(work)
+    end = time.time() + wait
+    while not county_ready() and time.time() < end:
+        time.sleep(3)
+    if not county_ready():
+        return "Zestimate (county data not ready)"
+    r = run([S / "county.py", "sheriff", cls])
+    print(r.stdout.strip(), r.stderr.strip()[-300:])
+    return "Zestimate (county ARV step failed)" if r.returncode else "county ARV"
 
 
 def main():
@@ -83,6 +124,7 @@ def main():
 
     cache = ROOT / "state" / "zillow_cache.json"
     if a.todo_only:
+        start_county(work)
         r = run([S / "zillow_todo.py", cls, cache])
         (work / "zillow_todo.json").write_text(r.stdout)
         todo = json.loads(r.stdout or "[]")
@@ -90,6 +132,8 @@ def main():
                           "todo_file": str(work / "zillow_todo.json")}))
         return
     scored = work / "scored.json"
+    basis = add_county(cls, work)
+    print(f"scores based on: {basis}")
     r = run([S / "score.py", cls, cache, scored])
     print(r.stdout.strip(), r.stderr.strip()[-300:])
     if r.returncode:
@@ -132,7 +176,7 @@ def main():
                 changes.append(f"{row[0]}: {row[2]} ({row[3]})" + (f" – {row[5]}" if row[5] else ""))
     summary = {"ok": True, "sale_date": sale_date.isoformat(), "workbook": str(out), "state_file": str(state),
                "source": source, "list_printed": meta.get("printed"), **counts,
-               "total_cases": meta.get("cases_parsed"), "changes": changes}
+               "total_cases": meta.get("cases_parsed"), "arv_basis": basis, "changes": changes}
     if not a.no_state:  # free & clear / decree / High sell odds properties not reported before (state/hot_<date>.json)
         try:
             sys.path.insert(0, str(S))

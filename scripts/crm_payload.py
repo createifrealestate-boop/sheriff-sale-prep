@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from score import cache_key  # noqa: E402
+from score import cache_key, house_facts  # noqa: E402
 
 KEEP = ["sale_id", "case_no", "address", "city", "zip", "municipality", "parcels", "portal_parcel", "tracts",
         "property_type", "sale_category", "bucket", "bucket_reason", "opening_bid", "fc_min_bid", "plaintiff",
@@ -17,7 +17,8 @@ KEEP = ["sale_id", "case_no", "address", "city", "zip", "municipality", "parcels
         "flip_score", "brrrr_score", "flip_profit", "brrrr_cash_left", "mao_flip_30k", "mao_flip_45k", "mao_flip_60k",
         "mao_brrrr_0k", "mao_brrrr_15k", "mao_brrrr_30k", "refi_terms", "refi_cash_flow", "refi_ok", "property_tax", "property_tax_note", "lot_sqft", "transfer_tax", "transfer_rate",
         "assessed_value", "contingency", "tax_municipality",
-        "condition", "danger_points", "danger_reasons", "rehab_rate", "rehab_level", "rehab_level_why"]
+        "condition", "danger_points", "danger_reasons", "rehab_rate", "rehab_level", "rehab_level_why",
+        "county_arv", "county_arv_conf", "county_arv_comps", "county_arv_flips", "county_arv_note", "county_sqft", "county_beds", "county_year"]
 ZKEEP = ["sqft", "beds", "baths", "year_built", "range_lo", "range_hi", "renovated", "anchored"]
 
 
@@ -53,6 +54,7 @@ def main():
         p = {k: c.get(k) for k in KEEP if c.get(k) is not None}
         z = cache.get(cache_key(c)) or {}
         p.update({k: z[k] for k in ZKEEP if z.get(k) is not None})
+        house_facts(p)
         p["deal_type"], p["free_clear"] = deal_type(c)
         notes = [x for x in changes if c["sale_id"] in x]
         if notes:

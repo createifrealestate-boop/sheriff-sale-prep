@@ -1,7 +1,7 @@
 """Allegheny County's own records (WPRDC) for after-repair value (ARV), proven flips and parcel lookup.
 
-Used by the On-Market pipeline (scripts/onmarket_update.py) and, for a second-opinion ARV, by the Sheriff
-Sale push (scripts/county.py sheriff). Runs in GitHub Actions (this workspace cannot reach WPRDC).
+Used by the On-Market pipeline (scripts/onmarket_update.py) and by the Sheriff Sale page, whose ARV it is since
+2026-12-27 (scripts/county.py sheriff, then scripts/score.py). Runs in GitHub Actions and in the update session.
 
 Data: Property Assessments (residential parcels, card 1) + Property Sale Transactions 2023-now. `build` downloads
 them (about 330 MB) and writes a compact cache (cache/county.pkl.gz, kept by the workflow's actions/cache, not
@@ -25,6 +25,7 @@ Usage:
   python3 scripts/county.py build [workdir]          # download + build the cache (workflow, weekly)
   python3 scripts/county.py xy [workdir]             # parcel centroids only (cache/county_xy.pkl.gz)
   python3 scripts/county.py sheriff state/crm.json   # add county_arv* fields to the Sheriff payload in place
+                                                     # (or to a list of classified cases, in scripts/run_update.py)
 """
 import csv, datetime as dt, gzip, json, math, os, pickle, re, statistics as st, subprocess, sys
 from collections import defaultdict
@@ -497,21 +498,28 @@ class County:
 
 # ---------------------------------------------------------------- sheriff
 def sheriff(payload_path):
-    """Second-opinion county ARV on every Sheriff Sale property (added to the CRM payload, not committed)."""
+    """County ARV on every Sheriff Sale property (first parcel), plus the county's size, beds and year. scripts/score.py turns it
+    into the ARV used. Takes the CRM payload or a plain list of classified cases."""
     C = County()
     payload = json.load(open(payload_path))
+    props = payload["properties"] if isinstance(payload, dict) else [c for c in payload if c.get("bucket") != "excluded"]
     n = 0
-    for p in payload["properties"]:
+    for p in props:
+        for k in [k for k in p if k.startswith("county_arv")]:
+            del p[k]
         pid = (p.get("portal_parcel") or "").split(";")[0].strip().replace("-", "")
         if not pid:
             continue
         r = C.arv(pid)
         r.pop("county_arv_top", None)
         p.update({k: v for k, v in r.items()})
+        h = C.P.get(pid) or {}
+        p.update({k: v for k, v in (("county_sqft", h.get("sqft")), ("county_beds", h.get("beds")), ("county_year", h.get("yr"))) if v})
         n += bool(r.get("county_arv"))
     json.dump(payload, open(payload_path, "w"), indent=1, default=str)
-    json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
-    print(f"county ARV on {n} of {len(payload['properties'])} sheriff properties (county data as of {C.built})")
+    if isinstance(payload, dict):
+        json.dump(dict(sorted(C.area.items())), open(ROOT / "state" / "area_flip_rates.json", "w"), indent=0)
+    print(f"county ARV on {n} of {len(props)} sheriff properties (county data as of {C.built})")
 
 
 if __name__ == "__main__":

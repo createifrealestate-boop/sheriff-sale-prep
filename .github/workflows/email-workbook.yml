@@ -4,8 +4,8 @@ name: Email workbook
 # Sheriff Sale page (when crm.json changed). In the final week, state/alert_email.json (new free & clear /
 # decree / High sell odds properties, from scripts/hot.py) is emailed on its own, without the workbook.
 # It also keeps state/assessed.json (county assessed values from WPRDC, for each property's real-estate tax):
-# daily before the Claude run, and whenever crm.json changes (new parcels). Each CRM push also adds a second-opinion
-# county ARV (scripts/county.py, county data in the Actions cache). Run it by hand to do any of these again.
+# daily before the Claude run, and whenever crm.json changes (new parcels). Each CRM push also works out
+# the county ARV (scripts/county.py, county data in the Actions cache) and scores every property on it (score.py --rescore). Run it by hand to do any of these again.
 on:
   schedule:
     - cron: "17 13 * * *"
@@ -98,7 +98,7 @@ jobs:
           path: cache
           key: county-${{ steps.wk.outputs.week }}
           restore-keys: county-
-      - name: County data (for the second-opinion ARV)
+      - name: County data (for the ARV)
         if: always() && steps.changed.outputs.crm == 'true'
         continue-on-error: true
         run: |
@@ -115,4 +115,5 @@ jobs:
           python3 scripts/fill_assessed.py || true
           cp state/crm.json /tmp/crm_county.json
           python3 scripts/county.py sheriff /tmp/crm_county.json || cp state/crm.json /tmp/crm_county.json
+          python3 -I scripts/score.py --rescore /tmp/crm_county.json || echo "::warning::rescore on the county ARV failed; sent the scores from the last run"
           if [ -f /tmp/crm_county.json ]; then python3 scripts/push_to_crm.py /tmp/crm_county.json; else python3 scripts/push_to_crm.py; fi
