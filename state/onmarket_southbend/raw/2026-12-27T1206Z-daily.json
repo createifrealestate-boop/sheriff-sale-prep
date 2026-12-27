@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-27T12:06:02+00:00",
+"since": "2026-12-27T12:05:19Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"2630 Dunham St, South Bend, IN 46619": {
+"rent": 1073,
+"comp_rent": null,
+"date": "2026-12-27",
+"note": null
+}
+},
+"years": {
+"94562344": {
+"year": 1952,
+"date": "2026-12-27"
+}
+}
+}
