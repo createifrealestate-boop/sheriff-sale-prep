@@ -111,9 +111,10 @@
 "2026-12-28T1438.json",
 "2026-12-28T1611.json",
 "2026-12-28T1738.json",
-"2026-12-28T1911.json"
+"2026-12-28T1911.json",
+"2026-12-28T2038.json"
 ],
-"updated_at": "2026-12-28T19:12:21+00:00",
+"updated_at": "2026-12-28T20:38:36+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -2990,6 +2991,46 @@
 "video_urls": [],
 "photo_urls": [],
 "last_news": "2026-12-23"
+},
+"ws:investorlift:15210:3:x": {
+"key": "ws:investorlift:15210:3:x",
+"first_seen": "2026-12-28",
+"sources": [
+{
+"wholesaler": "InvestorLift",
+"sender": "deals@investorlift.com",
+"date": "2026-12-28",
+"subject": "Investorlift DAILY Deals Digest",
+"message_id": "1a2be21605f758e0",
+"status": "available",
+"price": 59000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 169000.0,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8UbUS62-2BP2RPZmet-2BJmupIrs8_-_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSQ0IRlb2TjfU-2FP9sL9AHqxrN2hAXE-2FanQMHgLZoydxrSTmtLsHANRSV0w-2Fwi2EcDAs-2BUuJ2BBQB2p6P4SotwQ-2FPcUG9lvIOFWeF14OCpC6ueAFYTMeaPpJ8TnSR-2BlbpSGI3NA3XDqPnlf29neTEHAb0njwUerQHg2FcahRNyowHuggoBxudqYPYFpLCqE4opERHwVzIuooE9udTR4H9sU-2FDa2lfIK-2Fry1kkev47EWh3mBJ71Zo7sKbh6mXs1Xt4bdbsiAXDPxBz3ROhyhRcV4uK",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Pittsburgh",
+"state": "PA",
+"zip": "15210",
+"county": "Allegheny",
+"beds": 3,
+"baths": 1,
+"sqft": 1386,
+"description": "Daily digest entry: $59,000 (ARV: $169,000), Allegheny County, Pittsburgh, PA 15210, 3 beds, 1 baths, 1,386 sqft.",
+"deal_name": "Pittsburgh 15210 3 bed",
+"package": false,
+"video_urls": [],
+"photo_urls": [
+"https://s3.us-east-2.amazonaws.com/sendlift/property-images/9678622-th2.jpg"
+],
+"last_news": "2026-12-28"
 }
 }
 }

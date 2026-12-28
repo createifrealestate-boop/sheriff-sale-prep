@@ -3394,6 +3394,57 @@
 "broker_remarks": "For sale foreclosure single-family, W 11th St, Loveland CO 80537, 4 bed 3 bath 2,062 sqft, $439,900.",
 "needs_arv": true,
 "score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
+},
+{
+"zpid": "ws:investorlift:15210:3:x",
+"source": "wholesale",
+"status": "active",
+"address": "Pittsburgh 15210 3 bed",
+"city": "Pittsburgh",
+"zip": "15210",
+"beds": 3.0,
+"baths": 1.0,
+"sqft": 1386.0,
+"list_price": 59000.0,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-28",
+"ws_wholesaler": "InvestorLift",
+"ws_wholesalers": [
+"InvestorLift"
+],
+"ws_deal_name": "Pittsburgh 15210 3 bed",
+"ws_price_type": "asking",
+"ws_arv": 169000.0,
+"ws_deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8UbUS62-2BP2RPZmet-2BJmupIrs8_-_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSQ0IRlb2TjfU-2FP9sL9AHqxrN2hAXE-2FanQMHgLZoydxrSTmtLsHANRSV0w-2Fwi2EcDAs-2BUuJ2BBQB2p6P4SotwQ-2FPcUG9lvIOFWeF14OCpC6ueAFYTMeaPpJ8TnSR-2BlbpSGI3NA3XDqPnlf29neTEHAb0njwUerQHg2FcahRNyowHuggoBxudqYPYFpLCqE4opERHwVzIuooE9udTR4H9sU-2FDa2lfIK-2Fry1kkev47EWh3mBJ71Zo7sKbh6mXs1Xt4bdbsiAXDPxBz3ROhyhRcV4uK",
+"ws_description": "Daily digest entry: $59,000 (ARV: $169,000), Allegheny County, Pittsburgh, PA 15210, 3 beds, 1 baths, 1,386 sqft.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-28",
+"ws_county": "Allegheny",
+"ws_sources": [
+{
+"wholesaler": "InvestorLift",
+"date": "2026-12-28",
+"status": "available",
+"price": 59000.0,
+"price_type": "asking",
+"arv": 169000.0,
+"subject": "Investorlift DAILY Deals Digest",
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8UbUS62-2BP2RPZmet-2BJmupIrs8_-_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSQ0IRlb2TjfU-2FP9sL9AHqxrN2hAXE-2FanQMHgLZoydxrSTmtLsHANRSV0w-2Fwi2EcDAs-2BUuJ2BBQB2p6P4SotwQ-2FPcUG9lvIOFWeF14OCpC6ueAFYTMeaPpJ8TnSR-2BlbpSGI3NA3XDqPnlf29neTEHAb0njwUerQHg2FcahRNyowHuggoBxudqYPYFpLCqE4opERHwVzIuooE9udTR4H9sU-2FDa2lfIK-2Fry1kkev47EWh3mBJ71Zo7sKbh6mXs1Xt4bdbsiAXDPxBz3ROhyhRcV4uK"
+}
+],
+"ws_condition_words": [],
+"ws_video_urls": [],
+"broker_photo_urls": [
+"https://s3.us-east-2.amazonaws.com/sendlift/property-images/9678622-th2.jpg"
+],
+"broker_remarks": "Daily digest entry: $59,000 (ARV: $169,000), Allegheny County, Pittsburgh, PA 15210, 3 beds, 1 baths, 1,386 sqft.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
 }
 ]
 }
