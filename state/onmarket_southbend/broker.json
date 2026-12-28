@@ -806,7 +806,8 @@
 "zillow_price": 110000
 },
 "77027061": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-14",
@@ -831,10 +832,10 @@
 "photos": 1,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/713-s-edison-ave/pid_74264977/",
 "zillow_price": 80000
 },
@@ -2287,7 +2288,8 @@
 "zillow_price": 85000
 },
 "99220553": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-03",
@@ -2316,10 +2318,10 @@
 "photos": 5,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/1733-caroline-st/pid_74086592/",
 "zillow_price": 110000
 }
