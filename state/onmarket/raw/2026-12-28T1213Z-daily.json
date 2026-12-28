@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-28T12:13:16+00:00",
+"since": "2026-12-28T12:12:53Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"4631 Wilburke Ave, Pittsburgh, PA 15236": {
+"rent": 1772,
+"comp_rent": null,
+"date": "2026-12-28",
+"note": null
+},
+"1323 Hamilton Rd, Pittsburgh, PA 15234": {
+"rent": 2407,
+"comp_rent": null,
+"date": "2026-12-28",
+"note": null
+},
+"3704 Crooked Run Rd, North Versailles, PA 15137": {
+"rent": 1545,
+"comp_rent": null,
+"date": "2026-12-28",
+"note": null
+}
+}
+}
