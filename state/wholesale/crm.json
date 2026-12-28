@@ -675,10 +675,10 @@
 "county_arv_method": "flips",
 "county_arv_radius_mi": 1.0,
 "county_arv_parts": [
-180211.790331108,
+180205.03627851076,
 123746.38173046621
 ],
-"county_arv_note": "$180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price",
+"county_arv_note": "$180,205 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price",
 "county_arv_top": [
 {
 "addr": "315 CAPERTON ST",
@@ -768,7 +768,7 @@
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,212 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $213/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,205 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $213/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
 "ws_max_offer": -6644,
 "ws_max_offer_pct": -0.111,
 "ws_strong": false
@@ -1569,7 +1569,7 @@
 "county_arv_note": "too few comparable sales nearby",
 "danger_points": -10,
 "danger_reasons": [
-"similar buys here rarely got flipped (0 of 128) (-10)"
+"similar buys here rarely got flipped (0 of 129) (-10)"
 ],
 "area_flip_rate": 0.0,
 "flips_nearby": [],
@@ -2061,10 +2061,10 @@
 "county_arv_method": "flips",
 "county_arv_radius_mi": 1.0,
 "county_arv_parts": [
-172069.311379052,
+172034.4570505863,
 160520.49291938997
 ],
-"county_arv_note": "$172,069 by size-adjusted price, $160,520 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.8 mi away); high confidence",
+"county_arv_note": "$172,034 by size-adjusted price, $160,520 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.8 mi away); high confidence",
 "county_arv_top": [
 {
 "addr": "7430 FRANKSTOWN AVE",
@@ -2106,7 +2106,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.0623,
+"area_flip_rate": 0.0637,
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
@@ -2152,7 +2152,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $166,300 (county sales (high confidence); $172,069 by size-adjusted price, $160,520 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.8 mi away); high confidence). Offer $200,000 (100% of $200,000 asking); rehab $58,500 (Medium, $45/sqft: county condition fair; listed at 120% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $3,000 (buyer's half of 3.0%). At the offer: flip profit $-146,410 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $200/mo, $175,697 left (BRRRR score 0). MAO flip $37,709 / $23,910 / $10,110; MAO BRRRR $38,365 / $52,165 / $65,964. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,810/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $166,300 (county sales (high confidence); $172,034 by size-adjusted price, $160,520 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.8 mi away); high confidence). Offer $200,000 (100% of $200,000 asking); rehab $58,500 (Medium, $45/sqft: county condition fair; listed at 120% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $3,000 (buyer's half of 3.0%). At the offer: flip profit $-146,410 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $200/mo, $175,697 left (BRRRR score 0). MAO flip $37,709 / $23,910 / $10,110; MAO BRRRR $38,365 / $52,165 / $65,964. Points: BRRRR 0/45, flip 0/35, confidence 15/20. Rent used $1,810/mo: HUD Small Area FMR (no Zillow rent).",
 "ws_max_offer": 38365,
 "ws_max_offer_pct": 0.192,
 "ws_strong": false
@@ -2825,17 +2825,17 @@
 "area_name": "Verona",
 "sqft_used": 1840.0,
 "hud_rent_note": "ZIP  is not in HUD's Pittsburgh-area Small Area FMR list.",
-"county_arv": 226900.0,
+"county_arv": 227000.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
 "county_arv_flips": 3,
 "county_arv_method": "flips",
 "county_arv_radius_mi": 1.0,
 "county_arv_parts": [
-361356.9966812679,
+361393.9819234638,
 92508.71080139372
 ],
-"county_arv_note": "$361,357 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price",
+"county_arv_note": "$361,394 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price",
 "county_arv_top": [
 {
 "addr": "664 3RD ST",
@@ -2872,7 +2872,7 @@
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
-"arv": 208700.0,
+"arv": 208800.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
 "rehab_level": "Heavy",
@@ -2886,12 +2886,12 @@
 "contingency": 11960,
 "transfer_rate": 0.02,
 "transfer_tax": 700,
-"flip_profit": -34538,
+"flip_profit": -34448,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 10353,
-"mao_flip_45k": -3510,
-"mao_flip_60k": -17373,
+"mao_flip_30k": 10436,
+"mao_flip_45k": -3427,
+"mao_flip_60k": -17290,
 "property_tax": 1297,
 "property_tax_note": "Verona Borough, Riverview schools, 43.96 mills (2026) on $29,500 assessed",
 "brrrr_score": 0,
@@ -2908,9 +2908,9 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $208,700 (county sales x 92% (medium confidence); $361,357 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price). Offer $70,000 (100% of $70,000 asking); rehab $119,600 (Heavy, $65/sqft: county condition fair; listing says \"full rehab\"; built 1920) + $11,960 contingency; closing $2,500 + transfer tax $700 (buyer's half of 2.0%). At the offer: flip profit $-34,538 (flip score 0); BRRRR: no rent estimate (BRRRR score 0). MAO flip $10,353 / $-3,510 / $-17,373; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20.",
-"ws_max_offer": 10353,
-"ws_max_offer_pct": 0.148,
+"score_notes": "ARV $208,800 (county sales x 92% (medium confidence); $361,394 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price). Offer $70,000 (100% of $70,000 asking); rehab $119,600 (Heavy, $65/sqft: county condition fair; listing says \"full rehab\"; built 1920) + $11,960 contingency; closing $2,500 + transfer tax $700 (buyer's half of 2.0%). At the offer: flip profit $-34,448 (flip score 0); BRRRR: no rent estimate (BRRRR score 0). MAO flip $10,436 / $-3,427 / $-17,290; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20.",
+"ws_max_offer": 10436,
+"ws_max_offer_pct": 0.149,
 "ws_strong": false
 },
 {
