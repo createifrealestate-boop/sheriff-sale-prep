@@ -98,6 +98,13 @@
 "complete": true,
 "listings": 428,
 "rents": 0
+},
+{
+"file": "2026-12-28T1218Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 1
 }
 ],
 "processed": [
@@ -114,9 +121,10 @@
 "2026-12-26T1201Z-daily.json",
 "2026-12-27T1201Z-daily.json",
 "2026-12-27T1206Z-daily.json",
-"2026-12-28T1212Z-sweep.json"
+"2026-12-28T1212Z-sweep.json",
+"2026-12-28T1218Z-daily.json"
 ],
-"updated_at": "2026-12-28T12:13:47+00:00",
+"updated_at": "2026-12-28T12:19:12+00:00",
 "county_data": "2026-12-22",
 "last_sweep": "2026-12-28",
 "words_backfill": "2026-12-22"
@@ -20844,7 +20852,7 @@
 "motivation_reasons": [
 "Down 25% from $185,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 13 days ago)",
-"Listing says: investor special, as-is, tlc"
+"Listing says: as-is, investor special, tlc"
 ]
 },
 "40416725": {
@@ -96743,6 +96751,65 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-28",
 "parid": "2480209000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4141-n-49th-st/pid_74865435/",
+"broker_checked": "2026-12-28",
+"broker_mls": "1989169",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-11-22",
+"broker_original_price": 214900.0,
+"broker_price_cuts": 2,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 23,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1989169/D4A6d8aF1e77442/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/5421b7Cca470498/full.webp",
+"https://m.cbhomes.com/p/66/1989169/E4C35061D2A9447/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/67639ac3b346469/full.webp",
+"https://m.cbhomes.com/p/66/1989169/b8735398f567456/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/0034341F5032450/full.webp",
+"https://m.cbhomes.com/p/66/1989169/1703fadf3422425/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/0c8EcEf2a82f43A/full.webp",
+"https://m.cbhomes.com/p/66/1989169/41586E985C584f0/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/12c97f41edc64E6/full.webp",
+"https://m.cbhomes.com/p/66/1989169/Cd0f29ec99Dd4da/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/4E0A4f958Beb44e/full.webp",
+"https://m.cbhomes.com/p/66/1989169/bEA1CB9D99a244C/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/222478ee016444b/full.webp",
+"https://m.cbhomes.com/p/66/1989169/F2Eb01Ef008D48c/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/011770d600Ab4b0/full.webp",
+"https://m.cbhomes.com/p/66/1989169/E6c01975f9bA4d2/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/eb027389d5a146c/full.webp",
+"https://m.cbhomes.com/p/66/1989169/a47BeB26A27940A/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/79238213cD41435/full.webp",
+"https://m.cbhomes.com/p/66/1989169/7Cc84c85a8994b9/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/516DDE86B4e146F/full.webp",
+"https://m.cbhomes.com/p/66/1989169/3Af13ec9de88400/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-22",
+"event": "Listed",
+"price": 214900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-06",
+"event": "Price Reduced",
+"price": 209900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-27",
+"event": "Price Reduced",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Move right into this beautifully updated Milwaukee Cape Cod home! The stylish kitchen features quartz countertops, soft-close cabinetry, a tiled backsplash and new appliances. Both bathrooms have been refreshed, while new flooring and fresh paint inside and out provide a clean, modern feel. Numerous new windows offer abundant natural light throughout. The spacious upstairs primary bedroom includes a walk-in closet. The finished lower level expands the living space with a comfortable rec room and full bathroom featuring a walk-in shower. Additional improvements include new central air, a new drain tile system, and a new concrete walkway and front porch. Conveniently located near Capitol Drive with easy access to parks, public transportation, shopping, restaurants and everyday conveniences.",
+"broker_last_sale_date": "2026-03-03",
+"broker_last_sale_price": 106000.0,
 "ideal_box": false,
 "municipality": "Lincoln Creek",
 "neighborhood": "Lincoln Creek",
@@ -96757,12 +96824,12 @@
 "homestead": false,
 "area_name": "Lincoln Creek",
 "sqft_used": 1879,
-"rent_zestimate": null,
+"rent_zestimate": 1792,
 "rent_comp": null,
 "hud_rent": 1490,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53216, 3BR $1,490. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1490,
+"rent_source": "Rent Zestimate",
+"rent_est": 1792,
 "county_arv": 198300.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 5,
@@ -96850,15 +96917,15 @@
 "mao_flip_60k": 35354,
 "property_tax": 1837,
 "property_tax_note": "Milwaukee, $20.80 per $1,000 on $88,300 assessed",
-"brrrr_cash_left": 159028,
+"brrrr_cash_left": 129753,
 "brrrr_score": 0,
-"refi_terms": "60% LTV, 5yr interest-only, 5 pts @ 6.0%",
-"refi_cash_flow": 205,
-"refi_dscr": 1.78,
+"refi_terms": "75% LTV, 5yr interest-only, 2 pts @ 6.6%",
+"refi_cash_flow": 202,
+"refi_dscr": 1.7,
 "refi_ok": true,
-"mao_brrrr_0k": 31553,
-"mao_brrrr_15k": 45546,
-"mao_brrrr_30k": 59538,
+"mao_brrrr_0k": 58862,
+"mao_brrrr_15k": 72854,
+"mao_brrrr_30k": 86847,
 "offer_price": 179900.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -96871,7 +96938,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $182,400 (county sales x 92% (medium confidence); $279,696 by size-adjusted price, $116,855 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.9 mi away); medium confidence: the two methods differ by 82%). Offer $179,900 (90% of $199,900 list); rehab $47,000 (Cosmetic, $25/sqft: no county condition rating; listed at 101% of the ARV; bought for $106,000 10 months ago, now listed at $199,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-94,953 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $205/mo, $159,028 left (BRRRR score 0). MAO flip $63,340 / $49,347 / $35,354; MAO BRRRR $31,553 / $45,546 / $59,538. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,490/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $182,400 (county sales x 92% (medium confidence); $279,696 by size-adjusted price, $116,855 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.9 mi away); medium confidence: the two methods differ by 82%). Offer $179,900 (90% of $199,900 list); rehab $47,000 (Cosmetic, $25/sqft: no county condition rating; listed at 101% of the ARV; bought for $106,000 10 months ago, now listed at $199,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-94,953 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $202/mo, $129,753 left (BRRRR score 0). MAO flip $63,340 / $49,347 / $35,354; MAO BRRRR $58,862 / $72,854 / $86,847. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,792/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -96898,65 +96965,6 @@
 "back taxes not checked: the city's delinquent-tax file is not loaded"
 ]
 },
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4141-n-49th-st/pid_74865435/",
-"broker_checked": "2026-12-28",
-"broker_mls": "1989169",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-11-22",
-"broker_original_price": 214900.0,
-"broker_price_cuts": 2,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 23,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1989169/D4A6d8aF1e77442/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/5421b7Cca470498/full.webp",
-"https://m.cbhomes.com/p/66/1989169/E4C35061D2A9447/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/67639ac3b346469/full.webp",
-"https://m.cbhomes.com/p/66/1989169/b8735398f567456/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/0034341F5032450/full.webp",
-"https://m.cbhomes.com/p/66/1989169/1703fadf3422425/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/0c8EcEf2a82f43A/full.webp",
-"https://m.cbhomes.com/p/66/1989169/41586E985C584f0/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/12c97f41edc64E6/full.webp",
-"https://m.cbhomes.com/p/66/1989169/Cd0f29ec99Dd4da/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/4E0A4f958Beb44e/full.webp",
-"https://m.cbhomes.com/p/66/1989169/bEA1CB9D99a244C/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/222478ee016444b/full.webp",
-"https://m.cbhomes.com/p/66/1989169/F2Eb01Ef008D48c/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/011770d600Ab4b0/full.webp",
-"https://m.cbhomes.com/p/66/1989169/E6c01975f9bA4d2/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/eb027389d5a146c/full.webp",
-"https://m.cbhomes.com/p/66/1989169/a47BeB26A27940A/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/79238213cD41435/full.webp",
-"https://m.cbhomes.com/p/66/1989169/7Cc84c85a8994b9/full.webp",
-"https://m1.cbhomes.com/p/66/1989169/516DDE86B4e146F/full.webp",
-"https://m.cbhomes.com/p/66/1989169/3Af13ec9de88400/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-22",
-"event": "Listed",
-"price": 214900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-06",
-"event": "Price Reduced",
-"price": 209900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-27",
-"event": "Price Reduced",
-"price": 199900.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Move right into this beautifully updated Milwaukee Cape Cod home! The stylish kitchen features quartz countertops, soft-close cabinetry, a tiled backsplash and new appliances. Both bathrooms have been refreshed, while new flooring and fresh paint inside and out provide a clean, modern feel. Numerous new windows offer abundant natural light throughout. The spacious upstairs primary bedroom includes a walk-in closet. The finished lower level expands the living space with a comfortable rec room and full bathroom featuring a walk-in shower. Additional improvements include new central air, a new drain tile system, and a new concrete walkway and front porch. Conveniently located near Capitol Drive with easy access to parks, public transportation, shopping, restaurants and everyday conveniences.",
-"broker_last_sale_date": "2026-03-03",
-"broker_last_sale_price": 106000.0,
 "motivation_score": 14,
 "motivation_points": {
 "cuts": 4,
