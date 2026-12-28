@@ -1075,7 +1075,8 @@
 "zillow_price": 99999
 },
 "2068589418": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-16",
@@ -1101,7 +1102,7 @@
 "mls": "1990961",
 "original_price": 150000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/66/1990961/1f1F42acBE78434/full.webp",
+"https://m1.cbhomes.com/p/66/1990961/1f1F42acBE78434/full.webp",
 "https://m1.cbhomes.com/p/66/1990961/EC8C7EaF80e444D/full.webp",
 "https://m.cbhomes.com/p/66/1990961/4d952E6Ac1b9402/full.webp",
 "https://m1.cbhomes.com/p/66/1990961/F6657B18DC84432/full.webp",
@@ -1133,7 +1134,7 @@
 "photos": 28,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -9913,6 +9914,79 @@
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4276-n-48th-st/pid_72801268/",
 "zillow_price": 119900
 },
+"40421976": {
+"checked": "2026-12-28",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-11-22",
+"description": "Move right into this beautifully updated Milwaukee Cape Cod home! The stylish kitchen features quartz countertops, soft-close cabinetry, a tiled backsplash and new appliances. Both bathrooms have been refreshed, while new flooring and fresh paint inside and out provide a clean, modern feel. Numerous new windows offer abundant natural light throughout. The spacious upstairs primary bedroom includes a walk-in closet. The finished lower level expands the living space with a comfortable rec room and full bathroom featuring a walk-in shower. Additional improvements include new central air, a new drain tile system, and a new concrete walkway and front porch. Conveniently located near Capitol Drive with easy access to parks, public transportation, shopping, restaurants and everyday conveniences.",
+"history": [
+{
+"date": "2026-03-03",
+"event": "Sold",
+"price": 106000.0,
+"source": "Public Record"
+},
+{
+"date": "2026-11-22",
+"event": "Listed",
+"price": 214900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-06",
+"event": "Price Reduced",
+"price": 209900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-27",
+"event": "Price Reduced",
+"price": 199900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2026-03-03",
+"last_sale_price": 106000.0,
+"list_date": "2026-11-22",
+"list_price": 199900,
+"mls": "1989169",
+"original_price": 214900.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/66/1989169/D4A6d8aF1e77442/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/5421b7Cca470498/full.webp",
+"https://m.cbhomes.com/p/66/1989169/E4C35061D2A9447/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/67639ac3b346469/full.webp",
+"https://m.cbhomes.com/p/66/1989169/b8735398f567456/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/0034341F5032450/full.webp",
+"https://m.cbhomes.com/p/66/1989169/1703fadf3422425/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/0c8EcEf2a82f43A/full.webp",
+"https://m.cbhomes.com/p/66/1989169/41586E985C584f0/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/12c97f41edc64E6/full.webp",
+"https://m.cbhomes.com/p/66/1989169/Cd0f29ec99Dd4da/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/4E0A4f958Beb44e/full.webp",
+"https://m.cbhomes.com/p/66/1989169/bEA1CB9D99a244C/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/222478ee016444b/full.webp",
+"https://m.cbhomes.com/p/66/1989169/F2Eb01Ef008D48c/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/011770d600Ab4b0/full.webp",
+"https://m.cbhomes.com/p/66/1989169/E6c01975f9bA4d2/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/eb027389d5a146c/full.webp",
+"https://m.cbhomes.com/p/66/1989169/a47BeB26A27940A/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/79238213cD41435/full.webp",
+"https://m.cbhomes.com/p/66/1989169/7Cc84c85a8994b9/full.webp",
+"https://m1.cbhomes.com/p/66/1989169/516DDE86B4e146F/full.webp",
+"https://m.cbhomes.com/p/66/1989169/3Af13ec9de88400/full.webp"
+],
+"photos": 23,
+"price_cuts": 2,
+"prior_listings": 0,
+"status": "Price Reduced",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4141-n-49th-st/pid_74865435/",
+"zillow_price": 199900
+},
 "40422044": {
 "checked": "2026-12-22",
 "detail": {
@@ -13458,7 +13532,8 @@
 "zillow_price": 49900
 },
 "40436838": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-28",
@@ -13489,10 +13564,10 @@
 "photos": 1,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1518-w-ring-st/pid_74919593/",
 "zillow_price": 28500
 },
@@ -14144,7 +14219,8 @@
 "zillow_price": 144900
 },
 "40438105": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-16",
@@ -14170,7 +14246,7 @@
 "mls": "1990961",
 "original_price": 150000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/66/1990961/1f1F42acBE78434/full.webp",
+"https://m.cbhomes.com/p/66/1990961/1f1F42acBE78434/full.webp",
 "https://m1.cbhomes.com/p/66/1990961/EC8C7EaF80e444D/full.webp",
 "https://m.cbhomes.com/p/66/1990961/4d952E6Ac1b9402/full.webp",
 "https://m1.cbhomes.com/p/66/1990961/F6657B18DC84432/full.webp",
@@ -14202,7 +14278,7 @@
 "photos": 28,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -17067,7 +17143,7 @@
 "zillow_price": 149500
 },
 "40450980": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-14",
@@ -17096,12 +17172,18 @@
 "event": "Price Reduced",
 "price": 74900.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-26",
+"event": "Price Reduced",
+"price": 59900.0,
+"source": "MLS"
 }
 ],
 "last_sale_date": "2021-07-29",
 "last_sale_price": 35000.0,
 "list_date": "2026-07-14",
-"list_price": 74900,
+"list_price": 59900,
 "mls": "1971598",
 "original_price": 99900.0,
 "photo_urls": [
@@ -17122,14 +17204,14 @@
 "https://m.cbhomes.com/p/66/1971598/b21111CC0B8b4A3/full.webp"
 ],
 "photos": 15,
-"price_cuts": 2,
+"price_cuts": 3,
 "prior_listings": 0,
-"status": "Active",
+"status": "Price Reduced",
 "went_pending": false
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3046-n-2nd-st/pid_72502205/",
-"zillow_price": 74900
+"zillow_price": 59900
 },
 "40451070": {
 "checked": "2026-12-22",
@@ -19919,7 +20001,8 @@
 "zillow_price": 115000
 },
 "40471837": {
-"checked": "2026-12-27",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-27",
@@ -19974,7 +20057,7 @@
 "photos": 31,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -22939,7 +23022,8 @@
 "zillow_price": 145500
 },
 "464510441": {
-"checked": "2026-12-22",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-12",
@@ -22993,7 +23077,7 @@
 "photos": 18,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -24756,7 +24840,8 @@
 "zillow_price": 100200
 },
 "82221883": {
-"checked": "2026-12-25",
+"checked": "2026-12-28",
+"checked_gone": "2026-12-28",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-24",
@@ -24810,7 +24895,7 @@
 "photos": 24,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
