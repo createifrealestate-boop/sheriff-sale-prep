@@ -101,7 +101,7 @@ def main():
                 f"Sell odds are from the Sheriff's past results, not a guarantee; the Sheriff finalizes the list the morning of the sale.</p></div>")
         text = subj + "\n" + "\n".join(f"- {h['address']}, {h['municipality']}: {h['why']}" for h in hot)
         json.dump({"sale_date": a.sale_date, "subject": subj, "html": body, "text": text, "attach": False,
-                   "checked": now.isoformat()}, open(ROOT / "state" / "alert_email.json", "w"))
+                   "hot": hot, "checked": now.isoformat()}, open(ROOT / "state" / "alert_email.json", "w"))
         res["email"] = "state/alert_email.json"
     print(json.dumps(res, default=str))
 
