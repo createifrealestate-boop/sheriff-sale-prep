@@ -25,7 +25,7 @@
 "rate": 0.1765
 },
 "12th Ward - PITTSBURGH": {
-"n": 71,
+"n": 73,
 "flipped": 0,
 "rate": 0.0
 },
@@ -40,9 +40,9 @@
 "rate": 0.15
 },
 "15th Ward - PITTSBURGH": {
-"n": 92,
+"n": 93,
 "flipped": 5,
-"rate": 0.0543
+"rate": 0.0538
 },
 "16th Ward - PITTSBURGH": {
 "n": 81,
@@ -60,9 +60,9 @@
 "rate": 0.0323
 },
 "19th Ward - PITTSBURGH": {
-"n": 257,
+"n": 259,
 "flipped": 14,
-"rate": 0.0545
+"rate": 0.0541
 },
 "1st Ward  - DUQUESNE": {
 "n": 20,
@@ -95,9 +95,9 @@
 "rate": 0.0
 },
 "23rd Ward - PITTSBURGH": {
-"n": 21,
+"n": 22,
 "flipped": 1,
-"rate": 0.0476
+"rate": 0.0455
 },
 "24th Ward - PITTSBURGH": {
 "n": 47,
@@ -110,14 +110,14 @@
 "rate": 0.0
 },
 "26th Ward - PITTSBURGH": {
-"n": 94,
+"n": 95,
 "flipped": 2,
-"rate": 0.0213
+"rate": 0.0211
 },
 "27th Ward - PITTSBURGH": {
-"n": 136,
+"n": 139,
 "flipped": 4,
-"rate": 0.0294
+"rate": 0.0288
 },
 "28th Ward - PITTSBURGH": {
 "n": 81,
@@ -125,9 +125,9 @@
 "rate": 0.0247
 },
 "29th Ward - PITTSBURGH": {
-"n": 203,
+"n": 204,
 "flipped": 8,
-"rate": 0.0394
+"rate": 0.0392
 },
 "2nd Ward  - DUQUESNE": {
 "n": 28,
@@ -155,7 +155,7 @@
 "rate": 0.0465
 },
 "3rd Ward  - DUQUESNE": {
-"n": 26,
+"n": 27,
 "flipped": 0,
 "rate": 0.0
 },
@@ -190,7 +190,7 @@
 "rate": 0.0435
 },
 "7th Ward  - McKEESPORT": {
-"n": 69,
+"n": 70,
 "flipped": 0,
 "rate": 0.0
 },
@@ -210,9 +210,9 @@
 "rate": 0.0
 },
 "9th Ward  -  McKEESPORT": {
-"n": 74,
+"n": 75,
 "flipped": 1,
-"rate": 0.0135
+"rate": 0.0133
 },
 "9th Ward - PITTSBURGH": {
 "n": 21,
@@ -255,9 +255,9 @@
 "rate": 0.2
 },
 "Bethel Park": {
-"n": 53,
+"n": 54,
 "flipped": 4,
-"rate": 0.0755
+"rate": 0.0741
 },
 "Blawnox": {
 "n": 8,
@@ -285,7 +285,7 @@
 "rate": 0.0645
 },
 "Bridgeville": {
-"n": 32,
+"n": 34,
 "flipped": 0,
 "rate": 0.0
 },
@@ -295,9 +295,9 @@
 "rate": 0.0164
 },
 "Castle Shannon": {
-"n": 40,
+"n": 41,
 "flipped": 6,
-"rate": 0.15
+"rate": 0.1463
 },
 "Chalfant": {
 "n": 14,
@@ -325,9 +325,9 @@
 "rate": 0.0441
 },
 "Crafton": {
-"n": 28,
+"n": 29,
 "flipped": 2,
-"rate": 0.0714
+"rate": 0.069
 },
 "Crescent": {
 "n": 18,
@@ -345,7 +345,7 @@
 "rate": 0.0
 },
 "East Deer": {
-"n": 29,
+"n": 30,
 "flipped": 0,
 "rate": 0.0
 },
@@ -380,9 +380,9 @@
 "rate": 0.0
 },
 "Etna": {
-"n": 44,
+"n": 45,
 "flipped": 2,
-"rate": 0.0455
+"rate": 0.0444
 },
 "Fawn": {
 "n": 15,
@@ -395,9 +395,9 @@
 "rate": 0.0
 },
 "Forest Hills": {
-"n": 37,
+"n": 38,
 "flipped": 5,
-"rate": 0.1351
+"rate": 0.1316
 },
 "Forward": {
 "n": 16,
@@ -405,7 +405,7 @@
 "rate": 0.0
 },
 "Franklin Park": {
-"n": 7,
+"n": 8,
 "flipped": 0,
 "rate": 0.0
 },
@@ -435,7 +435,7 @@
 "rate": 0.0
 },
 "Harmar": {
-"n": 14,
+"n": 15,
 "flipped": 0,
 "rate": 0.0
 },
@@ -450,9 +450,9 @@
 "rate": 0.0
 },
 "Heidelberg": {
-"n": 15,
+"n": 16,
 "flipped": 1,
-"rate": 0.0667
+"rate": 0.0625
 },
 "Homestead": {
 "n": 41,
@@ -490,7 +490,7 @@
 "rate": 0.2222
 },
 "Leetsdale": {
-"n": 25,
+"n": 26,
 "flipped": 0,
 "rate": 0.0
 },
@@ -540,9 +540,9 @@
 "rate": 0.0625
 },
 "Mt. Oliver": {
-"n": 75,
+"n": 76,
 "flipped": 4,
-"rate": 0.0533
+"rate": 0.0526
 },
 "Mt.Lebanon": {
 "n": 15,
@@ -550,9 +550,9 @@
 "rate": 0.1333
 },
 "Munhall": {
-"n": 156,
+"n": 157,
 "flipped": 5,
-"rate": 0.0321
+"rate": 0.0318
 },
 "Neville": {
 "n": 18,
@@ -570,9 +570,9 @@
 "rate": 0.0
 },
 "North Versailles": {
-"n": 158,
+"n": 161,
 "flipped": 7,
-"rate": 0.0443
+"rate": 0.0435
 },
 "O''Hara": {
 "n": 13,
@@ -595,9 +595,9 @@
 "rate": 0.0
 },
 "Penn Hills": {
-"n": 530,
-"flipped": 33,
-"rate": 0.0623
+"n": 534,
+"flipped": 34,
+"rate": 0.0637
 },
 "Pine": {
 "n": 2,
@@ -615,9 +615,9 @@
 "rate": 0.0
 },
 "Plum": {
-"n": 94,
+"n": 96,
 "flipped": 14,
-"rate": 0.1489
+"rate": 0.1458
 },
 "Port Vue": {
 "n": 103,
@@ -710,9 +710,9 @@
 "rate": 0.0079
 },
 "Swissvale": {
-"n": 106,
-"flipped": 3,
-"rate": 0.0283
+"n": 108,
+"flipped": 4,
+"rate": 0.037
 },
 "Tarentum": {
 "n": 66,
@@ -725,9 +725,9 @@
 "rate": 0.0
 },
 "Turtle Creek": {
-"n": 77,
+"n": 78,
 "flipped": 1,
-"rate": 0.013
+"rate": 0.0128
 },
 "Upper St. Clair": {
 "n": 2,
@@ -735,7 +735,7 @@
 "rate": 0.0
 },
 "Verona": {
-"n": 26,
+"n": 27,
 "flipped": 0,
 "rate": 0.0
 },
@@ -745,7 +745,7 @@
 "rate": 0.0
 },
 "Wall": {
-"n": 10,
+"n": 11,
 "flipped": 0,
 "rate": 0.0
 },
@@ -770,9 +770,9 @@
 "rate": 0.0489
 },
 "West View": {
-"n": 23,
+"n": 24,
 "flipped": 1,
-"rate": 0.0435
+"rate": 0.0417
 },
 "Whitaker": {
 "n": 21,
@@ -780,9 +780,9 @@
 "rate": 0.0
 },
 "White Oak": {
-"n": 83,
+"n": 84,
 "flipped": 4,
-"rate": 0.0482
+"rate": 0.0476
 },
 "Whitehall": {
 "n": 34,
@@ -790,12 +790,12 @@
 "rate": 0.0294
 },
 "Wilkins": {
-"n": 73,
+"n": 74,
 "flipped": 4,
-"rate": 0.0548
+"rate": 0.0541
 },
 "Wilkinsburg": {
-"n": 128,
+"n": 129,
 "flipped": 0,
 "rate": 0.0
 },
