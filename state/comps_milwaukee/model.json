@@ -2872,11 +2872,11 @@
  },
  "counts": {
   "active": 1015,
-  "county_deeds": 12249,
+  "county_deeds": 12248,
   "no_parcel": 782,
   "pending": 213,
-  "rows": 15263,
-  "sold": 14035,
+  "rows": 15262,
+  "sold": 14034,
   "sold_matched": 843,
   "sold_mls_only": 1792,
   "with_photos": 3846
@@ -2899,7 +2899,7 @@
   "n": 5581
  },
  "county_data": "2026-12-22",
- "run_date": "2026-12-27",
+ "run_date": "2026-12-28",
  "size_exp": 0.566,
  "time_index": {
   "2023-01": 0.7368,
