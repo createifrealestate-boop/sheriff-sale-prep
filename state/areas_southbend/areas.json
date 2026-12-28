@@ -1,11 +1,11 @@
 {
 "meta": {
 "market": "southbend",
-"built": "2026-12-24",
+"built": "2026-12-28",
 "records": "2026-12-22",
 "hud_fy": 2027,
 "zillow_to_hud": 0.878,
-"sweep_listings": 2210,
+"sweep_listings": 2219,
 "areas": 62,
 "verdicts": {
 "Possible with a discount": 6,
@@ -95,9 +95,9 @@
 "sweep_sold_6m": 35,
 "sweep_sale_to_ask": 0.987,
 "sweep_days": 55,
-"sweep_open": 19,
-"sweep_active": 17,
-"months_supply": 2.9,
+"sweep_open": 18,
+"sweep_active": 16,
+"months_supply": 2.7,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -296,8 +296,8 @@
 "sweep_sale_to_ask": 1.0,
 "sweep_days": 44,
 "sweep_open": 22,
-"sweep_active": 17,
-"months_supply": 2.5,
+"sweep_active": 16,
+"months_supply": 2.3,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -455,9 +455,9 @@
 "sweep_sold_6m": 9,
 "sweep_sale_to_ask": 0.97,
 "sweep_days": 77,
-"sweep_open": 9,
-"sweep_active": 7,
-"months_supply": 4.7,
+"sweep_open": 10,
+"sweep_active": 6,
+"months_supply": 4.0,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -532,10 +532,10 @@
 "sales_12m": 646,
 "sold_under_max_12m": 0,
 "active_listings": 0,
-"sweep_sold_6m": 176,
+"sweep_sold_6m": 177,
 "sweep_sale_to_ask": 1.0,
-"sweep_days": 41.0,
-"sweep_open": 67,
+"sweep_days": 41,
+"sweep_open": 66,
 "sweep_active": 52,
 "months_supply": 1.8,
 "verdict": "Refi fails at area prices"
@@ -575,9 +575,9 @@
 "sweep_sold_6m": 16,
 "sweep_sale_to_ask": 1.006,
 "sweep_days": 49.5,
-"sweep_open": 3,
-"sweep_active": 2,
-"months_supply": 0.8,
+"sweep_open": 4,
+"sweep_active": 3,
+"months_supply": 1.1,
 "verdict": "Possible with a discount"
 },
 {
@@ -615,9 +615,9 @@
 "sweep_sold_6m": 23,
 "sweep_sale_to_ask": 1.0,
 "sweep_days": 41,
-"sweep_open": 9,
-"sweep_active": 6,
-"months_supply": 1.6,
+"sweep_open": 10,
+"sweep_active": 7,
+"months_supply": 1.8,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -651,11 +651,11 @@
 "max_buy_fixed": null,
 "sales_12m": 115,
 "sold_under_max_12m": 0,
-"active_listings": 1,
+"active_listings": 0,
 "sweep_sold_6m": 30,
 "sweep_sale_to_ask": 1.0,
 "sweep_days": 47.0,
-"sweep_open": 12,
+"sweep_open": 11,
 "sweep_active": 8,
 "months_supply": 1.6,
 "verdict": "Refi fails at area prices"
@@ -936,8 +936,8 @@
 "sweep_sale_to_ask": 1.0,
 "sweep_days": 68.0,
 "sweep_open": 12,
-"sweep_active": 9,
-"months_supply": 2.7,
+"sweep_active": 8,
+"months_supply": 2.4,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -1041,7 +1041,7 @@
 "low_buy_src": "flip buys",
 "rent3": 1293,
 "hud3": 1472,
-"zillow3_n": 1,
+"zillow3_n": 2,
 "tax_med": 1903,
 "refi_ok": false,
 "cash_flow": 165,
@@ -1051,7 +1051,7 @@
 "max_buy_fixed": null,
 "sales_12m": 66,
 "sold_under_max_12m": 0,
-"active_listings": 4,
+"active_listings": 5,
 "sweep_sold_6m": 16,
 "sweep_sale_to_ask": 0.986,
 "sweep_days": 58.5,
@@ -1371,13 +1371,13 @@
 "max_buy_fixed": null,
 "sales_12m": 53,
 "sold_under_max_12m": 0,
-"active_listings": 1,
+"active_listings": 0,
 "sweep_sold_6m": 10,
 "sweep_sale_to_ask": 0.986,
 "sweep_days": 35.5,
-"sweep_open": 3,
-"sweep_active": 3,
-"months_supply": 1.8,
+"sweep_open": 2,
+"sweep_active": 2,
+"months_supply": 1.2,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -1411,7 +1411,7 @@
 "max_buy_fixed": null,
 "sales_12m": 46,
 "sold_under_max_12m": 5,
-"active_listings": 5,
+"active_listings": 6,
 "sweep_sold_6m": 10,
 "sweep_sale_to_ask": 0.966,
 "sweep_days": 35.0,
@@ -1491,13 +1491,13 @@
 "max_buy_fixed": null,
 "sales_12m": 78,
 "sold_under_max_12m": 4,
-"active_listings": 5,
+"active_listings": 4,
 "sweep_sold_6m": 11,
 "sweep_sale_to_ask": 0.97,
 "sweep_days": 42,
 "sweep_open": 8,
-"sweep_active": 5,
-"months_supply": 2.7,
+"sweep_active": 3,
+"months_supply": 1.6,
 "verdict": "Thin: buys trade above BRRRR max"
 },
 {
@@ -1851,13 +1851,13 @@
 "max_buy_fixed": null,
 "sales_12m": 98,
 "sold_under_max_12m": 4,
-"active_listings": 5,
+"active_listings": 4,
 "sweep_sold_6m": 26,
 "sweep_sale_to_ask": 0.985,
 "sweep_days": 46.5,
-"sweep_open": 7,
-"sweep_active": 6,
-"months_supply": 1.4,
+"sweep_open": 6,
+"sweep_active": 5,
+"months_supply": 1.2,
 "verdict": "Thin: buys trade above BRRRR max"
 },
 {
@@ -2055,9 +2055,9 @@
 "sweep_sold_6m": 10,
 "sweep_sale_to_ask": 0.986,
 "sweep_days": 34.0,
-"sweep_open": 4,
-"sweep_active": 3,
-"months_supply": 1.8,
+"sweep_open": 3,
+"sweep_active": 2,
+"months_supply": 1.2,
 "verdict": "Refi fails at area prices"
 },
 {
@@ -2215,9 +2215,9 @@
 "sweep_sold_6m": 39,
 "sweep_sale_to_ask": 1.0,
 "sweep_days": 39,
-"sweep_open": 9,
-"sweep_active": 6,
-"months_supply": 0.9,
+"sweep_open": 10,
+"sweep_active": 7,
+"months_supply": 1.1,
 "verdict": "Refi fails at area prices"
 },
 {
