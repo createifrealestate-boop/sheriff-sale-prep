@@ -2871,14 +2871,14 @@
   "renovated": 1.0
  },
  "counts": {
-  "active": 1015,
-  "county_deeds": 12248,
-  "no_parcel": 782,
-  "pending": 213,
-  "rows": 15262,
-  "sold": 14034,
+  "active": 998,
+  "county_deeds": 12238,
+  "no_parcel": 784,
+  "pending": 221,
+  "rows": 15252,
+  "sold": 14033,
   "sold_matched": 843,
-  "sold_mls_only": 1792,
+  "sold_mls_only": 1801,
   "with_photos": 3846
  },
  "county": {
@@ -2899,7 +2899,7 @@
   "n": 5581
  },
  "county_data": "2026-12-22",
- "run_date": "2026-12-28",
+ "run_date": "2026-12-29",
  "size_exp": 0.566,
  "time_index": {
   "2023-01": 0.7368,
