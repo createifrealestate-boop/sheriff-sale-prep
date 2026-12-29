@@ -368,7 +368,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-07",
 "ws_sources": [
 {
@@ -608,7 +608,7 @@
 "ws_package": false,
 "ws_needs_address": false,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-07",
 "ws_sources": [
 {
@@ -1257,7 +1257,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": true,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-07",
 "ws_county": "Beaver",
 "ws_sources": [
@@ -1374,7 +1374,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-07",
 "ws_county": "Allegheny",
 "ws_sources": [
