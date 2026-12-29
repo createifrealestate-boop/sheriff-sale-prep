@@ -2,13 +2,6 @@
 "meta": {
 "pulls": [
 {
-"file": "2026-11-29T1149Z-daily.json",
-"kind": "daily",
-"complete": false,
-"listings": 56,
-"rents": 0
-},
-{
 "file": "2026-11-29T1158Z-daily.json",
 "kind": "daily",
 "complete": false,
@@ -420,6 +413,13 @@
 "complete": false,
 "listings": 47,
 "rents": 0
+},
+{
+"file": "2026-12-29T1206Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 4
 }
 ],
 "processed": [
@@ -507,9 +507,10 @@
 "2026-12-27T1151Z-daily.json",
 "2026-12-28T1151Z-sweep.json",
 "2026-12-28T1213Z-daily.json",
-"2026-12-29T1150Z-daily.json"
+"2026-12-29T1150Z-daily.json",
+"2026-12-29T1206Z-daily.json"
 ],
-"updated_at": "2026-12-29T11:51:40+00:00",
+"updated_at": "2026-12-29T12:07:14+00:00",
 "county_data": "2026-12-28",
 "last_sweep": "2026-12-28",
 "words_backfill": "2026-11-22"
@@ -1415,7 +1416,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "113 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -1615,7 +1616,7 @@
 },
 "motivation_reasons": [
 "182 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ]
 },
 "11478521": {
@@ -3460,7 +3461,7 @@
 },
 "motivation_reasons": [
 "158 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2016 for $19,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -6477,7 +6478,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, tlc, vacant"
+"Listing says: as-is, needs work, vacant, tlc"
 ]
 },
 "11576466": {
@@ -11430,7 +11431,7 @@
 "motivation_reasons": [
 "Down 15% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 5 days ago)",
-"Listing says: as-is, contractor special, handyman special, tlc"
+"Listing says: contractor special, handyman special, as-is, tlc"
 ]
 },
 "59848741": {
@@ -20676,7 +20677,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: investor special, handyman special, as-is"
 ]
 },
 "11436838": {
@@ -22212,7 +22213,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, seller will not repair, vacant"
+"Listing says: as-is, needs work, vacant, seller will not repair"
 ]
 },
 "466697489": {
@@ -30072,7 +30073,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 22 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ]
 },
@@ -73351,7 +73352,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: tlc, vacant"
+"Listing says: vacant, tlc"
 ]
 },
 "11632520": {
@@ -75986,7 +75987,7 @@
 },
 "motivation_reasons": [
 "70 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -81718,7 +81719,7 @@
 },
 "motivation_reasons": [
 "69 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ]
 },
 "11537049": {
@@ -186041,7 +186042,7 @@
 "Down 19% from $26,000 in 1 cut",
 "1 cut in the last 45 days (latest 45 days ago)",
 "149 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: investor special, handyman special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -216578,7 +216579,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 28 days ago)",
 "187 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ]
 },
 "11531268": {
@@ -286139,7 +286140,7 @@
 },
 "motivation_reasons": [
 "356 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "11291042": {
@@ -322947,7 +322948,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ]
 },
 "11325988": {
@@ -394245,6 +394246,59 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-29",
 "parid": "0015B00029000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/231-southern-ave/pid_75209038/",
+"broker_checked": "2026-12-29",
+"broker_mls": null,
+"broker_status": "Active",
+"broker_list_date": "2026-12-28",
+"broker_original_price": 41900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/339/PAAY2000490/D7585eB8EC714EA/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/81Ae43f652dA4F2/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/A41b684f247d45B/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/555F28c2f3c54F4/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/23Db57036d7943b/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/51BeCE6F47E541b/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/D1392670be824dE/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/D76B8e0704D94FB/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/C10d1d97203D44B/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/13eD7941DB7F47d/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/61739085e99a4D2/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/79c047CC94914Ae/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/73e8e6e64EdD425/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/9f84853EaDDe48E/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/3F01Bf48bB464e9/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/9D2aE330C8FE41D/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/6198ab8A1fAf45f/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/130b68F231444cb/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/91beCF87793541c/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/6C3edb5dF08B455/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/67EA68a2c1234AE/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/2C5EE905D22B498/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/868B606603A240A/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/AECb6A8E2507447/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/6f485F61cE434a9/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/8f4c962503344Ae/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/802CD35BCd50416/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000490/4431adFf27B04cb/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000490/F19024AEbdD44db/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-28",
+"event": "Listed",
+"price": 41900.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Opportunity awaits at 231 Southern Ave in Pittsburgh! This 2-bedroom, 1-bath, two-story home offers approximately 1,024 square feet of living space, a partial basement, and a traditional layout. The property has been vacant for approximately 10 years and requires a complete cleanout, renovation, and updating throughout. Ideal for investors, contractors, or buyers looking for their next renovation project. Bring your vision and creativity to restore this property and make it your own. Property is being sold in its present condition. Buyer to perform their own due diligence.",
+"broker_last_sale_date": "2000-04-10",
+"broker_last_sale_price": 52500.0,
 "ideal_box": true,
 "municipality": "19th Ward - PITTSBURGH",
 "neighborhood": "11905",
@@ -394259,12 +394313,12 @@
 "homestead": false,
 "area_name": "Pittsburgh: Mount Washington",
 "sqft_used": 1024,
-"rent_zestimate": null,
+"rent_zestimate": 1328,
 "rent_comp": null,
 "hud_rent": 1770,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15211, 2BR $1,770. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1770,
+"rent_source": "Rent Zestimate",
+"rent_est": 1328,
 "county_arv": 177500.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -394347,28 +394401,28 @@
 "mao_flip_60k": -30642,
 "property_tax": 1242,
 "property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $45,500 assessed",
-"brrrr_cash_left": 43740,
-"brrrr_score": 42,
-"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
-"refi_cash_flow": 275,
-"refi_dscr": 1.84,
+"brrrr_cash_left": 72399,
+"brrrr_score": 3,
+"refi_terms": "60% LTV, 5yr interest-only, 5 pts @ 6.0%",
+"refi_cash_flow": 204,
+"refi_dscr": 1.83,
 "refi_ok": true,
-"mao_brrrr_0k": -2173,
-"mao_brrrr_15k": 11501,
-"mao_brrrr_30k": 25175,
+"mao_brrrr_0k": -28298,
+"mao_brrrr_15k": -14624,
+"mao_brrrr_30k": -950,
 "offer_price": 37700.0,
-"priority_score": 19,
+"priority_score": 1,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 18.9,
+"brrrr": 1.4,
 "flip": 0.0,
 "confidence": 10,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $163,300 (county sales x 92% (medium confidence); $212,376 by size-adjusted price, $142,585 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); medium confidence: the two methods differ by 39%; CHECK: ARV is 4.2x the list price). Offer $37,700 (90% of $41,900 list); rehab $97,300 (Gut, $95/sqft: county condition fair; listed at 24% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $942 (buyer's half of 5.0%). At the offer: flip profit $-14,971 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $275/mo, $43,740 left (BRRRR score 42). MAO flip $-3,294 / $-16,968 / $-30,642; MAO BRRRR $-2,173 / $11,501 / $25,175. Points: BRRRR 19/45, flip 0/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $1,770/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $163,300 (county sales x 92% (medium confidence); $212,376 by size-adjusted price, $142,585 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); medium confidence: the two methods differ by 39%; CHECK: ARV is 4.2x the list price). Offer $37,700 (90% of $41,900 list); rehab $97,300 (Gut, $95/sqft: county condition fair; listed at 24% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $942 (buyer's half of 5.0%). At the offer: flip profit $-14,971 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $204/mo, $72,399 left (BRRRR score 3). MAO flip $-3,294 / $-16,968 / $-30,642; MAO BRRRR $-28,298 / $-14,624 / $-950. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $1,328/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -394378,59 +394432,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/231-southern-ave/pid_75209038/",
-"broker_checked": "2026-12-29",
-"broker_mls": null,
-"broker_status": "Active",
-"broker_list_date": "2026-12-28",
-"broker_original_price": 41900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/339/PAAY2000490/D7585eB8EC714EA/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/81Ae43f652dA4F2/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/A41b684f247d45B/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/555F28c2f3c54F4/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/23Db57036d7943b/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/51BeCE6F47E541b/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/D1392670be824dE/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/D76B8e0704D94FB/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/C10d1d97203D44B/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/13eD7941DB7F47d/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/61739085e99a4D2/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/79c047CC94914Ae/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/73e8e6e64EdD425/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/9f84853EaDDe48E/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/3F01Bf48bB464e9/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/9D2aE330C8FE41D/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/6198ab8A1fAf45f/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/130b68F231444cb/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/91beCF87793541c/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/6C3edb5dF08B455/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/67EA68a2c1234AE/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/2C5EE905D22B498/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/868B606603A240A/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/AECb6A8E2507447/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/6f485F61cE434a9/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/8f4c962503344Ae/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/802CD35BCd50416/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000490/4431adFf27B04cb/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000490/F19024AEbdD44db/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-28",
-"event": "Listed",
-"price": 41900.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Opportunity awaits at 231 Southern Ave in Pittsburgh! This 2-bedroom, 1-bath, two-story home offers approximately 1,024 square feet of living space, a partial basement, and a traditional layout. The property has been vacant for approximately 10 years and requires a complete cleanout, renovation, and updating throughout. Ideal for investors, contractors, or buyers looking for their next renovation project. Bring your vision and creativity to restore this property and make it your own. Property is being sold in its present condition. Buyer to perform their own due diligence.",
-"broker_last_sale_date": "2000-04-10",
-"broker_last_sale_price": 52500.0,
 "motivation_score": 17,
 "motivation_points": {
 "words": 4,
@@ -394474,6 +394475,47 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-29",
 "parid": "0015B00030000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/229-southern-ave/pid_75209314/",
+"broker_checked": "2026-12-29",
+"broker_mls": null,
+"broker_status": "Active",
+"broker_list_date": "2026-12-28",
+"broker_original_price": 26900.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 17,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/339/PAAY2000492/56fEdb7E72Aa47e/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/A763f54fE9404F5/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/EF4a7d899FA445F/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/415c7BcB8d7F4c4/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/7a630197bB7448b/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/cC60a7b5Fd644f9/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/D86084aFa85d48D/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/3ECF41ba5485481/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/7cA9368b9c4d4e7/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/B043a0a2C9FA494/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/9156A32eC2C94E1/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/FBf8A5f5eAa3419/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/2184b2e7FEF34f5/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/1B013d786c6242a/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/E75271379A224aD/full.webp",
+"https://m1.cbhomes.com/p/339/PAAY2000492/79E6B71f11994D0/full.webp",
+"https://m.cbhomes.com/p/339/PAAY2000492/82f159a7804A463/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-28",
+"event": "Listed",
+"price": 26900.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Investor special! Two-story, 3-bedroom, 1-bath property offering approximately 1,024 square feet on a 2,280-square-foot lot with a full basement. Vacant for over 10 years and in need of a complete cleanout and extensive rehabilitation. Certain areas of the home may be unsafe to access. Property is being sold strictly as-is. Ideal for investors or contractors looking for their next renovation project.",
+"broker_last_sale_date": "2006-04-11",
+"broker_last_sale_price": 7122.0,
 "ideal_box": true,
 "municipality": "19th Ward - PITTSBURGH",
 "neighborhood": "11905",
@@ -394488,12 +394530,12 @@
 "homestead": false,
 "area_name": "Pittsburgh: Mount Washington",
 "sqft_used": 1024,
-"rent_zestimate": null,
+"rent_zestimate": 1676,
 "rent_comp": null,
 "hud_rent": 2260,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15211, 3BR $2,260. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2260,
+"rent_source": "Rent Zestimate",
+"rent_est": 1676,
 "county_arv": 160400.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -394581,8 +394623,8 @@
 "brrrr_cash_left": 40352,
 "brrrr_score": 46,
 "refi_terms": "75% LTV, 30yr fixed, 0 pts @ 7.0%",
-"refi_cash_flow": 606,
-"refi_dscr": 2.32,
+"refi_cash_flow": 215,
+"refi_dscr": 1.75,
 "refi_ok": true,
 "mao_brrrr_0k": -12584,
 "mao_brrrr_15k": 1089,
@@ -394599,7 +394641,7 @@
 "days_on_market": 0,
 "danger": -30
 },
-"score_notes": "ARV $147,600 (county sales x 92% (medium confidence); $212,376 by size-adjusted price, $108,427 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); medium confidence: the two methods differ by 65%). Offer $24,200 (90% of $26,900 list); rehab $97,300 (Gut, $95/sqft: county condition fair; listing says \"as-is\"; listing says \"investor special\"; listed at 17% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $605 (buyer's half of 5.0%). At the offer: flip profit $-14,291 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $606/mo, $40,352 left (BRRRR score 46). MAO flip $-16,175 / $-29,849 / $-43,522; MAO BRRRR $-12,584 / $1,089 / $14,763. Points: BRRRR 21/45, flip 0/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $2,260/mo: HUD Small Area FMR (no Zillow rent). Risky listing -20: listed under $40k (-20).",
+"score_notes": "ARV $147,600 (county sales x 92% (medium confidence); $212,376 by size-adjusted price, $108,427 by price/assessed (3 flip resales within 1.5 mi, 24 months, median 1.2 mi away); medium confidence: the two methods differ by 65%). Offer $24,200 (90% of $26,900 list); rehab $97,300 (Gut, $95/sqft: county condition fair; listing says \"as-is\"; listing says \"investor special\"; listed at 17% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $605 (buyer's half of 5.0%). At the offer: flip profit $-14,291 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $215/mo, $40,352 left (BRRRR score 46). MAO flip $-16,175 / $-29,849 / $-43,522; MAO BRRRR $-12,584 / $1,089 / $14,763. Points: BRRRR 21/45, flip 0/35, confidence 10/20, danger -10: price under 25% of the ARV (-10). Rent used $1,676/mo: Rent Zestimate. Risky listing -20: listed under $40k (-20).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -394609,47 +394651,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/229-southern-ave/pid_75209314/",
-"broker_checked": "2026-12-29",
-"broker_mls": null,
-"broker_status": "Active",
-"broker_list_date": "2026-12-28",
-"broker_original_price": 26900.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 17,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/339/PAAY2000492/56fEdb7E72Aa47e/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/A763f54fE9404F5/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/EF4a7d899FA445F/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/415c7BcB8d7F4c4/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/7a630197bB7448b/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/cC60a7b5Fd644f9/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/D86084aFa85d48D/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/3ECF41ba5485481/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/7cA9368b9c4d4e7/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/B043a0a2C9FA494/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/9156A32eC2C94E1/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/FBf8A5f5eAa3419/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/2184b2e7FEF34f5/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/1B013d786c6242a/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/E75271379A224aD/full.webp",
-"https://m1.cbhomes.com/p/339/PAAY2000492/79E6B71f11994D0/full.webp",
-"https://m.cbhomes.com/p/339/PAAY2000492/82f159a7804A463/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-28",
-"event": "Listed",
-"price": 26900.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Investor special! Two-story, 3-bedroom, 1-bath property offering approximately 1,024 square feet on a 2,280-square-foot lot with a full basement. Vacant for over 10 years and in need of a complete cleanout and extensive rehabilitation. Certain areas of the home may be unsafe to access. Property is being sold strictly as-is. Ideal for investors or contractors looking for their next renovation project.",
-"broker_last_sale_date": "2006-04-11",
-"broker_last_sale_price": 7122.0,
 "motivation_score": 35,
 "motivation_points": {
 "words": 15,
@@ -394657,7 +394658,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant",
+"Listing says: investor special, as-is, vacant",
 "Owner bought it in 2006 for $7,122 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -394693,6 +394694,45 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-29",
 "parid": "0042E00136000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3432-allendale-st/pid_75209726/",
+"broker_checked": "2026-12-29",
+"broker_mls": "1787191",
+"broker_status": "Active",
+"broker_list_date": "2026-12-28",
+"broker_original_price": 35000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 15,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/716/1787191/0C46312D2811405/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/d8bE78f1A2d341D/full.webp",
+"https://m.cbhomes.com/p/716/1787191/fFfBaBF8062A4f6/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/579F693bdc47471/full.webp",
+"https://m.cbhomes.com/p/716/1787191/44876c2d99564e8/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/7e027bf28f3f401/full.webp",
+"https://m.cbhomes.com/p/716/1787191/86549DA22a764De/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/103bDd838dF74c8/full.webp",
+"https://m.cbhomes.com/p/716/1787191/4Fb3BB2dF5A04B1/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/410c1DE23E874D9/full.webp",
+"https://m.cbhomes.com/p/716/1787191/C7b7D602cfAd44f/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/29Ca2B521B94463/full.webp",
+"https://m.cbhomes.com/p/716/1787191/1F017A9020A340F/full.webp",
+"https://m1.cbhomes.com/p/716/1787191/78E3462Df7Ef4f3/full.webp",
+"https://m.cbhomes.com/p/716/1787191/dC2b21599571410/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-28",
+"event": "Listed",
+"price": 35000.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Investor special in Pittsburgh's Sheraden neighborhood! This two-story brick home offers 3 bedrooms, 1 full bathroom, and approximately 1,798 square feet of living space. Featuring a covered front porch, rear yard, and full basement, this property presents an opportunity for experienced investors, contractors, and renovators. Substantial rehabilitation is needed throughout, offering the potential to restore the home's character and create value. Bring your vision and renovation plans! Property is being sold as-is.",
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": false,
 "municipality": "20th Ward - PITTSBURGH",
 "neighborhood": "12003",
@@ -394856,51 +394896,12 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/3432-allendale-st/pid_75209726/",
-"broker_checked": "2026-12-29",
-"broker_mls": "1787191",
-"broker_status": "Active",
-"broker_list_date": "2026-12-28",
-"broker_original_price": 35000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 15,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/716/1787191/0C46312D2811405/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/d8bE78f1A2d341D/full.webp",
-"https://m.cbhomes.com/p/716/1787191/fFfBaBF8062A4f6/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/579F693bdc47471/full.webp",
-"https://m.cbhomes.com/p/716/1787191/44876c2d99564e8/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/7e027bf28f3f401/full.webp",
-"https://m.cbhomes.com/p/716/1787191/86549DA22a764De/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/103bDd838dF74c8/full.webp",
-"https://m.cbhomes.com/p/716/1787191/4Fb3BB2dF5A04B1/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/410c1DE23E874D9/full.webp",
-"https://m.cbhomes.com/p/716/1787191/C7b7D602cfAd44f/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/29Ca2B521B94463/full.webp",
-"https://m.cbhomes.com/p/716/1787191/1F017A9020A340F/full.webp",
-"https://m1.cbhomes.com/p/716/1787191/78E3462Df7Ef4f3/full.webp",
-"https://m.cbhomes.com/p/716/1787191/dC2b21599571410/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-28",
-"event": "Listed",
-"price": 35000.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Investor special in Pittsburgh's Sheraden neighborhood! This two-story brick home offers 3 bedrooms, 1 full bathroom, and approximately 1,798 square feet of living space. Featuring a covered front porch, rear yard, and full basement, this property presents an opportunity for experienced investors, contractors, and renovators. Substantial rehabilitation is needed throughout, offering the potential to restore the home's character and create value. Bring your vision and renovation plans! Property is being sold as-is.",
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 12,
 "motivation_points": {
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ]
 },
 "11610570": {
@@ -394926,49 +394927,6 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-29",
 "parid": "0078R00117000000",
-"ideal_box": false,
-"municipality": "26th Ward - PITTSBURGH",
-"neighborhood": "WARD 26 - NORTHVIEW HEIGHTS",
-"units": 4,
-"year_built": 1900.0,
-"county_sqft": 4026.0,
-"county_beds": 4.0,
-"condition": "FAIR",
-"assessed_value": 97200.0,
-"last_sale_date": null,
-"last_sale_price": 100000.0,
-"homestead": false,
-"area_name": "Pittsburgh: Spring Garden",
-"sqft_used": 4026.0,
-"rent_zestimate": null,
-"rent_comp": null,
-"hud_rent": 5080,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15212, 1BR $1,270 x 4 units (4 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 5080,
-"county_arv": null,
-"county_arv_note": "too few comparable sales nearby",
-"county_arv_method": null,
-"danger_points": 0,
-"danger_reasons": [],
-"area_flip_rate": 0.0211,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
-"needs_arv": true,
-"priority_score": null,
-"property_tax": 2654,
-"property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $97,200 assessed",
-"auction_date": null,
-"auction_outcome": null,
-"auction_price": null,
-"auction_plaintiff": null,
-"auction_category": null,
-"auction_case": null,
-"auction_parcels": null,
-"auction_count": null,
-"dom": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/2600-2602-spring-garden-ave/pid_75212479/",
 "broker_checked": "2026-12-29",
 "broker_mls": "1787209",
@@ -395025,6 +394983,49 @@
 "broker_remarks": "Discover the investment potential of 2600-2602 Spring Garden Avenue! This income-producing multi-family property offers a unique opportunity to expand your real estate portfolio with a total of eight rental units. The first floor features two spacious units, each offering two bedrooms and one full bathroom. The second floor consists of six private bedroom units, arranged into two separate sections with three bedrooms each. Each section features shared common areas, including a full kitchen, bathroom, and living room. With its versatile layout and multiple income-generating spaces, this property presents an opportunity for investors seeking rental income and long-term investment potential. Conveniently located in Pittsburgh with access to neighborhood amenities, shopping, dining, and major roadways. Explore the possibilities this multi-unit investment property has to offer!",
 "broker_last_sale_date": null,
 "broker_last_sale_price": null,
+"ideal_box": false,
+"municipality": "26th Ward - PITTSBURGH",
+"neighborhood": "WARD 26 - NORTHVIEW HEIGHTS",
+"units": 4,
+"year_built": 1900.0,
+"county_sqft": 4026.0,
+"county_beds": 4.0,
+"condition": "FAIR",
+"assessed_value": 97200.0,
+"last_sale_date": null,
+"last_sale_price": 100000.0,
+"homestead": false,
+"area_name": "Pittsburgh: Spring Garden",
+"sqft_used": 4026.0,
+"rent_zestimate": null,
+"rent_comp": null,
+"hud_rent": 5080,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15212, 1BR $1,270 x 4 units (4 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 5080,
+"county_arv": null,
+"county_arv_note": "too few comparable sales nearby",
+"county_arv_method": null,
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.0211,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (too few comparable sales nearby): needs your ARV.",
+"needs_arv": true,
+"priority_score": null,
+"property_tax": 2654,
+"property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $97,200 assessed",
+"auction_date": null,
+"auction_outcome": null,
+"auction_price": null,
+"auction_plaintiff": null,
+"auction_category": null,
+"auction_case": null,
+"auction_parcels": null,
+"auction_count": null,
+"dom": 0,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -395055,6 +395056,59 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-29",
 "parid": "0388F00236000000",
+"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/135-old-lebanon-church-rd/pid_75213741/",
+"broker_checked": "2026-12-29",
+"broker_mls": "1787232",
+"broker_status": "Active",
+"broker_list_date": "2026-12-28",
+"broker_original_price": 194000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 29,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/716/1787232/a03627F07186412/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/6772F3b60AD14b7/full.webp",
+"https://m.cbhomes.com/p/716/1787232/3E63161257314f0/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/d2958f2E0BB5459/full.webp",
+"https://m.cbhomes.com/p/716/1787232/c62Dea2475254bb/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/9284F46dd8fF454/full.webp",
+"https://m.cbhomes.com/p/716/1787232/62d0094D529142d/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/65f23439F04045b/full.webp",
+"https://m.cbhomes.com/p/716/1787232/6752D2E4Ae294Ed/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/9875510aaDC8466/full.webp",
+"https://m.cbhomes.com/p/716/1787232/4F7182008f75412/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/439255ffB570498/full.webp",
+"https://m.cbhomes.com/p/716/1787232/82C64d7fAa5941D/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/41F6574d33B346B/full.webp",
+"https://m.cbhomes.com/p/716/1787232/b3b545b537574D4/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/dDa6F1dB040540f/full.webp",
+"https://m.cbhomes.com/p/716/1787232/F8ccFBaB1FD842E/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/4F079561b0CA4FB/full.webp",
+"https://m.cbhomes.com/p/716/1787232/5bEa93e83F57403/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/bdD8B5ACF3Be454/full.webp",
+"https://m.cbhomes.com/p/716/1787232/F9D5Af39b0e84Fa/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/993bEbB2B8F0446/full.webp",
+"https://m.cbhomes.com/p/716/1787232/765a8924E88C40d/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/6ab96C373606431/full.webp",
+"https://m.cbhomes.com/p/716/1787232/a8Bf1CFBA960485/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/Ff2Ec0cd89144D2/full.webp",
+"https://m.cbhomes.com/p/716/1787232/7Bae3A51d192463/full.webp",
+"https://m1.cbhomes.com/p/716/1787232/BF256c073e5F4DE/full.webp",
+"https://m.cbhomes.com/p/716/1787232/1eFB0778DDb04c1/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-28",
+"event": "Listed",
+"price": 194000.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "They don't make them quite like this anymore! This charming 3-bedroom, 2-bath brick ranch in Pleasant Hills offers a little vintage charm, plenty of space and endless possibilities to make it your own. Enjoy the convenience of one-level living with generously sized rooms, newer carpeting, a dedicated dining room and an eat-in kitchen featuring classic wood cabinetry. Head downstairs to the spacious finished game room, where there's plenty of room for game days, movie nights or whatever your hobbies may be. Outside, the level corner lot and covered back porch are just begging for summer cookouts, a few rocking chairs and your favorite plants! Newer A/C, a one-car integral garage and additional driveway parking check even more boxes. Located close to shopping, restaurants, Route 51 and downtown Pittsburgh access, this home offers convenience without sacrificing character. Whether you embrace its vintage personality or give it a fresh new look, there's so much to love about this one!",
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": false,
 "municipality": "Pleasant Hills",
 "neighborhood": "PLEASANT HILLS BOROUGH",
@@ -395069,12 +395123,12 @@
 "homestead": true,
 "area_name": "Pleasant Hills",
 "sqft_used": 1254,
-"rent_zestimate": null,
+"rent_zestimate": 1517,
 "rent_comp": null,
 "hud_rent": 1880,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15236, 3BR $1,880. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1880,
+"rent_source": "Rent Zestimate",
+"rent_est": 1517,
 "county_arv": 295900.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 2,
@@ -395147,8 +395201,8 @@
 "brrrr_cash_left": null,
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -100,
-"refi_terms": "no refi reaches $200/mo (best $-100/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -343,
+"refi_terms": "no refi reaches $200/mo (best $-343/mo at 60% 5yr interest-only)",
 "offer_price": 174600.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -395161,7 +395215,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $272,200 (county sales x 92% (medium confidence); $313,943 by size-adjusted price, $277,873 by price/assessed (2 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: only 2 flips). Offer $174,600 (90% of $194,000 list); rehab $56,400 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,746 (buyer's half of 2.0%). At the offer: flip profit $-20,349 (flip score 0); BRRRR: no refi reaches $200/mo (best $-100/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $128,067 / $114,203 / $100,340; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,880/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $272,200 (county sales x 92% (medium confidence); $313,943 by size-adjusted price, $277,873 by price/assessed (2 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: only 2 flips). Offer $174,600 (90% of $194,000 list); rehab $56,400 (Medium, $45/sqft: county condition average) + $10,000 contingency; closing $2,500 + transfer tax $1,746 (buyer's half of 2.0%). At the offer: flip profit $-20,349 (flip score 0); BRRRR: no refi reaches $200/mo (best $-343/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $128,067 / $114,203 / $100,340; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,517/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -395171,59 +395225,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/135-old-lebanon-church-rd/pid_75213741/",
-"broker_checked": "2026-12-29",
-"broker_mls": "1787232",
-"broker_status": "Active",
-"broker_list_date": "2026-12-28",
-"broker_original_price": 194000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 29,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/716/1787232/a03627F07186412/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/6772F3b60AD14b7/full.webp",
-"https://m.cbhomes.com/p/716/1787232/3E63161257314f0/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/d2958f2E0BB5459/full.webp",
-"https://m.cbhomes.com/p/716/1787232/c62Dea2475254bb/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/9284F46dd8fF454/full.webp",
-"https://m.cbhomes.com/p/716/1787232/62d0094D529142d/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/65f23439F04045b/full.webp",
-"https://m.cbhomes.com/p/716/1787232/6752D2E4Ae294Ed/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/9875510aaDC8466/full.webp",
-"https://m.cbhomes.com/p/716/1787232/4F7182008f75412/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/439255ffB570498/full.webp",
-"https://m.cbhomes.com/p/716/1787232/82C64d7fAa5941D/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/41F6574d33B346B/full.webp",
-"https://m.cbhomes.com/p/716/1787232/b3b545b537574D4/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/dDa6F1dB040540f/full.webp",
-"https://m.cbhomes.com/p/716/1787232/F8ccFBaB1FD842E/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/4F079561b0CA4FB/full.webp",
-"https://m.cbhomes.com/p/716/1787232/5bEa93e83F57403/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/bdD8B5ACF3Be454/full.webp",
-"https://m.cbhomes.com/p/716/1787232/F9D5Af39b0e84Fa/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/993bEbB2B8F0446/full.webp",
-"https://m.cbhomes.com/p/716/1787232/765a8924E88C40d/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/6ab96C373606431/full.webp",
-"https://m.cbhomes.com/p/716/1787232/a8Bf1CFBA960485/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/Ff2Ec0cd89144D2/full.webp",
-"https://m.cbhomes.com/p/716/1787232/7Bae3A51d192463/full.webp",
-"https://m1.cbhomes.com/p/716/1787232/BF256c073e5F4DE/full.webp",
-"https://m.cbhomes.com/p/716/1787232/1eFB0778DDb04c1/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-28",
-"event": "Listed",
-"price": 194000.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "They don't make them quite like this anymore! This charming 3-bedroom, 2-bath brick ranch in Pleasant Hills offers a little vintage charm, plenty of space and endless possibilities to make it your own. Enjoy the convenience of one-level living with generously sized rooms, newer carpeting, a dedicated dining room and an eat-in kitchen featuring classic wood cabinetry. Head downstairs to the spacious finished game room, where there's plenty of room for game days, movie nights or whatever your hobbies may be. Outside, the level corner lot and covered back porch are just begging for summer cookouts, a few rocking chairs and your favorite plants! Newer A/C, a one-car integral garage and additional driveway parking check even more boxes. Located close to shopping, restaurants, Route 51 and downtown Pittsburgh access, this home offers convenience without sacrificing character. Whether you embrace its vintage personality or give it a fresh new look, there's so much to love about this one!",
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
