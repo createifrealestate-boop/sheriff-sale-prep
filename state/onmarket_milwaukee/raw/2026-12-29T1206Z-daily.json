@@ -1,0 +1,732 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-29T12:06:40+00:00",
+"since": "2026-12-29T11:50:03Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-29T11:51:17.241+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 2,
+"shown": 2,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"kw": null,
+"price": {
+"min": 0,
+"max": 250000
+},
+"dom": {
+"max": 7
+},
+"total": 14,
+"shown": 14,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"recentlySold"
+]
+},
+{
+"at": "2026-12-29T12:00:05.526+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:07.026+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:08.675+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:10.176+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:11.826+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:13.476+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:15.126+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:16.626+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:18.277+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:19.925+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:21.426+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:23.076+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:24.726+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:26.226+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 2,
+"shown": 2,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:27.876+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-29T12:00:29.526+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 200000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "40482357",
+"line1": "1574 S 2nd STREET",
+"city": "Milwaukee",
+"zip": "53204",
+"lat": 43.01442,
+"lng": -87.9123,
+"beds": 3,
+"baths": 1,
+"sqft": 990,
+"lot_sqft": 1742,
+"home_type": "singleFamily",
+"price": 149000,
+"url": "https://www.zillow.com/homedetails/1574-S-2nd-St-Milwaukee-WI-53204/40482357_zpid",
+"seen_at": "2026-12-29T12:00:26.226+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"move-in ready"
+]
+},
+{
+"zpid": "40438710",
+"line1": "4232 W Auer AVENUE",
+"city": "Milwaukee",
+"zip": "53216",
+"lat": 43.07724,
+"lng": -87.966606,
+"beds": 3,
+"baths": 2,
+"sqft": 1395,
+"lot_sqft": 3049,
+"home_type": "singleFamily",
+"price": 189000,
+"url": "https://www.zillow.com/homedetails/4232-W-Auer-Ave-Milwaukee-WI-53216/40438710_zpid",
+"seen_at": "2026-12-29T12:00:27.876+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"move-in ready",
+"new kitchen",
+"renovated"
+]
+},
+{
+"zpid": "40395432",
+"line1": "8244 W Acacia STREET",
+"city": "Milwaukee",
+"zip": "53223",
+"lat": 43.137325,
+"lng": -88.0143,
+"beds": 3,
+"baths": 2,
+"sqft": 978,
+"lot_sqft": 7405,
+"home_type": "singleFamily",
+"price": 225000,
+"url": "https://www.zillow.com/homedetails/8244-W-Acacia-St-Milwaukee-WI-53223/40395432_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40417387",
+"line1": "4447 N Hopkins STREET",
+"city": "Milwaukee",
+"zip": "53209",
+"lat": 43.09807,
+"lng": -87.95759,
+"beds": 5,
+"baths": 2,
+"sqft": 1322,
+"lot_sqft": 4356,
+"home_type": "singleFamily",
+"price": 150000,
+"url": "https://www.zillow.com/homedetails/4447-N-Hopkins-St-Milwaukee-WI-53209/40417387_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40426556",
+"line1": "3911 N 77th STREET",
+"city": "Milwaukee",
+"zip": "53222",
+"lat": 43.088398,
+"lng": -88.008896,
+"beds": 2,
+"baths": 1,
+"sqft": 1488,
+"lot_sqft": 7405,
+"home_type": "singleFamily",
+"price": 180000,
+"url": "https://www.zillow.com/homedetails/3911-N-77th-St-Milwaukee-WI-53222/40426556_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40436730",
+"line1": "1808 W Keefe AVENUE",
+"city": "Milwaukee",
+"zip": "53206",
+"lat": 43.08208,
+"lng": -87.93382,
+"beds": 3,
+"baths": 1,
+"sqft": 1166,
+"lot_sqft": 3920,
+"home_type": "singleFamily",
+"price": 11500,
+"url": "https://www.zillow.com/homedetails/1808-W-Keefe-Ave-Milwaukee-WI-53206/40436730_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40470885",
+"line1": "616 N 29th STREET",
+"city": "Milwaukee",
+"zip": "53208",
+"lat": 43.03795,
+"lng": -87.95003,
+"beds": 5,
+"baths": 2,
+"sqft": 2213,
+"lot_sqft": 4356,
+"home_type": "singleFamily",
+"price": 112000,
+"url": "https://www.zillow.com/homedetails/616-N-29th-St-Milwaukee-WI-53208/40470885_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40507014",
+"line1": "3728 S Alabama AVENUE",
+"city": "Milwaukee",
+"zip": "53207",
+"lat": 42.97666,
+"lng": -87.887955,
+"beds": 2,
+"baths": 1,
+"sqft": 704,
+"lot_sqft": 36155,
+"home_type": "singleFamily",
+"price": 214000,
+"url": "https://www.zillow.com/homedetails/3728-S-Alabama-Ave-Milwaukee-WI-53207/40507014_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "2053540675",
+"line1": "3407 N 39th STREET #3409",
+"city": "Milwaukee",
+"zip": "53216",
+"lat": 43.081394,
+"lng": -87.962524,
+"beds": 3,
+"baths": 2,
+"sqft": 1725,
+"lot_sqft": 4356,
+"home_type": "multiFamily",
+"price": 120000,
+"url": "https://www.zillow.com/homedetails/3407-N-39th-St-3409-Milwaukee-WI-53216/2053540675_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40405645",
+"line1": "5249 N 33rd STREET",
+"city": "Milwaukee",
+"zip": "53209",
+"lat": 43.112953,
+"lng": -87.95433,
+"beds": 3,
+"baths": 2,
+"sqft": 2003,
+"lot_sqft": 7405,
+"home_type": "singleFamily",
+"price": 110000,
+"url": "https://www.zillow.com/homedetails/5249-N-33rd-St-Milwaukee-WI-53209/40405645_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40417633",
+"line1": "4643 N 40th STREET",
+"city": "Milwaukee",
+"zip": "53209",
+"lat": 43.101692,
+"lng": -87.96307,
+"beds": 3,
+"baths": 2,
+"sqft": 1229,
+"lot_sqft": 4792,
+"home_type": "singleFamily",
+"price": 123000,
+"url": "https://www.zillow.com/homedetails/4643-N-40th-St-Milwaukee-WI-53209/40417633_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40428923",
+"line1": "4545 W Spencer PLACE",
+"city": "Milwaukee",
+"zip": "53216",
+"lat": 43.087776,
+"lng": -87.97067,
+"beds": 3,
+"baths": 2,
+"sqft": 1682,
+"lot_sqft": 7841,
+"home_type": "singleFamily",
+"price": 145000,
+"url": "https://www.zillow.com/homedetails/4545-W-Spencer-Pl-Milwaukee-WI-53216/40428923_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40436633",
+"line1": "3259 N 8th STREET",
+"city": "Milwaukee",
+"zip": "53206",
+"lat": 43.077892,
+"lng": -87.92159,
+"beds": 4,
+"baths": 2,
+"sqft": null,
+"lot_sqft": 47916,
+"home_type": "multiFamily",
+"price": 182500,
+"url": "https://www.zillow.com/homedetails/3259-N-8th-St-Milwaukee-WI-53206/40436633_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40474091",
+"line1": "458 S 73rd STREET",
+"city": "Milwaukee",
+"zip": "53214",
+"lat": 43.027214,
+"lng": -88.00325,
+"beds": 3,
+"baths": 2,
+"sqft": 876,
+"lot_sqft": 3485,
+"home_type": "singleFamily",
+"price": 225000,
+"url": "https://www.zillow.com/homedetails/458-S-73rd-St-Milwaukee-WI-53214/40474091_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40486171",
+"line1": "1959 S 36th STREET",
+"city": "Milwaukee",
+"zip": "53215",
+"lat": 43.00894,
+"lng": -87.95937,
+"beds": 3,
+"baths": 1,
+"sqft": 1594,
+"lot_sqft": 4792,
+"home_type": "singleFamily",
+"price": 240000,
+"url": "https://www.zillow.com/homedetails/1959-S-36th-St-Milwaukee-WI-53215/40486171_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "40507017",
+"line1": "3716 S Alabama AVENUE",
+"city": "Milwaukee",
+"zip": "53207",
+"lat": 42.976917,
+"lng": -87.887955,
+"beds": 3,
+"baths": 2,
+"sqft": 1081,
+"lot_sqft": 3485,
+"home_type": "singleFamily",
+"price": 180000,
+"url": "https://www.zillow.com/homedetails/3716-S-Alabama-Ave-Milwaukee-WI-53207/40507017_zpid",
+"seen_at": "2026-12-29T11:51:18.590+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+}
+],
+"rents": {}
+}
