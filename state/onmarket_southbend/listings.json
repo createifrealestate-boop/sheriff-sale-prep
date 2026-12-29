@@ -91,6 +91,13 @@
 "complete": true,
 "listings": 73,
 "rents": 0
+},
+{
+"file": "2026-12-29T1206Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 8,
+"rents": 0
 }
 ],
 "processed": [
@@ -106,10 +113,11 @@
 "2026-12-26T1152Z-sweep.json",
 "2026-12-27T1201Z-daily.json",
 "2026-12-27T1206Z-daily.json",
-"2026-12-28T1213Z-sweep.json"
+"2026-12-28T1213Z-sweep.json",
+"2026-12-29T1206Z-daily.json"
 ],
-"updated_at": "2026-12-28T12:13:52+00:00",
-"county_data": "2026-12-22",
+"updated_at": "2026-12-29T12:08:08+00:00",
+"county_data": "2026-12-29",
 "last_sweep": "2026-12-28",
 "words_backfill": "2026-12-22"
 },
@@ -180,13 +188,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"186 days on the market"
+"187 days on the market"
 ]
 },
 "77043240": {
@@ -335,7 +343,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 KENILWORTH RD",
@@ -430,7 +438,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 13,
 "motivation_points": {
 "cuts": 8,
@@ -438,7 +446,7 @@
 },
 "motivation_reasons": [
 "Down 13% from $75,000 in 1 cut",
-"1 cut in the last 45 days (latest 26 days ago)"
+"1 cut in the last 45 days (latest 27 days ago)"
 ]
 },
 "77019860": {
@@ -511,7 +519,7 @@
 "county_arv_method": null,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.15,
+"area_flip_rate": 0.1475,
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
@@ -528,13 +536,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 126,
+"dom": 127,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"126 days on the market"
+"127 days on the market"
 ]
 },
 "94562249": {
@@ -690,7 +698,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -808,7 +816,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -1101,7 +1109,7 @@
 ],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2026-12-29)"
 },
 "77032276": {
 "zpid": "77032276",
@@ -1244,7 +1252,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -1357,7 +1365,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1479,7 +1487,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -1596,7 +1604,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -1786,7 +1794,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -1901,7 +1909,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 30,
 "motivation_points": {
 "cuts": 7,
@@ -1911,8 +1919,8 @@
 },
 "motivation_reasons": [
 "Down 11% from $89,900 in 2 cuts",
-"1 cut in the last 45 days (latest 34 days ago)",
-"77 days on the market",
+"1 cut in the last 45 days (latest 35 days ago)",
+"78 days on the market",
 "Listing says: as-is, fixer upper, seller will not repair"
 ]
 },
@@ -2070,7 +2078,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -2179,7 +2187,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 156+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
+"score_notes": "ARV $109,100 (county sales x 92% (medium confidence); $157,781 by size-adjusted price, $79,361 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 66%). Offer $45,000 (90% of $50,000 list); rehab $91,000 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; listed at 42% of the ARV; built 1910) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-63,830 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 3 pts @ 6.4%, $201/mo, $90,832 left (BRRRR score 0). MAO flip $-42,528 / $-56,521 / $-70,513; MAO BRRRR $-39,732 / $-25,739 / $-11,746. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (60 similar flips nearby), 157+ days on market +9. Rent used $1,203/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2188,14 +2196,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"156 days on the market",
+"157 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -2387,7 +2395,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -2498,7 +2506,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 10,
@@ -2507,8 +2515,8 @@
 },
 "motivation_reasons": [
 "Down 17% from $120,000 in 2 cuts",
-"1 cut in the last 45 days (latest 19 days ago)",
-"81 days on the market"
+"1 cut in the last 45 days (latest 20 days ago)",
+"82 days on the market"
 ]
 },
 "77053896": {
@@ -2577,7 +2585,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -2735,7 +2743,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -2843,7 +2851,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 152+ days on market +9. Rent used $1,098/mo: Rent Zestimate.",
+"score_notes": "ARV $84,900 (county sales x 92% (medium confidence); $121,987 by size-adjusted price, $62,581 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 64%, under $100k, where it tends to read high). Offer $44,100 (90% of $49,000 list); rehab $63,200 (Heavy, $65/sqft: no county condition rating; listing says \"tlc\"; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-54,621 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 2 pts @ 6.6%, $210/mo, $71,140 left (BRRRR score 5). MAO flip $-34,838 / $-48,830 / $-62,823; MAO BRRRR $-22,262 / $-8,269 / $5,723. Points: BRRRR 2/45, flip 0/35, confidence 10/20, flips work here +20 (55 similar flips nearby), 153+ days on market +9. Rent used $1,098/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -2852,14 +2860,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 152,
+"dom": 153,
 "motivation_score": 14,
 "motivation_points": {
 "days": 10,
 "words": 4
 },
 "motivation_reasons": [
-"152 days on the market",
+"153 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -3035,7 +3043,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -3150,7 +3158,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -3346,7 +3354,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -3457,7 +3465,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -3646,7 +3654,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -3761,7 +3769,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 15,
 "motivation_points": {
 "cuts": 6,
@@ -3770,7 +3778,7 @@
 },
 "motivation_reasons": [
 "Down 9% from $55,000 in 1 cut",
-"1 cut in the last 45 days (latest 14 days ago)",
+"1 cut in the last 45 days (latest 15 days ago)",
 "Listing says: vacant"
 ]
 },
@@ -3910,7 +3918,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -4015,7 +4023,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 186+ days on market +12. Rent used $907/mo: Rent Zestimate.",
+"score_notes": "ARV $102,200 (county sales x 92% (medium confidence); $137,755 by size-adjusted price, $84,402 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.7 mi away); medium confidence: the two methods differ by 48%). Offer $58,400 (90% of $64,900 list); rehab $15,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"new kitchen\"; listing says \"renovated\"; built 1926) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-2,325 (flip score 0); BRRRR: no refi reaches $200/mo (best $112/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,246 / $14,254 / $261; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (15 similar flips nearby), 187+ days on market +12. Rent used $907/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4024,13 +4032,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 15,
 "motivation_points": {
 "days": 15
 },
 "motivation_reasons": [
-"186 days on the market"
+"187 days on the market"
 ]
 },
 "94566181": {
@@ -4141,7 +4149,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -4245,7 +4253,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 96+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
+"score_notes": "ARV $190,400 (county sales (high confidence); $178,935 by size-adjusted price, $201,830 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.9 mi away); high confidence). Offer $90,000 (90% of $100,000 list); rehab $119,900 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; built 1905) + $11,990 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-72,102 (flip score 0); BRRRR: no refi reaches $200/mo (best $158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-5,244 / $-19,237 / $-33,229; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (9 similar flips nearby), 97+ days on market +3. Rent used $1,534/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4254,14 +4262,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 96,
+"dom": 97,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"96 days on the market",
+"97 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -4395,7 +4403,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -4501,7 +4509,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 156+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
+"score_notes": "ARV $122,900 (county sales x 92% (medium confidence); $178,316 by size-adjusted price, $88,883 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.8 mi away); medium confidence: the two methods differ by 67%). Offer $76,500 (90% of $85,000 list); rehab $52,800 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): clean paint and carpet, basic kitchen and bath, sound siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-43,922 (flip score 0); BRRRR 75% LTV, 30yr fixed, 0 pts @ 7.0%, $247/mo, $65,722 left (BRRRR score 12). MAO flip $7,543 / $-6,450 / $-20,442; MAO BRRRR $15,192 / $29,184 / $43,177. Points: BRRRR 5/45, flip 0/35, confidence 10/20, flips work here +20 (25 similar flips nearby), 157+ days on market +9. Rent used $1,626/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -4510,13 +4518,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"164 days on the market"
+"165 days on the market"
 ]
 },
 "77021724": {
@@ -4663,7 +4671,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "3409 E JEFFERSON BLVD",
@@ -4775,7 +4783,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -4957,7 +4965,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -5059,7 +5067,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 186+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
+"score_notes": "ARV $167,600 (county sales (high confidence); $156,153 by size-adjusted price, $178,977 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $68,800 (90% of $76,500 list); rehab $91,000 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): debris inside, dark worn rooms, dated kitchen, overgrown; dark photos) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,694 (flip score 0); BRRRR: no refi reaches $200/mo (best $-43/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $6,586 / $-7,407 / $-21,399; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 20/20, flips work here +20 (60 similar flips nearby), 187+ days on market +12. Rent used $1,171/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5068,7 +5076,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 36,
 "motivation_points": {
 "cuts": 9,
@@ -5077,7 +5085,7 @@
 },
 "motivation_reasons": [
 "Down 15% from $90,000 in 1 cut",
-"213 days on the market",
+"214 days on the market",
 "Owner bought it in 2009 for $14,900 (lots of equity)"
 ]
 },
@@ -5233,7 +5241,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 156+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
+"score_notes": "ARV $248,200 (county sales (high confidence); $237,533 by size-adjusted price, $258,781 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.8 mi away); high confidence; CHECK: ARV is 2.9x the list price). Offer $76,400 (90% of $84,900 list); rehab $55,400 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 34% of the ARV; bought for $49,965 19 months ago, now listed at $84,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $66,147 (flip score 100); BRRRR: no refi reaches $200/mo (best $-83/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $110,119 / $96,127 / $82,134; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 35/35, confidence 15/20, 157+ days on market +9. Rent used $1,473/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5242,14 +5250,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 16,
 "motivation_points": {
 "days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"156 days on the market",
+"157 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -5426,7 +5434,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -5541,7 +5549,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 17,
 "motivation_points": {
 "words": 10,
@@ -5687,7 +5695,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -5791,7 +5799,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 126+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
+"score_notes": "ARV $135,300 (county sales (high confidence); $147,361 by size-adjusted price, $123,242 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $80,600 (90% of $89,500 list); rehab $42,900 (Heavy, $65/sqft: condition fair from listing photos (outside only); listing says \"as-is\"; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-26,465 (flip score 0); BRRRR: no refi reaches $200/mo (best $31/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,927 / $13,935 / $-58; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (25 similar flips nearby), 127+ days on market +6. Rent used $1,025/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -5800,15 +5808,15 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 126,
+"dom": 127,
 "motivation_score": 22,
 "motivation_points": {
 "days": 10,
 "words": 12
 },
 "motivation_reasons": [
-"138 days on the market",
-"Listing says: investor special, as-is"
+"139 days on the market",
+"Listing says: as-is, investor special"
 ]
 },
 "94564422": {
@@ -6019,7 +6027,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -6121,7 +6129,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 186+ days on market +12. Rent used $984/mo: Rent Zestimate.",
+"score_notes": "ARV $98,500 (county sales x 92% (medium confidence); $127,909 by size-adjusted price, $86,384 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 39%). Offer $79,200 (90% of $88,000 list); rehab $18,000 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 2023, newer floors, kitchen and bath fine) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-31,192 (flip score 0); BRRRR: no refi reaches $200/mo (best $187/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $22,118 / $8,125 / $-5,868; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 187+ days on market +12. Rent used $984/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6130,7 +6138,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 46,
 "motivation_points": {
 "cuts": 18,
@@ -6140,8 +6148,8 @@
 },
 "motivation_reasons": [
 "Down 21% from $112,000 in 4 cuts",
-"1 cut in the last 45 days (latest 20 days ago)",
-"186 days on the market",
+"1 cut in the last 45 days (latest 21 days ago)",
+"187 days on the market",
 "Listing says: motivated seller"
 ]
 },
@@ -6282,7 +6290,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -6402,7 +6410,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 32,
+"dom": 33,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -6569,7 +6577,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1758 OBRIEN ST",
@@ -6675,7 +6683,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 96+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
+"score_notes": "ARV $147,800 (county sales (high confidence); $141,546 by size-adjusted price, $154,129 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $85,500 (90% of $95,000 list); rehab $127,600 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): stained carpet, old kitchen without appliances, dated baths, ramp) + $12,760 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-114,704 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $238/mo, $140,800 left (BRRRR score 0). MAO flip $-49,485 / $-63,478 / $-77,470; MAO BRRRR $-45,843 / $-31,850 / $-17,858. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (8 similar flips nearby), 97+ days on market +3. Rent used $1,715/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -6684,14 +6692,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 96,
+"dom": 97,
 "motivation_score": 11,
 "motivation_points": {
 "days": 5,
 "words": 6
 },
 "motivation_reasons": [
-"117 days on the market",
+"118 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -6890,7 +6898,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -6996,7 +7004,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 96+ days on market +3. Rent used $958/mo: Rent Zestimate.",
+"score_notes": "ARV $86,200 (county sales x 92% (medium confidence); $108,817 by size-adjusted price, $78,653 by price/assessed (11 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 32%, under $100k, where it tends to read high). Offer $76,500 (90% of $85,000 list); rehab $16,700 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): newer floors and paint, usable kitchen and bath, no central air seen) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-37,964 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 5 pts @ 6.0%, $202/mo, $68,562 left (BRRRR score 9). MAO flip $13,101 / $-892 / $-14,884; MAO BRRRR $12,543 / $26,536 / $40,528. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (29 similar flips nearby), 97+ days on market +3. Rent used $958/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -7005,7 +7013,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 96,
+"dom": 97,
 "motivation_score": 26,
 "motivation_points": {
 "cuts": 16,
@@ -7014,8 +7022,8 @@
 },
 "motivation_reasons": [
 "Down 19% from $105,000 in 3 cuts",
-"1 cut in the last 45 days (latest 20 days ago)",
-"110 days on the market"
+"1 cut in the last 45 days (latest 21 days ago)",
+"111 days on the market"
 ]
 },
 "77027061": {
@@ -7302,7 +7310,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2026-12-29)"
 },
 "94571983": {
 "zpid": "94571983",
@@ -7457,7 +7465,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -7574,7 +7582,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -7754,7 +7762,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -7869,7 +7877,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -7988,7 +7996,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -8104,7 +8112,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -8264,7 +8272,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -8366,7 +8374,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 96+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
+"score_notes": "ARV $146,800 (county sales (high confidence); $141,730 by size-adjusted price, $151,873 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $67,500 (90% of $75,000 list); rehab $54,300 (Heavy, $65/sqft: Heavy from listing photos (2026-12-24, medium confidence): cluttered, 1950s kitchen, dirty floors, unfinished siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-14,384 (flip score 0); BRRRR: no refi reaches $200/mo (best $6/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $26,097 / $12,104 / $-1,888; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (54 similar flips nearby), 97+ days on market +3. Rent used $1,004/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8375,13 +8383,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 96,
+"dom": 97,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"110 days on the market"
+"111 days on the market"
 ]
 },
 "77022102": {
@@ -8571,7 +8579,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "3409 E JEFFERSON BLVD",
@@ -8677,7 +8685,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 186+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
+"score_notes": "ARV $119,600 (county sales x 92% (medium confidence); $151,687 by size-adjusted price, $108,231 by price/assessed (19 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 33%). Offer $71,100 (90% of $79,000 list); rehab $96,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, high confidence): heavy staining, bare damaged floors, kitchen and bath ruined, new siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-88,731 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $201/mo, $119,949 left (BRRRR score 0). MAO flip $-39,657 / $-53,649 / $-67,642; MAO BRRRR $-40,793 / $-26,800 / $-12,807. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (41 similar flips nearby), 187+ days on market +12. Rent used $1,239/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -8686,7 +8694,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 25,
 "motivation_points": {
 "cuts": 10,
@@ -8694,7 +8702,7 @@
 },
 "motivation_reasons": [
 "Down 17% from $95,000 in 2 cuts",
-"432 days on the market"
+"433 days on the market"
 ]
 },
 "94563917": {
@@ -8883,7 +8891,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -8998,7 +9006,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 13,
 "motivation_points": {
 "cuts": 4,
@@ -9007,7 +9015,7 @@
 },
 "motivation_reasons": [
 "Down 7% from $85,000 in 1 cut",
-"1 cut in the last 45 days (latest 34 days ago)",
+"1 cut in the last 45 days (latest 35 days ago)",
 "Listing says: as-is"
 ]
 },
@@ -9152,7 +9160,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1849 N MEADE ST",
@@ -9260,7 +9268,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 156+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
+"score_notes": "ARV $116,400 (county sales (high confidence); $121,303 by size-adjusted price, $111,533 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $80,900 (90% of $89,900 list); rehab $44,800 (Medium, $45/sqft: no county condition rating; listed at 77% of the ARV; built 1923) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-45,849 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $86,258 left (BRRRR score 0). MAO flip $10,146 / $-3,847 / $-17,840; MAO BRRRR $436 / $14,428 / $28,421. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (10 similar flips nearby), 157+ days on market +9. Rent used $1,202/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9269,13 +9277,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"156 days on the market"
+"157 days on the market"
 ]
 },
 "94572206": {
@@ -9446,7 +9454,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -9559,7 +9567,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 12,
 "motivation_points": {
 "cuts": 2,
@@ -9568,8 +9576,8 @@
 },
 "motivation_reasons": [
 "Down 3% from $95,000 in 1 cut",
-"1 cut in the last 45 days (latest 26 days ago)",
-"87 days on the market"
+"1 cut in the last 45 days (latest 27 days ago)",
+"88 days on the market"
 ]
 },
 "462768437": {
@@ -9730,7 +9738,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -9832,7 +9840,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 186+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
+"score_notes": "ARV $150,000 (county sales (high confidence); $159,103 by size-adjusted price, $140,932 by price/assessed (5 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $87,300 (90% of $97,000 list); rehab $51,800 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): good hardwoods, old kitchen, newer furnace, dirty basement) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-30,030 (flip score 0); BRRRR: no refi reaches $200/mo (best $189/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $31,302 / $17,310 / $3,317; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (48 similar flips nearby), 187+ days on market +12. Rent used $1,287/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -9841,7 +9849,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 16,
 "motivation_points": {
 "cuts": 1,
@@ -9849,7 +9857,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $99,000 in 1 cut",
-"213 days on the market"
+"214 days on the market"
 ]
 },
 "99214802": {
@@ -9996,7 +10004,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -10104,7 +10112,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 126+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
+"score_notes": "ARV $96,700 (county sales x 92% (medium confidence); $145,266 by size-adjusted price, $64,884 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 76%). Offer $76,500 (90% of $85,000 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 81% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-29,918 (flip score 0); BRRRR 60% LTV, 5yr interest-only, 4 pts @ 6.2%, $204/mo, $63,589 left (BRRRR score 15). MAO flip $20,606 / $6,614 / $-7,379; MAO BRRRR $17,182 / $31,174 / $45,167. Points: BRRRR 7/45, flip 0/35, confidence 10/20, flips work here +20 (27 similar flips nearby), 127+ days on market +6. Rent used $1,000/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10113,13 +10121,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 126,
+"dom": 127,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"126 days on the market"
+"127 days on the market"
 ]
 },
 "94562768": {
@@ -10310,7 +10318,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -10425,7 +10433,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 33,
 "motivation_points": {
 "cuts": 6,
@@ -10436,8 +10444,8 @@
 },
 "motivation_reasons": [
 "Down 10% from $99,900 in 2 cuts",
-"2 cuts in the last 45 days (latest 8 days ago)",
-"62 days on the market",
+"2 cuts in the last 45 days (latest 9 days ago)",
+"63 days on the market",
 "Owner bought it in 2021 for $26,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -10595,7 +10603,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -10700,7 +10708,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 120+ days on market +6. Rent used $1,070/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales x 92% (medium confidence); $137,773 by size-adjusted price, $103,910 by price/assessed (10 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 28%). Offer $89,900 (90% of $99,900 list); rehab $27,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"renovated\"; listed at 83% of the ARV; built 1898) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-41,475 (flip score 0); BRRRR: no refi reaches $200/mo (best $157/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $23,226 / $9,233 / $-4,759; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 121+ days on market +6. Rent used $1,070/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -10709,13 +10717,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 120,
+"dom": 121,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"120 days on the market"
+"121 days on the market"
 ]
 },
 "444982001": {
@@ -10802,7 +10810,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -10936,7 +10944,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -11038,7 +11046,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 156+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
+"score_notes": "ARV $106,400 (county sales x 92% (medium confidence); $148,731 by size-adjusted price, $82,501 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.4 mi away); medium confidence: the two methods differ by 57%). Offer $67,500 (90% of $75,000 list); rehab $66,900 (Gut, $95/sqft: Gut from listing photos (2026-12-24, medium confidence): kitchen torn apart, junk, garage collapsing, exterior neglected) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-64,352 (flip score 0); BRRRR: no refi reaches $200/mo (best $196/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $-20,515 / $-34,507 / $-48,500; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby), 157+ days on market +9. Rent used $1,060/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -11047,13 +11055,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"157 days on the market"
+"158 days on the market"
 ]
 },
 "77036862": {
@@ -11311,7 +11319,7 @@
 "motivation_reasons": [],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2026-12-29)"
 },
 "77026084": {
 "zpid": "77026084",
@@ -11508,7 +11516,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -11623,7 +11631,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 4,
 "motivation_points": {
 "words": 4
@@ -11761,7 +11769,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -11872,7 +11880,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 20,
 "motivation_points": {
 "cuts": 15,
@@ -11880,7 +11888,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 1 cut",
-"1 cut in the last 45 days (latest 21 days ago)"
+"1 cut in the last 45 days (latest 22 days ago)"
 ]
 },
 "77035918": {
@@ -12048,7 +12056,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -12159,7 +12167,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 8,
 "motivation_points": {
 "cuts": 3,
@@ -12167,7 +12175,7 @@
 },
 "motivation_reasons": [
 "Down 4% from $115,000 in 1 cut",
-"1 cut in the last 45 days (latest 8 days ago)"
+"1 cut in the last 45 days (latest 9 days ago)"
 ]
 },
 "94564623": {
@@ -12336,7 +12344,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -12447,7 +12455,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 11,
 "motivation_points": {
 "words": 11
@@ -12566,7 +12574,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -12674,7 +12682,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $133,500 (county sales (high confidence); $122,999 by size-adjusted price, $144,093 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.5 mi away); high confidence). Offer $112,400 (90% of $124,900 list); rehab $18,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 94% of the ARV; built 1926; bought for $77,000 3 months ago, now listed at $124,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,147 (flip score 0); BRRRR: no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $50,696 / $36,703 / $22,711; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (44 similar flips nearby), 90+ days on market +3. Rent used $1,192/mo: Rent Zestimate.",
+"score_notes": "ARV $133,500 (county sales (high confidence); $122,999 by size-adjusted price, $144,093 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.5 mi away); high confidence). Offer $112,400 (90% of $124,900 list); rehab $18,800 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"renovated\"; listed at 94% of the ARV; built 1926; bought for $77,000 3 months ago, now listed at $124,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-36,147 (flip score 0); BRRRR: no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $50,696 / $36,703 / $22,711; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (44 similar flips nearby), 91+ days on market +3. Rent used $1,192/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -12683,13 +12691,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 90,
+"dom": 91,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"90 days on the market"
+"91 days on the market"
 ]
 },
 "77033950": {
@@ -12867,7 +12875,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -12978,7 +12986,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 17,
 "motivation_points": {
 "days": 5,
@@ -12986,7 +12994,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"60 days on the market",
+"61 days on the market",
 "Owner bought it in 2024 for $42,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ]
@@ -13058,7 +13066,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -13174,7 +13182,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "502 S 28TH ST",
@@ -13286,7 +13294,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 126+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
+"score_notes": "ARV $95,600 (county sales x 92% (medium confidence); $142,375 by size-adjusted price, $65,345 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 74%). Offer $110,700 (90% of $123,000 list); rehab $23,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"new kitchen\"; listing says \"new roof\"; listing says \"renovated\"; listed at 118% of the ARV; built 1900) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-73,402 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $213/mo, $90,493 left (BRRRR score 0). MAO flip $14,243 / $250 / $-13,743; MAO BRRRR $26,285 / $40,277 / $54,270. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (51 similar flips nearby), 127+ days on market +6. Rent used $1,230/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13295,13 +13303,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 126,
+"dom": 127,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"126 days on the market"
+"127 days on the market"
 ]
 },
 "94576214": {
@@ -13413,7 +13421,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 MICHIGAN ST",
@@ -13472,7 +13480,7 @@
 "days_on_market": 6,
 "danger": 0
 },
-"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 122+ days on market +6. Rent used $1,100/mo: Rent Zestimate.",
+"score_notes": "ARV $108,500 (county sales x 92% (medium confidence); $146,232 by size-adjusted price, $89,627 by price/assessed (3 flip resales within 2 mi, 24 months, median 1.0 mi away); medium confidence: the two methods differ by 48%). Offer $107,100 (90% of $119,000 list); rehab $41,600 (Heavy, $65/sqft: no county condition rating; listing says \"as-is\"; listed at 101% of the ARV; built 1929) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-77,589 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $201/mo, $110,251 left (BRRRR score 0). MAO flip $6,737 / $-7,256 / $-21,248; MAO BRRRR $4,254 / $18,247 / $32,239. Points: BRRRR 0/45, flip 0/35, confidence 10/20, 123+ days on market +6. Rent used $1,100/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13481,14 +13489,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 122,
+"dom": 123,
 "motivation_score": 16,
 "motivation_points": {
 "days": 10,
 "words": 6
 },
 "motivation_reasons": [
-"122 days on the market",
+"123 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -13644,7 +13652,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1509 WILBER ST",
@@ -13746,7 +13754,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 96+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
+"score_notes": "ARV $163,200 (county sales (high confidence); $180,620 by size-adjusted price, $145,763 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $103,500 (90% of $115,000 list); rehab $75,600 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): 1950s kitchen, pink bath, paneling, clutter; roof and furnace new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-61,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $133/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $18,407 / $4,414 / $-9,578; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (28 similar flips nearby), 97+ days on market +3. Rent used $1,300/mo: Zillow nearby rentals (no Rent Zestimate).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -13755,7 +13763,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 96,
+"dom": 97,
 "motivation_score": 24,
 "motivation_points": {
 "cuts": 15,
@@ -13764,7 +13772,7 @@
 },
 "motivation_reasons": [
 "Down 26% from $155,000 in 2 cuts",
-"108 days on the market",
+"109 days on the market",
 "Listing says: tlc"
 ]
 },
@@ -13918,7 +13926,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -14033,7 +14041,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 12,
 "motivation_points": {
 "owner": 7,
@@ -14233,7 +14241,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -14335,7 +14343,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 186+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
+"score_notes": "ARV $145,700 (county sales x 92% (medium confidence); $138,058 by size-adjusted price, $178,814 by price/assessed (14 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 26%). Offer $105,800 (90% of $117,500 list); rehab $27,500 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, high confidence): remodeled 24/25 with roof and mechanicals, kitchen and bath new) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-27,488 (flip score 0); BRRRR: no refi reaches $200/mo (best $89/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $52,174 / $38,181 / $24,188; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (54 similar flips nearby), 187+ days on market +12. Rent used $1,205/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -14344,7 +14352,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 22,
 "motivation_points": {
 "cuts": 1,
@@ -14353,7 +14361,7 @@
 },
 "motivation_reasons": [
 "Down 2% from $120,000 in 1 cut",
-"200 days on the market",
+"201 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -14534,7 +14542,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -14649,7 +14657,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 6,
+"dom": 7,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -14807,7 +14815,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -14925,7 +14933,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -15083,7 +15091,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -15201,7 +15209,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 36,
+"dom": 37,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -15495,7 +15503,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2026-12-29)"
 },
 "450583865": {
 "zpid": "450583865",
@@ -15666,7 +15674,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -15768,7 +15776,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 156+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
+"score_notes": "ARV $135,800 (county sales x 92% (medium confidence); $171,820 by size-adjusted price, $123,368 by price/assessed (5 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 33%). Offer $104,800 (90% of $116,500 list); rehab $67,300 (Medium, $45/sqft: Medium from listing photos (2026-12-24, medium confidence): lived-in, mixed kitchen, older roof, clean) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-78,310 (flip score 0); BRRRR: no refi reaches $200/mo (best $141/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $3,765 / $-10,228 / $-24,220; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (11 similar flips nearby), 157+ days on market +9. Rent used $1,168/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -15777,7 +15785,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 29,
 "motivation_points": {
 "cuts": 12,
@@ -15786,7 +15794,7 @@
 },
 "motivation_reasons": [
 "Down 11% from $131,000 in 3 cuts",
-"173 days on the market",
+"174 days on the market",
 "Owner bought it in 2024 for $30,000 (lots of equity)"
 ]
 },
@@ -15904,7 +15912,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -16008,7 +16016,7 @@
 "days_on_market": 9,
 "danger": 0
 },
-"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 11 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 156+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
+"score_notes": "ARV $105,900 (county sales (high confidence); $98,985 by size-adjusted price, $112,718 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.3 mi away); high confidence). Offer $107,900 (90% of $119,900 list); rehab $18,000 (Cosmetic, $25/sqft: no county condition rating; listed at 113% of the ARV; bought for $75,000 11 months ago, now listed at $119,900 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,299 (flip score 0); BRRRR: no refi reaches $200/mo (best $97/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,330 / $14,338 / $345; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (33 similar flips nearby), 157+ days on market +9. Rent used $1,003/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16017,13 +16025,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 156,
+"dom": 157,
 "motivation_score": 10,
 "motivation_points": {
 "days": 10
 },
 "motivation_reasons": [
-"156 days on the market"
+"157 days on the market"
 ]
 },
 "94561337": {
@@ -16180,7 +16188,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -16287,7 +16295,7 @@
 "days_on_market": 3,
 "danger": 0
 },
-"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; built 1895; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby), 92+ days on market +3. Rent used $1,108/mo: Rent Zestimate.",
+"score_notes": "ARV $111,100 (county sales (high confidence); $118,290 by size-adjusted price, $104,005 by price/assessed (9 flip resales within 0.5 mi, 18 months, median 0.4 mi away); high confidence). Offer $112,500 (90% of $125,000 list); rehab $22,400 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listing says \"renovated\"; listed at 113% of the ARV; built 1895; bought for $67,500 6 months ago, now listed at $125,000 (probably redone)) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-60,302 (flip score 0); BRRRR: no refi reaches $200/mo (best $179/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $28,263 / $14,271 / $278; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (61 similar flips nearby), 93+ days on market +3. Rent used $1,108/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16296,13 +16304,13 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 92,
+"dom": 93,
 "motivation_score": 5,
 "motivation_points": {
 "days": 5
 },
 "motivation_reasons": [
-"92 days on the market"
+"93 days on the market"
 ]
 },
 "77036722": {
@@ -16370,27 +16378,18 @@
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 46613, 1BR $1,050. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
 "rent_source": "Rent Zestimate",
 "rent_est": 938,
-"county_arv": 129600.0,
+"county_arv": 135400.0,
 "county_arv_conf": "high",
-"county_arv_comps": 4,
-"county_arv_flips": 4,
+"county_arv_comps": 3,
+"county_arv_flips": 3,
 "county_arv_method": "flips",
 "county_arv_radius_mi": 0.5,
 "county_arv_parts": [
-133028.0453824589,
-126074.21612897376
+135000.0,
+135734.29084380608
 ],
-"county_arv_note": "$133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence",
+"county_arv_note": "$135,000 by size-adjusted price, $135,734 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence",
 "county_arv_top": [
-{
-"addr": "2205 FRANKLIN ST",
-"date": "2025-06-27",
-"price": 125000.0,
-"sqft": 720.0,
-"beds": null,
-"flip": true,
-"miles": 0.08
-},
 {
 "addr": "1919 S TAYLOR ST",
 "date": "2025-11-17",
@@ -16422,7 +16421,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -16487,33 +16486,33 @@
 ],
 "flips_nearby_count": 40,
 "flips_work": true,
-"arv": 129600.0,
+"arv": 135400.0,
 "arv_source": "county sales (high confidence)",
 "needs_arv": false,
 "rehab_level": "Medium",
 "rehab_level_why": [
 "no county condition rating",
 "listing says \"as-is\"",
-"listed at 92% of the ARV"
+"listed at 88% of the ARV"
 ],
 "rehab_est": 36700,
 "rehab_rate": 45,
 "contingency": 10000,
 "transfer_rate": 0,
 "transfer_tax": 0,
-"flip_profit": -53307,
+"flip_profit": -48087,
 "flip_score": 0,
 "buy_closing": 2500,
-"mao_flip_30k": 29388,
-"mao_flip_45k": 15396,
-"mao_flip_60k": 1403,
+"mao_flip_30k": 34257,
+"mao_flip_45k": 20265,
+"mao_flip_60k": 6272,
 "property_tax": 2163,
 "property_tax_note": "South Bend, $23.46 per $1,000 on $92,200 assessed",
 "brrrr_cash_left": null,
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -33,
-"refi_terms": "no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -51,
+"refi_terms": "no refi reaches $200/mo (best $-51/mo at 60% 5yr interest-only)",
 "offer_price": 107100.0,
 "priority_score": 47,
 "dom_bonus": 12,
@@ -16526,7 +16525,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $129,600 (county sales (high confidence); $133,028 by size-adjusted price, $126,074 by price/assessed (4 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 92% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-53,307 (flip score 0); BRRRR: no refi reaches $200/mo (best $-33/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $29,388 / $15,396 / $1,403; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 186+ days on market +12. Rent used $938/mo: Rent Zestimate.",
+"score_notes": "ARV $135,400 (county sales (high confidence); $135,000 by size-adjusted price, $135,734 by price/assessed (3 flip resales within 0.5 mi, 18 months, median 0.2 mi away); high confidence). Offer $107,100 (90% of $119,000 list); rehab $36,700 (Medium, $45/sqft: no county condition rating; listing says \"as-is\"; listed at 88% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-48,087 (flip score 0); BRRRR: no refi reaches $200/mo (best $-51/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $34,257 / $20,265 / $6,272; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (40 similar flips nearby), 187+ days on market +12. Rent used $938/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16535,14 +16534,14 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 21,
 "motivation_points": {
 "days": 15,
 "words": 6
 },
 "motivation_reasons": [
-"186 days on the market",
+"187 days on the market",
 "Listing says: as-is"
 ]
 },
@@ -16755,7 +16754,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -16857,7 +16856,7 @@
 "days_on_market": 12,
 "danger": 0
 },
-"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 186+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
+"score_notes": "ARV $138,400 (county sales x 92% (medium confidence); $189,650 by size-adjusted price, $111,174 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.6 mi away); medium confidence: the two methods differ by 52%). Offer $108,000 (90% of $119,999 list); rehab $45,600 (Cosmetic, $25/sqft: Cosmetic from listing photos (2026-12-24, medium confidence): new floors and paint, painted old kitchen, asbestos-type siding) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-55,964 (flip score 0); BRRRR: no refi reaches $200/mo (best $49/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $27,810 / $13,817 / $-175; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (39 similar flips nearby), 187+ days on market +12. Rent used $1,125/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -16866,7 +16865,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 186,
+"dom": 187,
 "motivation_score": 37,
 "motivation_points": {
 "cuts": 22,
@@ -16874,7 +16873,7 @@
 },
 "motivation_reasons": [
 "Down 20% from $149,900 in 6 cuts",
-"472 days on the market"
+"473 days on the market"
 ]
 },
 "94572481": {
@@ -17073,7 +17072,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -17185,7 +17184,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 3,
+"dom": 4,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -17252,7 +17251,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
@@ -17401,7 +17400,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1329,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -17508,7 +17507,7 @@
 "auction_case": null,
 "auction_parcels": null,
 "auction_count": null,
-"dom": 1,
+"dom": 2,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -17516,6 +17515,305 @@
 "motivation_reasons": [
 "Listing says: as-is"
 ]
+},
+"77022140": {
+"zpid": "77022140",
+"first_seen": "2026-12-29",
+"price_history": [
+{
+"date": "2026-12-29",
+"price": 125000
+}
+],
+"status": "active",
+"line1": "938 Beale St",
+"city": "South Bend",
+"zip": "46616",
+"lat": 41.699673,
+"lng": -86.2641,
+"beds": 3,
+"baths": 1,
+"sqft": 1008,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"url": "https://www.zillow.com/homedetails/938-Beale-St-South-Bend-IN-46616/77022140_zpid",
+"price": 125000,
+"last_seen": "2026-12-29",
+"listing_words": [
+"move-in ready"
+],
+"dom_floor": 0,
+"dom_floor_date": "2026-12-29",
+"parid": "710335405003000026",
+"ideal_box": true,
+"municipality": "South Bend",
+"neighborhood": "Keller Park",
+"units": 1,
+"year_built": 1949,
+"county_sqft": 1008.0,
+"county_beds": null,
+"condition": "",
+"assessed_value": 77600.0,
+"last_sale_date": null,
+"last_sale_price": null,
+"homestead": true,
+"area_name": "South Bend: Keller Park",
+"sqft_used": 1008,
+"rent_zestimate": null,
+"rent_comp": null,
+"hud_rent": 1550,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 46616, 3BR $1,550. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 1550,
+"county_arv": 139300.0,
+"county_arv_conf": "medium",
+"county_arv_comps": 8,
+"county_arv_flips": 8,
+"county_arv_method": "flips",
+"county_arv_radius_mi": 0.5,
+"county_arv_parts": [
+158296.68899436147,
+120260.08385474031
+],
+"county_arv_note": "$158,297 by size-adjusted price, $120,260 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.2 mi away); medium confidence: the two methods differ by 27%",
+"county_arv_top": [
+{
+"addr": "1021 BEALE ST",
+"date": "2025-07-24",
+"price": 139900.0,
+"sqft": 880.0,
+"beds": null,
+"flip": true,
+"miles": 0.08
+},
+{
+"addr": "1109 BEALE ST",
+"date": "2026-04-24",
+"price": 142000.0,
+"sqft": 840.0,
+"beds": null,
+"flip": true,
+"miles": 0.13
+},
+{
+"addr": "1006 W ROSE ST",
+"date": "2026-06-02",
+"price": 195000.0,
+"sqft": 1214.0,
+"beds": null,
+"flip": true,
+"miles": 0.13
+},
+{
+"addr": "1006 W ROSE ST",
+"date": "2025-08-22",
+"price": 75000.0,
+"sqft": 1214.0,
+"beds": null,
+"flip": true,
+"miles": 0.13
+},
+{
+"addr": "1120 W ROSE ST",
+"date": "2026-08-28",
+"price": 199900.0,
+"sqft": 945.0,
+"beds": null,
+"flip": true,
+"miles": 0.19
+},
+{
+"addr": "1741 KESSLER BLVD",
+"date": "2026-11-30",
+"price": 175000.0,
+"sqft": 1188.0,
+"beds": null,
+"flip": true,
+"miles": 0.31
+},
+{
+"addr": "1206 QUEEN ST",
+"date": "2026-01-21",
+"price": 92000.0,
+"sqft": 782.0,
+"beds": null,
+"flip": true,
+"miles": 0.32
+},
+{
+"addr": "2022 HOLLYWOOD PL",
+"date": "2026-04-10",
+"price": 175750.0,
+"sqft": 746.0,
+"beds": null,
+"flip": true,
+"miles": 0.41
+}
+],
+"county_arv_check": false,
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.1329,
+"flips_nearby": [
+{
+"addr": "1741 KESSLER BLVD",
+"buy": 85000.0,
+"buy_date": "2026-06-23",
+"sale": 175000.0,
+"sale_date": "2026-11-30",
+"days": 160,
+"beds": null,
+"sqft": 1188.0
+},
+{
+"addr": "1322 JOHNSON ST",
+"buy": 72500.0,
+"buy_date": "2026-03-25",
+"sale": 137500.0,
+"sale_date": "2026-11-05",
+"days": 225,
+"beds": null,
+"sqft": 912.0
+},
+{
+"addr": "1233 WILBER ST",
+"buy": 25000.0,
+"buy_date": "2026-04-28",
+"sale": 157500.0,
+"sale_date": "2026-10-30",
+"days": 185,
+"beds": null,
+"sqft": 1079.0
+},
+{
+"addr": "1233 WILBER ST",
+"buy": 67490.0,
+"buy_date": "2026-06-11",
+"sale": 157500.0,
+"sale_date": "2026-10-30",
+"days": 141,
+"beds": null,
+"sqft": 1079.0
+},
+{
+"addr": "3127 MC KINLEY HWY",
+"buy": 80000.0,
+"buy_date": "2026-07-08",
+"sale": 199000.0,
+"sale_date": "2026-10-29",
+"days": 113,
+"beds": null,
+"sqft": 1120.0
+},
+{
+"addr": "1115 E EWING AVE",
+"buy": 108700.0,
+"buy_date": "2026-08-05",
+"sale": 168000.0,
+"sale_date": "2026-10-21",
+"days": 77,
+"beds": null,
+"sqft": 1248.0
+}
+],
+"flips_nearby_count": 53,
+"flips_work": true,
+"arv": 128200.0,
+"arv_source": "county sales x 92% (medium confidence)",
+"needs_arv": true,
+"rehab_level": "Cosmetic",
+"rehab_level_why": [
+"no county condition rating",
+"listing says \"move-in ready\"",
+"listed at 90% of the ARV"
+],
+"rehab_est": 25200,
+"rehab_rate": 25,
+"contingency": 10000,
+"transfer_rate": 0,
+"transfer_tax": 0,
+"flip_profit": -47936,
+"flip_score": 0,
+"buy_closing": 2500,
+"mao_flip_30k": 39799,
+"mao_flip_45k": 25806,
+"mao_flip_60k": 11813,
+"property_tax": 1820,
+"property_tax_note": "South Bend, $23.46 per $1,000 on $77,600 assessed",
+"brrrr_cash_left": 70650,
+"brrrr_score": 6,
+"refi_terms": "75% LTV, 5yr interest-only, 0 pts @ 7.0%",
+"refi_cash_flow": 233,
+"refi_dscr": 1.82,
+"refi_ok": true,
+"mao_brrrr_0k": 46595,
+"mao_brrrr_15k": 60587,
+"mao_brrrr_30k": 74580,
+"offer_price": 112500.0,
+"priority_score": 33,
+"dom_bonus": 0,
+"flip_area_bonus": 20,
+"score_points": {
+"brrrr": 2.7,
+"flip": 0.0,
+"confidence": 10,
+"flips_work": 20,
+"days_on_market": 0,
+"danger": 0
+},
+"score_notes": "ARV $128,200 (county sales x 92% (medium confidence); $158,297 by size-adjusted price, $120,260 by price/assessed (8 flip resales within 0.5 mi, 18 months, median 0.2 mi away); medium confidence: the two methods differ by 27%). Offer $112,500 (90% of $125,000 list); rehab $25,200 (Cosmetic, $25/sqft: no county condition rating; listing says \"move-in ready\"; listed at 90% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-47,936 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 0 pts @ 7.0%, $233/mo, $70,650 left (BRRRR score 6). MAO flip $39,799 / $25,806 / $11,813; MAO BRRRR $46,595 / $60,587 / $74,580. Points: BRRRR 3/45, flip 0/35, confidence 10/20, flips work here +20 (53 similar flips nearby). Rent used $1,550/mo: HUD Small Area FMR (no Zillow rent).",
+"auction_date": null,
+"auction_outcome": null,
+"auction_price": null,
+"auction_plaintiff": null,
+"auction_category": null,
+"auction_case": null,
+"auction_parcels": null,
+"auction_count": null,
+"dom": 0,
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/938-beale-st/pid_75205732/",
+"broker_checked": "2026-12-29",
+"broker_mls": "202650604",
+"broker_status": "Active",
+"broker_list_date": "2026-12-28",
+"broker_original_price": 125000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 16,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202650604/5B349d93dd0c418/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/794A93Bc2e5e434/full.webp",
+"https://m.cbhomes.com/p/275/202650604/AF1032Ffe7144fd/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/3dd1EEE95f16498/full.webp",
+"https://m.cbhomes.com/p/275/202650604/fB9bb14de28e4B9/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/84a0672230B2458/full.webp",
+"https://m.cbhomes.com/p/275/202650604/01eCE5c86f5d49b/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/81fE0c8c7Fe44c6/full.webp",
+"https://m.cbhomes.com/p/275/202650604/2C592CC99513454/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/7f06B1365bbA4aa/full.webp",
+"https://m.cbhomes.com/p/275/202650604/486D5E8Ca730441/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/032C71DbeB7C4cA/full.webp",
+"https://m.cbhomes.com/p/275/202650604/a887b0D694E341f/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/50AbE5Eab8C1432/full.webp",
+"https://m.cbhomes.com/p/275/202650604/979aa62A522341d/full.webp",
+"https://m1.cbhomes.com/p/275/202650604/572A4203921a4b1/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-28",
+"event": "Listed",
+"price": 125000.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Affordable 3-bedroom, 1-bath home located in the Keller Park neighborhood. Conveniently situated near the riverside walking path, this property offers a low-maintenance layout and move-in-ready condition. With its convenient location and manageable upkeep, this home offers an opportunity for comfortable living or investment potential.",
+"broker_last_sale_date": "2021-03-25",
+"broker_last_sale_price": 79538.0,
+"motivation_score": 0,
+"motivation_points": {},
+"motivation_reasons": []
 }
 }
 }

@@ -373,6 +373,28 @@
    "value": 1946
   }
  },
+ "77022140": {
+  "baths": {
+   "date": "2026-12-29",
+   "source": "Coldwell Banker listing page",
+   "value": 1.0
+  },
+  "beds": {
+   "date": "2026-12-29",
+   "source": "Coldwell Banker listing page",
+   "value": 3
+  },
+  "neighborhood": {
+   "date": "2026-12-29",
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Keller Park"
+  },
+  "year_built": {
+   "date": "2026-12-29",
+   "source": "Coldwell Banker listing page",
+   "value": 1949
+  }
+ },
  "77023796": {
   "baths": {
    "date": "2026-12-23",
