@@ -1,0 +1,34 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-29T12:06:40+00:00",
+"since": "2026-12-29T12:00:30Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"229 Southern Ave, Pittsburgh, PA 15211": {
+"rent": 1676,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": null
+},
+"231 Southern Ave, Pittsburgh, PA 15211": {
+"rent": 1328,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": null
+},
+"135 Old Lebanon Church Rd, Pittsburgh, PA 15236": {
+"rent": 1517,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": null
+},
+"3019 Leola Ave, Pittsburgh, PA 15227": {
+"rent": null,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": "{\"result\":\"A Rent Zestimate is unavailable for this home. We don't publish one when there isn't enough rental data in a market segment to do so confidently.\\n\\n\\nWhat is the Zestimate\\n\\nThe Zestimate"
+}
+}
+}
