@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-29T12:12:32+00:00",
+"since": "2026-12-29T12:10:00Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"1574 S 2nd STREET, Milwaukee, WI 53204": {
+"rent": 1421,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": null
+},
+"4232 W Auer AVENUE, Milwaukee, WI 53216": {
+"rent": 1819,
+"comp_rent": null,
+"date": "2026-12-29",
+"note": null
+}
+}
+}
