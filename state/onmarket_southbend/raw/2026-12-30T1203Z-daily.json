@@ -1,0 +1,548 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-30T12:03:03+00:00",
+"since": "2026-12-30T11:50:00Z",
+"complete": false,
+"searches": [
+{
+"at": "2026-12-30T11:51:13.214+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"kw": null,
+"price": {
+"min": 0,
+"max": 160000
+},
+"dom": {
+"max": 7
+},
+"total": 6,
+"shown": 6,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"recentlySold"
+]
+},
+{
+"at": "2026-12-30T11:51:51.316+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:52.816+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:54.467+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:55.966+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:57.616+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:51:59.116+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:00.766+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:02.266+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:03.766+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:05.416+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:07.066+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:08.566+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:10.216+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:11.716+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:13.366+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2026-12-30T11:52:14.716+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "77022140",
+"line1": "938 Beale St",
+"city": "South Bend",
+"zip": "46616",
+"lat": 41.699673,
+"lng": -86.2641,
+"beds": 3,
+"baths": 1,
+"sqft": 1008,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 125000,
+"url": "https://www.zillow.com/homedetails/938-Beale-St-South-Bend-IN-46616/77022140_zpid",
+"seen_at": "2026-12-30T11:52:11.716+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"move-in ready"
+]
+},
+{
+"zpid": "77033950",
+"line1": "518 E Irvington Ave",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.64699,
+"lng": -86.243546,
+"beds": 2,
+"baths": 1,
+"sqft": 920,
+"lot_sqft": 4792,
+"home_type": "singleFamily",
+"price": 125000,
+"url": "https://www.zillow.com/homedetails/518-E-Irvington-Ave-South-Bend-IN-46614/77033950_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "94573612",
+"line1": "2005 Chapin St",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.652985,
+"lng": -86.26138,
+"beds": 3,
+"baths": 2,
+"sqft": 1068,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 37500,
+"url": "https://www.zillow.com/homedetails/2005-Chapin-St-South-Bend-IN-46613/94573612_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "99220556",
+"line1": "1729 Robinson St",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.65607,
+"lng": -86.22236,
+"beds": 2,
+"baths": 1,
+"sqft": 1152,
+"lot_sqft": 5663,
+"home_type": "singleFamily",
+"price": 35000,
+"url": "https://www.zillow.com/homedetails/1729-Robinson-St-South-Bend-IN-46613/99220556_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77033270",
+"line1": "922 E Victoria St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.648937,
+"lng": -86.237015,
+"beds": 2,
+"baths": 1,
+"sqft": 1439,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 154900,
+"url": "https://www.zillow.com/homedetails/922-E-Victoria-St-South-Bend-IN-46614/77033270_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77034256",
+"line1": "234 E Farneman St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.642426,
+"lng": -86.24615,
+"beds": 2,
+"baths": 1,
+"sqft": 1260,
+"lot_sqft": 10454,
+"home_type": "singleFamily",
+"price": 150000,
+"url": "https://www.zillow.com/homedetails/234-E-Farneman-St-South-Bend-IN-46614/77034256_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "467272688",
+"line1": "234 E Farneman Ave",
+"city": "South Bend",
+"zip": "46614",
+"lat": null,
+"lng": null,
+"beds": 2,
+"baths": 1,
+"sqft": 1260,
+"lot_sqft": 8712,
+"home_type": "singleFamily",
+"price": 150000,
+"url": "https://www.zillow.com/homedetails/234-E-Farneman-Ave-South-Bend-IN-46614/467272688_zpid",
+"seen_at": "2026-12-30T11:51:14.292+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+}
+],
+"rents": {}
+}
