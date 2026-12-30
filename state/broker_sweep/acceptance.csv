@@ -1,11 +1,11 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
-68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,383,,12000,,1.0
+68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,384,,12000,,1.0
 69274698,"515 Indiana Ave, Glassport 15045",15045,SingleFamilyResidence,2,Sold,,,,0,,2026-12-02,False,,,52000,,
 70582514,"825 Morewood Ave #PH2, Pittsburgh 15213",15213,SingleFamilyResidence,1,Sold,,,,0,,2026-12-02,False,,,265000,,
 70885269,"2501 College Park Rd, Pittsburgh 15101",15101,SingleFamilyResidence,4,Sold,,,,0,,2026-12-02,False,,,289000,,
-71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,231,,52000,,1.0
-71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,206,,225000,,1.0
-73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,129,,525000,,1.0
+71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,232,,52000,,1.0
+71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,207,,225000,,1.0
+73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,130,,525000,,1.0
 73734969,"131 E Bruceton Rd, Pittsburgh 15236",15236,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,370000,,
 74065246,"145 Rivercrest, Moon/Crescent Twp 15108",15108,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,305000,,
 74150354,"1625 Elderslee Rd, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,232000,,
@@ -4919,7 +4919,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 72535855,"2043 Prospect Ave, Pittsburgh 15218",15218,SingleFamilyResidence,2,Sold,2026-07-16,99000.0,99000.0,0,0.0,,False,71,2026-09-25,80000.0,0.8081,0.8081
 72554553,"7957 Aber Rd, Pittsburgh 15147",15147,SingleFamilyResidence,4,Sold,2026-07-16,219900.0,219900.0,0,0.0,,False,71,2026-09-25,219900.0,1.0,1.0
 72570088,"1458 Brookline Blvd, Pittsburgh 15226",15226,House,0,Sold,2026-07-17,415000.0,415000.0,0,0.0,,False,70,2026-09-25,405000.0,0.9759,0.9759
-72607139,"1603 Cumberland St, Pittsburgh 15205",15205,SingleFamilyResidence,3,Sold,2026-07-20,95000.0,95000.0,0,0.0,,False,67,2026-09-25,110000.0,1.1579,1.1579
+72607139,"1603 Cumberland St, Natrona Heights 15205",15205,SingleFamilyResidence,3,Sold,2026-07-20,95000.0,95000.0,0,0.0,,False,67,2026-09-25,110000.0,1.1579,1.1579
 72645263,"530 Horning St, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,2026-07-22,184900.0,184900.0,0,0.0,,False,65,2026-09-25,195000.0,1.0546,1.0546
 72671925,"128 Carnegie Ave, Clairton 15025",15025,SingleFamilyResidence,3,Sold,2026-07-23,75000.0,75000.0,0,0.0,,False,64,2026-09-25,70000.0,0.9333,0.9333
 72695846,"218 Shannon Heights, Pittsburgh 15147",15147,SingleFamilyResidence,3,Sold,2026-07-24,299000.0,299000.0,0,0.0,,False,63,2026-09-25,294000.0,0.9833,0.9833
@@ -7510,6 +7510,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74618644,"1559 Pineview Dr, Pittsburgh 15241",15241,SingleFamilyResidence,2,Sold,2026-11-05,275000.0,275000.0,0,0.0,2026-12-02,False,40,2026-12-15,269000.0,0.9782,0.9782
 74623831,"540 Peebles St, Sewickley 15143",15143,SingleFamilyResidence,4,Sold,2026-11-05,800000.0,800000.0,0,0.0,2026-12-02,False,40,2026-12-15,831000.0,1.0388,1.0388
 74630665,"326 Hulton Rd, Verona 15147",15147,SingleFamilyResidence,5,Sold,2026-11-05,270000.0,270000.0,0,0.0,2026-12-02,False,40,2026-12-15,265000.0,0.9815,0.9815
+74704592,"714 Mica Dr, Pittsburgh 15101",15101,SingleFamilyResidence,3,Sold,2026-11-11,299000.0,299000.0,0,0.0,2026-12-02,False,34,2026-12-15,299000.0,1.0,1.0
 74710519,"415 Jefferson Ave, Pittsburgh 15202",15202,SingleFamilyResidence,3,Sold,2026-11-11,250000.0,250000.0,0,0.0,2026-12-02,False,34,2026-12-15,250000.0,1.0,1.0
 74723224,"220 Rockingham Rd, Pittsburgh 15238",15238,SingleFamilyResidence,3,Sold,2026-11-11,409000.0,409000.0,0,0.0,2026-12-02,False,34,2026-12-15,415000.0,1.0147,1.0147
 71054132,"3905 Brownsville Rd, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,2026-05-04,259900.0,240000.0,4,0.0766,2026-12-02,False,226,2026-12-16,240000.0,1.0,0.9234
@@ -7670,6 +7671,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 73788012,"2335 Old Greentree Rd, Scott Township 15106",15106,SingleFamilyResidence,3,Sold,2026-09-17,464900.0,464900.0,0,0.0,2026-12-02,False,95,2026-12-21,450000.0,0.968,0.968
 73992097,"3207 Shady Ave, Pittsburgh 15217",15217,SingleFamilyResidence,4,Sold,2026-09-29,319000.0,319000.0,0,0.0,2026-12-02,False,83,2026-12-21,227500.0,0.7132,0.7132
 74013033,"385 Bost Dr, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-09-30,160000.0,160000.0,0,0.0,2026-12-02,False,82,2026-12-21,138750.0,0.8672,0.8672
+74034805,"4625 Fifth Ave #205, Pittsburgh 15213",15213,SingleFamilyResidence,3,Sold,2026-10-01,165000.0,165000.0,0,0.0,2026-12-02,False,81,2026-12-21,160000.0,0.9697,0.9697
 74152896,"4282 Forest Glen Dr, Hampton 15101",15101,SingleFamilyResidence,4,Sold,2026-10-07,600000.0,600000.0,0,0.0,2026-12-02,False,75,2026-12-21,600000.0,1.0,1.0
 74192147,"625 Glengary Dr, Pittsburgh 15215",15215,SingleFamilyResidence,4,Sold,2026-10-09,689900.0,689900.0,0,0.0,2026-12-02,False,73,2026-12-21,689900.0,1.0,1.0
 74231177,"3105 Kestner Ave, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,2026-10-12,199900.0,199900.0,0,0.0,2026-12-02,False,70,2026-12-21,199900.0,1.0,1.0
@@ -7719,6 +7721,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74931642,"141 Mt Vernon Ave, Pittsburgh 15229",15229,SingleFamilyResidence,2,Sold,2026-11-30,90000.0,90000.0,0,0.0,2026-12-05,False,22,2026-12-22,67000.0,0.7444,0.7444
 75175831,"211 Brown Rd, Pine Township 15090",15090,SingleFamilyResidence,4,Sold,2026-12-21,585000.0,585000.0,0,0.0,2026-12-22,False,1,2026-12-22,590000.0,1.0085,1.0085
 75178093,"125 Shelbourne Dr, Moon/Crescent Twp 15108",15108,SingleFamilyResidence,4,Sold,2026-12-22,405000.0,,0,,,False,0,2026-12-22,405000.0,,1.0
+68788741,"320 Lorenz Ave, Elliott 15220",15220,SingleFamilyResidence,3,Sold,2025-12-11,40000.0,15000.0,4,0.625,2026-12-02,False,377,2026-12-23,15000.0,1.0,0.375
 70072856,"1236 Resaca, Pittsburgh 15212",15212,SingleFamilyResidence,2,Sold,2026-03-12,469900.0,399900.0,3,0.149,2026-12-02,False,286,2026-12-23,385000.0,0.9627,0.8193
 70368925,"1406 Pike St, Port Vue 15133",15133,SingleFamilyResidence,3,Sold,2026-03-29,95000.0,95000.0,0,0.0,2026-12-02,False,269,2026-12-23,105000.0,1.1053,1.1053
 71364711,"925 Roup Ave, Brackenridge 15014",15014,SingleFamilyResidence,4,Sold,2026-05-14,140000.0,132500.0,5,0.0536,2026-12-02,False,223,2026-12-23,145000.0,1.0943,1.0357
@@ -7754,13 +7757,18 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 73921355,"5164 Glenhurst Rd, Pittsburgh 15207",15207,SingleFamilyResidence,3,Sold,2026-09-24,210000.0,199000.0,3,0.0524,2026-12-07,False,91,2026-12-24,190000.0,0.9548,0.9048
 74286056,"1634 Georgetown Pl, Blackridge 15235",15235,SingleFamilyResidence,4,Sold,2026-10-15,225000.0,225000.0,0,0.0,2026-12-02,False,70,2026-12-24,215000.0,0.9556,0.9556
 74743627,"3202 Spring Garden Rd, Pittsburgh 15212",15212,SingleFamilyResidence,2,Sold,2026-11-12,169900.0,169900.0,0,0.0,2026-12-02,False,42,2026-12-24,175000.0,1.03,1.03
+70227532,"203 57th St, Pittsburgh 15201",15201,SingleFamilyResidence,0,Sold,2026-03-20,249900.0,219900.0,2,0.12,,False,280,2026-12-25,167000.0,0.7594,0.6683
+70462905,"400 Devonshire St, Pittsburgh 15213",15213,SingleFamilyResidence,8,Sold,2026-04-03,3600000.0,2950000.0,2,0.1806,2026-12-02,False,269,2026-12-28,2700000.0,0.9153,0.75
 72083726,"9 Graham Pl, Pittsburgh 15232",15232,SingleFamilyResidence,3,Sold,2026-06-19,549900.0,499000.0,3,0.0926,2026-12-02,False,192,2026-12-28,489000.0,0.98,0.8893
 72752960,"750 Washington Rd, Pittsburgh 15228",15228,House,0,Sold,2026-07-28,375000.0,374500.0,1,0.0013,2026-12-02,False,153,2026-12-28,350000.0,0.9346,0.9333
 72907381,"1524 Murray Ave, Pittsburgh 15217",15217,SingleFamilyResidence,5,Sold,2026-08-05,992000.0,929900.0,1,0.0626,2026-12-02,False,145,2026-12-28,860000.0,0.9248,0.8669
+72997846,"1903 Donner St, Elizabeth Twp/Boro 15135",15135,House,0,Sold,2026-08-11,359900.0,359900.0,0,0.0,2026-12-02,False,139,2026-12-28,300000.0,0.8336,0.8336
 73008453,"563 S Braddock Ave, Pittsburgh 15221",15221,SingleFamilyResidence,0,Sold,2026-08-11,485000.0,475000.0,1,0.0206,2026-12-02,False,139,2026-12-28,400000.0,0.8421,0.8247
+73153148,"3244 Ward St, Pittsburgh 15213",15213,SingleFamilyResidence,3,Sold,2026-08-19,289000.0,279000.0,1,0.0346,,False,131,2026-12-28,270000.0,0.9677,0.9343
 73178204,"3517 Greensprings Ave, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-08-20,299900.0,249900.0,3,0.1667,2026-12-02,False,130,2026-12-28,250000.0,1.0004,0.8336
 73350899,"139 Maryland Dr, Scott Township 15106",15106,SingleFamilyResidence,3,Sold,2026-08-31,499000.0,450000.0,3,0.0982,2026-12-02,False,119,2026-12-28,400000.0,0.8889,0.8016
 73614003,"1349 Beechwood Blvd, Pittsburgh 15217",15217,SingleFamilyResidence,0,Sold,2026-09-09,695000.0,650000.0,1,0.0647,2026-12-02,False,110,2026-12-28,630000.0,0.9692,0.9065
+73663629,"801 Ontario St, Glassport 15045",15045,SingleFamilyResidence,0,Sold,2026-09-11,189900.0,189900.0,0,0.0,2026-12-02,False,108,2026-12-28,180000.0,0.9479,0.9479
 73899000,"5027 Lytle St, Pittsburgh 15207",15207,SingleFamilyResidence,4,Sold,2026-09-23,74900.0,74900.0,0,0.0,2026-12-02,False,96,2026-12-28,75000.0,1.0013,1.0013
 74017240,"539 N Fairmount St, Pittsburgh 15206",15206,SingleFamilyResidence,5,Sold,2026-09-30,449000.0,449000.0,0,0.0,2026-12-02,False,89,2026-12-28,449000.0,1.0,1.0
 74032237,"1266 Delfield Dr, Bethel Park 15102",15102,SingleFamilyResidence,4,Sold,2026-10-01,419900.0,399900.0,2,0.0476,2026-12-07,False,88,2026-12-28,399900.0,1.0,0.9524
@@ -7769,6 +7777,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74233828,"816 Woodland Ave, Oakmont 15139",15139,SingleFamilyResidence,4,Sold,2026-10-12,689000.0,689000.0,0,0.0,2026-12-02,False,77,2026-12-28,650000.0,0.9434,0.9434
 74293996,"138 Riverview Ave, Pittsburgh 15238",15238,SingleFamilyResidence,3,Sold,2026-10-15,299900.0,294900.0,1,0.0167,2026-12-02,False,74,2026-12-28,260000.0,0.8817,0.867
 74315631,"1106 Cochran Rd, Pittsburgh 15243",15243,SingleFamilyResidence,5,Sold,2026-10-16,629900.0,629900.0,0,0.0,2026-12-02,False,73,2026-12-28,617250.0,0.9799,0.9799
+74374347,"96 Frankfort Ave, Pittsburgh 15229",15229,SingleFamilyResidence,3,Sold,2026-10-21,74900.0,74900.0,0,0.0,2026-12-02,False,68,2026-12-28,68000.0,0.9079,0.9079
 74392565,"3514 Countrywood, West Deer 15101",15101,SingleFamilyResidence,4,Sold,2026-10-22,425000.0,425000.0,0,0.0,2026-12-02,False,67,2026-12-28,425000.0,1.0,1.0
 74528002,"4373 Duckhorn Dr, Moon/Crescent Twp 15108",15108,SingleFamilyResidence,4,Sold,2026-10-30,925000.0,925000.0,0,0.0,2026-12-02,False,59,2026-12-28,925000.0,1.0,1.0
 74605436,"217 Fisk St, Pittsburgh 15201",15201,SingleFamilyResidence,3,Sold,2026-11-04,749900.0,749900.0,0,0.0,2026-12-02,False,54,2026-12-28,717000.0,0.9561,0.9561
@@ -7777,5 +7786,35 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74821019,"9733 Bellcrest Rd, Pittsburgh 15237",15237,SingleFamilyResidence,3,Sold,2026-11-18,275000.0,275000.0,0,0.0,2026-12-02,False,40,2026-12-28,285000.0,1.0364,1.0364
 74830308,"682 Blue Ridge, Pittsburgh 15239",15239,SingleFamilyResidence,3,Sold,2026-11-19,315000.0,315000.0,0,0.0,2026-12-06,False,39,2026-12-28,305000.0,0.9683,0.9683
 74847799,"4755 Greenwood Dr, Hampton 15101",15101,SingleFamilyResidence,3,Sold,2026-11-20,240000.0,240000.0,0,0.0,2026-12-02,False,38,2026-12-28,261000.0,1.0875,1.0875
+74850377,"442 Dawson Ave, Pittsburgh 15202",15202,SingleFamilyResidence,5,Sold,2026-11-20,240000.0,240000.0,0,0.0,2026-12-02,False,38,2026-12-28,247000.0,1.0292,1.0292
+74906484,"261 Ashland Ave, Pittsburgh 15228",15228,SingleFamilyResidence,3,Sold,2026-11-25,319900.0,319900.0,0,0.0,2026-12-02,False,33,2026-12-28,312000.0,0.9753,0.9753
 74928173,"205 Highland Dr, Elizabeth Twp/Boro 15037",15037,SingleFamilyResidence,4,Sold,2026-11-30,219900.0,219900.0,0,0.0,2026-12-07,False,28,2026-12-28,195000.0,0.8868,0.8868
-73153148,"3244 Ward St, Pittsburgh 15213",15213,SingleFamilyResidence,3,Sold,2026-08-19,289000.0,279000.0,1,0.0346,,False,131,2026-12-28,270000.0,0.9677,0.9343
+68788743,"304 Lorenz Ave, Elliott 15220",15220,SingleFamilyResidence,3,Sold,2025-12-11,50000.0,18900.0,4,0.622,2026-12-02,False,383,2026-12-29,12000.0,0.6349,0.24
+70060084,"241 Amber St, Pittsburgh 15206",15206,House,0,Sold,2026-03-11,900000.0,850000.0,2,0.0556,2026-12-02,False,293,2026-12-29,770000.0,0.9059,0.8556
+71106989,"5139 Penton Rd, Pittsburgh 15213",15213,SingleFamilyResidence,3,Sold,2026-05-07,1200000.0,1200000.0,0,0.0,2026-12-02,False,236,2026-12-29,1062500.0,0.8854,0.8854
+72616930,"15 Truman Cir, Kennedy Township 15136",15136,SingleFamilyResidence,3,Sold,2026-07-20,395000.0,379900.0,2,0.0382,2026-12-02,False,162,2026-12-29,370000.0,0.9739,0.9367
+73444934,"633 Forest Green Dr, Moon/Crescent Twp 15108",15108,SingleFamilyResidence,1,Sold,2026-09-03,94900.0,79900.0,3,0.1581,2026-12-02,False,117,2026-12-29,79900.0,1.0,0.8419
+73485587,"1232 N Highland Ave, Pittsburgh 15206",15206,SingleFamilyResidence,5,Sold,2026-09-04,1150000.0,995000.0,1,0.1348,2026-12-02,False,116,2026-12-29,965000.0,0.9698,0.8391
+73848570,"6004 Beechmont, Collier Township 15071",15071,SingleFamilyResidence,4,Sold,2026-09-21,956077.0,956077.0,0,0.0,2026-12-02,False,99,2026-12-29,955872.0,0.9998,0.9998
+73911334,"109 6th St, Dravosburg 15034",15034,SingleFamilyResidence,0,Sold,2026-09-24,149900.0,149900.0,0,0.0,2026-12-02,False,96,2026-12-29,148000.0,0.9873,0.9873
+73976447,"115 Melvin Dr, West Mifflin 15236",15236,SingleFamilyResidence,3,Sold,2026-09-28,250000.0,229900.0,2,0.0804,2026-12-02,False,92,2026-12-29,227000.0,0.9874,0.908
+74023829,"1104 Sharps Cir, South Fayette 15017",15017,SingleFamilyResidence,3,Sold,2026-09-30,324900.0,319900.0,1,0.0154,2026-12-02,False,90,2026-12-29,310000.0,0.9691,0.9541
+74134385,"4601 5th #521, Pittsburgh 15213",15213,SingleFamilyResidence,2,Sold,2026-10-06,121900.0,121900.0,0,0.0,2026-12-02,False,84,2026-12-29,115000.0,0.9434,0.9434
+74402257,"4 Bethany Dr, Pittsburgh 15215",15215,SingleFamilyResidence,3,Sold,2026-10-22,384900.0,384900.0,0,0.0,2026-12-02,False,68,2026-12-29,384900.0,1.0,1.0
+74428807,"1325 Silver Ln, Robinson Twp 15108",15108,SingleFamilyResidence,4,Sold,2026-10-23,300000.0,270000.0,1,0.1,2026-12-02,False,67,2026-12-29,239361.0,0.8865,0.7979
+74466075,"702 Center St, Versailles Boro 15132",15132,SingleFamilyResidence,4,Sold,2026-10-27,345000.0,345000.0,0,0.0,2026-12-02,False,63,2026-12-29,330000.0,0.9565,0.9565
+74492023,"1626 Powers Run Rd, Pittsburgh 15238",15238,SingleFamilyResidence,5,Sold,2026-10-28,1795000.0,1795000.0,0,0.0,2026-12-02,False,62,2026-12-29,1795000.0,1.0,1.0
+74507652,"8649 Breezewood Dr, Pittsburgh 15237",15237,SingleFamilyResidence,4,Sold,2026-10-29,435000.0,435000.0,0,0.0,2026-12-02,False,61,2026-12-29,430000.0,0.9885,0.9885
+74523106,"263 Oliver Dr, South Park 15129",15129,SingleFamilyResidence,3,Sold,2026-10-30,665609.0,665609.0,0,0.0,2026-12-11,False,60,2026-12-29,665609.0,1.0,1.0
+74578290,"651 Presque Isle Dr, Pittsburgh 15239",15239,SingleFamilyResidence,3,Sold,2026-11-03,310000.0,310000.0,0,0.0,2026-12-02,False,56,2026-12-29,310000.0,1.0,1.0
+74594483,"724 N St Clair St, Pittsburgh 15206",15206,SingleFamilyResidence,5,Sold,2026-11-04,789900.0,764900.0,1,0.0316,2026-12-02,False,55,2026-12-29,745000.0,0.974,0.9432
+74598160,"270 Castle Dr, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-11-04,254400.0,254400.0,0,0.0,2026-12-02,False,55,2026-12-29,240000.0,0.9434,0.9434
+74601674,"153 Woodshire Dr, Pittsburgh 15215",15215,SingleFamilyResidence,4,Sold,2026-11-04,949000.0,949000.0,0,0.0,2026-12-02,False,55,2026-12-29,990000.0,1.0432,1.0432
+74707947,"521 Long Dr, Pittsburgh 15241",15241,SingleFamilyResidence,4,Sold,2026-11-11,425000.0,425000.0,0,0.0,2026-12-02,False,48,2026-12-29,435000.0,1.0235,1.0235
+74813916,"1332 Quail Run Cir, Bethel Park 15102",15102,SingleFamilyResidence,2,Sold,2026-11-18,230000.0,230000.0,0,0.0,2026-12-02,False,41,2026-12-29,225000.0,0.9783,0.9783
+74826513,"177 Hallock St, Pittsburgh 15211",15211,SingleFamilyResidence,3,Sold,2026-11-19,185000.0,185000.0,0,0.0,2026-12-02,False,40,2026-12-29,175000.0,0.9459,0.9459
+74826515,"2004 Chalfant St, Pittsburgh 15221",15221,SingleFamilyResidence,3,Sold,2026-11-19,157000.0,157000.0,0,0.0,2026-12-02,False,40,2026-12-29,148500.0,0.9459,0.9459
+74860420,"250 Oliver Dr, South Park 15129",15129,SingleFamilyResidence,3,Sold,2026-11-21,779806.0,779806.0,0,0.0,2026-12-21,False,38,2026-12-29,663493.0,0.8508,0.8508
+74892394,"2143 Garrick Dr, Pittsburgh 15235",15235,SingleFamilyResidence,4,Sold,2026-11-24,195000.0,195000.0,0,0.0,2026-12-02,False,35,2026-12-29,187500.0,0.9615,0.9615
+74952867,"210 Oak Brook Cir, Banksville/Westwood 15220",15220,SingleFamilyResidence,3,Sold,2026-12-01,350000.0,350000.0,0,0.0,2026-12-05,False,28,2026-12-29,350000.0,1.0,1.0
+74964832,"434 Woodland Rd, Edgeworth 15143",15143,SingleFamilyResidence,4,Sold,2026-12-02,950000.0,950000.0,0,0.0,2026-12-14,False,27,2026-12-29,875000.0,0.9211,0.9211
