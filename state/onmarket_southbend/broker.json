@@ -900,50 +900,39 @@
 "zillow_price": 99900
 },
 "77033950": {
-"checked": "2026-12-22",
+"checked": "2026-12-30",
+"checked_gone": "2026-12-30",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-29",
 "description": "You'll want to move quickly if you want to make this south side charmer your own! Newly renovated, this inviting home features fresh paint, new flooring, and a full suite of stainless steel kitchen appliances. Inside, you'll find a cozy living room, formal dining room, and two comfortable bedrooms. The clean basement offers additional recreational and storage space, while the partially fenced backyard features a covered patio for outdoor relaxation. A two-car garage adds extra convenience. Ideally located near south side shopping and dining, this charming home has so much to offer and won't last long! So don't wait - schedule your showing today!",
 "history": [
 {
-"date": "2024-08-20",
-"event": "Sold",
-"price": 42000.0,
-"source": "Public Record"
-},
-{
 "date": "2026-10-29",
 "event": "Listed",
 "price": 124900.0,
 "source": "MLS"
+},
+{
+"date": "2026-12-29",
+"event": "Sold",
+"price": 125000.0,
+"source": "MLS"
 }
 ],
-"last_sale_date": "2024-08-20",
-"last_sale_price": 42000.0,
+"last_sale_date": null,
+"last_sale_price": null,
 "list_date": "2026-10-29",
-"list_price": 124900,
+"list_price": 125000,
 "mls": "202644696",
 "original_price": 124900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/275/202644696/B7a9658c0F3f4D7/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/072a0f43793F4F0/full.webp",
-"https://m.cbhomes.com/p/275/202644696/4938af8D01ef4c5/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/cA526888c36e4fc/full.webp",
-"https://m.cbhomes.com/p/275/202644696/6d49574079d74AE/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/23892c38882D45B/full.webp",
-"https://m.cbhomes.com/p/275/202644696/E1bA0bD57a52432/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/113a03e9385A4B1/full.webp",
-"https://m.cbhomes.com/p/275/202644696/53A4aA9A3Ef7471/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/910a8F48c1D34bF/full.webp",
-"https://m.cbhomes.com/p/275/202644696/4ab8Ca0c0A7A4f8/full.webp",
-"https://m1.cbhomes.com/p/275/202644696/405F22d8ACcb475/full.webp",
-"https://m.cbhomes.com/p/275/202644696/dc58D54aEF1E497/full.webp"
+"https://m.cbhomes.com/p/275/202644696/B7a9658c0F3f4D7/full.webp"
 ],
-"photos": 13,
+"photos": 1,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Contingent",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
