@@ -1,0 +1,54 @@
+{
+ "read_at": "2026-12-30T17:38:15Z",
+ "since": "2026-12-30T16:12:20Z",
+ "emails": [
+  {
+   "message_id": "1a2c7df309328183",
+   "thread_id": "1a2c7df309328183",
+   "date": "2026-12-30T16:53:41Z",
+   "sender": "deals@deals.buyboxhq.com",
+   "wholesaler": "BuyBox HQ",
+   "subject": "Now Live: 🏘️ Near Turnkey Mt Pleasant 4-bed · $85,000",
+   "kind": "deal",
+   "deals": [
+    {
+     "deal_name": "Near Turnkey Mt Pleasant 4-bed",
+     "address": null,
+     "city": "Mount Pleasant Twp",
+     "state": "PA",
+     "zip": "15057",
+     "county": "Washington",
+     "asking_price": 85000,
+     "price_type": "starting",
+     "buy_now_price": 99900,
+     "beds": 4,
+     "baths": 1,
+     "sqft": 1587,
+     "year_built": 1957,
+     "units": null,
+     "wholesaler_arv": 250000,
+     "wholesaler_rehab": null,
+     "wholesaler_rent": null,
+     "assignment_fee": null,
+     "deadline": "2027-01-05T17:00:00-05:00",
+     "access": null,
+     "occupancy": null,
+     "package": false,
+     "status": "available",
+     "deal_url": "https://go.buyboxhq.com/xjiAYE1",
+     "comps_url": null,
+     "video_urls": [
+      "https://go.buyboxhq.com/xjiAYE1"
+     ],
+     "photo_urls": [],
+     "condition_words": [
+      "Near Turnkey",
+      "stainless appliances",
+      "oil furnace"
+     ],
+     "description": "Turnkey 4-bed in Mt Pleasant / McDonald with a spacious living room and kitchen, large deck with a view, across the street from the Montour Trail."
+    }
+   ]
+  }
+ ]
+}
