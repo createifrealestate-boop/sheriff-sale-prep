@@ -1427,7 +1427,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-08",
 "ws_sources": [
 {
@@ -1611,7 +1611,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-08",
 "ws_sources": [
 {
@@ -3443,6 +3443,60 @@
 "https://s3.us-east-2.amazonaws.com/sendlift/property-images/9678622-th2.jpg"
 ],
 "broker_remarks": "Daily digest entry: $59,000 (ARV: $169,000), Allegheny County, Pittsburgh, PA 15210, 3 beds, 1 baths, 1,386 sqft.",
+"needs_arv": true,
+"score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:investorlift:15203:4:1900",
+"source": "wholesale",
+"status": "active",
+"address": "Pittsburgh 15203 4 bed",
+"city": "Pittsburgh",
+"zip": "15203",
+"beds": 4.0,
+"baths": 2.0,
+"sqft": 1952.0,
+"year_built": 1900.0,
+"list_price": 240000.0,
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-30",
+"ws_wholesaler": "InvestorLift",
+"ws_wholesalers": [
+"InvestorLift"
+],
+"ws_deal_name": "Pittsburgh 15203 4 bed",
+"ws_price_type": "starting",
+"ws_arv": 345000.0,
+"ws_deadline": "2027-01-29",
+"ws_deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8WdTMCCO19TTdEgZz51EHOzSn08OS-2F-2BdIioAjbTVj21c7sD0N7ZQkWv858vqj84jENmPnkEq2vD5hO3kBKuzfmEYEo1-2F-2B-2FyLsA9UBR1ks1SHESCq1obcNpeRYbZqUYlUX-2FOeo7JhTc9N2RZr1OTQocW-2FzrN3cai-2B2KCThQ0CsI8FfQqs4PCSw7kOhLONYucGjI6m9C2fWxxgW-2BNZz-2FhWPIEMA2X2ryN5arsfrHD0-2BT2HzvXIpwtYRyNt-2FQ1BJ7MffkYa4ivc67x5WqSr4ufzll-2Fg8pE1s63JJdT-2BBGj1k1I91tTnGk5hrwnpByUoFpSBNaM-2BFd-2FuAYeSLovo08MNGjPrg-9_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWjy-2FEAd9XdNURgkZbc02SFHW9D-2BUcfduEpgdrZKjvNeIjExrqcdZOa8P2-2BFyyYMBfe4No5occKRBAnYd7a8Yd2fxKWvxVEGesN0FDQSwU0Me-2FZsuF46ZEi8C405-2FufVnp3ERJFS-2FDwlAAuFyGYhNXSu5VzWelmASJt1Qau8yUeOxbOaWO7-2Fe9YnT-2Fwwrk46zp47WurZGqxfUXE4rk5SWy-2FBGC5W0i32y19STjiBYgs1TFfMgy4zWDXT7-2FdbftMzO5GfTYyyCGa47pscHceGYrBNcJ1wRZCb7MtFiS7L4Kf6MrH82Y1WsH2ZaDVVyJ8CsGFkmWeRptGA3Sbq5OGusXkU4IflKxmrs4jazGMVhjF2fELvG-2Bu3cIQPUjPT1Cvbui6dC5UniBKOC2xea-2FZ6x7ruF1YLfF4dmotIdc2aqkuoP",
+"ws_occupancy": "vacant",
+"ws_description": "Off-market single-family home, delivered vacant and in good condition; 4 bed, 2 bath, 1,952 sq ft. Accepting offers until January 29.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-30",
+"ws_county": "Allegheny",
+"ws_sources": [
+{
+"wholesaler": "InvestorLift",
+"date": "2026-12-30",
+"status": "available",
+"price": 240000.0,
+"price_type": "starting",
+"arv": 345000.0,
+"subject": "WON'T LAST | Pittsburgh, PA | Off Market SFH [Delivered VACANT] (9132662)",
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8WdTMCCO19TTdEgZz51EHOzSn08OS-2F-2BdIioAjbTVj21c7sD0N7ZQkWv858vqj84jENmPnkEq2vD5hO3kBKuzfmEYEo1-2F-2B-2FyLsA9UBR1ks1SHESCq1obcNpeRYbZqUYlUX-2FOeo7JhTc9N2RZr1OTQocW-2FzrN3cai-2B2KCThQ0CsI8FfQqs4PCSw7kOhLONYucGjI6m9C2fWxxgW-2BNZz-2FhWPIEMA2X2ryN5arsfrHD0-2BT2HzvXIpwtYRyNt-2FQ1BJ7MffkYa4ivc67x5WqSr4ufzll-2Fg8pE1s63JJdT-2BBGj1k1I91tTnGk5hrwnpByUoFpSBNaM-2BFd-2FuAYeSLovo08MNGjPrg-9_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWjy-2FEAd9XdNURgkZbc02SFHW9D-2BUcfduEpgdrZKjvNeIjExrqcdZOa8P2-2BFyyYMBfe4No5occKRBAnYd7a8Yd2fxKWvxVEGesN0FDQSwU0Me-2FZsuF46ZEi8C405-2FufVnp3ERJFS-2FDwlAAuFyGYhNXSu5VzWelmASJt1Qau8yUeOxbOaWO7-2Fe9YnT-2Fwwrk46zp47WurZGqxfUXE4rk5SWy-2FBGC5W0i32y19STjiBYgs1TFfMgy4zWDXT7-2FdbftMzO5GfTYyyCGa47pscHceGYrBNcJ1wRZCb7MtFiS7L4Kf6MrH82Y1WsH2ZaDVVyJ8CsGFkmWeRptGA3Sbq5OGusXkU4IflKxmrs4jazGMVhjF2fELvG-2Bu3cIQPUjPT1Cvbui6dC5UniBKOC2xea-2FZ6x7ruF1YLfF4dmotIdc2aqkuoP"
+}
+],
+"ws_condition_words": [
+"good condition"
+],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Off-market single-family home, delivered vacant and in good condition; 4 bed, 2 bath, 1,952 sq ft. Accepting offers until January 29.",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
 }

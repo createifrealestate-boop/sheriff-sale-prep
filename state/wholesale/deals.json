@@ -120,9 +120,10 @@
 "2026-12-29T1738.json",
 "2026-12-29T1912.json",
 "2026-12-29T2038.json",
-"2026-12-29T2211.json"
+"2026-12-29T2211.json",
+"2026-12-30T1312.json"
 ],
-"updated_at": "2026-12-29T22:12:25+00:00",
+"updated_at": "2026-12-30T13:12:47+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -3039,6 +3040,49 @@
 "https://s3.us-east-2.amazonaws.com/sendlift/property-images/9678622-th2.jpg"
 ],
 "last_news": "2026-12-28"
+},
+"ws:investorlift:15203:4:1900": {
+"key": "ws:investorlift:15203:4:1900",
+"first_seen": "2026-12-30",
+"sources": [
+{
+"wholesaler": "InvestorLift",
+"sender": "deals@investorlift.com",
+"date": "2026-12-30",
+"subject": "WON'T LAST | Pittsburgh, PA | Off Market SFH [Delivered VACANT] (9132662)",
+"message_id": "1a2c4919e05b9609",
+"status": "available",
+"price": 240000.0,
+"price_type": "starting",
+"buy_now_price": null,
+"arv": 345000.0,
+"rehab": null,
+"rent": null,
+"deadline": "2027-01-29",
+"assignment_fee": null,
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8WdTMCCO19TTdEgZz51EHOzSn08OS-2F-2BdIioAjbTVj21c7sD0N7ZQkWv858vqj84jENmPnkEq2vD5hO3kBKuzfmEYEo1-2F-2B-2FyLsA9UBR1ks1SHESCq1obcNpeRYbZqUYlUX-2FOeo7JhTc9N2RZr1OTQocW-2FzrN3cai-2B2KCThQ0CsI8FfQqs4PCSw7kOhLONYucGjI6m9C2fWxxgW-2BNZz-2FhWPIEMA2X2ryN5arsfrHD0-2BT2HzvXIpwtYRyNt-2FQ1BJ7MffkYa4ivc67x5WqSr4ufzll-2Fg8pE1s63JJdT-2BBGj1k1I91tTnGk5hrwnpByUoFpSBNaM-2BFd-2FuAYeSLovo08MNGjPrg-9_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWjy-2FEAd9XdNURgkZbc02SFHW9D-2BUcfduEpgdrZKjvNeIjExrqcdZOa8P2-2BFyyYMBfe4No5occKRBAnYd7a8Yd2fxKWvxVEGesN0FDQSwU0Me-2FZsuF46ZEi8C405-2FufVnp3ERJFS-2FDwlAAuFyGYhNXSu5VzWelmASJt1Qau8yUeOxbOaWO7-2Fe9YnT-2Fwwrk46zp47WurZGqxfUXE4rk5SWy-2FBGC5W0i32y19STjiBYgs1TFfMgy4zWDXT7-2FdbftMzO5GfTYyyCGa47pscHceGYrBNcJ1wRZCb7MtFiS7L4Kf6MrH82Y1WsH2ZaDVVyJ8CsGFkmWeRptGA3Sbq5OGusXkU4IflKxmrs4jazGMVhjF2fELvG-2Bu3cIQPUjPT1Cvbui6dC5UniBKOC2xea-2FZ6x7ruF1YLfF4dmotIdc2aqkuoP",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "Pittsburgh",
+"state": "PA",
+"zip": "15203",
+"county": "Allegheny",
+"beds": 4,
+"baths": 2,
+"sqft": 1952,
+"year_built": 1900,
+"occupancy": "vacant",
+"description": "Off-market single-family home, delivered vacant and in good condition; 4 bed, 2 bath, 1,952 sq ft. Accepting offers until January 29.",
+"deal_name": "Pittsburgh 15203 4 bed",
+"package": false,
+"condition_words": [
+"good condition"
+],
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-30"
 }
 }
 }
