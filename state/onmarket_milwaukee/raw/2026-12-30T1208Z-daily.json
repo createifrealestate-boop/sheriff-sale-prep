@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-30T12:08:54+00:00",
+"since": "2026-12-30T12:04:30Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"2446 N 33rd STREET, Milwaukee, WI 53210": {
+"rent": 1535,
+"comp_rent": null,
+"date": "2026-12-30",
+"note": null
+},
+"2519 N 45th STREET, Milwaukee, WI 53210": {
+"rent": 1571,
+"comp_rent": null,
+"date": "2026-12-30",
+"note": null
+}
+}
+}
