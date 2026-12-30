@@ -1,0 +1,94 @@
+{
+ "read_at": "2026-12-30T16:12:20Z",
+ "since": "2026-12-30T14:38:07Z",
+ "emails": [
+  {
+   "message_id": "1a2c775450c9cd09",
+   "thread_id": "1a2c775450c9cd09",
+   "date": "2026-12-30T14:57:55Z",
+   "sender": "logan@logankochpgh.com",
+   "wholesaler": "Logan Koch",
+   "subject": "Brookline SFH",
+   "kind": "deal",
+   "deals": [
+    {
+     "deal_name": "Brookline SFH",
+     "address": "806 Gallion",
+     "city": "Brookline",
+     "state": "PA",
+     "zip": null,
+     "county": null,
+     "asking_price": 170000,
+     "price_type": "asking",
+     "buy_now_price": null,
+     "beds": 3,
+     "baths": 2,
+     "sqft": null,
+     "year_built": null,
+     "units": 1,
+     "wholesaler_arv": 230000,
+     "wholesaler_rehab": 28400,
+     "wholesaler_rent": 1900,
+     "assignment_fee": null,
+     "deadline": null,
+     "access": null,
+     "occupancy": null,
+     "package": false,
+     "status": "available",
+     "deal_url": "https://www.reiagenthq.com/api/l/105dbe61-eccd-4365-a07a-394edc0bb700",
+     "comps_url": "https://portal.onehome.com/en-US/share/1152857m60343",
+     "video_urls": [],
+     "photo_urls": [],
+     "condition_words": [
+      "Furnace and AC are both 2014",
+      "sewer line has a shift under the front wall",
+      "roof has some years left"
+     ],
+     "description": "Estate sale back on the market at $170,000; listing agent expects it can get done around $150,000. His $28,400 contractor rehab estimate is listed apart from $8,000 sewer repair and $1,500 water heater."
+    }
+   ]
+  },
+  {
+   "message_id": "1a2c7af4a818f3af",
+   "thread_id": "1a2c7af4a818f3af",
+   "date": "2026-12-30T16:01:21Z",
+   "sender": "christopher.wood@newwestern.com",
+   "wholesaler": "New Western",
+   "subject": "2 Property Irwin Package Available - Call For More Information",
+   "kind": "deal",
+   "deals": [
+    {
+     "deal_name": "2 Property Irwin Package",
+     "address": null,
+     "city": "Irwin",
+     "state": "PA",
+     "zip": "15642",
+     "county": "Westmoreland",
+     "asking_price": 100000,
+     "price_type": "asking",
+     "buy_now_price": null,
+     "beds": 8,
+     "baths": 4,
+     "sqft": null,
+     "year_built": 1910,
+     "units": null,
+     "wholesaler_arv": null,
+     "wholesaler_rehab": null,
+     "wholesaler_rent": null,
+     "assignment_fee": null,
+     "deadline": null,
+     "access": null,
+     "occupancy": null,
+     "package": true,
+     "status": "available",
+     "deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein",
+     "comps_url": null,
+     "video_urls": [],
+     "photo_urls": [],
+     "condition_words": [],
+     "description": "2 Property Irwin Package Available - Call For More Information."
+    }
+   ]
+  }
+ ]
+}
