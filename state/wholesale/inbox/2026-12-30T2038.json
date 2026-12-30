@@ -1,0 +1,49 @@
+{
+ "read_at": "2026-12-30T20:38:19Z",
+ "since": "2026-12-30T19:11:52Z",
+ "emails": [
+  {
+   "message_id": "1a2c86c4307ed876",
+   "thread_id": "1a2c86c4307ed876",
+   "date": "2026-12-30T19:27:46Z",
+   "sender": "deals@investorlift.com",
+   "wholesaler": "InvestorLift",
+   "subject": "Investorlift DAILY Deals Digest",
+   "kind": "update",
+   "deals": [
+    {
+     "key_hint": "ws:investorlift:15203:4:1900",
+     "deal_name": "Pittsburgh 15203 4 bed",
+     "address": null,
+     "city": "Pittsburgh",
+     "state": "PA",
+     "zip": "15203",
+     "county": "Allegheny",
+     "asking_price": 240000,
+     "price_type": "starting",
+     "buy_now_price": null,
+     "beds": 4,
+     "baths": 2,
+     "sqft": 1952,
+     "year_built": null,
+     "units": null,
+     "wholesaler_arv": 345000,
+     "wholesaler_rehab": null,
+     "wholesaler_rent": null,
+     "assignment_fee": null,
+     "deadline": null,
+     "access": null,
+     "occupancy": null,
+     "package": false,
+     "status": "available",
+     "deal_url": null,
+     "comps_url": null,
+     "video_urls": [],
+     "photo_urls": [],
+     "condition_words": [],
+     "description": null
+    }
+   ]
+  }
+ ]
+}
