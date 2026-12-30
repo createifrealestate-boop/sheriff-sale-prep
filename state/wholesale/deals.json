@@ -122,9 +122,10 @@
 "2026-12-29T2038.json",
 "2026-12-29T2211.json",
 "2026-12-30T1312.json",
-"2026-12-30T1438.json"
+"2026-12-30T1438.json",
+"2026-12-30T1612.json"
 ],
-"updated_at": "2026-12-30T14:38:36+00:00",
+"updated_at": "2026-12-30T16:12:51+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -1018,6 +1019,24 @@
 "assignment_fee": null,
 "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3D3C4K_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3Jgd9VQGuXnY7o704yQvbhtj4tq4K4WroH85gck4xmcOBPWMZsve82uKHXP-2F0R-2BLUHdJgKTwYdbNHAOx06BljO7-2F438RipEabCN7vl3zjCKeibSI4hPlBBboa3BAZtOXG4R3Lz7brlHAb3w2gv92pR-2BQWo4J0QAGloCvQknTv8XhafHgLCgwwdkayum8VLVwpAeuynCHhuz5hovdrCjT0EzgBTYE9zAgIHNlFLye-2FL3vNTf0bfdI5Vm7MQ4VlHzXZEkOLsvkMmEFZ3r2esKS7BrZ7w7CeB9yWAgrOls7V8PeVrRMX8X9lUCVf-2FBoLTHWohrDvZstp00-2B9d6-2Bcf1QajS9LhOq0DJihOor0kD9Tk0IYUxWhc3zeB4snw7RHEsd4B7fkZ0BLl3fqXGe8ckVbBwBZk5sD7wvdJEFacL2zugFFPxRHYe9O-2B7EkdyJsHYOz6w-3D-3D",
 "comps_url": null
+},
+{
+"wholesaler": "New Western",
+"sender": "christopher.wood@newwestern.com",
+"date": "2026-12-30",
+"subject": "2 Property Irwin Package Available - Call For More Information",
+"message_id": "1a2c7af4a818f3af",
+"status": "available",
+"price": 100000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein",
+"comps_url": null
 }
 ],
 "status": "active",
@@ -1028,7 +1047,7 @@
 "beds": 8,
 "baths": 4,
 "year_built": 1910,
-"description": "Two-property package: a 3-bed, 2-bath single-family home with integral garage and a duplex (3-bed/2-bath unit + 2-bed/1-bath unit) that needs a full rehab. Cash price $100,000.",
+"description": "2 Property Irwin Package Available - Call For More Information.",
 "deal_name": "2 Property Irwin Package",
 "package": true,
 "condition_words": [
@@ -1036,7 +1055,7 @@
 ],
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-18"
+"last_news": "2026-12-30"
 },
 "ws:housecashin-real-estate-bees:15222:3:x": {
 "key": "ws:housecashin-real-estate-bees:15222:3:x",
@@ -3080,6 +3099,48 @@
 "package": false,
 "condition_words": [
 "good condition"
+],
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-30"
+},
+"ws:806 GALLION|": {
+"key": "ws:806 GALLION|",
+"first_seen": "2026-12-30",
+"sources": [
+{
+"wholesaler": "Logan Koch",
+"sender": "logan@logankochpgh.com",
+"date": "2026-12-30",
+"subject": "Brookline SFH",
+"message_id": "1a2c775450c9cd09",
+"status": "available",
+"price": 170000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 230000.0,
+"rehab": 28400.0,
+"rent": 1900.0,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "https://www.reiagenthq.com/api/l/105dbe61-eccd-4365-a07a-394edc0bb700",
+"comps_url": "https://portal.onehome.com/en-US/share/1152857m60343"
+}
+],
+"status": "active",
+"address": "806 Gallion",
+"city": "Brookline",
+"state": "PA",
+"beds": 3,
+"baths": 2,
+"units": 1,
+"description": "Estate sale back on the market at $170,000; listing agent expects it can get done around $150,000. His $28,400 contractor rehab estimate is listed apart from $8,000 sewer repair and $1,500 water heater.",
+"deal_name": "Brookline SFH",
+"package": false,
+"condition_words": [
+"Furnace and AC are both 2014",
+"sewer line has a shift under the front wall",
+"roof has some years left"
 ],
 "video_urls": [],
 "photo_urls": [],

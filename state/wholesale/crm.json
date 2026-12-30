@@ -785,7 +785,7 @@
 "year_built": 1910.0,
 "list_price": 100000.0,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-30",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-03",
 "ws_wholesaler": "New Western",
@@ -794,13 +794,13 @@
 ],
 "ws_deal_name": "2 Property Irwin Package",
 "ws_price_type": "asking",
-"ws_deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3D3C4K_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3Jgd9VQGuXnY7o704yQvbhtj4tq4K4WroH85gck4xmcOBPWMZsve82uKHXP-2F0R-2BLUHdJgKTwYdbNHAOx06BljO7-2F438RipEabCN7vl3zjCKeibSI4hPlBBboa3BAZtOXG4R3Lz7brlHAb3w2gv92pR-2BQWo4J0QAGloCvQknTv8XhafHgLCgwwdkayum8VLVwpAeuynCHhuz5hovdrCjT0EzgBTYE9zAgIHNlFLye-2FL3vNTf0bfdI5Vm7MQ4VlHzXZEkOLsvkMmEFZ3r2esKS7BrZ7w7CeB9yWAgrOls7V8PeVrRMX8X9lUCVf-2FBoLTHWohrDvZstp00-2B9d6-2Bcf1QajS9LhOq0DJihOor0kD9Tk0IYUxWhc3zeB4snw7RHEsd4B7fkZ0BLl3fqXGe8ckVbBwBZk5sD7wvdJEFacL2zugFFPxRHYe9O-2B7EkdyJsHYOz6w-3D-3D",
-"ws_description": "Two-property package: a 3-bed, 2-bath single-family home with integral garage and a duplex (3-bed/2-bath unit + 2-bed/1-bath unit) that needs a full rehab. Cash price $100,000.",
+"ws_deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein",
+"ws_description": "2 Property Irwin Package Available - Call For More Information.",
 "ws_package": true,
 "ws_needs_address": true,
 "ws_out_of_county": true,
 "ws_stale": false,
-"ws_last_news": "2026-12-18",
+"ws_last_news": "2026-12-30",
 "ws_county": "Westmoreland",
 "ws_sources": [
 {
@@ -902,6 +902,16 @@
 "arv": null,
 "subject": "First Come First Served: 2 Property Irwin Package (15642)",
 "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUOm6K8LrNVYSc3wCyitLOcvO4l1kRNTKZdBXBC66Njz54uAyDTviADinL7ZJM8-2FAobWuTfPoa3-2Bg08fsWfHHYZAv-2FGfT-2BsEw08JtKzrNzi6b5YLZ2C2FRageNhKPZkThpgJjUNSKaOtGOoRz90rZEOA-3D-3D3C4K_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3Jgd9VQGuXnY7o704yQvbhtj4tq4K4WroH85gck4xmcOBPWMZsve82uKHXP-2F0R-2BLUHdJgKTwYdbNHAOx06BljO7-2F438RipEabCN7vl3zjCKeibSI4hPlBBboa3BAZtOXG4R3Lz7brlHAb3w2gv92pR-2BQWo4J0QAGloCvQknTv8XhafHgLCgwwdkayum8VLVwpAeuynCHhuz5hovdrCjT0EzgBTYE9zAgIHNlFLye-2FL3vNTf0bfdI5Vm7MQ4VlHzXZEkOLsvkMmEFZ3r2esKS7BrZ7w7CeB9yWAgrOls7V8PeVrRMX8X9lUCVf-2FBoLTHWohrDvZstp00-2B9d6-2Bcf1QajS9LhOq0DJihOor0kD9Tk0IYUxWhc3zeB4snw7RHEsd4B7fkZ0BLl3fqXGe8ckVbBwBZk5sD7wvdJEFacL2zugFFPxRHYe9O-2B7EkdyJsHYOz6w-3D-3D"
+},
+{
+"wholesaler": "New Western",
+"date": "2026-12-30",
+"status": "available",
+"price": 100000.0,
+"price_type": "asking",
+"arv": null,
+"subject": "2 Property Irwin Package Available - Call For More Information",
+"deal_url": "https://marketplace.newwestern.com/agent/brody-bartenstein"
 }
 ],
 "ws_condition_words": [
@@ -909,7 +919,7 @@
 ],
 "ws_video_urls": [],
 "broker_photo_urls": [],
-"broker_remarks": "Two-property package: a 3-bed, 2-bath single-family home with integral garage and a duplex (3-bed/2-bath unit + 2-bed/1-bath unit) that needs a full rehab. Cash price $100,000.",
+"broker_remarks": "2 Property Irwin Package Available - Call For More Information.",
 "needs_arv": true,
 "score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
 },
@@ -3499,6 +3509,64 @@
 "broker_remarks": "Off-market single-family home, delivered vacant and in good condition; 4 bed, 2 bath, 1,952 sq ft. Accepting offers until January 29.",
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:806 GALLION|",
+"source": "wholesale",
+"status": "active",
+"address": "806 Gallion",
+"city": "Brookline",
+"zip": "",
+"beds": 3.0,
+"baths": 2.0,
+"units": 1.0,
+"list_price": 170000.0,
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-30",
+"ws_wholesaler": "Logan Koch",
+"ws_wholesalers": [
+"Logan Koch"
+],
+"ws_deal_name": "Brookline SFH",
+"ws_price_type": "asking",
+"ws_arv": 230000.0,
+"ws_rehab": 28400.0,
+"ws_rent": 1900.0,
+"ws_deal_url": "https://www.reiagenthq.com/api/l/105dbe61-eccd-4365-a07a-394edc0bb700",
+"ws_comps_url": "https://portal.onehome.com/en-US/share/1152857m60343",
+"ws_description": "Estate sale back on the market at $170,000; listing agent expects it can get done around $150,000. His $28,400 contractor rehab estimate is listed apart from $8,000 sewer repair and $1,500 water heater.",
+"ws_package": false,
+"ws_needs_address": false,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2026-12-30",
+"ws_sources": [
+{
+"wholesaler": "Logan Koch",
+"date": "2026-12-30",
+"status": "available",
+"price": 170000.0,
+"price_type": "asking",
+"arv": 230000.0,
+"subject": "Brookline SFH",
+"deal_url": "https://www.reiagenthq.com/api/l/105dbe61-eccd-4365-a07a-394edc0bb700"
+}
+],
+"ws_condition_words": [
+"Furnace and AC are both 2014",
+"sewer line has a shift under the front wall",
+"roof has some years left"
+],
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Estate sale back on the market at $170,000; listing agent expects it can get done around $150,000. His $28,400 contractor rehab estimate is listed apart from $8,000 sewer repair and $1,500 water heater.",
+"ideal_box": false,
+"hud_rent_note": "ZIP  is not in HUD's Pittsburgh-area Small Area FMR list.",
+"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
+"needs_arv": true,
+"ws_strong": false
 }
 ]
 }
