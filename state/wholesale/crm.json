@@ -3567,6 +3567,64 @@
 "score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
 "needs_arv": true,
 "ws_strong": false
+},
+{
+"zpid": "ws:buybox-hq:15057:4:1957",
+"source": "wholesale",
+"status": "active",
+"address": "Near Turnkey Mt Pleasant 4-bed",
+"city": "Mount Pleasant Twp",
+"zip": "15057",
+"beds": 4.0,
+"baths": 1.0,
+"sqft": 1587.0,
+"year_built": 1957.0,
+"list_price": 85000.0,
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"dom_floor": 0,
+"dom_floor_date": "2026-12-30",
+"ws_wholesaler": "BuyBox HQ",
+"ws_wholesalers": [
+"BuyBox HQ"
+],
+"ws_deal_name": "Near Turnkey Mt Pleasant 4-bed",
+"ws_price_type": "starting",
+"ws_buy_now_price": 99900.0,
+"ws_arv": 250000.0,
+"ws_deadline": "2027-01-05T17:00:00-05:00",
+"ws_deal_url": "https://go.buyboxhq.com/xjiAYE1",
+"ws_description": "Turnkey 4-bed in Mt Pleasant / McDonald with a spacious living room and kitchen, large deck with a view, across the street from the Montour Trail.",
+"ws_package": false,
+"ws_needs_address": true,
+"ws_out_of_county": true,
+"ws_stale": false,
+"ws_last_news": "2026-12-30",
+"ws_county": "Washington",
+"ws_sources": [
+{
+"wholesaler": "BuyBox HQ",
+"date": "2026-12-30",
+"status": "available",
+"price": 85000.0,
+"price_type": "starting",
+"arv": 250000.0,
+"subject": "Now Live: \ud83c\udfd8\ufe0f Near Turnkey Mt Pleasant 4-bed \u00b7 $85,000",
+"deal_url": "https://go.buyboxhq.com/xjiAYE1"
+}
+],
+"ws_condition_words": [
+"Near Turnkey",
+"stainless appliances",
+"oil furnace"
+],
+"ws_video_urls": [
+"https://go.buyboxhq.com/xjiAYE1"
+],
+"broker_photo_urls": [],
+"broker_remarks": "Turnkey 4-bed in Mt Pleasant / McDonald with a spacious living room and kitchen, large deck with a view, across the street from the Montour Trail.",
+"needs_arv": true,
+"score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
 }
 ]
 }
