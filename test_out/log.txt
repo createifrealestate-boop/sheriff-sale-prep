@@ -1,36 +1,37 @@
 + rm -rf /tmp/old /tmp/new
 + git worktree add /tmp/old origin/main -f
-Preparing worktree (detached HEAD 267d3f1)
-HEAD is now at 267d3f1 House alerts sent 2026-12-31T1002Z
+Preparing worktree (detached HEAD 66b5418)
+HEAD is now at 66b5418 On-Market pull 2026-12-31 (sweep)
 + cp -r . /tmp/new
 + for w in old new
 + cp -r cache cache_milwaukee /tmp/old/
 + cd /tmp/old
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T11:51:17+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1141, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T11:52:33+00:00", "last_sweep": "2026-12-31", "county_data": "2026-12-28", "active": 1288, "gone": 494, "scored": 1093, "new_today": 5, "events": {"new": 5, "drop": 22, "back": 6}, "alerts": 1, "rent_todo": 2}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/old/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T11:51:21+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T11:52:37+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + cd -
 /home/runner/work/sheriff-sale-prep/sheriff-sale-prep
 + for w in old new
 + cp -r cache cache_milwaukee /tmp/new/
 + cd /tmp/new
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T11:51:27+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1141, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T11:52:42+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1141, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/new/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T11:51:31+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T11:52:46+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + cd -
 /home/runner/work/sheriff-sale-prep/sheriff-sale-prep
 + cp /tmp/new/state/onmarket/crm.json /tmp/first.json
 + cd /tmp/new
 + python3 scripts/onmarket_update.py --rescore
-{"updated_at": "2026-12-31T11:51:36+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1141, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T11:52:51+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1141, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + python3 -
 second pass same: False 0 0
-onmarket 1777 changed 28 deals 13 12
+Counter({'motivation_reasons': 19})
+onmarket 1777 changed 31 deals 13 12
 onmarket_milwaukee 443 changed 0 deals 6 6
 + cp /tmp/onmarket.json test_out/

@@ -142,6 +142,31 @@ false
 "conf": "medium"
 },
 {
+"address": "428 Avenue D",
+"price": 160000,
+"arv": 161500.0,
+"level": [
+"Cosmetic",
+"Cosmetic"
+],
+"max": [
+63353,
+64933
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 91% of the ARV",
+"built 1927"
+],
+"conf": "medium"
+},
+{
 "address": "1231 Holmes St",
 "price": 59900,
 "arv": 94400.0,
@@ -208,6 +233,29 @@ false
 "county condition poor",
 "listing says \"needs a full renovation\"",
 "built 1920"
+],
+"conf": "high"
+},
+{
+"address": "806 Gallion Ave",
+"price": 189900,
+"arv": 241500.0,
+"level": [
+"Medium",
+"Cosmetic"
+],
+"max": [
+102704,
+126726
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition good",
+"listed at 79% of the ARV",
+"built 1925"
 ],
 "conf": "high"
 },
@@ -543,6 +591,28 @@ false
 "listed at 40% of the ARV"
 ],
 "conf": "high"
+},
+{
+"address": "2440 Potomac Ave",
+"price": 180000,
+"arv": 212400.0,
+"level": [
+"Medium",
+"Cosmetic"
+],
+"max": [
+88084,
+107971
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listed at 78% of the ARV"
+],
+"conf": "medium"
 },
 {
 "address": "22 E Prospect Ave",
