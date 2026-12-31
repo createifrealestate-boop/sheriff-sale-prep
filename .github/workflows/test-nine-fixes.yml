@@ -21,7 +21,7 @@ jobs:
       - uses: actions/cache/restore@v4
         with: { path: cache_southbend, key: southbend-none, restore-keys: southbend- }
       - name: Compare
-        run: bash scripts/test_nine.sh > test_out/log.txt 2>&1 || true
+        run: mkdir -p test_out; bash scripts/test_nine.sh > test_out/log.txt 2>&1 || true
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
