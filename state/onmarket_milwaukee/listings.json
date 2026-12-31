@@ -147,6 +147,13 @@
 "complete": true,
 "listings": 426,
 "rents": 0
+},
+{
+"file": "2026-12-31T1221Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 0
 }
 ],
 "processed": [
@@ -170,9 +177,10 @@
 "2026-12-30T1203Z-daily.json",
 "2026-12-30T1208Z-daily.json",
 "2026-12-31T1211Z-sweep.json",
-"2026-12-31T1212Z-sweep.json"
+"2026-12-31T1212Z-sweep.json",
+"2026-12-31T1221Z-daily.json"
 ],
-"updated_at": "2026-12-31T12:19:31+00:00",
+"updated_at": "2026-12-31T12:22:28+00:00",
 "county_data": "2026-12-31",
 "last_sweep": "2026-12-31",
 "words_backfill": "2026-12-22"
