@@ -300,6 +300,11 @@
    "date": "2026-12-31",
    "source": "South Bend neighborhood associations (county parcel location)",
    "value": "Linden Legacy Neighborhood"
+  },
+  "year_built": {
+   "date": "2026-12-31",
+   "source": "Zillow (connector search by year built)",
+   "value": 1890
   }
  },
  "77021675": {

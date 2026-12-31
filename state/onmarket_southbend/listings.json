@@ -119,6 +119,13 @@
 "complete": true,
 "listings": 63,
 "rents": 0
+},
+{
+"file": "2026-12-31T1221Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 0
 }
 ],
 "processed": [
@@ -138,9 +145,10 @@
 "2026-12-29T1206Z-daily.json",
 "2026-12-29T1212Z-daily.json",
 "2026-12-30T1203Z-daily.json",
-"2026-12-31T1211Z-sweep.json"
+"2026-12-31T1211Z-sweep.json",
+"2026-12-31T1221Z-daily.json"
 ],
-"updated_at": "2026-12-31T12:12:56+00:00",
+"updated_at": "2026-12-31T12:22:53+00:00",
 "county_data": "2026-12-31",
 "last_sweep": "2026-12-31",
 "words_backfill": "2026-12-22"
@@ -5849,7 +5857,7 @@
 },
 "motivation_reasons": [
 "141 days on the market",
-"Listing says: investor special, as-is"
+"Listing says: as-is, investor special"
 ]
 },
 "94564422": {
@@ -17884,6 +17892,42 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-31",
 "parid": "710824377018000026",
+"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/3515-s-st-joseph-st/pid_75226361/",
+"broker_checked": "2026-12-31",
+"broker_mls": "202650742",
+"broker_status": "Active",
+"broker_list_date": "2026-12-30",
+"broker_original_price": 111500.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 12,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/275/202650742/F1BFE104Fc2B46A/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/e9e2ffB6A650463/full.webp",
+"https://m.cbhomes.com/p/275/202650742/325c4B86d6654Ad/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/F03934F5A07B438/full.webp",
+"https://m.cbhomes.com/p/275/202650742/cEf5A4A683C14A1/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/762aD028f43F46D/full.webp",
+"https://m.cbhomes.com/p/275/202650742/37022202cf57410/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/3F5CC44A91b64Df/full.webp",
+"https://m.cbhomes.com/p/275/202650742/47A43ac2e458455/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/fcE4677b24e74fA/full.webp",
+"https://m.cbhomes.com/p/275/202650742/e3D32d4D3Dd3440/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/19d2E93a770B4B3/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-30",
+"event": "Listed",
+"price": 111500.0,
+"source": "MLS"
+}
+],
+"broker_note": null,
+"broker_remarks": "Attention flippers, home remodelers, and anyone with a visionary eye: here's your next winter project! You'll get the chance to put all your own personal touches on this house and make it into a home. This property features three bedrooms, one bathroom, spacious living room, and kitchen with plenty of countertop and cabinet space. All of this with the convenience of one-level living. And don't forget the bonus two-car detached garage and large fenced-in yard! There's an overload of potential here, so don't miss your chance to snatch this property up before it's gone! No exemptions currently on property taxes. Property sold as is.",
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": true,
 "municipality": "South Bend",
 "neighborhood": "South Bend",
@@ -18099,42 +18143,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/in/south-bend/3515-s-st-joseph-st/pid_75226361/",
-"broker_checked": "2026-12-31",
-"broker_mls": "202650742",
-"broker_status": "Active",
-"broker_list_date": "2026-12-30",
-"broker_original_price": 111500.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 12,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/275/202650742/F1BFE104Fc2B46A/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/e9e2ffB6A650463/full.webp",
-"https://m.cbhomes.com/p/275/202650742/325c4B86d6654Ad/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/F03934F5A07B438/full.webp",
-"https://m.cbhomes.com/p/275/202650742/cEf5A4A683C14A1/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/762aD028f43F46D/full.webp",
-"https://m.cbhomes.com/p/275/202650742/37022202cf57410/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/3F5CC44A91b64Df/full.webp",
-"https://m.cbhomes.com/p/275/202650742/47A43ac2e458455/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/fcE4677b24e74fA/full.webp",
-"https://m.cbhomes.com/p/275/202650742/e3D32d4D3Dd3440/full.webp",
-"https://m1.cbhomes.com/p/275/202650742/19d2E93a770B4B3/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-30",
-"event": "Listed",
-"price": 111500.0,
-"source": "MLS"
-}
-],
-"broker_note": null,
-"broker_remarks": "Attention flippers, home remodelers, and anyone with a visionary eye: here's your next winter project! You'll get the chance to put all your own personal touches on this house and make it into a home. This property features three bedrooms, one bathroom, spacious living room, and kitchen with plenty of countertop and cabinet space. All of this with the convenience of one-level living. And don't forget the bonus two-car detached garage and large fenced-in yard! There's an overload of potential here, so don't miss your chance to snatch this property up before it's gone! No exemptions currently on property taxes. Property sold as is.",
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 6,
 "motivation_points": {
 "words": 6
@@ -18169,11 +18177,27 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-31",
 "parid": "710803482003000026",
+"broker_url": null,
+"broker_checked": "2026-12-31",
+"broker_mls": null,
+"broker_status": null,
+"broker_list_date": null,
+"broker_original_price": null,
+"broker_price_cuts": null,
+"broker_prior_listings": null,
+"broker_went_pending": null,
+"broker_photos": null,
+"broker_photo_urls": [],
+"broker_history": [],
+"broker_note": "not found on Coldwell Banker",
+"broker_remarks": null,
+"broker_last_sale_date": null,
+"broker_last_sale_price": null,
 "ideal_box": false,
 "municipality": "South Bend",
 "neighborhood": "Linden Legacy Neighborhood",
 "units": 1,
-"year_built": null,
+"year_built": 1890,
 "county_sqft": 3552.0,
 "county_beds": null,
 "condition": "",
@@ -18338,7 +18362,8 @@
 "needs_arv": true,
 "rehab_level": "Medium",
 "rehab_level_why": [
-"no county condition rating"
+"no county condition rating",
+"built 1890"
 ],
 "rehab_est": 79900,
 "rehab_rate": 45,
@@ -18374,7 +18399,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $154,200 (county sales x 92% (medium confidence); $142,612 by size-adjusted price, $192,517 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 30%). Offer $72,000 (90% of $80,000 list); rehab $79,900 (Medium, $45/sqft: no county condition rating) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-40,196 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $212/mo, $68,552 left (BRRRR score 9). MAO flip $6,519 / $-7,474 / $-21,466; MAO BRRRR $8,052 / $22,045 / $36,037. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby). Rent used $1,720/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $154,200 (county sales x 92% (medium confidence); $142,612 by size-adjusted price, $192,517 by price/assessed (7 flip resales within 0.5 mi, 18 months, median 0.3 mi away); medium confidence: the two methods differ by 30%). Offer $72,000 (90% of $80,000 list); rehab $79,900 (Medium, $45/sqft: no county condition rating; built 1890) + $10,000 contingency; closing $2,500 + transfer tax $0 (buyer's half of 0.0%). At the offer: flip profit $-40,196 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 1 pts @ 6.8%, $212/mo, $68,552 left (BRRRR score 9). MAO flip $6,519 / $-7,474 / $-21,466; MAO BRRRR $8,052 / $22,045 / $36,037. Points: BRRRR 4/45, flip 0/35, confidence 10/20, flips work here +20 (26 similar flips nearby). Rent used $1,720/mo: HUD Small Area FMR (no Zillow rent).",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
@@ -18384,22 +18409,6 @@
 "auction_parcels": null,
 "auction_count": null,
 "dom": 0,
-"broker_url": null,
-"broker_checked": "2026-12-31",
-"broker_mls": null,
-"broker_status": null,
-"broker_list_date": null,
-"broker_original_price": null,
-"broker_price_cuts": null,
-"broker_prior_listings": null,
-"broker_went_pending": null,
-"broker_photos": null,
-"broker_photo_urls": [],
-"broker_history": [],
-"broker_note": "not found on Coldwell Banker",
-"broker_remarks": null,
-"broker_last_sale_date": null,
-"broker_last_sale_price": null,
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": []
