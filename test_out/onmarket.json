@@ -1,0 +1,6381 @@
+{
+"11464984": {
+"address": "2019 Jenny Lind St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 52000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-09-04"
+]
+},
+"why": null
+},
+"11501533": {
+"address": "2419 Banker St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 60000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-28180,
+10370
+],
+"mao_brrrr_0k": [
+-28943,
+9608
+],
+"priority_score": [
+12,
+28
+],
+"last_sale_date": [
+null,
+"2025-01-14"
+]
+},
+"why": [
+"county condition average",
+"built 1925",
+"bought for $34,000 23 months ago, now listed at $60,000 (probably redone)"
+]
+},
+"11280057": {
+"address": "720 Center St",
+"city": "Tarentum",
+"zip": "15084",
+"price": 60000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-78514,
+-23719
+],
+"mao_brrrr_0k": [
+-67540,
+-12745
+],
+"last_sale_date": [
+null,
+"2025-01-31"
+],
+"last_sale_price": [
+25900.0,
+15000.0
+]
+},
+"why": [
+"county condition average",
+"built 1910",
+"bought for $15,000 23 months ago, now listed at $60,000 (probably redone)"
+]
+},
+"11463530": {
+"address": "1821 Abraham St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 54900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-20"
+],
+"last_sale_price": [
+1.0,
+50000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 42% of the ARV",
+"built 1925"
+]
+},
+"11572348": {
+"address": "2802 Broadway Blvd",
+"city": "Monroeville",
+"zip": "15146",
+"price": 60000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-09"
+]
+},
+"why": null
+},
+"11379444": {
+"address": "730 Hill Ave",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 30000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-09-28"
+]
+},
+"why": [
+"county condition fair",
+"listed at 10% of the ARV",
+"built 1915"
+]
+},
+"11501721": {
+"address": "2529 Mercantile St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 15000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-29"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"investor special\"",
+"listed at 13% of the ARV",
+"built 1900"
+]
+},
+"11457341": {
+"address": "1204 Ridge Ave",
+"city": "Braddock",
+"zip": "15104",
+"price": 24900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-13"
+]
+},
+"why": [
+"county condition fair",
+"listed at 24% of the ARV",
+"built 1890"
+]
+},
+"11504480": {
+"address": "308 Erie Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 43000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+35000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"built 1916"
+]
+},
+"11362550": {
+"address": "611 S Main St",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 34900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-14"
+]
+},
+"why": [
+"county condition average",
+"listed at 15% of the ARV",
+"built 1876"
+]
+},
+"11378784": {
+"address": "1927 Robinson Blvd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 55000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-13"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"fixer upper\"",
+"listed at 31% of the ARV"
+]
+},
+"11438110": {
+"address": "1503 Fernhurst Ave",
+"city": "Coraopolis",
+"zip": "15108",
+"price": 50000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-09"
+],
+"last_sale_price": [
+0.0,
+42000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 30% of the ARV"
+]
+},
+"11457868": {
+"address": "1601 Wolfe Ave",
+"city": "Braddock",
+"zip": "15104",
+"price": 62000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-32869,
+11848
+],
+"mao_brrrr_0k": [
+-21384,
+23333
+],
+"priority_score": [
+0,
+24
+],
+"last_sale_date": [
+null,
+"2026-02-26"
+]
+},
+"why": [
+"county condition fair",
+"built 1895",
+"bought for $25,000 10 months ago, now listed at $62,000 (probably redone)"
+]
+},
+"11436047": {
+"address": "153 Ormsby Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 64500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-16"
+],
+"last_sale_price": [
+45000.0,
+75000.0
+]
+},
+"why": [
+"county condition poor",
+"listing says \"as-is\"",
+"built 1920"
+]
+},
+"11602235": {
+"address": "301 Highland Ave",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 59900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-17"
+]
+},
+"why": null
+},
+"11633562": {
+"address": "519 Wilson Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 70000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-16"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 131% of the ARV",
+"built 1920"
+]
+},
+"11470068": {
+"address": "260 Cedar St",
+"city": "Pittsburgh",
+"zip": "15236",
+"price": 78000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+17571,
+31845
+],
+"mao_brrrr_0k": [
+23355,
+37628
+],
+"priority_score": [
+25,
+35
+],
+"last_sale_date": [
+null,
+"2025-02-14"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"built 1904",
+"bought for $55,000 22 months ago, now listed at $78,000 (probably redone)"
+]
+},
+"11435988": {
+"address": "179 1/2 Saint Joseph St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 99900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+90000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": null
+},
+"11556160": {
+"address": "1206 Amanda St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 75000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-24"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 42% of the ARV",
+"built 1900"
+]
+},
+"11461732": {
+"address": "2510 Oak St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 74900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-11"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"built 1905",
+"bought for $19,000 12 months ago, now listed at $74,900 (probably redone)"
+]
+},
+"11499826": {
+"address": "710 Franklin St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 83900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-06-10"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"built 1908"
+]
+},
+"11538534": {
+"address": "244 James Ave",
+"city": "North Versailles",
+"zip": "15137",
+"price": 82500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-01"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 85% of the ARV"
+]
+},
+"11594623": {
+"address": "410 Grove St",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 93000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-01"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"handyman special\"",
+"listing says \"investor special\"",
+"listed at 106% of the ARV",
+"built 1900"
+]
+},
+"11354720": {
+"address": "1602 Bevan Rd",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 109900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-02"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"needs work\""
+]
+},
+"11464804": {
+"address": "1807 Jenny Lind St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 125000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-17"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 141% of the ARV",
+"bought for $50,000 4 months ago, now listed at $125,000 (probably redone)"
+]
+},
+"11464256": {
+"address": "1220 Ravine St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 99000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-39408,
+-9899
+],
+"mao_brrrr_0k": [
+-27250,
+2259
+],
+"last_sale_date": [
+null,
+"2026-05-08"
+]
+},
+"why": [
+"county condition average",
+"listed at 110% of the ARV",
+"built 1928",
+"bought for $42,100 7 months ago, now listed at $99,000 (probably redone)"
+]
+},
+"11501454": {
+"address": "2112 Dalton St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 119000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-03-17"
+]
+},
+"why": [
+"county condition average",
+"listed at 88% of the ARV",
+"bought for $75,000 9 months ago, now listed at $119,000 (probably redone)"
+]
+},
+"11416767": {
+"address": "2144 Vantine St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 105000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-17"
+]
+},
+"why": [
+"county condition average",
+"listed at 86% of the ARV"
+]
+},
+"11605993": {
+"address": "175 Lecky Ave",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 120000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-15"
+]
+},
+"why": [
+"county condition average",
+"listed at 107% of the ARV",
+"built 1900"
+]
+},
+"11482432": {
+"address": "329 Stadium St",
+"city": "Pittsburgh",
+"zip": "15204",
+"price": 78000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-20"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"built 1890"
+]
+},
+"11424911": {
+"address": "1406 Maryland Ave",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 120000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-21"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\""
+]
+},
+"11575528": {
+"address": "502 Center St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 124900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-05"
+]
+},
+"why": [
+"county condition average",
+"listed at 78% of the ARV"
+]
+},
+"11254724": {
+"address": "530 Carothers Ave",
+"city": "Carnegie",
+"zip": "15106",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-23"
+]
+},
+"why": [
+"county condition fair",
+"listed at 76% of the ARV",
+"built 1900"
+]
+},
+"465944642": {
+"address": "1110 Melrose St",
+"city": "East Mc Keesport",
+"zip": "15035",
+"price": 138000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-10-11"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 125% of the ARV",
+"built 1898",
+"bought for $32,500 14 months ago, now listed at $138,000 (probably redone)"
+]
+},
+"11384571": {
+"address": "243 Hawkins Ave",
+"city": "Braddock",
+"zip": "15104",
+"price": 150000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-17"
+],
+"last_sale_price": [
+9550.0,
+60009.0
+]
+},
+"why": [
+"county condition fair",
+"listed at 87% of the ARV",
+"built 1915"
+]
+},
+"11464825": {
+"address": "1834 Flagler St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 150000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-03-27"
+]
+},
+"why": null
+},
+"11386396": {
+"address": "4022 Donna Ave",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 127500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-01-13"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 87% of the ARV"
+]
+},
+"11640423": {
+"address": "672 W 8th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 130000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Medium"
+],
+"mao_flip_30k": [
+-49481,
+-6135
+],
+"mao_brrrr_0k": [
+-46621,
+-3276
+],
+"last_sale_date": [
+null,
+"2026-07-28"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"tlc\"",
+"built 1900",
+"bought for $25,000 5 months ago, now listed at $130,000 (probably redone)"
+]
+},
+"11445455": {
+"address": "312 Cape May Ave",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-18"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listed at 79% of the ARV",
+"built 1904"
+]
+},
+"11293980": {
+"address": "133 E 20th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-13"
+]
+},
+"why": [
+"county condition average",
+"listed at 86% of the ARV",
+"built 1900"
+]
+},
+"11417676": {
+"address": "2332 Meadow Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 155000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+115000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition fair",
+"listed at 81% of the ARV",
+"built 1938"
+]
+},
+"11437468": {
+"address": "109 Wynoka St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 169900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+187000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 81% of the ARV",
+"built 1900"
+]
+},
+"11427240": {
+"address": "6831 Wilson St",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 165000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-13"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listed at 97% of the ARV"
+]
+},
+"11417590": {
+"address": "2004 Chalfant St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 157000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+148500
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 108% of the ARV",
+"built 1929"
+]
+},
+"11346430": {
+"address": "877 E 11th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-27"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 75% of the ARV",
+"built 1900"
+]
+},
+"11456736": {
+"address": "17 Marwood Ave",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-09-10"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 120% of the ARV",
+"built 1930"
+]
+},
+"11269587": {
+"address": "3942 Vinceton St",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-22"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 106% of the ARV",
+"built 1900",
+"bought for $50,000 20 months ago, now listed at $169,900 (probably redone)"
+]
+},
+"59855880": {
+"address": "73 Orchard Dr",
+"city": "Morgan",
+"zip": "15064",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-09-30"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listed at 121% of the ARV",
+"built 1909"
+]
+},
+"11602242": {
+"address": "409 Center Ave",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-09-07"
+]
+},
+"why": null
+},
+"11388146": {
+"address": "127 Fountain St",
+"city": "Allegheny",
+"zip": "15212",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-23"
+]
+},
+"why": [
+"county condition average",
+"built 1900"
+]
+},
+"11293929": {
+"address": "608 E 19th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-22"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 142% of the ARV",
+"built 1889"
+]
+},
+"11594728": {
+"address": "306 Broadway Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 155000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-10"
+]
+},
+"why": null
+},
+"11399151": {
+"address": "1387 Bower Hill Rd",
+"city": "Bridgeville",
+"zip": "15017",
+"price": 180000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-25"
+]
+},
+"why": [
+"county condition fair",
+"listed at 88% of the ARV"
+]
+},
+"11457002": {
+"address": "424 Cline St",
+"city": "East Pittsburgh",
+"zip": "15112",
+"price": 199999,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-03"
+],
+"last_sale_price": [
+35500.0,
+24900.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 125% of the ARV",
+"built 1935",
+"bought for $24,900 21 months ago, now listed at $199,999 (probably redone)"
+]
+},
+"11532455": {
+"address": "549 Guylyn Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 200000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-05-03"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 79% of the ARV"
+]
+},
+"11304207": {
+"address": "2931 Willett Rd",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-08"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 92% of the ARV",
+"bought for $80,000 2 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11277742": {
+"address": "1251 Patton Dr",
+"city": "Russellton",
+"zip": "15076",
+"price": 190000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-03-05"
+]
+},
+"why": null
+},
+"11626277": {
+"address": "858 Unity Center Rd",
+"city": "Pittsburgh",
+"zip": "15239",
+"price": 195000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-12-01"
+],
+"last_sale_price": [
+1.0,
+85000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 103% of the ARV"
+]
+},
+"11586248": {
+"address": "177 Hallock St",
+"city": "Pittsburgh",
+"zip": "15211",
+"price": 185000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+175000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"built 1910"
+]
+},
+"11382673": {
+"address": "7700 Saint Lawrence Ave",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 172900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-10-17"
+]
+},
+"why": [
+"county condition average",
+"listed at 86% of the ARV",
+"built 1930"
+]
+},
+"11463849": {
+"address": "3008 Myer Blvd",
+"city": "McKeesport",
+"zip": "15132",
+"price": 179900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-31"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 82% of the ARV",
+"built 1930",
+"bought for $32,500 4 months ago, now listed at $179,900 (probably redone)"
+]
+},
+"11382836": {
+"address": "2523 Columbia Ave",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 184900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-05"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 148% of the ARV",
+"built 1932"
+]
+},
+"11564915": {
+"address": "531 Grant St",
+"city": "Springdale",
+"zip": "15144",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-06"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 130% of the ARV",
+"built 1930",
+"bought for $34,000 14 months ago, now listed at $185,000 (probably redone)"
+]
+},
+"11389546": {
+"address": "2025 Ohio Ave",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-08"
+],
+"last_sale_price": [
+85000.0,
+47000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"fully updated\"",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listed at 118% of the ARV",
+"bought for $47,000 18 months ago, now listed at $185,000 (probably redone)"
+]
+},
+"11445294": {
+"address": "1541 Methyl St",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 179900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-10-10"
+]
+},
+"why": [
+"county condition average",
+"listed at 95% of the ARV",
+"built 1925"
+]
+},
+"11461541": {
+"address": "2939 Idaho St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 39900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+30000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"tlc\""
+]
+},
+"11367189": {
+"address": "303 Attica St",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 40000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-02"
+]
+},
+"why": [
+"county condition average",
+"listing says \"needs work\"",
+"listing says \"water damage\"",
+"listed at 26% of the ARV",
+"built 1900"
+]
+},
+"450720469": {
+"address": "830 Ohio Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 50000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-24"
+]
+},
+"why": null
+},
+"11379308": {
+"address": "1740 Wesley St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 4500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-02-02"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"contractor special\"",
+"listing says \"investor special\"",
+"listed at 3% of the ARV",
+"built 1920"
+]
+},
+"11379210": {
+"address": "1602 Montier St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 25000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-24"
+]
+},
+"why": [
+"county condition poor",
+"listed at 22% of the ARV",
+"built 1920"
+]
+},
+"11510968": {
+"address": "921 S Side Ave",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 5000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-26"
+],
+"last_sale_price": [
+1.0,
+16772.0
+]
+},
+"why": null
+},
+"11348740": {
+"address": "3110 West St",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 43100,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-06-05"
+]
+},
+"why": [
+"county condition average",
+"listed at 29% of the ARV",
+"built 1900"
+]
+},
+"333109705": {
+"address": "852 Inwood St",
+"city": "Pittsburgh",
+"zip": "15208",
+"price": 24999,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-27"
+]
+},
+"why": [
+"county condition unsound",
+"listing says \"investor special\"",
+"listed at 18% of the ARV",
+"built 1900"
+]
+},
+"11576388": {
+"address": "211 Pennsylvania Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-16"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 25% of the ARV",
+"built 1930"
+]
+},
+"11598429": {
+"address": "1149 Stowe Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 33000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Gut",
+"Medium"
+],
+"mao_flip_30k": [
+-112961,
+-59885
+],
+"mao_brrrr_0k": [
+-91497,
+-38421
+],
+"last_sale_date": [
+null,
+"2026-03-23"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"investor special\"",
+"listing says \"needs work\"",
+"listed at 78% of the ARV",
+"built 1900",
+"bought for $11,000 9 months ago, now listed at $33,000 (probably redone)"
+]
+},
+"11537049": {
+"address": "417 Card Ave",
+"city": "Wilmerding",
+"zip": "15148",
+"price": 40000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-22"
+]
+},
+"why": null
+},
+"11505396": {
+"address": "37 Kenwood Ave",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 40000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-19"
+]
+},
+"why": [
+"county condition fair",
+"listed at 18% of the ARV",
+"built 1910"
+]
+},
+"11417454": {
+"address": "1524 Marie St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-06"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"needs work\"",
+"listed at 16% of the ARV",
+"built 1928"
+]
+},
+"11436333": {
+"address": "308 Suncrest St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 54900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-13"
+]
+},
+"why": [
+"county condition average",
+"listed at 34% of the ARV",
+"built 1907"
+]
+},
+"11299659": {
+"address": "81 Trump Rd",
+"city": "Cheswick",
+"zip": "15024",
+"price": 75000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-18"
+]
+},
+"why": [
+"county condition fair",
+"listed at 41% of the ARV"
+]
+},
+"11554779": {
+"address": "551 Lime St",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 69900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-29"
+]
+},
+"why": [
+"county condition poor",
+"built 1910"
+]
+},
+"11502709": {
+"address": "405 32nd St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 54900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-07"
+]
+},
+"why": [
+"county condition fair",
+"listed at 42% of the ARV",
+"built 1900"
+]
+},
+"11544094": {
+"address": "605 Wall St",
+"city": "Glassport",
+"zip": "15045",
+"price": 84900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-07"
+]
+},
+"why": [
+"county condition average",
+"listed at 112% of the ARV",
+"bought for $23,000 10 months ago, now listed at $84,900 (probably redone)"
+]
+},
+"11423559": {
+"address": "41 S 7th St",
+"city": "Duquesne",
+"zip": "15110",
+"price": 89000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-19"
+]
+},
+"why": [
+"county condition fair",
+"built 1923"
+]
+},
+"11551869": {
+"address": "226 Glenwood Ave",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 75999,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-30"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 111% of the ARV",
+"built 1910",
+"bought for $37,000 12 months ago, now listed at $75,999 (probably redone)"
+]
+},
+"11383333": {
+"address": "2437 Bruce Way",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 79900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-09-15"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 101% of the ARV",
+"built 1908",
+"bought for $25,000 15 months ago, now listed at $79,900 (probably redone)"
+]
+},
+"11475242": {
+"address": "115 Saint Joseph Way",
+"city": "Pittsburgh",
+"zip": "15203",
+"price": 90000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-01-21"
+]
+},
+"why": [
+"county condition average",
+"built 1920"
+]
+},
+"11539518": {
+"address": "713 Saline St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 99900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-25"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 33% of the ARV",
+"built 1900"
+]
+},
+"461458105": {
+"address": "33 Wood St",
+"city": "Natrona Heights",
+"zip": "15065",
+"price": 100000,
+"now": "active",
+"diff": {
+"parid": [
+"0302K00105000000",
+null
+],
+"municipality": [
+"Braddock",
+null
+],
+"arv": [
+94500.0,
+null
+],
+"county_arv_conf": [
+"medium",
+null
+],
+"county_arv_check": [
+false,
+null
+],
+"rehab_level": [
+"Medium",
+null
+],
+"mao_flip_30k": [
+-21340,
+null
+],
+"mao_brrrr_0k": [
+-9234,
+null
+],
+"priority_score": [
+10,
+null
+],
+"last_sale_price": [
+8000.0,
+null
+]
+},
+"why": null
+},
+"11501728": {
+"address": "2510 Cleveland St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 80000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"built 1929"
+]
+},
+"11309156": {
+"address": "2921 Daniels St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 125000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-13"
+]
+},
+"why": [
+"county condition fair",
+"listed at 86% of the ARV",
+"built 1935"
+]
+},
+"2097189472": {
+"address": "414 Grant Ave",
+"city": "Duquesne",
+"zip": "15110",
+"price": 120000,
+"now": "active",
+"diff": {
+"parid": [
+"0079C00162000000",
+null
+],
+"municipality": [
+"Millvale",
+null
+],
+"arv": [
+204100.0,
+null
+],
+"county_arv_conf": [
+"medium",
+null
+],
+"county_arv_check": [
+false,
+null
+],
+"rehab_level": [
+"Heavy",
+null
+],
+"mao_flip_30k": [
+49861,
+null
+],
+"priority_score": [
+0,
+null
+],
+"last_sale_price": [
+8500.0,
+null
+]
+},
+"why": null
+},
+"11379155": {
+"address": "1344 Laketon Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 120000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-05-28"
+],
+"last_sale_price": [
+1.0,
+15000.0
+]
+},
+"why": null
+},
+"11539469": {
+"address": "15 Allen Way",
+"city": "White Oak",
+"zip": "15131",
+"price": 112900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-03-20"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 82% of the ARV",
+"bought for $37,000 9 months ago, now listed at $112,900 (probably redone)"
+]
+},
+"11494877": {
+"address": "204 Churchill Rd",
+"city": "Turtle Creek",
+"zip": "15145",
+"price": 105000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Cosmetic"
+],
+"mao_flip_30k": [
+6791,
+52806
+],
+"mao_brrrr_0k": [
+8212,
+54227
+],
+"priority_score": [
+18,
+37
+],
+"last_sale_date": [
+null,
+"2025-07-08"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"bought for $24,000 18 months ago, now listed at $105,000 (probably redone)"
+]
+},
+"2093369476": {
+"address": "1114 Daisy Ln",
+"city": "Crescent",
+"zip": "15046",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-16"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\""
+]
+},
+"11493365": {
+"address": "309 Duff Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 134900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Cosmetic"
+],
+"mao_flip_30k": [
+63194,
+122808
+],
+"priority_score": [
+38,
+63
+],
+"last_sale_date": [
+null,
+"2026-08-31"
+]
+},
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"bought for $55,000 4 months ago, now listed at $134,900 (probably redone)"
+]
+},
+"11417165": {
+"address": "2214 Laketon Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-18"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listed at 130% of the ARV"
+]
+},
+"11267570": {
+"address": "188 Kendall Ave",
+"city": "Pittsburgh",
+"zip": "15202",
+"price": 145000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-23"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"built 1915",
+"bought for $95,000 20 months ago, now listed at $145,000 (probably redone)"
+]
+},
+"11462637": {
+"address": "1515 Sumac St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 145000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-03-03"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 113% of the ARV",
+"built 1924",
+"bought for $25,000 22 months ago, now listed at $145,000 (probably redone)"
+]
+},
+"11542516": {
+"address": "4616-4618 Penn Way",
+"city": "McKeesport",
+"zip": "15132",
+"price": 124997,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-03-18"
+]
+},
+"why": null
+},
+"11634523": {
+"address": "706 East Dr",
+"city": "Clairton",
+"zip": "15025",
+"price": 144000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-06-27"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 200% of the ARV",
+"built 1938"
+]
+},
+"11640359": {
+"address": "535 W 8th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 129900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-01-05"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 108% of the ARV",
+"built 1900"
+]
+},
+"11556309": {
+"address": "203 Birmingham Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 149900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-20"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 100% of the ARV",
+"built 1900"
+]
+},
+"11550218": {
+"address": "237 Glen Caladh St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 145000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-19"
+]
+},
+"why": [
+"county condition average",
+"listed at 80% of the ARV",
+"built 1900"
+]
+},
+"11565362": {
+"address": "2010 Plainview Ave",
+"city": "Pittsburgh",
+"zip": "15226",
+"price": 129900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-05"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"built 1925"
+]
+},
+"11315926": {
+"address": "920 Freeland St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 149900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 115% of the ARV",
+"built 1900"
+]
+},
+"11394776": {
+"address": "863 Vista St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 149900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-09-12"
+],
+"last_sale_price": [
+77500.0,
+25075.0
+]
+},
+"why": [
+"county condition unsound",
+"listing says \"renovated\"",
+"listed at 85% of the ARV",
+"built 1900"
+]
+},
+"11427748": {
+"address": "217 Curry Hollow Rd",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 152000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-01-03"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 82% of the ARV"
+]
+},
+"11445193": {
+"address": "1406 Hampshire Ave",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-05-08"
+],
+"last_sale_price": [
+170000.0,
+45000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 99% of the ARV",
+"built 1918"
+]
+},
+"11403158": {
+"address": "3426 Webster Ave",
+"city": "Pittsburgh",
+"zip": "15219",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-05-09"
+]
+},
+"why": [
+"county condition average",
+"built 1930"
+]
+},
+"11503667": {
+"address": "813 Lauck Ave",
+"city": "McKeesport",
+"zip": "15133",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-03-31"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 102% of the ARV",
+"built 1930",
+"bought for $39,900 21 months ago, now listed at $159,900 (probably redone)"
+]
+},
+"11445528": {
+"address": "1599 Fallowfield Ave",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 154000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-04"
+]
+},
+"why": [
+"county condition average",
+"listed at 81% of the ARV",
+"built 1900"
+]
+},
+"11375460": {
+"address": "1208 Kunkle Ave",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 135000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-05-30"
+],
+"last_sale_price": [
+1.0,
+40000.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 92% of the ARV",
+"built 1900"
+]
+},
+"11652708": {
+"address": "543 Fordham Ave",
+"city": "Pittsburgh",
+"zip": "15226",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 98% of the ARV",
+"built 1930"
+]
+},
+"11427537": {
+"address": "6929 Monroe Ave",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 170000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-02-28"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 84% of the ARV",
+"bought for $80,000 22 months ago, now listed at $170,000 (probably redone)"
+]
+},
+"11436195": {
+"address": "118 Tarragonna St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-02-09"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 108% of the ARV",
+"built 1934"
+]
+},
+"11386394": {
+"address": "4007 Greensprings Ave",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 169000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-03-03"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 119% of the ARV",
+"bought for $75,000 10 months ago, now listed at $169,000 (probably redone)"
+]
+},
+"11436227": {
+"address": "424 Suncrest St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 165000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+12999,
+45586
+],
+"mao_brrrr_0k": [
+15300,
+47887
+],
+"last_sale_date": [
+null,
+"2025-09-08"
+]
+},
+"why": [
+"county condition average",
+"listed at 97% of the ARV",
+"built 1900",
+"bought for $10,000 15 months ago, now listed at $165,000 (probably redone)"
+]
+},
+"11381888": {
+"address": "8110 Westmoreland Ave",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 162400,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-21"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 91% of the ARV"
+]
+},
+"11532350": {
+"address": "126 Crescent Garden Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 184000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-14"
+],
+"last_sale_price": [
+1.0,
+200039.0
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11404941": {
+"address": "225 Camp Horne Rd",
+"city": "Pittsburgh",
+"zip": "15202",
+"price": 199000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-17"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"built 1920",
+"bought for $80,000 5 months ago, now listed at $199,000 (probably redone)"
+]
+},
+"11493616": {
+"address": "312 Duff Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 178888,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-06"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 117% of the ARV",
+"bought for $58,000 11 months ago, now listed at $178,888 (probably redone)"
+]
+},
+"11543181": {
+"address": "2626 Washington Blvd",
+"city": "Glassport",
+"zip": "15045",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 125% of the ARV",
+"bought for $80,000 4 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11443256": {
+"address": "1001 Wible Run Rd",
+"city": "Pittsburgh",
+"zip": "15209",
+"price": 179900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-06"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"bought for $75,000 14 months ago, now listed at $179,900 (probably redone)"
+]
+},
+"11573252": {
+"address": "158 Maryellen Dr",
+"city": "North Versailles",
+"zip": "15137",
+"price": 190000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+175000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listed at 83% of the ARV"
+]
+},
+"11255910": {
+"address": "321 5th Ave",
+"city": "Carnegie",
+"zip": "15106",
+"price": 194900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-05-26"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11456147": {
+"address": "524 Decatur Ave",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 184900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+184900
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listed at 100% of the ARV"
+]
+},
+"11386450": {
+"address": "626 Hazel St",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 174999,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-11"
+],
+"last_sale_price": [
+63000.0,
+14365.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 170% of the ARV",
+"bought for $14,365 10 months ago, now listed at $174,999 (probably redone)"
+]
+},
+"11649048": {
+"address": "1408 Bellaire Pl",
+"city": "Pittsburgh",
+"zip": "15226",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-31"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 99% of the ARV",
+"built 1925",
+"bought for $72,000 5 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11319539": {
+"address": "1447 5th St",
+"city": "Natrona Heights",
+"zip": "15065",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-10"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 141% of the ARV",
+"built 1924"
+]
+},
+"11390240": {
+"address": "5920 Rodgers St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 179900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-27"
+]
+},
+"why": [
+"county condition average",
+"listed at 87% of the ARV"
+]
+},
+"11337417": {
+"address": "7258 Campania Ave",
+"city": "Pittsburgh",
+"zip": "15206",
+"price": 184900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-20"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 198% of the ARV",
+"built 1930",
+"bought for $94,000 10 months ago, now listed at $184,900 (probably redone)"
+]
+},
+"116179611": {
+"address": "3563 Churchview Ave",
+"city": "Pittsburgh",
+"zip": "15236",
+"price": 187000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-05-12"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11418810": {
+"address": "225 Woodside Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 189900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+178747
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"built 1929"
+]
+},
+"11422691": {
+"address": "110 Miller Ave",
+"city": "Duquesne",
+"zip": "15110",
+"price": 180000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-08-07"
+],
+"last_sale_price": [
+71000.0,
+44444.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 109% of the ARV",
+"bought for $44,444 17 months ago, now listed at $180,000 (probably redone)"
+]
+},
+"11505627": {
+"address": "311 Elsdon St",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 180000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-21"
+]
+},
+"why": [
+"county condition average",
+"listed at 125% of the ARV",
+"built 1910"
+]
+},
+"11595816": {
+"address": "925 Walnut St",
+"city": "Springdale",
+"zip": "15144",
+"price": 190000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-20"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 100% of the ARV",
+"built 1925"
+]
+},
+"11352411": {
+"address": "5164 Glenhurst Rd",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 199000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+190000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 80% of the ARV"
+]
+},
+"11554350": {
+"address": "2017 Dowling St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-01-31"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 140% of the ARV",
+"built 1886",
+"bought for $31,000 23 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11383698": {
+"address": "2602 Belmar Pl",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 149000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-09"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 88% of the ARV",
+"built 1910",
+"bought for $50,000 11 months ago, now listed at $149,000 (probably redone)"
+]
+},
+"11270418": {
+"address": "3830 East St",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 189000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-13"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 108% of the ARV",
+"built 1920"
+]
+},
+"11303769": {
+"address": "29 Maytide St",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-28"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listed at 122% of the ARV",
+"built 1906",
+"bought for $100,000 19 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11294094": {
+"address": "2113 Orchard St",
+"city": "Homestead",
+"zip": "15120",
+"price": 190000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-04-28"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 76% of the ARV",
+"built 1910"
+]
+},
+"11309230": {
+"address": "134 Rinne St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 21000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-15"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"handyman special\"",
+"listing says \"investor special\"",
+"listed at 11% of the ARV",
+"built 1910"
+]
+},
+"11462089": {
+"address": "1318 Wilson St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 115000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-16"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 127% of the ARV",
+"built 1932"
+]
+},
+"11567937": {
+"address": "6729 Leechburg Rd",
+"city": "Verona",
+"zip": "15147",
+"price": 80000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+68000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition fair",
+"listed at 44% of the ARV",
+"built 1910"
+]
+},
+"11452165": {
+"address": "233 Macfarlane Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 165000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-07"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 78% of the ARV"
+]
+},
+"11327973": {
+"address": "4120 Franklin Rd",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 139000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+63685,
+92432
+],
+"mao_brrrr_0k": [
+34752,
+63500
+],
+"priority_score": [
+24,
+28
+],
+"last_sale_date": [
+null,
+"2025-11-01"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"built 1900",
+"bought for $80,000 14 months ago, now listed at $139,000 (probably redone)"
+]
+},
+"11556617": {
+"address": "225 Alries St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 130000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-01-08"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11301958": {
+"address": "20 Greenwich St",
+"city": "Natrona Heights",
+"zip": "15065",
+"price": 115000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-09-08"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 110% of the ARV",
+"built 1900"
+]
+},
+"11301453": {
+"address": "925 Roup Ave",
+"city": "Brackenridge",
+"zip": "15014",
+"price": 132500,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+145000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fixer upper\"",
+"listed at 78% of the ARV",
+"built 1925"
+]
+},
+"11271395": {
+"address": "910 Obrien St",
+"city": "Pittsburgh",
+"zip": "15209",
+"price": 199900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+54287,
+73052
+],
+"mao_brrrr_0k": [
+53726,
+72492
+],
+"last_sale_date": [
+null,
+"2025-06-13"
+]
+},
+"why": [
+"county condition average",
+"listed at 110% of the ARV",
+"built 1898",
+"bought for $62,000 18 months ago, now listed at $199,900 (probably redone)"
+]
+},
+"11295815": {
+"address": "3907 McWhinney St",
+"city": "Homestead",
+"zip": "15120",
+"price": 121000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-11"
+]
+},
+"why": [
+"county condition very poor",
+"listing says \"fully updated\"",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 104% of the ARV",
+"built 1925"
+]
+},
+"11478170": {
+"address": "634 6th Ave",
+"city": "Coraopolis",
+"zip": "15108",
+"price": 168800,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-12-22"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"fixer upper\"",
+"listed at 182% of the ARV"
+]
+},
+"11537331": {
+"address": "360 Edna St",
+"city": "East Mc Keesport",
+"zip": "15035",
+"price": 114900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-02-09"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 89% of the ARV",
+"built 1920"
+]
+},
+"11550160": {
+"address": "4821 Monongahela St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 187500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-19"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fixer upper\"",
+"listed at 44% of the ARV",
+"built 1897"
+]
+},
+"11462403": {
+"address": "2720 Garbett St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 125000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-04-18"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 95% of the ARV",
+"bought for $30,000 8 months ago, now listed at $125,000 (probably redone)"
+]
+},
+"11400097": {
+"address": "333 Greenwood Pl",
+"city": "Bridgeville",
+"zip": "15017",
+"price": 199900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+185000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listed at 88% of the ARV",
+"built 1928"
+]
+},
+"11325216": {
+"address": "554 Forest Ave",
+"city": "Pittsburgh",
+"zip": "15202",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-23"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 77% of the ARV",
+"built 1933"
+]
+},
+"11386600": {
+"address": "4426 Glencairn St",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 170000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-18"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 90% of the ARV"
+]
+},
+"11373577": {
+"address": "553 Foundry St",
+"city": "Pittsburgh",
+"zip": "15215",
+"price": 164900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-10-18"
+]
+},
+"why": [
+"county condition average",
+"listed at 105% of the ARV",
+"built 1920"
+]
+},
+"11575520": {
+"address": "613 Center St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 37900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-09"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"investor special\"",
+"listed at 38% of the ARV",
+"built 1900"
+]
+},
+"11339797": {
+"address": "7350 Bennett St",
+"city": "Pittsburgh",
+"zip": "15208",
+"price": 20000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+12501
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition fair",
+"listed at 20% of the ARV",
+"built 1930"
+]
+},
+"11465797": {
+"address": "1222 Romine Ave",
+"city": "McKeesport",
+"zip": "15133",
+"price": 98000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-12"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\""
+]
+},
+"11543566": {
+"address": "724 Hemlock Aly",
+"city": "Glassport",
+"zip": "15045",
+"price": 30000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-17"
+]
+},
+"why": null
+},
+"11275510": {
+"address": "5614 Donson Way",
+"city": "Pittsburgh",
+"zip": "15201",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-18"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 79% of the ARV",
+"built 1900"
+]
+},
+"11610361": {
+"address": "3326 Spring Garden Rd",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 95000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-08"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"built 1900"
+]
+},
+"11498366": {
+"address": "3015 Hartman St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 73497,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-15"
+]
+},
+"why": null
+},
+"11634119": {
+"address": "673 Miller Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 143000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-09"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 147% of the ARV"
+]
+},
+"11602120": {
+"address": "365 Kenney Ave",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 160000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-16"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 114% of the ARV",
+"built 1905",
+"bought for $55,000 17 months ago, now listed at $160,000 (probably redone)"
+]
+},
+"11417428": {
+"address": "1529 Marie St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-24"
+]
+},
+"why": [
+"county condition poor",
+"listed at 19% of the ARV",
+"built 1930"
+]
+},
+"11371255": {
+"address": "337 Hammond St",
+"city": "Pittsburgh",
+"zip": "15204",
+"price": 39000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-14"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"investor special\"",
+"listed at 29% of the ARV",
+"built 1924"
+]
+},
+"11418929": {
+"address": "8 Wilkins Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 179990,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-06"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"bought for $80,000 10 months ago, now listed at $179,990 (probably redone)"
+]
+},
+"11504462": {
+"address": "434 Oregon Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 154900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-23"
+]
+},
+"why": [
+"county condition poor",
+"listed at 111% of the ARV"
+]
+},
+"11550715": {
+"address": "425 W Elizabeth St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 199000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-01-22"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"fully updated\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 107% of the ARV",
+"built 1900",
+"bought for $97,311 23 months ago, now listed at $199,000 (probably redone)"
+]
+},
+"304678983": {
+"address": "314 Renova St",
+"city": "Pittsburgh",
+"zip": "15207",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-04"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 110% of the ARV"
+]
+},
+"11302107": {
+"address": "1269 8th Ave",
+"city": "Natrona Heights",
+"zip": "15065",
+"price": 125000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-16"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 106% of the ARV",
+"built 1930",
+"bought for $5,000 17 months ago, now listed at $125,000 (probably redone)"
+]
+},
+"11504429": {
+"address": "311 Euclid Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 12500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-14"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 14% of the ARV",
+"built 1938"
+]
+},
+"11645529": {
+"address": "106 Carrick Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 131900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"built 1930"
+]
+},
+"11536585": {
+"address": "2686 5th St",
+"city": "Monroeville",
+"zip": "15146",
+"price": 89900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-19"
+]
+},
+"why": [
+"county condition average",
+"built 1900"
+]
+},
+"11478588": {
+"address": "821 7th Ave",
+"city": "Coraopolis",
+"zip": "15108",
+"price": 167000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-14"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 91% of the ARV",
+"built 1925"
+]
+},
+"11601571": {
+"address": "919 Brinton Ave",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 99990,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-04-19"
+]
+},
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"built 1896"
+]
+},
+"11606304": {
+"address": "3022 Wadlow St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 38300,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-29"
+]
+},
+"why": null
+},
+"11602142": {
+"address": "340-342 Kenney Ave",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-05"
+]
+},
+"why": null
+},
+"11474328": {
+"address": "1305 Bingham St",
+"city": "Pittsburgh",
+"zip": "15203",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-25"
+]
+},
+"why": [
+"county condition average",
+"listed at 98% of the ARV",
+"built 1900"
+]
+},
+"11498787": {
+"address": "1210 Woodland Ave",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 84900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-19"
+]
+},
+"why": [
+"county condition average",
+"built 1925"
+]
+},
+"11640376": {
+"address": "473 New 8th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 18500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-06-17"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 14% of the ARV",
+"built 1915"
+]
+},
+"59854996": {
+"address": "642 Seminary Ave",
+"city": "Oakdale",
+"zip": "15071",
+"price": 87500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-23"
+]
+},
+"why": null
+},
+"11375212": {
+"address": "8144 Lincoln Rd",
+"city": "Verona",
+"zip": "15147",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-04-24"
+],
+"last_sale_price": [
+169900.0,
+44000.0
+]
+},
+"why": [
+"county condition excellent",
+"listing says \"move-in ready\"",
+"listing says \"renovated\""
+]
+},
+"11505170": {
+"address": "2526 Perrysville Ave",
+"city": "Pittsburgh",
+"zip": "15214",
+"price": 25000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-16"
+],
+"last_sale_price": [
+1.0,
+12474.0
+]
+},
+"why": [
+"county condition poor",
+"listed at 5% of the ARV",
+"built 1900"
+]
+},
+"11610460": {
+"address": "2851 Mount Troy Rd",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 42000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-03"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 15% of the ARV",
+"built 1920"
+]
+},
+"11415493": {
+"address": "9431 Glendale Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 19900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-09"
+],
+"last_sale_price": [
+16500.0,
+8000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 12% of the ARV",
+"built 1929"
+]
+},
+"11417051": {
+"address": "2040 Laketon Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-08"
+]
+},
+"why": [
+"county condition average",
+"listed at 12% of the ARV"
+]
+},
+"11305228": {
+"address": "325 Bracken Ave",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-11-12"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"new kitchen\"",
+"listing says \"renovated\"",
+"listed at 98% of the ARV",
+"bought for $120,000 13 months ago, now listed at $175,000 (probably redone)"
+]
+},
+"460650885": {
+"address": "521 Grant Ave",
+"city": "Duquesne",
+"zip": "15110",
+"price": 75000,
+"now": "active",
+"diff": {
+"parid": [
+"0101B00184000000",
+null
+],
+"municipality": [
+"Heidelberg",
+null
+],
+"arv": [
+180100.0,
+null
+],
+"county_arv_conf": [
+"low",
+null
+],
+"county_arv_check": [
+true,
+null
+],
+"rehab_level": [
+"Heavy",
+null
+],
+"mao_flip_30k": [
+27403,
+null
+],
+"priority_score": [
+18,
+null
+],
+"last_sale_price": [
+134500.0,
+null
+]
+},
+"why": null
+},
+"11462397": {
+"address": "2708 Garbett St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 12000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-02-06"
+]
+},
+"why": [
+"county condition average",
+"listed at 15% of the ARV",
+"built 1899"
+]
+},
+"11434504": {
+"address": "1014 McLaughlin Run Rd",
+"city": "Bridgeville",
+"zip": "15017",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-05"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listed at 95% of the ARV",
+"built 1920",
+"bought for $91,002 12 months ago, now listed at $175,000 (probably redone)"
+]
+},
+"11504706": {
+"address": "515 Indiana Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 59900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+52000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition poor",
+"built 1920"
+]
+},
+"11634070": {
+"address": "821 Worthington Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 62500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-27"
+]
+},
+"why": [
+"county condition average",
+"built 1936"
+]
+},
+"11605025": {
+"address": "307 N 6th St",
+"city": "Clairton",
+"zip": "15025",
+"price": 69000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-04-21"
+]
+},
+"why": null
+},
+"11508318": {
+"address": "862 Connolly Ave",
+"city": "Pittsburgh",
+"zip": "15236",
+"price": 139900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+57248,
+77710
+],
+"mao_brrrr_0k": [
+29200,
+49662
+],
+"last_sale_date": [
+null,
+"2026-01-06"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"built 1900",
+"bought for $50,000 11 months ago, now listed at $139,900 (probably redone)"
+]
+},
+"11537596": {
+"address": "1150 Morrelle Ave",
+"city": "East Mc Keesport",
+"zip": "15035",
+"price": 15000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-02"
+]
+},
+"why": [
+"county condition fair",
+"listed at 10% of the ARV",
+"built 1931"
+]
+},
+"11425520": {
+"address": "719 Ridge St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 5000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-17"
+],
+"last_sale_price": [
+1.0,
+9018.0
+]
+},
+"why": null
+},
+"11456043": {
+"address": "529 Windsor Ave",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 139000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-05-25"
+]
+},
+"why": [
+"county condition fair",
+"listed at 113% of the ARV",
+"built 1900"
+]
+},
+"11285169": {
+"address": "146 Auburn St",
+"city": "Pittsburgh",
+"zip": "15206",
+"price": 115000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Medium"
+],
+"mao_flip_30k": [
+-49721,
+-6707
+],
+"mao_brrrr_0k": [
+-46869,
+-3856
+],
+"last_sale_date": [
+null,
+"2025-01-08"
+]
+},
+"why": [
+"county condition poor",
+"built 1890",
+"bought for $70,000 24 months ago, now listed at $115,000 (probably redone)"
+]
+},
+"11502628": {
+"address": "3604 Orchard St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 79000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-31"
+]
+},
+"why": [
+"county condition average",
+"built 1910"
+]
+},
+"11425360": {
+"address": "709 Fairview Ave",
+"city": "McKeesport",
+"zip": "15132",
+"price": 72500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-06-26"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"built 1900"
+]
+},
+"11568835": {
+"address": "117 Colonial Village Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 124900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-06-10"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"bought for $86,000 6 months ago, now listed at $124,900 (probably redone)"
+]
+},
+"11601792": {
+"address": "641 6th St",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 159900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-30"
+]
+},
+"why": null
+},
+"11604900": {
+"address": "227 N 3rd St",
+"city": "Clairton",
+"zip": "15025",
+"price": 145000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-08"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 107% of the ARV",
+"built 1935"
+]
+},
+"11355443": {
+"address": "3331 Reiland St",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-12"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"built 1875"
+]
+},
+"11601009": {
+"address": "213 Caruso Dr",
+"city": "Monroeville",
+"zip": "15146",
+"price": 140000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-28"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 81% of the ARV"
+]
+},
+"11488256": {
+"address": "742 Chartiers Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 105000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-09-15"
+]
+},
+"why": [
+"county condition average",
+"built 1881"
+]
+},
+"11305707": {
+"address": "501 Sunnyland Ave",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 183000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-01-19"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 93% of the ARV"
+]
+},
+"11597238": {
+"address": "108 Katz St",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 155000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-18"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 87% of the ARV",
+"built 1900"
+]
+},
+"11306166": {
+"address": "2535 Homehurst Ave",
+"city": "Pittsburgh",
+"zip": "15234",
+"price": 190000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-03"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 100% of the ARV",
+"built 1930"
+]
+},
+"11303551": {
+"address": "321 Lawnwood Ave",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 99900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-11"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11415625": {
+"address": "452 Hochberg Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 67900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-30"
+]
+},
+"why": [
+"county condition average",
+"listing says \"investor special\""
+]
+},
+"11378773": {
+"address": "1842 Montier St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-08"
+]
+},
+"why": [
+"county condition fair",
+"listed at 15% of the ARV",
+"built 1920"
+]
+},
+"11379119": {
+"address": "1615 Montier St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-08-08"
+]
+},
+"why": [
+"county condition unsound",
+"listed at 17% of the ARV",
+"built 1930"
+]
+},
+"11292385": {
+"address": "219 W 9th Ave",
+"city": "Homestead",
+"zip": "15120",
+"price": 40000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-06-17"
+]
+},
+"why": [
+"county condition very poor",
+"listing says \"as-is\"",
+"listed at 33% of the ARV",
+"built 1896"
+]
+},
+"460670222": {
+"address": "307 Pacific St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 45000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-09"
+]
+},
+"why": [
+"county condition fair",
+"listed at 43% of the ARV"
+]
+},
+"11417439": {
+"address": "1918 Laketon Rd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 20000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-08"
+]
+},
+"why": [
+"county condition fair",
+"listed at 15% of the ARV"
+]
+},
+"11601655": {
+"address": "419 Robinson St",
+"city": "Pitcairn",
+"zip": "15140",
+"price": 22000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-09-11"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 12% of the ARV",
+"built 1938"
+]
+},
+"11280957": {
+"address": "522 3rd Ave",
+"city": "Tarentum",
+"zip": "15084",
+"price": 59900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Medium"
+],
+"mao_flip_30k": [
+-40399,
+-6384
+],
+"mao_brrrr_0k": [
+-34431,
+-416
+],
+"priority_score": [
+27,
+37
+],
+"last_sale_date": [
+null,
+"2026-07-09"
+]
+},
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"built 1910",
+"bought for $31,250 5 months ago, now listed at $59,900 (probably redone)"
+]
+},
+"458666930": {
+"address": "709-711 Fruit St",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 19900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+19900
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"tlc\"",
+"listed at 19% of the ARV",
+"built 1900"
+]
+},
+"59835502": {
+"address": "532 Russellwood Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 100000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-01"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listed at 104% of the ARV",
+"built 1910"
+]
+},
+"119344025": {
+"address": "416 Cedarhurst St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 70000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-05-08"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"new roof\"",
+"built 1890"
+]
+},
+"11337932": {
+"address": "97 Hilda St",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 29900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-01-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"listed at 24% of the ARV",
+"built 1916"
+]
+},
+"11280134": {
+"address": "103 1st Ave",
+"city": "Tarentum",
+"zip": "15084",
+"price": 90000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 103% of the ARV",
+"built 1880"
+]
+},
+"11367134": {
+"address": "1008 Chartiers Ave",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 134999,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-10-02"
+]
+},
+"why": null
+},
+"11501714": {
+"address": "2511 Mercantile St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 110000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-04"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fully updated\"",
+"listing says \"renovated\"",
+"listed at 79% of the ARV",
+"built 1929"
+]
+},
+"11475097": {
+"address": "912 Arlington Ave",
+"city": "Pittsburgh",
+"zip": "15203",
+"price": 112400,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-18"
+]
+},
+"why": [
+"county condition average",
+"listed at 38% of the ARV",
+"built 1900"
+]
+},
+"11250283": {
+"address": "864 Vankirk St",
+"city": "Clairton",
+"zip": "15025",
+"price": 129900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-38092,
+-13837
+],
+"mao_brrrr_0k": [
+-22144,
+2111
+],
+"last_sale_date": [
+null,
+"2025-04-30"
+]
+},
+"why": [
+"county condition fair",
+"listed at 157% of the ARV",
+"built 1920",
+"bought for $20,000 20 months ago, now listed at $129,900 (probably redone)"
+]
+},
+"11279681": {
+"address": "117 W 11th Ave",
+"city": "Tarentum",
+"zip": "15084",
+"price": 105000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-04-03"
+]
+},
+"why": null
+},
+"11528129": {
+"address": "209 Acme Ave",
+"city": "Cheswick",
+"zip": "15024",
+"price": 154900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-08"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fully updated\"",
+"listing says \"move-in ready\"",
+"listing says \"new kitchen\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 113% of the ARV",
+"built 1922"
+]
+},
+"11382040": {
+"address": "2215 Lehigh St",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 189900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-01-05"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 133% of the ARV",
+"built 1920"
+]
+},
+"11316390": {
+"address": "153 Jucunda St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 184900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-13"
+]
+},
+"why": null
+},
+"11602555": {
+"address": "902 Robinson St",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-11-24"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 184% of the ARV",
+"built 1926"
+]
+},
+"11254750": {
+"address": "517 Carothers Ave",
+"city": "Carnegie",
+"zip": "15106",
+"price": 169000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-05-19"
+]
+},
+"why": null
+},
+"11337929": {
+"address": "95 Hilda St",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 119900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-27"
+]
+},
+"why": null
+},
+"11587045": {
+"address": "140 McGovern Blvd",
+"city": "Crescent",
+"zip": "15046",
+"price": 170000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-12-23"
+]
+},
+"why": [
+"county condition average",
+"built 1910"
+]
+},
+"11543673": {
+"address": "727 Vermont Ave",
+"city": "Glassport",
+"zip": "15045",
+"price": 108000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-11"
+],
+"last_sale_price": [
+1.0,
+20000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 81% of the ARV",
+"built 1920"
+]
+},
+"11440514": {
+"address": "422 Conniston Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 121200,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-09-17"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11576215": {
+"address": "375 Ohio Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 125000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-02-10"
+]
+},
+"why": null
+},
+"11478441": {
+"address": "718 7th Ave",
+"city": "Coraopolis",
+"zip": "15108",
+"price": 155000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-09-27"
+]
+},
+"why": [
+"county condition average",
+"listed at 95% of the ARV",
+"built 1929"
+]
+},
+"11333424": {
+"address": "304 Pilgrim Way",
+"city": "Pittsburgh",
+"zip": "15215",
+"price": 169900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-09-29"
+]
+},
+"why": null
+},
+"11308544": {
+"address": "2428 Arlington Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-07-18"
+]
+},
+"why": null
+},
+"11633922": {
+"address": "1109 Gary Ave",
+"city": "Clairton",
+"zip": "15025",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-01-30"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 98% of the ARV"
+]
+},
+"11463445": {
+"address": "1812 Grandview Ave",
+"city": "McKeesport",
+"zip": "15132",
+"price": 158000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-06"
+]
+},
+"why": null
+},
+"11366632": {
+"address": "1041 Marena St",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 145000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-10-22"
+]
+},
+"why": [
+"county condition average",
+"listed at 117% of the ARV",
+"built 1928"
+]
+},
+"11316645": {
+"address": "115 Stamm Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 130000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-31"
+]
+},
+"why": [
+"county condition fair",
+"built 1915"
+]
+},
+"11345715": {
+"address": "7419 Duquesne Ave",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 129900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Cosmetic"
+],
+"mao_flip_30k": [
+5076,
+83216
+],
+"mao_brrrr_0k": [
+-25696,
+52444
+],
+"priority_score": [
+15,
+18
+],
+"last_sale_date": [
+null,
+"2026-05-14"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"built 1906",
+"bought for $35,000 7 months ago, now listed at $129,900 (probably redone)"
+]
+},
+"11388819": {
+"address": "1210 Middle St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 189900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Gut",
+"Heavy"
+],
+"mao_flip_30k": [
+-74928,
+9942
+],
+"mao_brrrr_0k": [
+-112419,
+-27550
+],
+"last_sale_date": [
+null,
+"2026-04-22"
+],
+"last_sale_price": [
+120000.0,
+40000.0
+]
+},
+"why": [
+"county condition poor",
+"listing says \"as-is\"",
+"built 1900",
+"bought for $40,000 8 months ago, now listed at $189,900 (probably redone)"
+]
+},
+"11382553": {
+"address": "1219 Circle Dr",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 149900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-06"
+],
+"last_sale_price": [
+88400.0,
+80000.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listed at 103% of the ARV"
+]
+},
+"11379863": {
+"address": "1203 Montier St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 118000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-04-03"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 82% of the ARV",
+"built 1900",
+"bought for $22,000 21 months ago, now listed at $118,000 (probably redone)"
+]
+},
+"11595998": {
+"address": "162 S North St",
+"city": "Springdale",
+"zip": "15144",
+"price": 99000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+95000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11454732": {
+"address": "2143 Garrick Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 195000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+187500
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition good",
+"listing says \"renovated\""
+]
+},
+"11641938": {
+"address": "102 Main St",
+"city": "Ambridge",
+"zip": "15003",
+"price": 159900,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+145000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"built 1920"
+]
+},
+"11603920": {
+"address": "3437 Sipe St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 99997,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-11-20"
+],
+"last_sale_price": [
+19034.0,
+80000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 86% of the ARV",
+"built 1911"
+]
+},
+"11599926": {
+"address": "407 Cottage Ln",
+"city": "Monroeville",
+"zip": "15146",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-09-20"
+]
+},
+"why": [
+"county condition fair",
+"listed at 92% of the ARV"
+]
+},
+"11557190": {
+"address": "1814 Oakhurst St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 109900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-30"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listed at 77% of the ARV"
+]
+},
+"11271947": {
+"address": "112 Friday Rd",
+"city": "Pittsburgh",
+"zip": "15209",
+"price": 52500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-29"
+],
+"last_sale_price": [
+1.0,
+7000.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listed at 22% of the ARV",
+"built 1910"
+]
+},
+"11408337": {
+"address": "141 Mount Vernon Ave",
+"city": "Pittsburgh",
+"zip": "15229",
+"price": 90000,
+"now": "gone",
+"diff": {
+"sold_price": [
+null,
+67000
+],
+"sold_source": [
+null,
+"Zillow"
+],
+"gone_reason": [
+"left the market (pending, sold or withdrawn)",
+"sold"
+]
+},
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"investor special\"",
+"listed at 36% of the ARV"
+]
+},
+"11604851": {
+"address": "320 N 3rd St",
+"city": "Clairton",
+"zip": "15025",
+"price": 57000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-27"
+]
+},
+"why": [
+"county condition poor",
+"listed at 87% of the ARV",
+"built 1921"
+]
+},
+"11368417": {
+"address": "209 Marie Ave",
+"city": "Avalon",
+"zip": "15202",
+"price": 199900,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+47632,
+75780
+],
+"mao_brrrr_0k": [
+41661,
+69809
+],
+"last_sale_date": [
+null,
+"2026-05-28"
+]
+},
+"why": [
+"county condition average",
+"listed at 92% of the ARV",
+"built 1902",
+"bought for $40,000 7 months ago, now listed at $199,900 (probably redone)"
+]
+},
+"11479852": {
+"address": "22 E Prospect Ave",
+"city": "Pittsburgh",
+"zip": "15205",
+"price": 79900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-11"
+]
+},
+"why": [
+"county condition average",
+"built 1900"
+]
+},
+"11382889": {
+"address": "2323 Patterson Ave",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 200000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+44821,
+73567
+],
+"mao_brrrr_0k": [
+30063,
+58810
+],
+"last_sale_date": [
+null,
+"2025-09-11"
+]
+},
+"why": [
+"county condition average",
+"listed at 101% of the ARV",
+"built 1931",
+"bought for $80,000 15 months ago, now listed at $200,000 (probably redone)"
+]
+},
+"11416089": {
+"address": "221 Evaline St",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 113000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-07-08"
+],
+"last_sale_price": [
+10.0,
+134480.0
+]
+},
+"why": [
+"county condition average"
+]
+},
+"11358432": {
+"address": "417 Castle Shannon Blvd",
+"city": "Pittsburgh",
+"zip": "15234",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-02-11"
+]
+},
+"why": [
+"county condition average",
+"built 1937"
+]
+},
+"11344316": {
+"address": "1618 Miriam St",
+"city": "Pittsburgh",
+"zip": "15218",
+"price": 199000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+57980,
+84031
+],
+"mao_brrrr_0k": [
+24875,
+50927
+],
+"last_sale_date": [
+null,
+"2025-11-17"
+]
+},
+"why": [
+"county condition average",
+"listed at 96% of the ARV",
+"built 1935",
+"bought for $110,000 13 months ago, now listed at $199,000 (probably redone)"
+]
+},
+"11450836": {
+"address": "9020 Marilynn Rd",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-02-27"
+]
+},
+"why": [
+"county condition average",
+"listed at 104% of the ARV"
+]
+},
+"11423950": {
+"address": "147 Auriles St",
+"city": "Duquesne",
+"zip": "15110",
+"price": 59900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-08-20"
+]
+},
+"why": [
+"county condition fair",
+"listed at 75% of the ARV",
+"built 1930"
+]
+},
+"11495154": {
+"address": "618 Beaver Ave",
+"city": "Turtle Creek",
+"zip": "15145",
+"price": 150000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-30"
+],
+"last_sale_price": [
+12000.0,
+41760.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 118% of the ARV",
+"built 1900",
+"bought for $41,760 11 months ago, now listed at $150,000 (probably redone)"
+]
+},
+"11380364": {
+"address": "725 Ardmore Blvd",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 22000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-06"
+]
+},
+"why": [
+"county condition fair",
+"listed at 14% of the ARV",
+"built 1920"
+]
+},
+"11612741": {
+"address": "5142 Natrona Way",
+"city": "Pittsburgh",
+"zip": "15201",
+"price": 100000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Heavy",
+"Cosmetic"
+],
+"mao_flip_30k": [
+67573,
+102622
+],
+"mao_brrrr_0k": [
+31274,
+66322
+],
+"priority_score": [
+25,
+75
+],
+"last_sale_date": [
+null,
+"2026-09-18"
+]
+},
+"why": [
+"county condition fair",
+"built 1900",
+"bought for $65,000 3 months ago, now listed at $100,000 (probably redone)"
+]
+},
+"11543041": {
+"address": "3236 Overlook Dr",
+"city": "McKeesport",
+"zip": "15133",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-12-05"
+]
+},
+"why": [
+"county condition average",
+"listed at 107% of the ARV"
+]
+},
+"11567399": {
+"address": "217 Bessemer St",
+"city": "Verona",
+"zip": "15147",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-01-04"
+]
+},
+"why": [
+"county condition average",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 123% of the ARV",
+"built 1920"
+]
+},
+"11373048": {
+"address": "6 S Spring St",
+"city": "Pittsburgh",
+"zip": "15223",
+"price": 195000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-01-27"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fully updated\"",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 101% of the ARV",
+"bought for $80,850 11 months ago, now listed at $195,000 (probably redone)"
+]
+},
+"11571590": {
+"address": "1537 Alabama Ave",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 184900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-11-21"
+]
+},
+"why": [
+"county condition average",
+"listed at 86% of the ARV",
+"built 1930"
+]
+},
+"11255876": {
+"address": "519 Church St",
+"city": "Carnegie",
+"zip": "15106",
+"price": 170000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-02-01"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"listed at 105% of the ARV",
+"built 1920"
+]
+},
+"444056241": {
+"address": "249 James St",
+"city": "North Versailles",
+"zip": "15137",
+"price": 125000,
+"now": "active",
+"diff": {
+"parid": [
+"0453S00375000000",
+"0547P00196000000"
+],
+"municipality": [
+"Wilkins",
+"North Versailles"
+],
+"arv": [
+242100.0,
+89100.0
+],
+"mao_flip_30k": [
+127285,
+20
+],
+"mao_brrrr_0k": [
+null,
+9899
+],
+"priority_score": [
+42,
+5
+],
+"last_sale_date": [
+null,
+"2024-02-09"
+],
+"last_sale_price": [
+175000.0,
+105000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 129% of the ARV",
+"built 1939"
+]
+},
+"11333890": {
+"address": "326 Linden Ave",
+"city": "Pittsburgh",
+"zip": "15215",
+"price": 135000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-11-10"
+],
+"last_sale_price": [
+55000.0,
+45000.0
+]
+},
+"why": [
+"county condition fair",
+"built 1910"
+]
+},
+"11501197": {
+"address": "1509 Fawcett Ave",
+"city": "White Oak",
+"zip": "15131",
+"price": 169500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-09-28"
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 137% of the ARV",
+"built 1927",
+"bought for $22,100 3 months ago, now listed at $169,500 (probably redone)"
+]
+},
+"11444928": {
+"address": "1427 Alton St",
+"city": "Pittsburgh",
+"zip": "15216",
+"price": 200000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-06-13"
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"listed at 80% of the ARV",
+"built 1910"
+]
+},
+"11647846": {
+"address": "2255 Almont St",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 55000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-06-10"
+],
+"last_sale_price": [
+1.0,
+70000.0
+]
+},
+"why": [
+"county condition average",
+"listed at 27% of the ARV",
+"built 1929"
+]
+},
+"164377993": {
+"address": "508 Fern Aly",
+"city": "Duquesne",
+"zip": "15110",
+"price": 118000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-05-27"
+]
+},
+"why": [
+"county condition average",
+"listed at 109% of the ARV",
+"bought for $68,000 7 months ago, now listed at $118,000 (probably redone)"
+]
+},
+"11395617": {
+"address": "913 Baldwin St",
+"city": "Pittsburgh",
+"zip": "15234",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-31"
+]
+},
+"why": [
+"county condition average",
+"listed at 92% of the ARV",
+"bought for $125,000 4 months ago, now listed at $199,900 (probably redone)"
+]
+},
+"11297065": {
+"address": "820 Brierly Ln",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 169000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-02"
+]
+},
+"why": [
+"county condition average",
+"listing says \"tlc\""
+]
+},
+"11533528": {
+"address": "741 Macbeth Dr",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 185000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-16"
+]
+},
+"why": [
+"county condition average",
+"listed at 83% of the ARV",
+"bought for $113,000 2 months ago, now listed at $185,000 (probably redone)"
+]
+},
+"11400005": {
+"address": "218 Hickman St",
+"city": "Bridgeville",
+"zip": "15017",
+"price": 176000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-06-15"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 116% of the ARV",
+"built 1906",
+"bought for $55,000 6 months ago, now listed at $176,000 (probably redone)"
+]
+},
+"304889676": {
+"address": "4424 Kennywood Blvd",
+"city": "West Mifflin",
+"zip": "15122",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-08-25"
+]
+},
+"why": null
+},
+"11417548": {
+"address": "2035 Chalfant St",
+"city": "Pittsburgh",
+"zip": "15221",
+"price": 84500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-07-12"
+]
+},
+"why": [
+"county condition poor",
+"built 1927"
+]
+},
+"11362689": {
+"address": "143 Warden St",
+"city": "Pittsburgh",
+"zip": "15220",
+"price": 59900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-11-30"
+],
+"last_sale_price": [
+1.0,
+35000.0
+]
+},
+"why": [
+"county condition fair",
+"listing says \"tlc\"",
+"listed at 31% of the ARV",
+"built 1890"
+]
+},
+"11495580": {
+"address": "380 Stewart St",
+"city": "Turtle Creek",
+"zip": "15145",
+"price": 45000,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+-39506,
+-9262
+],
+"mao_brrrr_0k": [
+-25870,
+4374
+],
+"priority_score": [
+0,
+7
+],
+"last_sale_date": [
+null,
+"2025-12-03"
+]
+},
+"why": [
+"county condition poor",
+"listing says \"new roof\"",
+"listing says \"renovated\"",
+"built 1915",
+"bought for $15,000 13 months ago, now listed at $45,000 (probably redone)"
+]
+},
+"11599511": {
+"address": "97 Frazier Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 135000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-14"
+],
+"last_sale_price": [
+1.0,
+17500.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"move-in ready\"",
+"listing says \"new roof\"",
+"listed at 121% of the ARV",
+"built 1900"
+]
+},
+"11466381": {
+"address": "300 Marie St",
+"city": "Glassport",
+"zip": "15045",
+"price": 135000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-04-20"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"move-in ready\"",
+"listing says \"renovated\"",
+"listed at 89% of the ARV",
+"bought for $85,000 8 months ago, now listed at $135,000 (probably redone)"
+]
+},
+"11632915": {
+"address": "212 Pierce Rd",
+"city": "Elizabeth",
+"zip": "15037",
+"price": 195000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-09-11"
+],
+"last_sale_price": [
+0.0,
+110000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"new kitchen\"",
+"listed at 137% of the ARV",
+"bought for $110,000 3 months ago, now listed at $195,000 (probably redone)"
+]
+},
+"11512558": {
+"address": "1720 Hatteras St",
+"city": "Pittsburgh",
+"zip": "15212",
+"price": 175000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-04-14"
+]
+},
+"why": [
+"county condition fair",
+"listed at 88% of the ARV",
+"built 1910"
+]
+},
+"11453575": {
+"address": "2850 Orlando Pl",
+"city": "Pittsburgh",
+"zip": "15235",
+"price": 199900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-10-28"
+],
+"last_sale_price": [
+121000.0,
+14800.0
+]
+},
+"why": [
+"county condition average",
+"listed at 84% of the ARV",
+"bought for $14,800 2 months ago, now listed at $199,900 (probably redone)"
+]
+},
+"11598773": {
+"address": "72 Harlem Ave",
+"city": "Mc Kees Rocks",
+"zip": "15136",
+"price": 12900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-03-15"
+]
+},
+"why": [
+"county condition average",
+"listing says \"fixer upper\"",
+"listed at 13% of the ARV",
+"built 1900"
+]
+},
+"11642505": {
+"address": "3110 Churchview Ave",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 142500,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2026-08-19"
+],
+"last_sale_price": [
+1.0,
+101000.0
+]
+},
+"why": [
+"county condition average",
+"listing says \"renovated\"",
+"built 1928",
+"bought for $101,000 4 months ago, now listed at $142,500 (probably redone)"
+]
+},
+"11645152": {
+"address": "821 Steiner St",
+"city": "Pittsburgh",
+"zip": "15227",
+"price": 194900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2025-06-02"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"listed at 109% of the ARV",
+"bought for $85,000 19 months ago, now listed at $194,900 (probably redone)"
+]
+},
+"11499811": {
+"address": "807 Leech St",
+"city": "McKeesport",
+"zip": "15132",
+"price": 114900,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-07-03"
+]
+},
+"why": [
+"county condition average",
+"listed at 119% of the ARV",
+"built 1906"
+]
+},
+"11538909": {
+"address": "3704 Crooked Run Rd",
+"city": "North Versailles",
+"zip": "15137",
+"price": 89500,
+"now": "active",
+"diff": {
+"rehab_level": [
+"Medium",
+"Cosmetic"
+],
+"mao_flip_30k": [
+35854,
+53222
+],
+"mao_brrrr_0k": [
+35718,
+53086
+],
+"priority_score": [
+6,
+17
+],
+"last_sale_date": [
+null,
+"2025-03-03"
+]
+},
+"why": [
+"county condition fair",
+"listing says \"renovated\"",
+"built 1930",
+"bought for $2,633 22 months ago, now listed at $89,500 (probably redone)"
+]
+},
+"11341307": {
+"address": "520 North Ave",
+"city": "Wilkinsburg",
+"zip": "15221",
+"price": 100000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2023-03-06"
+],
+"last_sale_price": [
+1.0,
+4000.0
+]
+},
+"why": [
+"county condition fair"
+]
+},
+"11314747": {
+"address": "535 E Warrington Ave",
+"city": "Pittsburgh",
+"zip": "15210",
+"price": 168000,
+"now": "active",
+"diff": {
+"last_sale_date": [
+null,
+"2024-05-06"
+]
+},
+"why": [
+"county condition average",
+"listed at 137% of the ARV",
+"built 1925"
+]
+}
+}

@@ -1,0 +1,94 @@
++ ls -la cache cache_milwaukee cache_southbend
+cache:
+total 43220
+drwxr-xr-x  2 runner runner     4096 Dec  7 11:51 .
+drwxr-xr-x 12 runner runner     4096 Dec 31 09:40 ..
+-rw-r--r--  1 runner runner       11 Dec 28 11:53 county.built
+-rw-r--r--  1 runner runner 31878853 Dec 28 11:53 county.pkl.gz
+-rw-r--r--  1 runner runner 12363384 Dec 28 11:53 county_xy.pkl.gz
+
+cache_milwaukee:
+total 9972
+drwxr-xr-x  2 runner runner    4096 Dec 22 16:16 .
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:40 ..
+-rw-r--r--  1 runner runner      11 Dec 22 16:16 county.built
+-rw-r--r--  1 runner runner 7841727 Dec 22 16:16 county.pkl.gz
+-rw-r--r--  1 runner runner 2354009 Dec 22 16:16 county_xy.pkl.gz
+
+cache_southbend:
+total 6084
+drwxr-xr-x  2 runner runner    4096 Dec 22 22:38 .
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:40 ..
+-rw-r--r--  1 runner runner      11 Dec 22 22:38 county.built
+-rw-r--r--  1 runner runner 4765998 Dec 22 22:38 county.pkl.gz
+-rw-r--r--  1 runner runner 1447679 Dec 22 22:38 county_xy.pkl.gz
++ cat cache/county.built
+2026-12-28
++ N=/home/runner/work/sheriff-sale-prep/sheriff-sale-prep
++ rm -rf /tmp/old /tmp/new
++ git worktree add /tmp/old origin/main -f
+Preparing worktree (detached HEAD 3e3a5c5)
+HEAD is now at 3e3a5c5 Comps data southbend 2026-12-31
++ cp -r . /tmp/new
++ for d in cache cache_milwaukee cache_southbend
++ '[' -d cache ']'
++ cp -r cache /tmp/old/
++ cp -r cache /tmp/new/
++ for d in cache cache_milwaukee cache_southbend
++ '[' -d cache_milwaukee ']'
++ cp -r cache_milwaukee /tmp/old/
++ cp -r cache_milwaukee /tmp/new/
++ for d in cache cache_milwaukee cache_southbend
++ '[' -d cache_southbend ']'
++ cp -r cache_southbend /tmp/old/
++ cp -r cache_southbend /tmp/new/
++ for w in old new
++ cd /tmp/old
++ cp state/crm.json /tmp/crm_old.json
++ '[' old = new ']'
++ python3 scripts/county.py sheriff /tmp/crm_old.json
+county ARV on 94 of 119 sheriff properties, 23 fit the good-deal pattern (county data as of 2026-12-28)
++ python3 -I scripts/score.py --rescore /tmp/crm_old.json
+rescored: 94 of 119 on the county ARV, 6 without any ARV
++ python3 scripts/wholesale.py --no-crm
+{"deals": 53, "active": 51, "new_or_updated": 0, "scored": 3, "needs_address": 46, "outside_county": 19, "strong_new": 0}
++ python3 scripts/onmarket_update.py
+{"updated_at": "2026-12-31T09:40:58+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1145, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
++ MARKET=milwaukee
++ COUNTY_CACHE=/tmp/old/cache_milwaukee/county.pkl.gz
++ python3 scripts/onmarket_update.py
+{"updated_at": "2026-12-31T09:41:04+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
++ MARKET=southbend
++ COUNTY_CACHE=/tmp/old/cache_southbend/county.pkl.gz
++ python3 scripts/onmarket_update.py
+{"updated_at": "2026-12-31T09:41:06+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
++ for w in old new
++ cd /tmp/new
++ cp state/crm.json /tmp/crm_new.json
++ '[' new = new ']'
++ python3 -c $'\nimport json,sys; sys.path.insert(0,\'scripts\'); from classify import portal_parcel\nd=json.load(open(\'state/crm.json\'))\nfor p in d[\'properties\']: p[\'portal_parcel\']=portal_parcel(p.get(\'parcels\'))\njson.dump(d,open(\'state/crm.json\',\'w\'))'
++ python3 scripts/fetch_assessed.py
+assessed values: fetched 6 of 10 parcels
++ cp state/crm.json /tmp/crm_new.json
++ python3 scripts/county.py sheriff /tmp/crm_new.json
+county ARV on 95 of 119 sheriff properties, 25 fit the good-deal pattern (county data as of 2026-12-28)
++ python3 -I scripts/score.py --rescore /tmp/crm_new.json
+rescored: 96 of 119 on the county ARV, 6 without any ARV
++ python3 scripts/wholesale.py --no-crm
+{"deals": 53, "active": 50, "new_or_updated": 0, "scored": 3, "needs_address": 46, "outside_county": 18, "strong_new": 0, "folded_now": 1, "folded": 1}
++ python3 scripts/onmarket_update.py
+21 sold prices recovered from old Zillow pulls
+{"updated_at": "2026-12-31T09:41:25+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1142, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 6}
++ MARKET=milwaukee
++ COUNTY_CACHE=/tmp/new/cache_milwaukee/county.pkl.gz
++ python3 scripts/onmarket_update.py
+{"updated_at": "2026-12-31T09:41:31+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
++ MARKET=southbend
++ COUNTY_CACHE=/tmp/new/cache_southbend/county.pkl.gz
++ python3 scripts/onmarket_update.py
+{"updated_at": "2026-12-31T09:41:33+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
++ cd /home/runner/work/sheriff-sale-prep/sheriff-sale-prep
++ python3 scripts/test_nine.py
+onmarket 1777 changed 308
+onmarket_milwaukee 443 changed 0
+onmarket_southbend 68 changed 0
