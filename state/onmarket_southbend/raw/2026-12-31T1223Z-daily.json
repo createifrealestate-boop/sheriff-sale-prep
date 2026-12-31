@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-31T12:23:59+00:00",
+"since": "2026-12-31T12:19:00Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"3515 S Saint Joseph St, South Bend, IN 46614": {
+"rent": 1354,
+"comp_rent": null,
+"date": "2026-12-31",
+"note": null
+},
+"1706 Fassnacht Ave, South Bend, IN 46628": {
+"rent": 1427,
+"comp_rent": null,
+"date": "2026-12-31",
+"note": null
+}
+},
+"years": {
+"77021456": {
+"year": 1890,
+"date": "2026-12-31"
+}
+}
+}
