@@ -1,0 +1,663 @@
+[
+{
+"address": "720 Center St",
+"price": 60000,
+"arv": 101600.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+-67540,
+-125340
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"blank canvas\"",
+"built 1910"
+],
+"conf": "low"
+},
+{
+"address": "4 Camfield St",
+"price": 59900,
+"arv": 183200.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+37054,
+3274
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"tlc\"",
+"listing says \"bring your contractor\"",
+"listed at 33% of the ARV",
+"built 1900"
+],
+"conf": "high"
+},
+{
+"address": "722 Herschel St",
+"price": 57000,
+"arv": 123000.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-21810,
+-65655
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"gutted\"",
+"listed at 43% of the ARV",
+"built 1900"
+],
+"conf": "medium"
+},
+{
+"address": "1116 High St",
+"price": 125000,
+"arv": 158400.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-39812,
+-104029
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"needs a full renovation\"",
+"built 1880"
+],
+"conf": "low"
+},
+{
+"address": "7701 Saltsburg Rd",
+"price": 140000,
+"arv": 272100.0,
+"level": [
+"Cosmetic",
+"Heavy"
+],
+"max": [
+145351,
+82828
+],
+"deal": [
+true,
+false
+],
+"why": [
+"county condition average",
+"listing says \"needs a full renovation\""
+],
+"conf": "high"
+},
+{
+"address": "301 Miltenberger St",
+"price": 159000,
+"arv": 215900.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+11601,
+-49820
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"blank canvas\"",
+"built 1910"
+],
+"conf": "medium"
+},
+{
+"address": "1231 Holmes St",
+"price": 59900,
+"arv": 94400.0,
+"level": [
+"Cosmetic",
+"Heavy"
+],
+"max": [
+20492,
+-7256
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"bring your tools\"",
+"built 1938"
+],
+"conf": "low"
+},
+{
+"address": "213 Wilbur St",
+"price": 69900,
+"arv": 116200.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-27895,
+-72639
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"listing says \"bring your contractor\"",
+"built 1920"
+],
+"conf": "medium"
+},
+{
+"address": "854 Suismon St",
+"price": 125000,
+"arv": 205600.0,
+"level": [
+"Medium",
+"Gut"
+],
+"max": [
+66162,
+-4379
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition poor",
+"listing says \"needs a full renovation\"",
+"built 1920"
+],
+"conf": "high"
+},
+{
+"address": "824 California Ave",
+"price": 169900,
+"arv": 282000.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+61528,
+430
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"needs a full renovation\"",
+"built 1900"
+],
+"conf": "medium"
+},
+{
+"address": "5614 Donson Way",
+"price": 185000,
+"arv": 216000.0,
+"level": [
+"Cosmetic",
+"Heavy"
+],
+"max": [
+92022,
+20718
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"gutted\"",
+"listed at 79% of the ARV",
+"built 1900"
+],
+"conf": "medium"
+},
+{
+"address": "31 Conestoga St",
+"price": 150000,
+"arv": 234900.0,
+"level": [
+"Medium",
+"Gut"
+],
+"max": [
+75925,
+-13364
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"gutted\"",
+"built 1920"
+],
+"conf": "high"
+},
+{
+"address": "919 Brinton Ave",
+"price": 99990,
+"arv": 171300.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+4712,
+-43113
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"listing says \"bring your contractor\"",
+"built 1896"
+],
+"conf": "medium"
+},
+{
+"address": "1210 Woodland Ave",
+"price": 84900,
+"arv": 129800.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+-11295,
+-50066
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"blank canvas\"",
+"built 1925"
+],
+"conf": "medium"
+},
+{
+"address": "2040 Laketon Rd",
+"price": 20000,
+"arv": 152100.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-6838,
+-53761
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"blank canvas\"",
+"listed at 12% of the ARV"
+],
+"conf": "medium"
+},
+{
+"address": "410 Orwell Way",
+"price": 149900,
+"arv": 93600.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-253,
+-22208
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"investor special\"",
+"listing says \"bring your contractor\"",
+"listed at 136% of the ARV",
+"built 1890"
+],
+"conf": "low"
+},
+{
+"address": "1102 Swissvale Ave",
+"price": 55000,
+"arv": 108400.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-76273,
+-142470
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"blank canvas\"",
+"built 1930"
+],
+"conf": "medium"
+},
+{
+"address": "522 3rd Ave",
+"price": 59900,
+"arv": 133000.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-34431,
+-89069
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"investor special\"",
+"listing says \"blank canvas\"",
+"built 1910"
+],
+"conf": "high"
+},
+{
+"address": "2003 Bailie Ave",
+"price": 64999,
+"arv": 73000.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-51202,
+-92884
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"as-is\"",
+"listing says \"blank canvas\"",
+"listed at 82% of the ARV",
+"built 1927"
+],
+"conf": "medium"
+},
+{
+"address": "1600 Alverado Ave",
+"price": 145000,
+"arv": 207600.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+54512,
+20603
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"bring your contractor\"",
+"built 1935"
+],
+"conf": "medium"
+},
+{
+"address": "624 E 9th Ave",
+"price": 100000,
+"arv": 82000.0,
+"level": [
+"Cosmetic",
+"Gut"
+],
+"max": [
+-18238,
+-193156
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition poor",
+"listing says \"gutted\"",
+"listed at 104% of the ARV",
+"built 1900"
+],
+"conf": "low"
+},
+{
+"address": "720 Fairston St",
+"price": 74900,
+"arv": 122700.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-62950,
+-126951
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"fixer upper\"",
+"listing says \"needs a full renovation\"",
+"built 1900"
+],
+"conf": "low"
+},
+{
+"address": "2011 Walton Ave",
+"price": 74900,
+"arv": 188200.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-38124,
+-112022
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"as-is\"",
+"listing says \"needs a full renovation\"",
+"listed at 40% of the ARV"
+],
+"conf": "high"
+},
+{
+"address": "22 E Prospect Ave",
+"price": 79900,
+"arv": 152700.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+25473,
+-978
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"bring your contractor\"",
+"built 1900"
+],
+"conf": "medium"
+},
+{
+"address": "915 Eldora Pl",
+"price": 65000,
+"arv": 130200.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+-4164,
+-35260
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"needs a full renovation\"",
+"built 1910"
+],
+"conf": "medium"
+},
+{
+"address": "814 Vine St",
+"price": 25000,
+"arv": 103900.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+-10726,
+-36279
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"gutted\"",
+"listed at 22% of the ARV"
+],
+"conf": "medium"
+},
+{
+"address": "3369 Milwaukee St",
+"price": 75000,
+"arv": 387500.0,
+"level": [
+"Heavy",
+"Gut"
+],
+"max": [
+112263,
+32233
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition average",
+"listing says \"gutted\"",
+"listed at 18% of the ARV",
+"built 1910"
+],
+"conf": "medium"
+},
+{
+"address": "3704 Crooked Run Rd",
+"price": 89500,
+"arv": 140700.0,
+"level": [
+"Medium",
+"Heavy"
+],
+"max": [
+35854,
+18486
+],
+"deal": [
+false,
+false
+],
+"why": [
+"county condition fair",
+"listing says \"bring your contractor\"",
+"built 1930"
+],
+"conf": "high"
+}
+]
