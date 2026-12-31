@@ -58,8 +58,8 @@ def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sal
           price_signal=True, photo=None, resold_strict=False):
     """price_signal=False (wholesale deals whose email describes the condition): skip the price-vs-ARV points, since a
     wholesale price is set by the wholesaler's margin, not the house (user, 2026-12-16).
-    resold_strict (Pittsburgh): no "probably redone" when the listing has a heavy word ("investor special") or the price is
-    far under the ARV, the same two signs that overrule the light words below."""
+    resold_strict (Pittsburgh): "probably redone" only without a heavy word ("investor special") and at 75%+ of the ARV: a
+    redone house is priced like one (5142 Natrona Way, bought $65k and listed at $100k = 49%, says "bring your hammer")."""
     why = []
     cond = (cond or "").strip().upper()
     s = C["condition"].get(cond, C["condition_unknown"])
@@ -108,7 +108,7 @@ def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sal
         except ValueError:
             days = None
         if days is not None and 60 <= days <= 730 and price >= C["resold_factor"] * last_sale_price \
-                and not (resold_strict and (heavy or cheap)):
+                and not (resold_strict and (heavy or not arv or price / arv < 0.75)):
             s += C["resold_points"]
             why.append(f"bought for ${last_sale_price:,.0f} {days // 30} months ago, now listed at ${price:,.0f} (probably redone)")
     i = max(0, min(3, int(round(s))))
