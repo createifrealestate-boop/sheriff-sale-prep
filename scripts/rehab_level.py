@@ -24,7 +24,29 @@ ROOT = Path(__file__).resolve().parent.parent
 C = json.load(open(ROOT / "reference" / "rehab_levels.json"))
 RATES = json.load(open(ROOT / "reference" / "deal_model.json"))["rehab"]["levels"]
 NAMES = ["Cosmetic", "Medium", "Heavy", "Gut"]
-WORDS = {**C["words"], **C.get("wholesale_words", {})}
+REMARKS = C.get("remark_words", {})
+WORDS = {**C["words"], **C.get("wholesale_words", {}), **REMARKS}
+
+_FULL = (r"(?:full|complete|total|major|extensive|top[- ]to[- ]bottom)(?:[ -](?:scale|interior|gut|home|major))*[ -]"
+         r"(?:renovations?|rehab(?:ilitation)?|overhaul|remodel(?:ing)?|restoration|repairs|transformation)\b")
+# phrase -> (what a sentence must say, what in the same sentence means something else). Checked 2026-12-31 on the remarks of 1,268 listings.
+_REMARK_RX = {k: (re.compile(a, re.I), re.compile(b, re.I) if b else None) for k, (a, b) in {
+    "bring your tools": (r"\bbring\b[^.!?]{0,60}\b(?:hammers?|tools?|tool ?box(?:es)?|tool ?belts?)\b|\bhammer in hand\b", None),
+    "bring your contractor": (r"\bbring\b[^.!?]{0,60}\b(?:contractors?|architects?|engineers?|crew)\b", None),
+    # not a yard to plant, nor a finished house in neutral colors
+    "blank canvas": (r"\bblank (?:canvas|slate)\b", r"\b(?:neutral|vinyl|studio|cosmetic|move[- ]in|turn[- ]?key)\b|(?:yard|garden|lot|patio)\b[^.,;]{0,25}blank|"
+                                                    r"blank (?:canvas|slate) for (?:an? |your )?(?:dream )?(?:garden|landscap|outdoor)"),
+    "needs a full renovation": (r"\b(?:need(?:s|ing)?(?: of)?|requir(?:es?|ing)|ready for|await(?:s|ing))(?: an?)? (?:\w+ repairs and an? )?" + _FULL + r"|" + _FULL + r" (?:is |will be )?(?:needed|required)\b",
+                                r"\b(?:not|never|no|without|n't)\b[^.,;]{0,25}(?:need|requir)"),
+    "gutted": (r"\bgutted\b|\bdown to the studs\b|\bgut (?:job|rehab|renovation)\b", r"from scratch|started over|brand[- ]new|rebuilt|fully renovated|completely renovated|new construction"),
+}.items()}
+
+
+def remark_words(text):
+    """The heavy-work phrases in a listing's remarks: [the strongest one] or []."""
+    hits = [k for s in re.split(r"(?<=[.!?])\s+", str(text or "")) for k, (yes, no) in _REMARK_RX.items()
+            if k in REMARKS and yes.search(s) and not (no and no.search(s))]
+    return [max(hits, key=lambda k: REMARKS[k])] if hits else []
 
 
 def _norm(t):

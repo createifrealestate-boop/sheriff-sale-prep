@@ -29,6 +29,14 @@
   "new kitchen": -0.5,
   "new roof": -0.25
  },
+ "remark_words": {
+  "bring your tools": 0.75,
+  "bring your contractor": 0.75,
+  "blank canvas": 0.75,
+  "needs a full renovation": 0.75,
+  "gutted": 1.5
+ },
+ "_remarks_note": "Read from the listing agent's own remarks (broker_remarks, Pittsburgh on-market only; patterns in scripts/rehab_level.py remark_words), approved by Yomi 2026-12-31 after 5142 Natrona Way ('bring your hammer', 'blank canvas') was sent as a deal. They say the same thing in different words, so only the strongest one counts. 0.75 = the wholesale 'full rehab'.",
  "words_max_up": 1.5,
  "words_max_down": 1.5,
  "price_vs_arv": [

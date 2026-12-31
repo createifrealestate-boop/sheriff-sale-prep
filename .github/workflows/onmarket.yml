@@ -70,6 +70,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python3 scripts/broker_cb.py --minutes 15
+      - name: Score again with the new listings' remarks
+        continue-on-error: true
+        run: python3 scripts/onmarket_update.py --rescore
       - name: Update CRM On-Market page
         env:
           CRM_API_KEY: ${{ secrets.CRM_API_KEY }}

@@ -20,7 +20,7 @@ State (state/onmarket/):
 Settings: reference/onmarket_config.json; underwriting: reference/deal_model.json (on_market) and scripts/deal.py.
 Other cities: MARKET=milwaukee or southbend (scripts/market.py, reference/markets.json) keeps its own state folder and city records
 (COUNTY_CACHE, built by scripts/county_milwaukee.py / county_southbend.py); the parameters are the same.
-Usage: python3 scripts/onmarket_update.py
+Usage: python3 scripts/onmarket_update.py [--rescore]   (--rescore: after broker_cb.py, so a new listing's remarks count on day one)
 """
 import datetime as dt, glob, json, os, sys
 from pathlib import Path
@@ -31,7 +31,7 @@ from deal import underwrite, property_tax as millage_tax, market_costs, M as DM 
 import county  # noqa: E402
 from county import County  # noqa: E402
 from risk import danger  # noqa: E402
-from rehab_level import level as rehab_level  # noqa: E402
+from rehab_level import level as rehab_level, remark_words  # noqa: E402
 import auction  # noqa: E402
 import area_lookup  # noqa: E402
 import broker_cb as broker  # noqa: E402
@@ -317,7 +317,8 @@ def score_listing(r, C, rents, offer_pct=None):
     pct = offer_pct or DM["on_market"]["offer_pct_of_list"]
     offer = round(r["price"] * pct, -2)
     costs = buy_costs(p["muni"])
-    lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), detail(r, "year_built", p["yr"]),
+    said = remark_words(r.get("broker_remarks")) if market.DEFAULT else []  # what the agent wrote; the Zillow word searches miss it
+    lvl, _, lvl_why = rehab_level(p["cond"], (r.get("listing_words") or []) + said, r["price"], a.get("county_arv"), detail(r, "year_built", p["yr"]),
                                   sale_d, sale_p, TODAY,
                                   price_signal=not (r.get("words_from_email") and r.get("listing_words")),
                                   photo=PHOTO_COND.get(r["zpid"]), resold_strict=market.DEFAULT)
@@ -462,7 +463,8 @@ def main():
     payload = {"run": {"updated_at": meta["updated_at"], "last_sweep": meta.get("last_sweep"), "county_data": C.built,
                        "active": len(active), "gone": len(show) - len(active),
                        "scored": sum(1 for p in active if p.get("priority_score") is not None),
-                       "new_today": sum(1 for e in events if e[0] == "new")},
+                       "new_today": sum(1 for e in events if e[0] == "new")
+                       + (((load(ST / "crm.json", {}).get("run") or {}).get("new_today") or 0) if "--rescore" in sys.argv else 0)},
                "listings": show}
     json.dump(payload, open(ST / "crm.json", "w"), indent=0, default=str)
 
