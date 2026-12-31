@@ -1,0 +1,29 @@
+import json, sys, gzip, pickle
+sys.path.insert(0, "/tmp/new/scripts")
+from pathlib import Path
+O, N = Path("/tmp/old"), Path("/tmp/new"); out = Path("test_out")
+j = lambda p: json.load(open(p))
+# sheriff
+F = ["address", "zip", "parcels", "portal_parcel", "sqft", "county_sqft", "arv", "arv_source", "county_arv", "county_arv_conf", "rehab_est", "rehab_level", "mao_flip_30k", "mao_brrrr_0k", "prelim_score", "condition", "assessed_value", "expected_bid", "opening_bid", "flags", "bucket"]
+a, b = ({p["sale_id"]: p for p in j(f"/tmp/crm_{w}.json")["properties"]} for w in ("old", "new"))
+ch = {k: [{f: x.get(f) for f in F} for x in (a[k], b[k])] for k in b if any(a[k].get(f) != b[k].get(f) for f in F)}
+json.dump({"n": len(b), "changed": ch}, open(out / "sheriff.json", "w"), indent=1)
+json.dump({p["sale_id"]: p for p in b.values()}, open(out / "sheriff_full.json", "w"))
+# listings
+import deal_watch as W
+K = ["status", "parid", "municipality", "arv", "county_arv_conf", "county_arv_check", "needs_arv", "rehab_level", "mao_flip_30k", "mao_brrrr_0k", "priority_score", "sold_price", "sold_source", "gone_reason", "last_sale_date", "last_sale_price"]
+for m in ("onmarket", "onmarket_milwaukee", "onmarket_southbend"):
+    a, b = ({x["zpid"]: x for x in j(R / "state" / m / "crm.json")["listings"]} for R in (O, N))
+    d = {}
+    for z in b:
+        c = [f for f in K if a[z].get(f) != b[z].get(f)]
+        if c: d[z] = {"address": b[z].get("address"), "city": b[z].get("city"), "zip": b[z].get("zip"), "price": b[z].get("list_price"), "now": b[z]["status"], "diff": {f: [a[z].get(f), b[z].get(f)] for f in c}, "why": b[z].get("rehab_level_why")}
+    json.dump(d, open(out / f"{m}.json", "w"), indent=0)
+    print(m, len(b), "changed", len(d))
+rows = {w: [x for x in j(R / "state/onmarket/crm.json")["listings"]] + j(R / "state/wholesale/crm.json")["listings"] for w, R in (("old", O), ("new", N))}
+hits = [{**W.brief(x), "photos": None, "check": x.get("county_arv_check"), "broker_status": x.get("broker_status"), "why": x.get("rehab_level_why"), "note": x.get("county_arv_note")} for x in rows["new"] if W.outstanding(x)]
+from collections import Counter
+act = Counter((x.get("source") or "on market", x.get("county_arv_conf")) for x in rows["new"] if x.get("status") == "active")
+json.dump({"hits": hits, "active_by_conf": {str(k): v for k, v in act.items()}}, open(out / "alerts.json", "w"), indent=1)
+json.dump(j(N / "state/wholesale/crm.json")["listings"], open(out / "wholesale.json", "w"), indent=0)
+json.dump(j(O / "state/wholesale/crm.json")["listings"], open(out / "wholesale_old.json", "w"), indent=0)

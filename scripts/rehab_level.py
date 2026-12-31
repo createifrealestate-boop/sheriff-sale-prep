@@ -38,15 +38,16 @@ def _norm(t):
 def wholesale_words(phrases):
     """The condition phrases a wholesaler's email uses (verbatim) -> the rehab words they amount to.
     Longest phrase first, and a matched stretch of text is used once ("needs new roof" is not also "new roof")."""
+    plain = lambda t: re.sub(r"\s+", " ", _norm(t).replace("-", " "))  # "full-rehab", "Turn-key" = "full rehab", "turn key"
     keys = sorted(C.get("wholesale_words", {}), key=len, reverse=True)
-    ignore = {_norm(x) for x in C.get("wholesale_ignore", [])}
+    ignore = {plain(x) for x in C.get("wholesale_ignore", [])}
     found = []
     for ph in phrases or []:
-        t = _norm(ph)
+        t = plain(ph)
         for k in keys:
-            if k in ignore:
+            if plain(k) in ignore:
                 continue
-            pat = r"(?<![a-z])" + re.escape(k) + r"(?![a-z])"
+            pat = r"(?<![a-z])" + re.escape(plain(k)) + r"(?![a-z])"
             if re.search(pat, t):
                 found.append(k)
                 t = re.sub(pat, " | ", t)
@@ -54,9 +55,10 @@ def wholesale_words(phrases):
 
 
 def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sale_date=None, last_sale_price=None, today=None,
-          price_signal=True, photo=None):
+          price_signal=True, photo=None, resold_min_pct=0):
     """price_signal=False (wholesale deals whose email describes the condition): skip the price-vs-ARV points, since a
-    wholesale price is set by the wholesaler's margin, not the house (user, 2026-12-16)."""
+    wholesale price is set by the wholesaler's margin, not the house (user, 2026-12-16).
+    resold_min_pct: no "probably redone" when the price is under this share of the ARV (a redone house isn't that cheap)."""
     why = []
     cond = (cond or "").strip().upper()
     s = C["condition"].get(cond, C["condition_unknown"])
@@ -104,7 +106,8 @@ def level(cond=None, words=None, price=None, arv=None, year_built=None, last_sal
             days = (today - dt.date.fromisoformat(str(last_sale_date)[:10])).days
         except ValueError:
             days = None
-        if days is not None and 60 <= days <= 730 and price >= C["resold_factor"] * last_sale_price:
+        if days is not None and 60 <= days <= 730 and price >= C["resold_factor"] * last_sale_price \
+                and not (arv and price / arv < resold_min_pct):
             s += C["resold_points"]
             why.append(f"bought for ${last_sale_price:,.0f} {days // 30} months ago, now listed at ${price:,.0f} (probably redone)")
     i = max(0, min(3, int(round(s))))

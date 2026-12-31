@@ -44,6 +44,8 @@ try:
 except Exception:
     ARV_CFG = {}
 MI_LAT, MI_LON = 69.0, 52.6          # miles per degree at Pittsburgh's latitude
+SIZE_GAP = 0.15                      # Zillow and county house sizes further apart than this are flagged on the Sheriff page
+MATCH_MILES = 0.5                    # a house matched without its ZIP must be this close to the listing's map point
 G_LAT, G_LON = 0.01, 0.013           # grid cell, about 0.69 x 0.68 miles
 ASSESS_DUMP = "https://data.wprdc.org/datastore/dump/9a1c60bd-f9f7-4aba-aeb7-af8c3aaa44e5"
 SALES = {2023: "9fbceb58-5bc1-4ad6-b93f-8147a9b34c5c", 2024: "9366b400-e4a2-403f-ab14-64cf708ec2f7",
@@ -72,6 +74,13 @@ def split_line1(line1):
     """'720-722 Center St Apt 2' -> ('720', 'CENTER ST')"""
     m = re.match(r"\s*(\d+)[A-Z]?(?:\s*-\s*\d+[A-Z]?)?\s+(.*)$", (line1 or "").upper())
     return (m.group(1), norm_street(m.group(2))) if m else (None, None)
+
+
+def place_words(s):
+    """'Mt. Lebanon Twp' -> 'MOUNT LEBANON', '19th Ward - PITTSBURGH' -> '19TH WARD PITTSBURGH'."""
+    s = re.sub(r"[^A-Z0-9 ]+", " ", str(s or "").upper())
+    s = re.sub(r"\bMT\b", "MOUNT", re.sub(r"\b(BORO|BOROUGH|TWP|TOWNSHIP|CITY|OF)\b", " ", s))
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def _num(x):
@@ -224,7 +233,7 @@ class County:
                      "ppsf": price / p["sqft"], "ratio": price / p["fmv"], "flip": (pid, d_) in fk, "school": p["school"]}
                 self.C[p["nb"]].append(c)
                 self.CM[p["muni"]].append(c)
-        self.HZ = None
+        self.HZ = self.HS = None
         # How often a market buy of $25k-150k got flipped within 18 months, per municipality (scripts/risk.py)
         buys = {(f["pid"], f["buy_d"]) for f in self.flips}
         cut = dt.date.fromisoformat(self.built) - dt.timedelta(days=548)
@@ -267,22 +276,53 @@ class County:
         return round(min(1.0, max(0.3, sxy / sxx)), 3) if sxx else 0.6
 
     # parcel lookup ---------------------------------------------------
-    def match(self, line1, zip5=None):
-        """Zillow address line -> PARID (or None). Exact house number + street (+ ZIP when it settles a tie)."""
+    def miles(self, pid, lat, lng):
+        """Miles from a parcel to a map point, or None when either has no position."""
+        xy = self.XY.get(pid)
+        if not xy or not lat or not lng:
+            return None
+        return math.hypot((xy[0] - float(lat)) * MI_LAT, (xy[1] - float(lng)) * MI_LON)
+
+    def in_place(self, pid, place):
+        """Does the county put this parcel in the town or neighborhood named? "Pittsburgh" says nothing: it is also the
+        mailing city of dozens of boroughs."""
+        p, w = self.P[pid], place_words(place)
+        if not w or w == "PITTSBURGH":
+            return False
+        return any(re.search(rf"\b{re.escape(w)}\b", place_words(p.get(k))) for k in ("muni", "nbname", "city"))
+
+    def wrong_house(self, pid, zip5=None, city=None, lat=None, lng=None):
+        """True when a parcel can't be the listing's house: another ZIP, and too far from the listing's map point (or, with
+        no map point, not in its town). Duquesne's 414 Grant Ave got Millvale's (Yomi, 2026-12-31)."""
+        p = self.P.get(pid)
+        if not p or not zip5 or p["zip"] == str(zip5)[:5]:
+            return False
+        d = self.miles(pid, lat, lng)
+        if d is not None:
+            return d > MATCH_MILES
+        return bool(p["zip"]) and not self.in_place(pid, city)
+
+    def match(self, line1, zip5=None, city=None, lat=None, lng=None):
+        """Address line -> PARID (or None). House number + street + ZIP; else a house with that number and street whose place
+        checks out: within MATCH_MILES of the map point, or in the town named when there is no map point."""
         hn, street = split_line1(line1)
         if not hn:
             return None
-        for key in ([f"{hn}|{street}|{zip5}"] if zip5 else []) + [f"{hn}|{street}"]:
-            ids = self.ADDR.get(key) or []
-            if len(set(ids)) == 1:
-                return ids[0]
-            if ids and zip5:
-                z = [i for i in set(ids) if self.P[i]["zip"] == zip5]
-                if len(z) == 1:
-                    return z[0]
-        # street written without its suffix on one side ("Jenny Lind" vs "JENNY LIND ST")
+        zip5 = str(zip5)[:5] if zip5 else None
+        if zip5:
+            ids = set(self.ADDR.get(f"{hn}|{street}|{zip5}") or [])
+            if len(ids) == 1:
+                return ids.pop()
+        ids = set(self.ADDR.get(f"{hn}|{street}") or [])
         if not zip5:
-            return None
+            return self._by_place(hn, street, ids, city, lat, lng)
+        z = [i for i in ids if self.P[i]["zip"] == zip5]
+        if len(z) == 1:
+            return z[0]
+        near = [i for i in ids if not self.wrong_house(i, zip5, city, lat, lng)] if not z else []
+        if len(near) == 1:
+            return near[0]
+        # street written without its suffix on one side ("Jenny Lind" vs "JENNY LIND ST")
         if self.HZ is None:
             self.HZ = defaultdict(list)
             for k, ids in self.ADDR.items():
@@ -292,6 +332,26 @@ class County:
         base = _SUFX.sub("", street)
         cands = {i for b, ids in self.HZ.get(f"{hn}|{zip5}", []) if b == base for i in ids}
         return cands.pop() if len(cands) == 1 else None
+
+    def _by_place(self, hn, street, ids, city, lat, lng):
+        """No ZIP ("806 Gallion in Brookline"): the one house with that number and street, suffix or not, in the place named
+        or by the map point. With neither, only a full street name that is unique in the county."""
+        if self.HS is None:
+            self.HS = defaultdict(set)
+            for k, v in self.ADDR.items():
+                parts = k.split("|")
+                if len(parts) == 2:
+                    self.HS[f"{parts[0]}|{_SUFX.sub('', parts[1])}"].update(v)
+        cands = ids or (self.HS.get(f"{hn}|{street}") or set() if not _SUFX.search(street) else self.HS.get(f"{hn}|{_SUFX.sub('', street)}") or set())
+        if lat and lng:
+            ok = [i for i in cands if (self.miles(i, lat, lng) or 99) <= MATCH_MILES]
+        elif city:
+            ok = [i for i in cands if self.in_place(i, city)]
+            if not ok and place_words(city) == "PITTSBURGH":
+                ok = [i for i in cands if "PITTSBURGH" in place_words(self.P[i]["muni"])]
+        else:
+            ok = list(ids)
+        return ok[0] if len(ok) == 1 else None
 
     # ARV -------------------------------------------------------------
     def _cands(self, p, pid, when, months, tol, scope, sqft):
@@ -489,6 +549,18 @@ class County:
                 return {"date": d_.isoformat(), "price": price, "type": desc}
         return None
 
+    def last_sale(self, pid):
+        """(date, price) of the last real sale: the assessment record's, else the sales files' (the record's date is empty
+        on nearly every Allegheny parcel). Same sale types as sale_between."""
+        p = self.P.get(pid) or {}
+        if p.get("last_sale"):
+            return p["last_sale"], p.get("last_price")
+        real = [(d_, price) for d_, price, desc in self.SP.get(pid, []) if price >= 1000 and desc not in NOT_A_BUY]
+        if not real:
+            return None, p.get("last_price")
+        d_, price = max(real)
+        return d_.isoformat(), price
+
     def assessed_rec(self, pid):
         """Same shape as state/assessed.json entries, for deal.property_tax."""
         p = self.P.get(pid) or {}
@@ -519,17 +591,33 @@ def sheriff(payload_path):
     payload = json.load(open(payload_path))
     props = payload["properties"] if isinstance(payload, dict) else [c for c in payload if c.get("bucket") != "excluded"]
     n = 0
+    zc = ROOT / "state" / "zillow_cache.json"
+    cache = json.load(open(zc)) if zc.exists() else {}
     for p in props:
-        for k in [k for k in p if k.startswith("county_arv") or k in ("good_fit", "near_ppsf")]:
+        for k in [k for k in p if k.startswith("county_arv") or k in ("good_fit", "near_ppsf", "arv_by_size")]:
             del p[k]
+        addr = (p.get("address") or "").split(";")[0].strip()
         parcels = [x.strip() for x in (p.get("portal_parcel") or "").split(";") if x.strip()]
         pid = parcels[0].replace("-", "") if parcels else ""
+        if pid not in C.P and len(parcels) == 1 and (not pid[:1].isdigit() or pid[10:] != "000000"):
+            # a parcel number with a sub-number the county writes another way: find the house by its address
+            alt = C.match(addr, p.get("zip"))
+            if alt:
+                pid = alt
+                p["portal_parcel"] = f"{alt[:4]}-{alt[4]}-{alt[5:10]}-{alt[10:14]}-{alt[14:]}"
         if not pid:
             continue
-        r = C.arv(pid)
+        h = C.P.get(pid) or {}
+        # One size for the ARV and the repairs: Zillow's, as on the On-Market page, else the county's. When the two are far
+        # apart, scripts/score.py works out both and keeps the lower max bid (Yomi, 2026-12-31).
+        zsq = (cache.get(f"{addr.lower()}|{p.get('zip') or ''}") or {}).get("sqft") or p.get("sqft")
+        r = C.arv(pid, sqft=zsq or None)
         r.pop("county_arv_top", None)
         p.update({k: v for k, v in r.items()})
-        h = C.P.get(pid) or {}
+        if zsq and h.get("sqft") and abs(zsq / h["sqft"] - 1) > SIZE_GAP:
+            r2 = C.arv(pid)
+            r2.pop("county_arv_top", None)
+            p["arv_by_size"] = [{"sqft": zsq, "from": "Zillow", **r}, {"sqft": h["sqft"], "from": "the county", **r2}]
         p.update({k: v for k, v in (("county_sqft", h.get("sqft")), ("county_beds", h.get("beds")), ("county_year", h.get("yr"))) if v})
         fits, near = good_fit(C, pid)
         if fits is not None:

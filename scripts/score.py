@@ -194,6 +194,32 @@ def score_case(c, z, cfg):
     }
 
 
+def score_sizes(c, z, cfg):
+    """score_case, on one house size. When Zillow's size and the county's are far apart (arv_by_size, from county.py), the
+    house is scored on each, the one with the lower max bid is kept, and a flag says so (Yomi, 2026-12-31)."""
+    c["flags"] = [f for f in c.get("flags") or [] if not f.startswith(SIZE_FLAG)]
+    sizes = c.pop("arv_by_size", None)
+    if not sizes:
+        return score_case(c, z, cfg)
+    keys = {k for s in sizes for k in s if k.startswith("county_arv")}
+    runs = []
+    for s in sizes:
+        t = {**{k: v for k, v in c.items() if k not in keys}, **{k: s[k] for k in keys if k in s}}
+        r = score_case(t, {**(z or {}), "sqft": s["sqft"]}, cfg)
+        if r:
+            runs.append((max(v for v in (r.get("mao_flip_30k"), r.get("mao_brrrr_0k")) if v is not None), s, r))
+    if not runs:
+        return None
+    mx, s, r = min(runs, key=lambda x: x[0])
+    for k in keys:
+        c.pop(k, None)
+    c.update({k: s[k] for k in keys if k in s})
+    note = f"{SIZE_FLAG}: " + ", ".join(f"{x['from']} says {x['sqft']:,.0f} sqft (max bid ${m:,.0f})" for m, x, _ in runs) + ". Using the lower max bid."
+    c["flags"] = c["flags"] + [note]
+    return {**r, "sqft": s["sqft"], "score_notes": f"{note} {r['score_notes']}"}
+
+
+SIZE_FLAG = "Check the house size"
 SCORED = ["prelim_score", "zestimate", "arv", "arv_source", "expected_bid", "rent_est", "gross_yield", "condition", "danger_points", "danger_reasons",
           "rehab_level", "rehab_level_why", "rehab_est", "rehab_rate", "contingency", "transfer_rate", "assessed_value", "transfer_tax",
           "flip_profit", "flip_score", "mao_flip_30k", "mao_flip_45k", "mao_flip_60k", "property_tax", "property_tax_note", "brrrr_cash_left",
@@ -221,12 +247,14 @@ def rescore(path):
                        ("range_lo", "range_lo"), ("range_hi", "range_hi"), ("anchored", "anchored")):
             if z.get(k) is None and p.get(src) is not None:
                 z[k] = p[src]
-        r = score_case(p, z, cfg)
+        r = score_sizes(p, z, cfg)
         if r is None:
             continue
         for k in SCORED:
             p.pop(k, None)
         p.update({k: v for k, v in r.items() if k in SCORED and v is not None})
+        if r.get("sqft"):
+            p["sqft"] = r["sqft"]
         house_facts(p)
         n += p["arv_source"].startswith("county")
     d["sale"]["unscored"] = sum(1 for p in d["properties"] if p.get("prelim_score") is None)
@@ -247,7 +275,7 @@ def main():
             continue
         n += 1
         c["lot_sqft"] = (assessed_rec(c) or {}).get("lot")  # county lot area, square feet
-        r = score_case(c, cache.get(cache_key(c)), cfg)
+        r = score_sizes(c, cache.get(cache_key(c)), cfg)
         if r is None:
             miss += 1
             c["prelim_score"] = None

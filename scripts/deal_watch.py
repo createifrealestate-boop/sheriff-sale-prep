@@ -5,7 +5,7 @@
   add --mark after reporting, so the same house at the same price is never reported twice
 
 Outstanding = max offer (higher of MAO flip $30k and MAO BRRRR $0 left) at least 90% of asking, county ARV confidence
-high or medium, asking $40k+, not flagged "needs your ARV", danger points above -15, not pending on the broker page.
+high or medium, asking $40k+, ARV not flagged "CHECK" (over 2.5x the asking price), danger points above -15, not pending on the broker page.
 W.json: [{"address","zpid","parid","date","why"}], everything the team reviewed, comped, estimated or dropped.
 State: state/deal_watch/sent.json {"outstanding": {key: price}, "second": {key: price}}. Prints JSON.
 """
@@ -38,7 +38,7 @@ def max_offer(x):
 def outstanding(x):
     price, mx = x.get("list_price") or 0, max_offer(x)
     return bool(x.get("status") == "active" and price >= MIN_PRICE and mx is not None and mx >= MIN_PCT * price
-                and x.get("county_arv_conf") in ("high", "medium") and not x.get("needs_arv")
+                and x.get("county_arv_conf") in ("high", "medium") and not x.get("county_arv_check")
                 and (x.get("danger_points") or 0) > MIN_DANGER and not PENDING.search(x.get("broker_status") or "")
                 and not x.get("ws_stale") and not x.get("ws_out_of_county"))
 

@@ -1,0 +1,30 @@
+name: Test nine fixes (branch only)
+# Temporary: compares main with this branch on the real county data. Sends nothing and uses no secrets.
+on:
+  push:
+    branches: [fix-nine-bugs]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache/restore@v4
+        with: { path: cache, key: county-none, restore-keys: county- }
+      - uses: actions/cache/restore@v4
+        with: { path: cache_milwaukee, key: milwaukee-none, restore-keys: milwaukee- }
+      - uses: actions/cache/restore@v4
+        with: { path: cache_southbend, key: southbend-none, restore-keys: southbend- }
+      - name: Compare
+        run: bash scripts/test_nine.sh > test_out/log.txt 2>&1 || true
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tail -c 3000 test_out/log.txt
+          git add -f test_out && git commit -q -m "Test results [skip ci]" && git push -q
