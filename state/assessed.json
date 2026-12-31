@@ -934,6 +934,17 @@
   "school": "Brentwood Boro",
   "fetched": "2026-11-22"
  },
+ "0190P00208000600": {
+  "fmv": 101600,
+  "county": 83600,
+  "land": 0,
+  "bldg": 101600,
+  "lot": null,
+  "cond": "AVERAGE",
+  "muni": "Castle Shannon",
+  "school": "Keystone Oaks",
+  "fetched": "2026-12-31"
+ },
  "0192G00138000000": {
   "fmv": 272800,
   "county": 254800,
@@ -1407,6 +1418,17 @@
   "school": "Baldwin Whitehall",
   "fetched": "2026-12-21"
  },
+ "0246A00059000100": {
+  "fmv": 77300,
+  "county": 77300,
+  "land": 35600,
+  "bldg": 41700,
+  "lot": 3900,
+  "cond": "AVERAGE",
+  "muni": "Whitehall",
+  "school": "Baldwin Whitehall",
+  "fetched": "2026-12-31"
+ },
  "0246K00229000000": {
   "fmv": 86700,
   "county": 68700,
@@ -1473,6 +1495,28 @@
   "school": "North Hills",
   "fetched": "2026-12-14"
  },
+ "0282B00342E20100": {
+  "fmv": 118800,
+  "county": 118800,
+  "land": 0,
+  "bldg": 118800,
+  "lot": null,
+  "cond": "AVERAGE",
+  "muni": "Ross",
+  "school": "North Hills",
+  "fetched": "2026-12-31"
+ },
+ "0282B00342Y22900": {
+  "fmv": 112400,
+  "county": 94400,
+  "land": 0,
+  "bldg": 112400,
+  "lot": null,
+  "cond": "AVERAGE",
+  "muni": "Ross",
+  "school": "North Hills",
+  "fetched": "2026-12-31"
+ },
  "0289M00058000000": {
   "fmv": 340200,
   "county": 322200,
@@ -1538,6 +1582,17 @@
   "muni": "Wilkinsburg",
   "school": "Wilkinsburg Boro",
   "fetched": "2026-12-21"
+ },
+ "0297C00187000001": {
+  "fmv": 107300,
+  "county": 107300,
+  "land": 15500,
+  "bldg": 91800,
+  "lot": 6478,
+  "cond": "AVERAGE",
+  "muni": "Wilkinsburg",
+  "school": "Wilkinsburg Boro",
+  "fetched": "2026-12-31"
  },
  "0297E00069000000": {
   "fmv": 29900,
@@ -2407,6 +2462,17 @@
   "muni": "Elizabeth Twp",
   "school": "Elizabeth Forward",
   "fetched": "2026-12-21"
+ },
+ "0698C00184009200": {
+  "fmv": 40000,
+  "county": 40000,
+  "land": 0,
+  "bldg": 40000,
+  "lot": null,
+  "cond": "AVERAGE",
+  "muni": "Moon",
+  "school": "Moon Area",
+  "fetched": "2026-12-31"
  },
  "0713S00282000000": {
   "fmv": 88300,
