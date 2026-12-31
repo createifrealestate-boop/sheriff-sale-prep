@@ -198,7 +198,8 @@
 "zillow_price": 36000
 },
 "462768437": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-29",
@@ -249,10 +250,10 @@
 "photos": 21,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/2022-roger-st/pid_71637777/",
 "zillow_price": 97000
 },
@@ -399,6 +400,12 @@
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/1722-obrien-st/pid_74180642/",
 "zillow_price": 100000
 },
+"77021456": {
+"checked": "2026-12-31",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 80000
+},
 "77021675": {
 "checked": "2026-12-22",
 "detail": {
@@ -499,7 +506,8 @@
 "zillow_price": 95000
 },
 "77022102": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2025-10-22",
@@ -552,10 +560,10 @@
 "photos": 17,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/1649-n-adams-st/pid_68115168/",
 "zillow_price": 79000
 },
@@ -938,6 +946,50 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/518-e-irvington-ave/pid_74507978/",
 "zillow_price": 124900
+},
+"77034714": {
+"checked": "2026-12-31",
+"detail": {
+"back_on_market": false,
+"date_posted": "2026-12-30",
+"description": "Attention flippers, home remodelers, and anyone with a visionary eye: here's your next winter project! You'll get the chance to put all your own personal touches on this house and make it into a home. This property features three bedrooms, one bathroom, spacious living room, and kitchen with plenty of countertop and cabinet space. All of this with the convenience of one-level living. And don't forget the bonus two-car detached garage and large fenced-in yard! There's an overload of potential here, so don't miss your chance to snatch this property up before it's gone! No exemptions currently on property taxes. Property sold as is.",
+"history": [
+{
+"date": "2026-12-30",
+"event": "Listed",
+"price": 111500.0,
+"source": "MLS"
+}
+],
+"last_sale_date": null,
+"last_sale_price": null,
+"list_date": "2026-12-30",
+"list_price": 111500,
+"mls": "202650742",
+"original_price": 111500.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/275/202650742/F1BFE104Fc2B46A/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/e9e2ffB6A650463/full.webp",
+"https://m.cbhomes.com/p/275/202650742/325c4B86d6654Ad/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/F03934F5A07B438/full.webp",
+"https://m.cbhomes.com/p/275/202650742/cEf5A4A683C14A1/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/762aD028f43F46D/full.webp",
+"https://m.cbhomes.com/p/275/202650742/37022202cf57410/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/3F5CC44A91b64Df/full.webp",
+"https://m.cbhomes.com/p/275/202650742/47A43ac2e458455/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/fcE4677b24e74fA/full.webp",
+"https://m.cbhomes.com/p/275/202650742/e3D32d4D3Dd3440/full.webp",
+"https://m1.cbhomes.com/p/275/202650742/19d2E93a770B4B3/full.webp"
+],
+"photos": 12,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/in/south-bend/3515-s-st-joseph-st/pid_75226361/",
+"zillow_price": 111500
 },
 "77035915": {
 "checked": "2026-12-22",
@@ -1379,7 +1431,8 @@
 "zillow_price": 117500
 },
 "94562084": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-05-29",
@@ -1428,10 +1481,10 @@
 "photos": 13,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/753-cleveland-ave/pid_71637787/",
 "zillow_price": 76500
 },
@@ -1620,7 +1673,8 @@
 "zillow_price": 49000
 },
 "94563917": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-11",
@@ -1667,8 +1721,8 @@
 "photos": 17,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
-"went_pending": false
+"status": "Sale Pending",
+"went_pending": true
 },
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/in/south-bend/1150-fremont-st/pid_74711484/",

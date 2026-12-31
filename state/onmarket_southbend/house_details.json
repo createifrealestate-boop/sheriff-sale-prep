@@ -285,6 +285,23 @@
    "value": 1946
   }
  },
+ "77021456": {
+  "baths": {
+   "date": "2026-12-31",
+   "source": "Zillow listing",
+   "value": 1
+  },
+  "beds": {
+   "date": "2026-12-31",
+   "source": "Zillow listing",
+   "value": 4
+  },
+  "neighborhood": {
+   "date": "2026-12-31",
+   "source": "South Bend neighborhood associations (county parcel location)",
+   "value": "Linden Legacy Neighborhood"
+  }
+ },
  "77021675": {
   "baths": {
    "date": "2026-12-23",
@@ -547,6 +564,28 @@
    "date": "2026-12-23",
    "source": "Coldwell Banker listing page",
    "value": 1940
+  }
+ },
+ "77034714": {
+  "baths": {
+   "date": "2026-12-31",
+   "source": "Coldwell Banker listing page",
+   "value": 1.0
+  },
+  "beds": {
+   "date": "2026-12-31",
+   "source": "Coldwell Banker listing page",
+   "value": 3
+  },
+  "neighborhood": {
+   "date": "2026-12-31",
+   "source": "township or city: outside the neighborhood associations (county parcel location)",
+   "value": "South Bend"
+  },
+  "year_built": {
+   "date": "2026-12-31",
+   "source": "Coldwell Banker listing page",
+   "value": 1952
   }
  },
  "77035915": {
