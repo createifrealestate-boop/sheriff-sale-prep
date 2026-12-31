@@ -127,6 +127,25 @@ def sold_match(r, C):
             "sold_check": "found", "gone_reason": "sold"}
 
 
+def zillow_sold(r, price):
+    """Sold fields from Zillow's recently-sold search. The county's own sale, weeks later, replaces them (sold_match)."""
+    first = r.get("broker_original_price") or ((r.get("price_history") or [{}])[0].get("price"))
+    return {"sold_price": price, "sold_source": "Zillow",
+            "sold_to_list": round(price / r["price"], 3) if price and r.get("price") else None,
+            "sold_to_first_list": round(price / first, 3) if price and first else None}
+
+
+def recover_sold(L):
+    """Sold prices missed before 2026-12-31, from the old Zillow pulls (sold_recovered.json: {zpid: {price, day}})."""
+    n = 0
+    for z, s in load(ST / "sold_recovered.json", {}).items():
+        r = L.get(z)
+        if r and r.get("status") == "gone" and not r.get("sold_price") and s["day"] >= (r.get("back_on_market") or r["first_seen"]):
+            r.update(gone_reason="sold", **zillow_sold(r, s["price"]))
+            n += 1
+    return n
+
+
 def in_box(x):
     B = CFG["buy_box"]
     return (x.get("price") or 0) <= MK.get("max_price", B["max_price"]) and x.get("home_type") in B["home_types"]
@@ -150,7 +169,9 @@ def apply_raw(L, meta):
             r = L.get(z)
             if x.get("sold"):
                 if r and r.get("status") == "active":
-                    r.update(status="gone", gone_date=day, gone_reason="sold", sold_price=x.get("price"), sold_source="Zillow")
+                    r.update(status="gone", gone_date=day, gone_reason="sold", **zillow_sold(r, x.get("price")))
+                elif r and r.get("status") == "gone" and not r.get("sold_price"):  # already gone (pending) when the price came
+                    r.update(gone_reason="sold", **zillow_sold(r, x.get("price")))
                 continue
             if not in_box(x):
                 continue
@@ -231,21 +252,29 @@ def buy_costs(muni):
     return c
 
 
+def wrong_parcel(r, C):
+    return C.wrong_house(r.get("parid"), r.get("zip"), r.get("city"), r.get("lat"), r.get("lng"))
+
+
 def score_listing(r, C, rents, offer_pct=None):
     """offer_pct: share of the price used as our offer (default: deal_model on_market offer_pct_of_list, 90%).
     Wholesale deals (scripts/wholesale.py) are scored at the asking price (1.0)."""
     S, A = CFG["score"], CFG["arv"]
     out = {"ideal_box": bool(r.get("beds") in CFG["buy_box"]["ideal_beds"] and (r.get("sqft") or 9e9) <= CFG["buy_box"]["ideal_max_sqft"])}
-    pid = r.get("parid") or C.match(r.get("line1"), r.get("zip"))
+    pid = r.get("parid")
+    if pid and wrong_parcel(r, C):  # matched before 2026-12-31, when the ZIP wasn't checked
+        r["parid"] = pid = None
+    pid = pid or C.match(r.get("line1"), r.get("zip"), r.get("city"), r.get("lat"), r.get("lng"))
     p = C.P.get(pid) if pid else None
     if not p and DETAILS:
         out.update({k: detail(r, k) for k in ("neighborhood", "year_built")})
+    sale_d, sale_p = (C.last_sale(pid) if market.DEFAULT else (p["last_sale"], p["last_price"])) if p else (None, None)
     if p:
         r["parid"] = pid
         out.update({"parid": pid, "municipality": p["muni"], "neighborhood": detail(r, "neighborhood", p["nbname"]), "units": p["units"],
                     "year_built": detail(r, "year_built", p["yr"]),
                     "county_sqft": p["sqft"], "county_beds": p["beds"], "condition": p["cond"], "assessed_value": p["fmv"],
-                    "last_sale_date": p["last_sale"] or None, "last_sale_price": p["last_price"], "homestead": p["homestead"]})
+                    "last_sale_date": sale_d or None, "last_sale_price": sale_p, "homestead": p["homestead"]})
         if p["units"] > CFG["buy_box"]["max_units"]:
             out["out_of_box"] = "more than 4 units"
         xy = (C.XY.get(pid) if getattr(C, "XY", None) else None) or (r.get("lat"), r.get("lng"))
@@ -289,9 +318,9 @@ def score_listing(r, C, rents, offer_pct=None):
     offer = round(r["price"] * pct, -2)
     costs = buy_costs(p["muni"])
     lvl, _, lvl_why = rehab_level(p["cond"], r.get("listing_words"), r["price"], a.get("county_arv"), detail(r, "year_built", p["yr"]),
-                                  p["last_sale"], p["last_price"], TODAY,
+                                  sale_d, sale_p, TODAY,
                                   price_signal=not (r.get("words_from_email") and r.get("listing_words")),
-                                  photo=PHOTO_COND.get(r["zpid"]))
+                                  photo=PHOTO_COND.get(r["zpid"]), resold_strict=market.DEFAULT)
     out.update({"rehab_level": lvl, "rehab_level_why": lvl_why})
     uw = underwrite(offer, arv, sqft, rent, p["fmv"], None, tax, tax_note, costs=costs, level=lvl)
     W = DM["scores"]["total_weights"]
@@ -354,6 +383,8 @@ def main():
     L, meta = state["listings"], state["meta"]
     before = {z: r.get("priority_score") for z, r in L.items()}
     rents, events = apply_raw(L, meta)
+    if (n := recover_sold(L)):
+        print(f"{n} sold prices recovered from old Zillow pulls")
     C = County()
     if market.KEY == house_details.MARKET:
         try:
@@ -374,6 +405,10 @@ def main():
     for z, r in L.items():  # gone listings are kept for good (our own listing database)
         r.update(broker.fields(BR.get(z)))
         if r.get("status") != "active":
+            if r.get("parid") and wrong_parcel(r, C):  # another town's house: its sale isn't this listing's
+                r["parid"] = None
+                if r.get("sold_source") == "county":
+                    r.update({k: None for k in SOLD_KEYS})
             r.update(sold_match(r, C))
             continue
         for k in [k for k in r if k not in KEEP and not k.startswith("broker_")]:

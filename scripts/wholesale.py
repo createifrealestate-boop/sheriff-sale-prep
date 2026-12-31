@@ -15,7 +15,9 @@ State (state/wholesale/):
 A deal's key (= its MarketListing zpid): "ws:<house number street>|<zip>" when the address is known, else
 "ws:<wholesaler>:<zip>:<beds>:<year built>" (New Western and InvestorLift send no street address). An address typed
 on the CRM page ("Add address", MarketListing.ws_address_fix, read through the CRM function wholesaleAddressFixes)
-is used for scoring; the key never changes.
+is used for scoring; the key never changes. A deal re-sent under another spelling of the wholesaler's name, or with its
+ZIP or year missing, goes to the row it already has (same_deal); rows split before 2026-12-31 are folded together
+(fold_duplicates), and the spare one stays in the CRM as gone ("same deal as ..."), never deleted.
 
 Usage: python3 scripts/wholesale.py [--no-crm]   (--no-crm: don't read address fixes from the CRM, for local tests)
 """
@@ -24,7 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from onmarket_update import score_listing, risky_penalty, CFG  # noqa: E402
-from county import County, split_line1  # noqa: E402
+from county import County, split_line1, _SUFX  # noqa: E402
 from rehab_level import wholesale_words  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,6 +92,78 @@ def deal_key(d, wholesaler):
     return f"ws:{slug(wholesaler)}:{z or slug(d.get('city'))}:{beds}:{yr}"
 
 
+ALIASES = {"buybox": "BuyBox HQ", "buy-box": "BuyBox HQ", "buyboxhq": "BuyBox HQ", "buy-box-hq": "BuyBox HQ"}
+
+
+def who_is(name):
+    """One name per wholesaler."""
+    return ALIASES.get(slug(name), name or "unknown")
+
+
+def bare(a):
+    """'806 Gallion Ave' and '806 Gallion' -> '806 GALLION'."""
+    return _SUFX.sub("", norm_line1(a) or "") or None
+
+
+def same_deal(a, b):
+    """Two deal records of the same wholesaler that are one house. a, b: facts plus "who" (names) and "price"."""
+    za, zb = str(a.get("zip") or "")[:5], str(b.get("zip") or "")[:5]
+    if za and zb and za != zb or bool(a.get("package")) != bool(b.get("package")):
+        return False
+    aa, ab = bare(a.get("address")), bare(b.get("address"))
+    town = slug(a.get("city")) == slug(b.get("city")) and bool(slug(a.get("city")))
+    if aa or ab:  # with addresses: the same number and street, one of them sent without its ZIP
+        return bool(aa and aa == ab and not (za and zb) and (town or a["who"] & b["who"]))
+    if not a["who"] & b["who"] or not (za and zb or town):
+        return False
+    near = bool(a.get("price") and b.get("price") and abs(a["price"] / b["price"] - 1) <= 0.05)
+    titled = near and bool(slug(a.get("deal_name"))) and slug(a.get("deal_name")) == slug(b.get("deal_name"))
+    for f in ("beds", "year_built") if titled else ("beds", "baths", "year_built"):
+        if num(a.get(f)) is not None and num(b.get(f)) is not None and num(a[f]) != num(b[f]):
+            return False
+    if num(a.get("beds")) is None or num(b.get("beds")) is None:
+        return False
+    if num(a.get("sqft")) and num(b.get("sqft")) and abs(num(a["sqft"]) / num(b["sqft"]) - 1) > 0.03:
+        return False
+    if za and zb and num(a.get("year_built")) and num(b.get("year_built")):
+        return True
+    return near
+
+
+def facts_of(r):
+    ps = [s["price"] for s in r["sources"] if s.get("price")]
+    return {**r, "who": {who_is(s["wholesaler"]) for s in r["sources"]}, "price": ps[-1] if ps else None}
+
+
+def fold_duplicates(D):
+    """Fold rows of one deal into the row with the most facts. The spare row keeps its key and points to it (merged_into)."""
+    n, live = 0, [k for k, r in D.items() if not r.get("merged_into")]
+    for i, k in enumerate(live):
+        for k2 in live[i + 1:]:
+            a, b = D[k], D[k2]
+            if a.get("merged_into") or b.get("merged_into") or not same_deal(facts_of(a), facts_of(b)):
+                continue
+            full = lambda r: (bool(r.get("zip")), bool(r.get("year_built")), sum(r.get(f) not in (None, "", []) for f in FACTS))
+            keep, spare = (k, k2) if full(a) >= full(b) else (k2, k)
+            K, S = D[keep], D[spare]
+            for f in FACTS:
+                if K.get(f) in (None, "", []) and S.get(f) not in (None, "", []):
+                    K[f] = S[f]
+            ids = {s.get("message_id") for s in K["sources"] if s.get("message_id")}
+            K["sources"] = sorted(K["sources"] + [s for s in S["sources"] if s.get("message_id") not in ids], key=lambda s: s["date"])
+            for lst in ("video_urls", "photo_urls"):
+                K[lst] = list(dict.fromkeys((K.get(lst) or []) + (S.get(lst) or [])))
+            K["first_seen"], K["last_news"] = min(K["first_seen"], S["first_seen"]), max(K["last_news"], S["last_news"])
+            S["merged_into"] = keep
+            n += 1
+    return n
+
+
+def fixed_address(raw):
+    """What someone typed in "Add address": '123 Main St 15147' and '123 Main St, PA 15147' -> '123 Main St'."""
+    return re.sub(r"[\s,]+(?:PA|PENNSYLVANIA)?[\s,]*(?:\d{5}(?:-\d{4})?)?\s*$", "", " " + str(raw or ""), flags=re.I).strip()
+
+
 def num(v):
     try:
         return float(v) if v not in (None, "") else None
@@ -125,12 +199,17 @@ def merge(D, inbox_files, done):
         for e in sorted(run.get("emails") or [], key=lambda e: e.get("date") or ""):
             if e.get("kind") == "not_deal":
                 continue
-            who = e.get("wholesaler") or e.get("sender") or "unknown"
+            who = who_is(e.get("wholesaler") or e.get("sender"))
             date = (e.get("date") or run.get("read_at") or TODAY.isoformat())[:10]
             for d in e.get("deals") or []:
                 k = d.get("key_hint") or deal_key(d, who)
                 if not norm_line1(d.get("address")):
                     k = same_house(D, d) or k
+                if k not in D:  # the same deal under a slightly different key
+                    f3 = {**d, "who": {who}, "price": num(d.get("asking_price"))}
+                    k = next((k2 for k2, r2 in D.items() if not r2.get("merged_into") and same_deal(facts_of(r2), f3)), k)
+                while (D.get(k) or {}).get("merged_into"):
+                    k = D[k]["merged_into"]
                 r = D.setdefault(k, {"key": k, "first_seen": date, "sources": [], "status": "active"})
                 for f2 in FACTS:  # newest email wins for facts it gives; blanks never erase
                     if d.get(f2) not in (None, "", []):
@@ -158,8 +237,8 @@ def current(r):
     """Latest word from each wholesaler -> price, status, deadline etc. for the deal as a whole."""
     by = {}
     for s in sorted(r["sources"], key=lambda s: s["date"]):
-        prev = by.get(s["wholesaler"], {})
-        by[s["wholesaler"]] = {**prev, **{k: v for k, v in s.items() if v not in (None, "")}}
+        w = who_is(s["wholesaler"])
+        by[w] = {**by.get(w, {}), **{k: v for k, v in s.items() if v not in (None, "")}, "wholesaler": w}
     live = [s for s in by.values() if s.get("status") not in GONE_STATUSES]
     out = {"wholesalers": sorted(by), "by_wholesaler": by}
     if not live:
@@ -191,24 +270,48 @@ def address_fixes(use_crm):
         return {}
 
 
+def find_parcel(C, tracked, line1, zip5, city):
+    """The county parcel of a deal's address: by ZIP, by the town or neighborhood named, or a house we already track there."""
+    pid = C.match(line1, zip5 or None, city)
+    if pid:
+        return pid
+    known = [i for i in tracked.get(bare(line1)) or () if i in C.P and (C.P[i]["zip"] == zip5 if zip5 else C.in_place(i, city))]
+    if len(known) == 1:
+        return known[0]
+    m = re.match(r"\s*\d+\S*\s+\S+(?:\s+\S+)*?\s+(?:ST|STREET|AVE?|AVENUE|RD|ROAD|DR|DRIVE|LN|LANE|CT|COURT|PL|PLACE|WAY|BLVD|TER|TERRACE|CIR|CIRCLE)\b\.?", line1 or "", re.I)
+    return C.match(m.group(0), zip5 or None, city) if m and m.group(0).strip() != (line1 or "").strip() else None  # a town typed after the street
+
+
 def main():
     ST.mkdir(parents=True, exist_ok=True)
     state = load(ST / "deals.json", {"meta": {"read_files": []}, "deals": {}})
     D, meta = state["deals"], state["meta"]
     touched = merge(D, sorted(glob.glob(str(ST / "inbox" / "*.json"))), meta.setdefault("read_files", []))
+    folded = fold_duplicates(D)
     fixes = address_fixes("--no-crm" not in sys.argv)
+    for k, x in fixes.items():
+        while (D.get(k) or {}).get("merged_into"):  # typed on the spare row
+            k = D[k]["merged_into"]
+            fixes = {**fixes, k: fixes.get(k) or x}
     C = County()
+    tracked = {}  # houses we already know from the On-Market page, for deals sent without a ZIP
+    for x in (load(ROOT / "state" / "onmarket" / "listings.json", {}).get("listings") or {}).values():
+        if x.get("parid") and bare(x.get("line1")):
+            tracked.setdefault(bare(x["line1"]), set()).add(x["parid"])
     alg_zips = {p["zip"] for p in C.P.values() if p.get("zip")}
     rows, hits, city_items = [], [], {}
     for k, r in D.items():
         cur = current(r)
         fix = fixes.get(k) or {}
-        line1 = fix.get("address") or r.get("address")
+        line1 = fixed_address(fix.get("address")) or r.get("address")
         zip5 = str(fix.get("zip") or r.get("zip") or "")[:5]
         county_word = str(r.get("county") or "").lower()
         out_county = bool(county_word and "allegheny" not in county_word) or (zip5 and zip5 not in alg_zips)
         city = ws_city(r.get("state"), zip5) if out_county else None
         needs_addr = not norm_line1(line1)
+        pid = None if needs_addr or out_county else find_parcel(C, tracked, line1, zip5, r.get("city"))
+        if pid and not zip5:
+            zip5 = C.P[pid]["zip"]
         stale = cur["status"] == "active" and (TODAY - dt.date.fromisoformat(r["last_news"])).days > STALE_DAYS
         row = {"zpid": k, "source": "wholesale", "status": cur["status"], "gone_reason": cur.get("gone_reason"),
                "gone_date": cur.get("gone_date"), "address": line1 or r.get("deal_name") or f"{r.get('city') or ''} deal",
@@ -229,7 +332,7 @@ def main():
                "ws_rehab_per_sqft": round(cur["ws_rehab"] / num(r.get("sqft"))) if cur["ws_rehab"] and num(r.get("sqft")) else None,
                "ws_video_urls": r.get("video_urls") or [],  # links only; no video files are stored
                "broker_photo_urls": r.get("photo_urls") or [], "broker_remarks": r.get("description")}
-        scorable = cur["status"] == "active" and cur["price"] and not needs_addr and not out_county and not r.get("package")
+        scorable = cur["status"] == "active" and not r.get("merged_into") and cur["price"] and not needs_addr and not out_county and not r.get("package")
         if city and cur["status"] == "active" and cur["price"] and not needs_addr and not r.get("package") and CITY_CACHE[city].exists():
             lr = {"zpid": k, "line1": line1, "city": r.get("city"), "zip": zip5, "price": cur["price"], "beds": row["beds"],
                   "sqft": row["sqft"], "listing_words": wholesale_words(r.get("condition_words")), "words_from_email": True,
@@ -239,10 +342,14 @@ def main():
         elif scorable:
             lr = {"zpid": k, "line1": line1, "city": r.get("city"), "zip": zip5, "price": cur["price"], "beds": row["beds"],
                   "sqft": row["sqft"], "listing_words": wholesale_words(r.get("condition_words")), "words_from_email": True,
-                  "parid": r.get("parid") if not fix else None}
+                  "parid": pid}
             sc = score_listing(lr, C, {}, offer_pct=1.0)
             if lr.get("parid"):
                 r["parid"] = lr["parid"]
+            elif not fix:  # an address the county doesn't know: the page asks for the full one
+                r.pop("parid", None)
+                row["ws_needs_address"] = True
+                sc["score_notes"] = "Not scored: no county record matches this address. Add the full street address and ZIP and it is scored on the next run."
             lr.update(sc)
             sc.update(risky_penalty({**lr, "price": cur["price"]}))
             row.update({k2: v for k2, v in sc.items()})
@@ -262,6 +369,12 @@ def main():
                    "a package of several houses: score each house on its own" if r.get("package") else
                    "gone" if cur["status"] != "active" else "no asking price in the email")
             row.update({"priority_score": None, "needs_arv": True, "score_notes": f"Not scored: {why}."})
+        if r.get("merged_into"):
+            m = D[r["merged_into"]]
+            row = {**{k2: v for k2, v in row.items() if k2 != "_city"}, "status": "gone", "gone_date": m["last_news"], "priority_score": None, "ws_strong": False,
+                   "gone_reason": f"same deal as {m.get('address') or m.get('deal_name') or r['merged_into']}", "score_notes": "Not scored: the same deal has its own row."}
+            for v in city_items.values():
+                v[:] = [t for t in v if t[0] != k]
         rows.append(row if row.get("_city") else {k2: v for k2, v in row.items() if v is not None})
     for city, items in city_items.items():  # Milwaukee / South Bend deals, scored with that city's records
         got = score_city(city, items)
@@ -303,7 +416,7 @@ def main():
                       "scored": sum(1 for x in active if x.get("priority_score") is not None),
                       "needs_address": sum(1 for x in active if x.get("ws_needs_address")),
                       "outside_county": sum(1 for x in active if x.get("ws_out_of_county")),
-                      "strong_new": len(hits)}))
+                      "strong_new": len(hits), "folded_now": folded, "folded": sum(1 for r in D.values() if r.get("merged_into"))}))
 
 
 if __name__ == "__main__":

@@ -214,6 +214,11 @@ def portal_parcel(pid):
         m = re.fullmatch(r"(\d{1,4})-([A-Z])-(\d{1,5})(?:-(\d{4})-(\d{2}))?", p)
         if m:
             out.append(f"{int(m.group(1)):04d}-{m.group(2)}-{int(m.group(3)):05d}-{m.group(4) or '0000'}-{m.group(5) or '00'}")
+        elif s := re.fullmatch(r"(\d{1,4})-([A-Z])-(\d{1,5})-(?:0-)?([A-Z]?\d{1,4}[A-Z]?)", p):
+            # a sub-number: 246-A-59-1, 282-B-342-E201 (county: 4 characters), 297-C-187-0-1 (county: the last 2 digits)
+            last = re.fullmatch(r".*-0-(\d{1,2})", p)
+            ext = ("0000", f"{int(last.group(1)):02d}") if last else (s.group(4).zfill(4), "00")
+            out.append(f"{int(s.group(1)):04d}-{s.group(2)}-{int(s.group(3)):05d}-{ext[0]}-{ext[1]}" if len(ext[0]) == 4 else "search by address")
         elif p:
             out.append("search by address")
     return " ; ".join(out)
