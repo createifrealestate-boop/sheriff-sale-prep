@@ -3568,15 +3568,15 @@
   "renovated": 1.0
  },
  "counts": {
-  "active": 3706,
-  "county_deeds": 43999,
-  "no_parcel": 1962,
-  "pending": 1161,
-  "rows": 49482,
-  "sold": 44615,
-  "sold_matched": 5848,
-  "sold_mls_only": 1971,
-  "with_photos": 12583
+  "active": 3678,
+  "county_deeds": 43937,
+  "no_parcel": 2026,
+  "pending": 1115,
+  "rows": 49410,
+  "sold": 44617,
+  "sold_matched": 5844,
+  "sold_mls_only": 2037,
+  "with_photos": 12567
  },
  "county": {
   "bath": 20000,
@@ -3596,7 +3596,7 @@
   "n": 19911
  },
  "county_data": "2026-12-28",
- "run_date": "2026-12-30",
+ "run_date": "2026-12-31",
  "size_exp": 0.741,
  "time_index": {
   "2023-01": 0.8476,
