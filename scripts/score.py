@@ -195,8 +195,9 @@ def score_case(c, z, cfg):
 
 
 def score_sizes(c, z, cfg):
-    """score_case, on one house size. When Zillow's size and the county's are far apart (arv_by_size, from county.py), the
-    house is scored on each, the one with the lower max bid is kept, and a flag says so (Yomi, 2026-12-31)."""
+    """score_case, on one house size. When Zillow's size and the county's differ (arv_by_size, from county.py), the house is
+    scored on each and the one with the lower max bid is kept. A flag says so when the sizes are over 15% apart or the max
+    bids over $10,000 (Yomi, 2026-12-31)."""
     c["flags"] = [f for f in c.get("flags") or [] if not f.startswith(SIZE_FLAG)]
     sizes = c.pop("arv_by_size", None)
     if not sizes:
@@ -214,12 +215,15 @@ def score_sizes(c, z, cfg):
     for k in keys:
         c.pop(k, None)
     c.update({k: s[k] for k in keys if k in s})
-    note = f"{SIZE_FLAG}: " + ", ".join(f"{x['from']} says {x['sqft']:,.0f} sqft (max bid ${m:,.0f})" for m, x, _ in runs) + ". Using the lower max bid."
+    a, b = sizes[0]["sqft"], sizes[-1]["sqft"]
+    if abs(a / b - 1) <= SIZE_GAP and abs(runs[0][0] - runs[-1][0]) <= MAX_GAP:
+        return {**r, "sqft": s["sqft"]}
+    note = f"{SIZE_FLAG}: " + ", ".join(f"{x['from']} says {x['sqft']:,.0f} sqft (max bid {'-' if m < 0 else ''}${abs(m):,.0f})" for m, x, _ in runs) + ". Using the lower max bid."
     c["flags"] = c["flags"] + [note]
     return {**r, "sqft": s["sqft"], "score_notes": f"{note} {r['score_notes']}"}
 
 
-SIZE_FLAG = "Check the house size"
+SIZE_FLAG, SIZE_GAP, MAX_GAP = "Check the house size", 0.15, 10000
 SCORED = ["prelim_score", "zestimate", "arv", "arv_source", "expected_bid", "rent_est", "gross_yield", "condition", "danger_points", "danger_reasons",
           "rehab_level", "rehab_level_why", "rehab_est", "rehab_rate", "contingency", "transfer_rate", "assessed_value", "transfer_tax",
           "flip_profit", "flip_score", "mao_flip_30k", "mao_flip_45k", "mao_flip_60k", "property_tax", "property_tax_note", "brrrr_cash_left",

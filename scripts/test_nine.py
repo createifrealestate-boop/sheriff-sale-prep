@@ -11,6 +11,15 @@ json.dump({"n": len(b), "changed": ch}, open(out / "sheriff.json", "w"), indent=
 json.dump({p["sale_id"]: p for p in b.values()}, open(out / "sheriff_full.json", "w"))
 # listings
 import deal_watch as W
+import county
+from county import split_line1, _SUFX
+county.CACHE = N / "cache/county.pkl.gz"; county.XY_CACHE = N / "cache/county_xy.pkl.gz"
+C = county.County(county.CACHE)
+for hn, s, lat, lng, z in (("1100", "MAPLE", 40.40765, -79.82029, "15145"), ("414", "GRANT", 40.37, -79.85, "15110"), ("521", "GRANT", 40.37, -79.85, "15110"), ("33", "WOOD", 40.6, -79.72, "15065"), ("806", "GALLION", 40.395153, -80.01773, "15226")):
+    for k, v in C.ADDR.items():
+        q = k.split("|")
+        if len(q) == 2 and q[0] == hn and _SUFX.sub("", q[1]) == s:
+            print(k, [(i, C.P[i]["zip"], C.P[i]["muni"], C.P[i]["city"], round(C.miles(i, lat, lng) or -1, 2)) for i in v])
 K = ["status", "parid", "municipality", "arv", "county_arv_conf", "county_arv_check", "needs_arv", "rehab_level", "mao_flip_30k", "mao_brrrr_0k", "priority_score", "sold_price", "sold_source", "gone_reason", "last_sale_date", "last_sale_price"]
 for m in ("onmarket", "onmarket_milwaukee", "onmarket_southbend"):
     a, b = ({x["zpid"]: x for x in j(R / "state" / m / "crm.json")["listings"]} for R in (O, N))

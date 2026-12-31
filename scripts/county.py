@@ -44,7 +44,7 @@ try:
 except Exception:
     ARV_CFG = {}
 MI_LAT, MI_LON = 69.0, 52.6          # miles per degree at Pittsburgh's latitude
-SIZE_GAP = 0.15                      # Zillow and county house sizes further apart than this are flagged on the Sheriff page
+SIZE_SAME = 0.02                     # Zillow and county house sizes closer than this count as the same size
 MATCH_MILES = 0.5                    # a house matched without its ZIP must be this close to the listing's map point
 G_LAT, G_LON = 0.01, 0.013           # grid cell, about 0.69 x 0.68 miles
 ASSESS_DUMP = "https://data.wprdc.org/datastore/dump/9a1c60bd-f9f7-4aba-aeb7-af8c3aaa44e5"
@@ -289,7 +289,11 @@ class County:
         p, w = self.P[pid], place_words(place)
         if not w or w == "PITTSBURGH":
             return False
-        return any(re.search(rf"\b{re.escape(w)}\b", place_words(p.get(k))) for k in ("muni", "nbname", "city"))
+        names = [p.get(k) for k in ("muni", "nbname", "city")]
+        if "PITTSBURGH" in place_words(p.get("muni")) and pid in self.XY:  # the city's neighborhoods, from their outlines
+            from area_lookup import hood_at
+            names.append(hood_at(*self.XY[pid]))
+        return any(re.search(rf"\b{re.escape(w)}\b", place_words(n)) for n in names)
 
     def wrong_house(self, pid, zip5=None, city=None, lat=None, lng=None):
         """True when a parcel can't be the listing's house: another ZIP, and too far from the listing's map point (or, with
@@ -608,13 +612,14 @@ def sheriff(payload_path):
         if not pid:
             continue
         h = C.P.get(pid) or {}
-        # One size for the ARV and the repairs: Zillow's, as on the On-Market page, else the county's. When the two are far
-        # apart, scripts/score.py works out both and keeps the lower max bid (Yomi, 2026-12-31).
+        # One size for the ARV and the repairs: Zillow's, as on the On-Market page, else the county's. When the two differ,
+        # scripts/score.py works out both and keeps the lower max bid (Yomi, 2026-12-31): a small difference in size can
+        # change which sales are compared, and the ARV with it.
         zsq = (cache.get(f"{addr.lower()}|{p.get('zip') or ''}") or {}).get("sqft") or p.get("sqft")
         r = C.arv(pid, sqft=zsq or None)
         r.pop("county_arv_top", None)
         p.update({k: v for k, v in r.items()})
-        if zsq and h.get("sqft") and abs(zsq / h["sqft"] - 1) > SIZE_GAP:
+        if zsq and h.get("sqft") and abs(zsq / h["sqft"] - 1) > SIZE_SAME:
             r2 = C.arv(pid)
             r2.pop("county_arv_top", None)
             p["arv_by_size"] = [{"sqft": zsq, "from": "Zillow", **r}, {"sqft": h["sqft"], "from": "the county", **r2}]

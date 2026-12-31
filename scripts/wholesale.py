@@ -116,7 +116,9 @@ def same_deal(a, b):
         return bool(aa and aa == ab and not (za and zb) and (town or a["who"] & b["who"]))
     if not a["who"] & b["who"] or not (za and zb or town):
         return False
-    for f in ("beds", "baths", "year_built"):
+    near = bool(a.get("price") and b.get("price") and abs(a["price"] / b["price"] - 1) <= 0.05)
+    titled = near and bool(slug(a.get("deal_name"))) and slug(a.get("deal_name")) == slug(b.get("deal_name"))
+    for f in ("beds", "year_built") if titled else ("beds", "baths", "year_built"):
         if num(a.get(f)) is not None and num(b.get(f)) is not None and num(a[f]) != num(b[f]):
             return False
     if num(a.get("beds")) is None or num(b.get("beds")) is None:
@@ -125,7 +127,7 @@ def same_deal(a, b):
         return False
     if za and zb and num(a.get("year_built")) and num(b.get("year_built")):
         return True
-    return bool(a.get("price") and b.get("price") and abs(a["price"] / b["price"] - 1) <= 0.05)
+    return near
 
 
 def facts_of(r):
