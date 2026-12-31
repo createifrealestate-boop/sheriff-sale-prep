@@ -8,6 +8,8 @@ sys.path.insert(0, "/tmp/new/scripts"); import deal_watch as W
 j = lambda p: json.load(open(p))
 f, s = j("/tmp/first.json"), j("/tmp/new/state/onmarket/crm.json")
 print("second pass same:", f["listings"] == s["listings"], f["run"]["new_today"], s["run"]["new_today"])
+from collections import Counter
+print(Counter(k for x, y in zip(f["listings"], s["listings"]) for k in set(x) | set(y) if x.get(k) != y.get(k)))
 for m in ("onmarket", "onmarket_milwaukee"):
     a, b = ({x["zpid"]: x for x in j(f"/tmp/{w}/state/{m}/crm.json")["listings"]} for w in ("old", "new"))
     d = [{"address": y["address"], "price": y.get("list_price"), "arv": y.get("arv"), "level": [a[z].get("rehab_level"), y.get("rehab_level")], "max": [W.max_offer(a[z]), W.max_offer(y)],
