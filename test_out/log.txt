@@ -2,7 +2,7 @@
 cache:
 total 43220
 drwxr-xr-x  2 runner runner     4096 Dec  7 11:51 .
-drwxr-xr-x 12 runner runner     4096 Dec 31 09:43 ..
+drwxr-xr-x 12 runner runner     4096 Dec 31 09:44 ..
 -rw-r--r--  1 runner runner       11 Dec 28 11:53 county.built
 -rw-r--r--  1 runner runner 31878853 Dec 28 11:53 county.pkl.gz
 -rw-r--r--  1 runner runner 12363384 Dec 28 11:53 county_xy.pkl.gz
@@ -10,7 +10,7 @@ drwxr-xr-x 12 runner runner     4096 Dec 31 09:43 ..
 cache_milwaukee:
 total 9972
 drwxr-xr-x  2 runner runner    4096 Dec 22 16:16 .
-drwxr-xr-x 12 runner runner    4096 Dec 31 09:43 ..
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:44 ..
 -rw-r--r--  1 runner runner      11 Dec 22 16:16 county.built
 -rw-r--r--  1 runner runner 7841727 Dec 22 16:16 county.pkl.gz
 -rw-r--r--  1 runner runner 2354009 Dec 22 16:16 county_xy.pkl.gz
@@ -18,7 +18,7 @@ drwxr-xr-x 12 runner runner    4096 Dec 31 09:43 ..
 cache_southbend:
 total 6084
 drwxr-xr-x  2 runner runner    4096 Dec 22 22:38 .
-drwxr-xr-x 12 runner runner    4096 Dec 31 09:43 ..
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:44 ..
 -rw-r--r--  1 runner runner      11 Dec 22 22:38 county.built
 -rw-r--r--  1 runner runner 4765998 Dec 22 22:38 county.pkl.gz
 -rw-r--r--  1 runner runner 1447679 Dec 22 22:38 county_xy.pkl.gz
@@ -53,15 +53,15 @@ rescored: 94 of 119 on the county ARV, 6 without any ARV
 + python3 scripts/wholesale.py --no-crm
 {"deals": 53, "active": 51, "new_or_updated": 0, "scored": 3, "needs_address": 46, "outside_county": 19, "strong_new": 0}
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:43:34+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1145, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:45:08+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1145, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/old/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:43:40+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:45:14+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=southbend
 + COUNTY_CACHE=/tmp/old/cache_southbend/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:43:42+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:45:16+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + for w in old new
 + cd /tmp/new
 + cp state/crm.json /tmp/crm_new.json
@@ -78,15 +78,15 @@ rescored: 96 of 119 on the county ARV, 6 without any ARV
 {"deals": 53, "active": 49, "new_or_updated": 0, "scored": 4, "needs_address": 44, "outside_county": 17, "strong_new": 0, "folded_now": 2, "folded": 2}
 + python3 scripts/onmarket_update.py
 21 sold prices recovered from old Zillow pulls
-{"updated_at": "2026-12-31T09:43:59+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1142, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 4}
+{"updated_at": "2026-12-31T09:45:33+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1142, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 4}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/new/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:44:05+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:45:40+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=southbend
 + COUNTY_CACHE=/tmp/new/cache_southbend/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:44:07+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:45:42+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + cd /home/runner/work/sheriff-sale-prep/sheriff-sale-prep
 + python3 scripts/test_nine.py
 1100|MAPLE AVE [('0456H00092000000', '15148', 'Wilmerding', 'WILMERDING', 0.43)]
@@ -97,3 +97,12 @@ rescored: 96 of 119 on the county ARV, 6 without any ARV
 onmarket 1777 changed 308
 onmarket_milwaukee 443 changed 0
 onmarket_southbend 68 changed 0
+no point 97 Werner Camp Rd 15238 15238 Harmar Pittsburgh
+no point 1114 Daisy Ln 15046 15046 Crescent Crescent
+same zip 1664 0.0 0.065 [(0.388, '2007 Plainview Ave', 'Pittsburgh', '15226', '15226', '19th Ward - PITTSBURGH', 'gone'), (0.443, '1130 Highview Dr', 'Dravosburg', '15034', '15034', 'Dravosburg', 'active'), (0.749, '312 Johnston Ave', 'Pittsburgh', '15207', '15207', '15th Ward - PITTSBURGH', 'active'), (0.8, '301 Miltenberger St', 'Pittsburgh', '15219', '15219', '1st Ward  - PITTSBURGH', 'active'), (1.027, '1304 Singer Pl', 'Pittsburgh', '15221', '15221', 'Wilkinsburg', 'active'), (1.081, '3915 Main St', 'McKeesport', '15132', '15132', '9th Ward  -  McKEESPORT', 'active'), (1.166, '93 Dawn Ave', 'Pittsburgh', '15226', '15226', '19th Ward - PITTSBURGH', 'active'), (1.281, '1502 Arlington Ave', 'Pittsburgh', '15210', '15210', '18th Ward - PITTSBURGH', 'active'), (1.329, '533 Finley Ave', 'Carnegie', '15106', '15106', 'Scott', 'gone'), (1.545, '121 Center Ave', 'Pittsburgh', '15202', '15202', 'Bellevue', 'active'), (1.604, '1832 Clayton Ave', 'Pittsburgh', '15214', '15214', '25th Ward - PITTSBURGH', 'gone'), (1.859, '3012 Cronemeyer St', 'McKeesport', '15132', '15132', '8th Ward  - McKEESPORT', 'gone')]
+other zip 5
+   (0.433, '1100 Maple Ave', 'Turtle Creek', '15145', '15148', 'Wilmerding', 'active')
+   (3.402, '249 James St', 'North Versailles', '15137', '15145', 'Wilkins', 'active')
+   (9.875, '414 Grant Ave', 'Duquesne', '15110', '15209', 'Millvale', 'active')
+   (12.867, '521 Grant Ave', 'Duquesne', '15110', '15106', 'Heidelberg', 'active')
+   (16.631, '33 Wood St', 'Natrona Heights', '15065', '15104', 'Braddock', 'active')
