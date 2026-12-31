@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2026-12-31T12:12:24+00:00",
-"last_sweep": "2026-12-28",
+"updated_at": "2026-12-31T12:19:31+00:00",
+"last_sweep": "2026-12-31",
 "county_data": "2026-12-31",
-"active": 422,
-"gone": 27,
-"scored": 325,
-"new_today": 6
+"active": 414,
+"gone": 35,
+"scored": 318,
+"new_today": 0
 },
 "listings": [
 {
@@ -295,7 +295,7 @@
 "price": 99900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "2856 N Holton STREET",
 "city": "Milwaukee",
 "zip": "53212",
@@ -310,9 +310,9 @@
 "last_seen": "2026-12-28",
 "parid": "3140426000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2856-n-holton-st/pid_75167819/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1991287",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-12-21",
 "broker_original_price": 99900.0,
 "broker_price_cuts": 0,
@@ -485,6 +485,9 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "2856 N Holton STREET",
 "market": "milwaukee",
 "list_price": 99900,
@@ -8761,7 +8764,7 @@
 "price": 72000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4200 W Bonny PLACE",
 "city": "Milwaukee",
 "zip": "53216",
@@ -8777,9 +8780,9 @@
 "last_seen": "2026-12-28",
 "parid": "2870135000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4200-w-bonny-pl/pid_68566971/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1943672",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2025-11-21",
 "broker_original_price": 90000.0,
 "broker_price_cuts": 1,
@@ -8945,6 +8948,9 @@
 "Owner bought it in 2020 for $23,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "4200 W Bonny PLACE",
 "market": "milwaukee",
 "list_price": 72000,
@@ -17753,7 +17759,6 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Attention Investors and Savvy Homebuyers! Opportunity knocks with this fantastic value duplex. Each unit offers a generous 1020 sq ft of potential, featuring 2 bedrooms and 1 bath. While both units are in need of your TLC and vision, this property is priced to reflect its as-is condition, presenting a massive opportunity to build sweat equity. A huge plus is the massive concrete slab parking pad, easily accommodating at least 4 vehicles. Transform this diamond in the rough into a cash-flowing investment or a charming owner-occupied residence with rental income! Bring your ideas and contractor! Contact us today!",
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
 "ideal_box": false,
@@ -25708,7 +25713,7 @@
 "price": 133990
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4888 N 22nd STREET",
 "city": "Milwaukee",
 "zip": "53209",
@@ -25724,9 +25729,9 @@
 "last_seen": "2026-12-28",
 "parid": "2069954000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4888-n-22nd-st/pid_73302421/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1978127",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-08-27",
 "broker_original_price": 133990.0,
 "broker_price_cuts": 0,
@@ -25958,10 +25963,14 @@
 "motivation_reasons": [
 "126 days on the market"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "4888 N 22nd STREET",
 "market": "milwaukee",
 "list_price": 133990,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40408030",
@@ -37564,7 +37573,7 @@
 "price": 199900
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "329 S 63rd STREET",
 "city": "Milwaukee",
 "zip": "53214",
@@ -37580,9 +37589,9 @@
 "last_seen": "2026-12-28",
 "parid": "4200737000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/329-s-63rd-st/pid_75044953/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1990390",
-"broker_status": "Active",
+"broker_status": "Contingent",
 "broker_list_date": "2026-12-09",
 "broker_original_price": 199900.0,
 "broker_price_cuts": 0,
@@ -37751,6 +37760,9 @@
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "329 S 63rd STREET",
 "market": "milwaukee",
 "list_price": 199900,
@@ -41987,7 +41999,7 @@
 "price": 199000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "8805 W Bender AVENUE",
 "city": "Milwaukee",
 "zip": "53225",
@@ -42003,9 +42015,9 @@
 "last_seen": "2026-12-28",
 "parid": "1520171000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/8805-w-bender-ave/pid_74208990/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1984349",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-10",
 "broker_original_price": 204900.0,
 "broker_price_cuts": 1,
@@ -42195,10 +42207,14 @@
 "1 cut in the last 45 days (latest 31 days ago)",
 "82 days on the market"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "8805 W Bender AVENUE",
 "market": "milwaukee",
 "list_price": 199000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40469410",
@@ -43014,7 +43030,7 @@
 "price": 195000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "4935 N 88th STREET",
 "city": "Milwaukee",
 "zip": "53225",
@@ -43030,9 +43046,9 @@
 "last_seen": "2026-12-28",
 "parid": "2140176000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4935-n-88th-st/pid_74074370/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1983135",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-02",
 "broker_original_price": 160000.0,
 "broker_price_cuts": 0,
@@ -43295,10 +43311,14 @@
 "motivation_reasons": [
 "90 days on the market"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "4935 N 88th STREET",
 "market": "milwaukee",
 "list_price": 195000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "440547002",
@@ -49294,7 +49314,7 @@
 "price": 195000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "8832 W Lynx AVENUE",
 "city": "Milwaukee",
 "zip": "53225",
@@ -49313,9 +49333,9 @@
 ],
 "parid": "1520123000",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/8832-w-lynx-ave/pid_74493988/",
-"broker_checked": "2026-12-22",
+"broker_checked": "2026-12-31",
 "broker_mls": "1986488",
-"broker_status": "Active",
+"broker_status": "Removed",
 "broker_list_date": "2026-10-29",
 "broker_original_price": 195000.0,
 "broker_price_cuts": 0,
@@ -49498,10 +49518,14 @@
 "motivation_reasons": [
 "63 days on the market"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
+"sold_check": "waiting for the county sale (checked to 2026-12-31)",
 "address": "8832 W Lynx AVENUE",
 "market": "milwaukee",
 "list_price": 195000,
-"price_drop_total": 0
+"price_drop_total": 0,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40475951",
@@ -58079,7 +58103,7 @@
 "price": 110000
 }
 ],
-"status": "active",
+"status": "gone",
 "line1": "1666 S Layton BOULEVARD #1668",
 "city": "Milwaukee",
 "zip": "53215",
@@ -58093,9 +58117,9 @@
 "price": 110000,
 "last_seen": "2026-12-28",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1666-s-layton-blvd-1668/pid_74977729/",
-"broker_checked": "2026-12-26",
+"broker_checked": "2026-12-31",
 "broker_mls": "1989969",
-"broker_status": "Price Reduced",
+"broker_status": "Removed",
 "broker_list_date": "2026-12-03",
 "broker_original_price": 160000.0,
 "broker_price_cuts": 2,
@@ -58150,10 +58174,13 @@
 "2 cuts in the last 45 days (latest 8 days ago)",
 "Listing says: as-is"
 ],
+"gone_date": "2026-12-31",
+"gone_reason": "left the market (pending, sold or withdrawn)",
 "address": "1666 S Layton BOULEVARD #1668",
 "market": "milwaukee",
 "list_price": 110000,
-"price_drop_total": 40000
+"price_drop_total": 40000,
+"broker_note": "the broker page is gone (listing removed)"
 },
 {
 "zpid": "40449709",
@@ -76432,7 +76459,7 @@
 },
 "motivation_reasons": [
 "152 days on the market",
-"Listing says: as-is, bring all offers, tlc"
+"Listing says: bring all offers, as-is, tlc"
 ],
 "address": "5286 N 28th STREET #5288",
 "market": "milwaukee",
@@ -77227,7 +77254,7 @@
 "home_type": "singleFamily",
 "url": "https://www.zillow.com/homedetails/6312-W-Leon-Ter-Milwaukee-WI-53218/40415380_zpid",
 "price": 155000,
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/6312-w-leon-terrace/pid_74311234/",
 "broker_checked": "2026-12-22",
 "broker_mls": "1985172",
@@ -83960,7 +83987,7 @@
 "home_type": "multiFamily",
 "url": "https://www.zillow.com/homedetails/428-W-Auer-Ave-430-Milwaukee-WI-53212/466591017_zpid",
 "price": 189000,
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "dom_floor": 30,
 "dom_floor_date": "2026-12-22",
 "parid": "2821628000",
@@ -86327,21 +86354,6 @@
 "last_seen": "2026-12-31",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-31",
-"ideal_box": true,
-"sqft_used": 898,
-"hud_rent": 1490,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53216, 3BR $1,490. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1490,
-"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
-"needs_arv": true,
-"motivation_score": 0,
-"motivation_points": {},
-"motivation_reasons": [],
-"address": "4083 N 51st BOULEVARD",
-"market": "milwaukee",
-"list_price": 169900,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4083-n-51st-blvd/pid_75224538/",
 "broker_checked": "2026-12-31",
 "broker_mls": "1991632",
@@ -86376,7 +86388,22 @@
 ],
 "broker_remarks": "Beautifully renovated Milwaukee home featuring a fully updated interior and move-in-ready appeal. Thoughtfully refreshed throughout, this property offers modern finishes, inviting living spaces, and a fresh, updated feel. An excellent opportunity for buyers looking for an affordable, newly rehabbed home to make their own. Schedule your showing today! Seller requires the property to be sold to an owner-occupant.",
 "broker_last_sale_date": "2026-08-11",
-"broker_last_sale_price": 90000.0
+"broker_last_sale_price": 90000.0,
+"ideal_box": true,
+"sqft_used": 898,
+"hud_rent": 1490,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53216, 3BR $1,490. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 1490,
+"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
+"needs_arv": true,
+"motivation_score": 0,
+"motivation_points": {},
+"motivation_reasons": [],
+"address": "4083 N 51st BOULEVARD",
+"market": "milwaukee",
+"list_price": 169900,
+"price_drop_total": 0
 },
 {
 "zpid": "40449551",
@@ -86404,39 +86431,6 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-31",
 "parid": "3102226000",
-"ideal_box": false,
-"municipality": "Amani",
-"neighborhood": "Amani",
-"units": 2,
-"year_built": 1910.0,
-"county_sqft": 1544.0,
-"county_beds": 4.0,
-"condition": "",
-"last_sale_date": "2026-01-13",
-"homestead": false,
-"area_name": "Amani",
-"sqft_used": 1544,
-"hud_rent": 2420,
-"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53206, 2BR $1,210 x 2 units (4 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 2420,
-"county_arv_note": "county record has no living area or assessment",
-"danger_points": 0,
-"danger_reasons": [],
-"area_flip_rate": 0.0265,
-"flips_nearby": [],
-"flips_nearby_count": 0,
-"flips_work": false,
-"score_notes": "No county ARV (county record has no living area or assessment): needs your ARV.",
-"needs_arv": true,
-"property_tax_note": "no city assessment",
-"motivation_score": 0,
-"motivation_points": {},
-"motivation_reasons": [],
-"address": "3019 N 25th STREET",
-"market": "milwaukee",
-"list_price": 185000,
-"price_drop_total": 0,
 "broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3019-n-25th-st/pid_75226209/",
 "broker_checked": "2026-12-31",
 "broker_mls": "1991686",
@@ -86475,7 +86469,40 @@
 "source": "MLS"
 }
 ],
-"broker_remarks": "Beautifully restored Colonial home now available in Milwaukee! Relax in the large living room flooded with natural light, enjoy cooking dinners in the updated kitchen with tons of storage and stainless range hood, and the spacious open-concept plan is perfect for entertaining. The second floor features four generously-sized bedrooms and completely updated bathroom! Brand new roof, furnace, siding, windows, electrical, plumbing, insulation... No detail was overlooked restoring this lovely home!"
+"broker_remarks": "Beautifully restored Colonial home now available in Milwaukee! Relax in the large living room flooded with natural light, enjoy cooking dinners in the updated kitchen with tons of storage and stainless range hood, and the spacious open-concept plan is perfect for entertaining. The second floor features four generously-sized bedrooms and completely updated bathroom! Brand new roof, furnace, siding, windows, electrical, plumbing, insulation... No detail was overlooked restoring this lovely home!",
+"ideal_box": false,
+"municipality": "Amani",
+"neighborhood": "Amani",
+"units": 2,
+"year_built": 1910.0,
+"county_sqft": 1544.0,
+"county_beds": 4.0,
+"condition": "",
+"last_sale_date": "2026-01-13",
+"homestead": false,
+"area_name": "Amani",
+"sqft_used": 1544,
+"hud_rent": 2420,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 53206, 2BR $1,210 x 2 units (4 beds total). Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 2420,
+"county_arv_note": "county record has no living area or assessment",
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.0265,
+"flips_nearby": [],
+"flips_nearby_count": 0,
+"flips_work": false,
+"score_notes": "No county ARV (county record has no living area or assessment): needs your ARV.",
+"needs_arv": true,
+"property_tax_note": "no city assessment",
+"motivation_score": 0,
+"motivation_points": {},
+"motivation_reasons": [],
+"address": "3019 N 25th STREET",
+"market": "milwaukee",
+"list_price": 185000,
+"price_drop_total": 0
 },
 {
 "zpid": "40429616",
@@ -86503,6 +86530,37 @@
 "dom_floor": 0,
 "dom_floor_date": "2026-12-31",
 "parid": "2680415000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3769-n-37th-st/pid_75224841/",
+"broker_checked": "2026-12-31",
+"broker_mls": "1991640",
+"broker_status": "Active",
+"broker_list_date": "2026-12-30",
+"broker_original_price": 199000.0,
+"broker_price_cuts": 0,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 8,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1991640/30564A727229442/full.webp",
+"https://m1.cbhomes.com/p/66/1991640/3A0A0F49e94B439/full.webp",
+"https://m.cbhomes.com/p/66/1991640/aDBFe17237184B4/full.webp",
+"https://m1.cbhomes.com/p/66/1991640/3150622E59a84E8/full.webp",
+"https://m.cbhomes.com/p/66/1991640/Cd88A1ADC35e48a/full.webp",
+"https://m1.cbhomes.com/p/66/1991640/Af159f5EaEA44eC/full.webp",
+"https://m.cbhomes.com/p/66/1991640/bF82282d69E5464/full.webp",
+"https://m1.cbhomes.com/p/66/1991640/3A48CBc77Aef491/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-12-30",
+"event": "Listed",
+"price": 199000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Three-bedroom cape cod is renovated and ready for it's next owner. Convenient layout with bedrooms on both levels and additional space in full basement. Nice setting with fenced yard and garage. Ready for occupancy, call today! Some photos virtually staged.",
+"broker_last_sale_date": "2026-07-10",
+"broker_last_sale_price": 90000.0,
 "ideal_box": false,
 "municipality": "Roosevelt Grove",
 "neighborhood": "Roosevelt Grove",
@@ -86674,38 +86732,7 @@
 "address": "3769 N 37th STREET",
 "market": "milwaukee",
 "list_price": 199000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/3769-n-37th-st/pid_75224841/",
-"broker_checked": "2026-12-31",
-"broker_mls": "1991640",
-"broker_status": "Active",
-"broker_list_date": "2026-12-30",
-"broker_original_price": 199000.0,
-"broker_price_cuts": 0,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 8,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1991640/30564A727229442/full.webp",
-"https://m1.cbhomes.com/p/66/1991640/3A0A0F49e94B439/full.webp",
-"https://m.cbhomes.com/p/66/1991640/aDBFe17237184B4/full.webp",
-"https://m1.cbhomes.com/p/66/1991640/3150622E59a84E8/full.webp",
-"https://m.cbhomes.com/p/66/1991640/Cd88A1ADC35e48a/full.webp",
-"https://m1.cbhomes.com/p/66/1991640/Af159f5EaEA44eC/full.webp",
-"https://m.cbhomes.com/p/66/1991640/bF82282d69E5464/full.webp",
-"https://m1.cbhomes.com/p/66/1991640/3A48CBc77Aef491/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-12-30",
-"event": "Listed",
-"price": 199000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Three-bedroom cape cod is renovated and ready for it's next owner. Convenient layout with bedrooms on both levels and additional space in full basement. Nice setting with fenced yard and garage. Ready for occupancy, call today! Some photos virtually staged.",
-"broker_last_sale_date": "2026-07-10",
-"broker_last_sale_price": 90000.0
+"price_drop_total": 0
 },
 {
 "zpid": "40404171",
@@ -86733,6 +86760,66 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-31",
 "parid": "1890156000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5215-n-62nd-st/pid_74588897/",
+"broker_checked": "2026-12-31",
+"broker_mls": "1987132",
+"broker_status": "Active",
+"broker_list_date": "2026-11-03",
+"broker_original_price": 119900.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 31,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1987132/28b110AA472B401/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/7935B9cd005c41C/full.webp",
+"https://m.cbhomes.com/p/66/1987132/E7ceb8e692074aC/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/993436A9563644f/full.webp",
+"https://m.cbhomes.com/p/66/1987132/cf6d1d5C583A450/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/392C76Cde15f41c/full.webp",
+"https://m.cbhomes.com/p/66/1987132/05F643433379425/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/E31bf32325C04e5/full.webp",
+"https://m.cbhomes.com/p/66/1987132/4aac608163a9460/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/32e50016e356453/full.webp",
+"https://m.cbhomes.com/p/66/1987132/509D76ADd00a419/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/BDe60F05e4624ab/full.webp",
+"https://m.cbhomes.com/p/66/1987132/62cD6bcE710140C/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/2FBaed9A589E440/full.webp",
+"https://m.cbhomes.com/p/66/1987132/91d1837150d74e2/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/3678dc53b945480/full.webp",
+"https://m.cbhomes.com/p/66/1987132/5D442a7bC0F64eb/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/8B32A89Cf47E4A0/full.webp",
+"https://m.cbhomes.com/p/66/1987132/1B46288EE56248a/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/01BF15312017429/full.webp",
+"https://m.cbhomes.com/p/66/1987132/D65938E58aDa4E9/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/cF97d28cb2424E6/full.webp",
+"https://m.cbhomes.com/p/66/1987132/fAb4E42c0645464/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/8d5bBF8D221a432/full.webp",
+"https://m.cbhomes.com/p/66/1987132/993352eC53514EA/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/51D8CbE818e1451/full.webp",
+"https://m.cbhomes.com/p/66/1987132/Bf1B9f07C4E4429/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/41244B2077944AC/full.webp",
+"https://m.cbhomes.com/p/66/1987132/7c866aC3520B49C/full.webp",
+"https://m1.cbhomes.com/p/66/1987132/3734b0bC988040B/full.webp",
+"https://m.cbhomes.com/p/66/1987132/Eb50d34894B7434/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-03",
+"event": "Listed",
+"price": 119900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-01",
+"event": "Price Reduced",
+"price": 114900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Freshly updated 2 bedroom ranch with a 2-car detached garage! Fresh interior paint throughout, brand-new LVP flooring in the kitchen, new side entry door, and new window blinds. Kitchen features modern cabinetry, tile backsplash, and stainless steel appliances; stove and refrigerator are included. Updated bathroom with tiled tub/shower surround. Convenient first-floor laundry. Full basement with exterior access. Exterior cleaned up, including removal of a large backyard tree. Paved driveway, sidewalks, and close to public transit. Vacant and easy to show.",
+"broker_last_sale_date": "2020-12-22",
+"broker_last_sale_price": 85000.0,
 "ideal_box": true,
 "municipality": "Silver Spring",
 "neighborhood": "Silver Spring",
@@ -86873,67 +86960,7 @@
 "address": "5215 N 62nd STREET",
 "market": "milwaukee",
 "list_price": 114900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5215-n-62nd-st/pid_74588897/",
-"broker_checked": "2026-12-31",
-"broker_mls": "1987132",
-"broker_status": "Active",
-"broker_list_date": "2026-11-03",
-"broker_original_price": 119900.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 31,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1987132/28b110AA472B401/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/7935B9cd005c41C/full.webp",
-"https://m.cbhomes.com/p/66/1987132/E7ceb8e692074aC/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/993436A9563644f/full.webp",
-"https://m.cbhomes.com/p/66/1987132/cf6d1d5C583A450/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/392C76Cde15f41c/full.webp",
-"https://m.cbhomes.com/p/66/1987132/05F643433379425/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/E31bf32325C04e5/full.webp",
-"https://m.cbhomes.com/p/66/1987132/4aac608163a9460/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/32e50016e356453/full.webp",
-"https://m.cbhomes.com/p/66/1987132/509D76ADd00a419/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/BDe60F05e4624ab/full.webp",
-"https://m.cbhomes.com/p/66/1987132/62cD6bcE710140C/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/2FBaed9A589E440/full.webp",
-"https://m.cbhomes.com/p/66/1987132/91d1837150d74e2/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/3678dc53b945480/full.webp",
-"https://m.cbhomes.com/p/66/1987132/5D442a7bC0F64eb/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/8B32A89Cf47E4A0/full.webp",
-"https://m.cbhomes.com/p/66/1987132/1B46288EE56248a/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/01BF15312017429/full.webp",
-"https://m.cbhomes.com/p/66/1987132/D65938E58aDa4E9/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/cF97d28cb2424E6/full.webp",
-"https://m.cbhomes.com/p/66/1987132/fAb4E42c0645464/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/8d5bBF8D221a432/full.webp",
-"https://m.cbhomes.com/p/66/1987132/993352eC53514EA/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/51D8CbE818e1451/full.webp",
-"https://m.cbhomes.com/p/66/1987132/Bf1B9f07C4E4429/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/41244B2077944AC/full.webp",
-"https://m.cbhomes.com/p/66/1987132/7c866aC3520B49C/full.webp",
-"https://m1.cbhomes.com/p/66/1987132/3734b0bC988040B/full.webp",
-"https://m.cbhomes.com/p/66/1987132/Eb50d34894B7434/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-03",
-"event": "Listed",
-"price": 119900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-01",
-"event": "Price Reduced",
-"price": 114900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Freshly updated 2 bedroom ranch with a 2-car detached garage! Fresh interior paint throughout, brand-new LVP flooring in the kitchen, new side entry door, and new window blinds. Kitchen features modern cabinetry, tile backsplash, and stainless steel appliances; stove and refrigerator are included. Updated bathroom with tiled tub/shower surround. Convenient first-floor laundry. Full basement with exterior access. Exterior cleaned up, including removal of a large backyard tree. Paved driveway, sidewalks, and close to public transit. Vacant and easy to show.",
-"broker_last_sale_date": "2020-12-22",
-"broker_last_sale_price": 85000.0
+"price_drop_total": 0
 },
 {
 "zpid": "40404919",
@@ -86961,6 +86988,56 @@
 "dom_floor": 30,
 "dom_floor_date": "2026-12-31",
 "parid": "1909861000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5256-n-55th-st/pid_74872287/",
+"broker_checked": "2026-12-31",
+"broker_mls": "1989209",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-11-23",
+"broker_original_price": 179900.0,
+"broker_price_cuts": 1,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 23,
+"broker_photo_urls": [
+"https://m1.cbhomes.com/p/66/1989209/47cFC56B600A4A5/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/cBF4Eb4656834C5/full.webp",
+"https://m.cbhomes.com/p/66/1989209/35264f530E954CE/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/E50Cb9bf411d4ce/full.webp",
+"https://m.cbhomes.com/p/66/1989209/7641286347E0462/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/98a758D5D8224B9/full.webp",
+"https://m.cbhomes.com/p/66/1989209/A29a7A37F90B492/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/6A27c869F3E1438/full.webp",
+"https://m.cbhomes.com/p/66/1989209/1B2226CDf1964F0/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/844Dd055cA3847F/full.webp",
+"https://m.cbhomes.com/p/66/1989209/76d0De19F10C444/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/793376021bCd431/full.webp",
+"https://m.cbhomes.com/p/66/1989209/eCfEBbEe632541D/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/9Bd59a534422481/full.webp",
+"https://m.cbhomes.com/p/66/1989209/25903E72C6b540E/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/3698F54573b242C/full.webp",
+"https://m.cbhomes.com/p/66/1989209/88aa9352E1994B0/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/95E4390987074Aa/full.webp",
+"https://m.cbhomes.com/p/66/1989209/3a921e3E43934C1/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/D9c38b833D174cf/full.webp",
+"https://m.cbhomes.com/p/66/1989209/1B000a5B349847c/full.webp",
+"https://m1.cbhomes.com/p/66/1989209/C69f64b47b8B4Fc/full.webp",
+"https://m.cbhomes.com/p/66/1989209/91719795356E479/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-11-23",
+"event": "Listed",
+"price": 179900.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-30",
+"event": "Price Reduced",
+"price": 159900.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "Great possibilities for this 3 bedroom Milwaukee cape cod featuring a roomy living room, let the sunshine in grand eat-in kitchen with appliances.  Two of the three bedrooms are on the main floor.  The primary bedroom is ample in space and the third bedroom is upstairs with storage opportunities.  The lower level offers a bar, shower full bath, utilitity / laundry area and more storage.  Driveway entrance to a massive garage you will fall in love with and a nice yard.  Start 2027 with smart decisions.",
 "ideal_box": false,
 "municipality": "Mc Govern Park",
 "neighborhood": "Mc Govern Park",
@@ -87132,57 +87209,7 @@
 "address": "5256 N 55th STREET",
 "market": "milwaukee",
 "list_price": 159900,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/5256-n-55th-st/pid_74872287/",
-"broker_checked": "2026-12-31",
-"broker_mls": "1989209",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-11-23",
-"broker_original_price": 179900.0,
-"broker_price_cuts": 1,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 23,
-"broker_photo_urls": [
-"https://m1.cbhomes.com/p/66/1989209/47cFC56B600A4A5/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/cBF4Eb4656834C5/full.webp",
-"https://m.cbhomes.com/p/66/1989209/35264f530E954CE/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/E50Cb9bf411d4ce/full.webp",
-"https://m.cbhomes.com/p/66/1989209/7641286347E0462/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/98a758D5D8224B9/full.webp",
-"https://m.cbhomes.com/p/66/1989209/A29a7A37F90B492/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/6A27c869F3E1438/full.webp",
-"https://m.cbhomes.com/p/66/1989209/1B2226CDf1964F0/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/844Dd055cA3847F/full.webp",
-"https://m.cbhomes.com/p/66/1989209/76d0De19F10C444/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/793376021bCd431/full.webp",
-"https://m.cbhomes.com/p/66/1989209/eCfEBbEe632541D/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/9Bd59a534422481/full.webp",
-"https://m.cbhomes.com/p/66/1989209/25903E72C6b540E/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/3698F54573b242C/full.webp",
-"https://m.cbhomes.com/p/66/1989209/88aa9352E1994B0/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/95E4390987074Aa/full.webp",
-"https://m.cbhomes.com/p/66/1989209/3a921e3E43934C1/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/D9c38b833D174cf/full.webp",
-"https://m.cbhomes.com/p/66/1989209/1B000a5B349847c/full.webp",
-"https://m1.cbhomes.com/p/66/1989209/C69f64b47b8B4Fc/full.webp",
-"https://m.cbhomes.com/p/66/1989209/91719795356E479/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-11-23",
-"event": "Listed",
-"price": 179900.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-30",
-"event": "Price Reduced",
-"price": 159900.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "Great possibilities for this 3 bedroom Milwaukee cape cod featuring a roomy living room, let the sunshine in grand eat-in kitchen with appliances.  Two of the three bedrooms are on the main floor.  The primary bedroom is ample in space and the third bedroom is upstairs with storage opportunities.  The lower level offers a bar, shower full bath, utilitity / laundry area and more storage.  Driveway entrance to a massive garage you will fall in love with and a nice yard.  Start 2027 with smart decisions."
+"price_drop_total": 0
 },
 {
 "zpid": "2125180739",
@@ -87209,6 +87236,71 @@
 "dom_floor": 180,
 "dom_floor_date": "2026-12-31",
 "parid": "3122437000",
+"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2821-n-10th-st-2823/pid_72093672/",
+"broker_checked": "2026-12-31",
+"broker_mls": "1968338",
+"broker_status": "Price Reduced",
+"broker_list_date": "2026-06-20",
+"broker_original_price": 299000.0,
+"broker_price_cuts": 6,
+"broker_prior_listings": 0,
+"broker_went_pending": false,
+"broker_photos": 6,
+"broker_photo_urls": [
+"https://m.cbhomes.com/p/66/1968338/f6f0E1c0D7294fc/full.webp",
+"https://m1.cbhomes.com/p/66/1968338/F241d22CbA2643f/full.webp",
+"https://m.cbhomes.com/p/66/1968338/8B4d060cC3b347a/full.webp",
+"https://m1.cbhomes.com/p/66/1968338/EE30625C3eC94b1/full.webp",
+"https://m.cbhomes.com/p/66/1968338/6E1Bc8f4bC6447C/full.webp",
+"https://m1.cbhomes.com/p/66/1968338/9DD9C8045861444/full.webp"
+],
+"broker_history": [
+{
+"date": "2026-06-20",
+"event": "Listed",
+"price": 299000.0,
+"source": "MLS"
+},
+{
+"date": "2026-09-17",
+"event": "Price Reduced",
+"price": 289000.0,
+"source": "MLS"
+},
+{
+"date": "2026-10-28",
+"event": "Price Reduced",
+"price": 279000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-04",
+"event": "Price Reduced",
+"price": 259000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-08",
+"event": "Price Reduced",
+"price": 250000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-28",
+"event": "Price Reduced",
+"price": 240000.0,
+"source": "MLS"
+},
+{
+"date": "2026-12-30",
+"event": "Price Reduced",
+"price": 200000.0,
+"source": "MLS"
+}
+],
+"broker_remarks": "INVESTOR ALERT - INDIVIDUAL & PACKAGE DEAL OPTIONS AVAILABLE! Great opportunity to expand your real estate portfolio! This property is part of a Milwaukee investment portfolio featuring 14 properties and 18 residential units. Seller is open to individual sales, select package combinations, or a full portfolio purchase! Whether you're seeking one investment property or multiple income-producing assets, this opportunity offers flexibility and potential. See MLS Documents for the complete portfolio brochure, property details, and available package options. Contact the listing agent for pricing and additional information.",
+"broker_last_sale_date": "2018-04-23",
+"broker_last_sale_price": 1000.0,
 "ideal_box": false,
 "municipality": "North Division",
 "neighborhood": "North Division",
@@ -87336,72 +87428,7 @@
 "address": "2821 N 10th STREET #2823",
 "market": "milwaukee",
 "list_price": 200000,
-"price_drop_total": 0,
-"broker_url": "https://www.coldwellbankerhomes.com/wi/milwaukee/2821-n-10th-st-2823/pid_72093672/",
-"broker_checked": "2026-12-31",
-"broker_mls": "1968338",
-"broker_status": "Price Reduced",
-"broker_list_date": "2026-06-20",
-"broker_original_price": 299000.0,
-"broker_price_cuts": 6,
-"broker_prior_listings": 0,
-"broker_went_pending": false,
-"broker_photos": 6,
-"broker_photo_urls": [
-"https://m.cbhomes.com/p/66/1968338/f6f0E1c0D7294fc/full.webp",
-"https://m1.cbhomes.com/p/66/1968338/F241d22CbA2643f/full.webp",
-"https://m.cbhomes.com/p/66/1968338/8B4d060cC3b347a/full.webp",
-"https://m1.cbhomes.com/p/66/1968338/EE30625C3eC94b1/full.webp",
-"https://m.cbhomes.com/p/66/1968338/6E1Bc8f4bC6447C/full.webp",
-"https://m1.cbhomes.com/p/66/1968338/9DD9C8045861444/full.webp"
-],
-"broker_history": [
-{
-"date": "2026-06-20",
-"event": "Listed",
-"price": 299000.0,
-"source": "MLS"
-},
-{
-"date": "2026-09-17",
-"event": "Price Reduced",
-"price": 289000.0,
-"source": "MLS"
-},
-{
-"date": "2026-10-28",
-"event": "Price Reduced",
-"price": 279000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-04",
-"event": "Price Reduced",
-"price": 259000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-08",
-"event": "Price Reduced",
-"price": 250000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-28",
-"event": "Price Reduced",
-"price": 240000.0,
-"source": "MLS"
-},
-{
-"date": "2026-12-30",
-"event": "Price Reduced",
-"price": 200000.0,
-"source": "MLS"
-}
-],
-"broker_remarks": "INVESTOR ALERT - INDIVIDUAL & PACKAGE DEAL OPTIONS AVAILABLE! Great opportunity to expand your real estate portfolio! This property is part of a Milwaukee investment portfolio featuring 14 properties and 18 residential units. Seller is open to individual sales, select package combinations, or a full portfolio purchase! Whether you're seeking one investment property or multiple income-producing assets, this opportunity offers flexibility and potential. See MLS Documents for the complete portfolio brochure, property details, and available package options. Contact the listing agent for pricing and additional information.",
-"broker_last_sale_date": "2018-04-23",
-"broker_last_sale_price": 1000.0
+"price_drop_total": 0
 }
 ]
 }

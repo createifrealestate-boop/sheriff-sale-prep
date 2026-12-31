@@ -60,7 +60,8 @@
 "zillow_price": 140000
 },
 "173526138": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-21",
@@ -99,7 +100,7 @@
 "photos": 15,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -1357,7 +1358,8 @@
 "zillow_price": 99900
 },
 "2070396232": {
-"checked": "2026-12-26",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-03",
@@ -1395,10 +1397,10 @@
 "photos": 2,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/1666-s-layton-blvd-1668/pid_74977729/",
 "zillow_price": 110000
 },
@@ -3433,7 +3435,8 @@
 "zillow_price": 200000
 },
 "40397519": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-29",
@@ -3463,10 +3466,10 @@
 "photos": 6,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/8832-w-lynx-ave/pid_74493988/",
 "zillow_price": 195000
 },
@@ -3515,7 +3518,8 @@
 "zillow_price": 105000
 },
 "40397566": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-10",
@@ -3566,10 +3570,10 @@
 "photos": 21,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/8805-w-bender-ave/pid_74208990/",
 "zillow_price": 199000
 },
@@ -6435,7 +6439,8 @@
 "zillow_price": 177000
 },
 "40407811": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-27",
@@ -6478,10 +6483,10 @@
 "photos": 13,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4888-n-22nd-st/pid_73302421/",
 "zillow_price": 133990
 },
@@ -7713,7 +7718,8 @@
 "zillow_price": 199900
 },
 "40411842": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-02",
@@ -7768,10 +7774,10 @@
 "photos": 19,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Removed",
 "went_pending": false
 },
-"note": null,
+"note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/wi/milwaukee/4935-n-88th-st/pid_74074370/",
 "zillow_price": 195000
 },
@@ -14957,7 +14963,8 @@
 "zillow_price": 125000
 },
 "40438699": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2025-11-21",
@@ -15005,7 +15012,7 @@
 "photos": 12,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
@@ -20750,7 +20757,8 @@
 "zillow_price": 174700
 },
 "40474620": {
-"checked": "2026-12-22",
+"checked": "2026-12-31",
+"checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-09",
@@ -20781,7 +20789,7 @@
 "photos": 1,
 "price_cuts": 0,
 "prior_listings": 0,
-"status": "Active",
+"status": "Contingent",
 "went_pending": false
 },
 "note": null,
