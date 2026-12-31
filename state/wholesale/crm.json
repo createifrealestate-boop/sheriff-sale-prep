@@ -729,48 +729,48 @@
 "arv": 139800.0,
 "arv_source": "county sales x 92% (medium confidence)",
 "needs_arv": true,
-"rehab_level": "Heavy",
+"rehab_level": "Cosmetic",
 "rehab_level_why": [
 "county condition average",
-"listed at 39% of the ARV"
+"listing says \"fully remodeled\""
 ],
-"rehab_est": 83100.0,
-"rehab_rate": 65,
+"rehab_est": 32000.0,
+"rehab_rate": 25,
 "contingency": 10000,
 "transfer_rate": 0.05,
 "transfer_tax": 1500,
-"flip_profit": -45248,
-"flip_score": 0,
+"flip_profit": 9940,
+"flip_score": 20,
 "buy_closing": 2500,
-"mao_flip_30k": -8594,
-"mao_flip_45k": -22268,
-"mao_flip_60k": -35942,
+"mao_flip_30k": 41714,
+"mao_flip_45k": 28040,
+"mao_flip_60k": 14366,
 "property_tax": 1122,
 "property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $41,100 assessed",
-"brrrr_cash_left": 73109,
-"brrrr_score": 3,
+"brrrr_cash_left": 17921,
+"brrrr_score": 76,
 "refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
 "refi_cash_flow": 213,
 "refi_dscr": 1.81,
 "refi_ok": true,
-"mao_brrrr_0k": -6644,
-"mao_brrrr_15k": 7029,
-"mao_brrrr_30k": 20703,
+"mao_brrrr_0k": 43664,
+"mao_brrrr_15k": 57337,
+"mao_brrrr_30k": 71011,
 "offer_price": 60000.0,
-"priority_score": 1,
+"priority_score": 41,
 "dom_bonus": 0,
 "flip_area_bonus": 0,
 "score_points": {
-"brrrr": 1.4,
-"flip": 0.0,
+"brrrr": 34.2,
+"flip": 7.0,
 "confidence": 10,
 "flips_work": 0,
 "days_on_market": 0,
 "danger": -10
 },
-"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,205 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $83,100 (Heavy, $65/sqft: county condition average; listed at 39% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $-45,248 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $213/mo, $73,109 left (BRRRR score 3). MAO flip $-8,594 / $-22,268 / $-35,942; MAO BRRRR $-6,644 / $7,029 / $20,703. Points: BRRRR 1/45, flip 0/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
-"ws_max_offer": -6644,
-"ws_max_offer_pct": -0.111,
+"score_notes": "ARV $139,800 (county sales x 92% (medium confidence); $180,205 by size-adjusted price, $123,746 by price/assessed (4 flip resales within 1 mi, 18 months, median 0.5 mi away); medium confidence: the two methods differ by 37%; CHECK: ARV is 2.5x the list price). Offer $60,000 (100% of $60,000 asking); rehab $32,000 (Cosmetic, $25/sqft: county condition average; listing says \"fully remodeled\") + $10,000 contingency; closing $2,500 + transfer tax $1,500 (buyer's half of 5.0%). At the offer: flip profit $9,940 (flip score 20); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $213/mo, $17,921 left (BRRRR score 76). MAO flip $41,714 / $28,040 / $14,366; MAO BRRRR $43,664 / $57,337 / $71,011. Points: BRRRR 34/45, flip 7/35, confidence 10/20, danger -10: similar buys here rarely got flipped (0 of 65) (-10). Rent used $1,430/mo: HUD Small Area FMR (no Zillow rent).",
+"ws_max_offer": 43664,
+"ws_max_offer_pct": 0.728,
 "ws_strong": false
 },
 {
@@ -1155,7 +1155,7 @@
 "InvestorLift"
 ],
 "ws_deal_name": "Spacious Home with Walkout Basement - Yukon (9132662)",
-"ws_price_type": "starting",
+"ws_price_type": "asking",
 "ws_arv": 150000.0,
 "ws_deadline": "2027-01-08",
 "ws_occupancy": "occupied",
@@ -1176,6 +1176,16 @@
 "arv": 150000.0,
 "subject": "New Off Market - Spacious Home with Walkout Basement - Yukon, PA (9132662)",
 "deal_url": null
+},
+{
+"wholesaler": "InvestorLift",
+"date": "2026-12-04",
+"status": "available",
+"price": 60000.0,
+"price_type": "asking",
+"arv": 150000.0,
+"subject": "Investorlift DAILY Deals Digest",
+"deal_url": null
 }
 ],
 "ws_condition_words": [
@@ -1192,7 +1202,9 @@
 {
 "zpid": "ws:investorlift:15698:3:x",
 "source": "wholesale",
-"status": "active",
+"status": "gone",
+"gone_reason": "same deal as Spacious Home with Walkout Basement - Yukon (9132662)",
+"gone_date": "2026-12-04",
 "address": "Yukon 3 bed",
 "city": "Yukon",
 "zip": "15698",
@@ -1235,7 +1247,8 @@
 "broker_photo_urls": [],
 "broker_remarks": "Daily digest entry: $60,000 (ARV $150,000), Westmoreland County, Yukon, 3 beds, 2 baths, 1,536 sqft.",
 "needs_arv": true,
-"score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
+"score_notes": "Not scored: the same deal has its own row.",
+"ws_strong": false
 },
 {
 "zpid": "ws:buybox-hq:15001:2:1932",
@@ -1323,7 +1336,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-09",
 "ws_sources": [
 {
@@ -1677,7 +1690,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": true,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-09",
 "ws_county": "Westmoreland",
 "ws_sources": [
@@ -1731,7 +1744,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": true,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-09",
 "ws_county": "Westmoreland",
 "ws_sources": [
@@ -2531,7 +2544,9 @@
 {
 "zpid": "ws:new-western:beaver:4:x",
 "source": "wholesale",
-"status": "active",
+"status": "gone",
+"gone_reason": "same deal as Beaver Flip",
+"gone_date": "2026-12-18",
 "address": "Beaver Flip",
 "city": "Beaver",
 "zip": "",
@@ -2576,7 +2591,8 @@
 "broker_photo_urls": [],
 "broker_remarks": "Pre-release notice of a first-come, first-served deal in Beaver: 4 bed/2 bath, 1700+ sqft, off-street parking, cosmetic rehab + roof, $195,000.",
 "needs_arv": true,
-"score_notes": "Not scored: an outside-county deal: our county ARV only covers Allegheny County."
+"score_notes": "Not scored: the same deal has its own row.",
+"ws_strong": false
 },
 {
 "zpid": "ws:new-western:15009:4:1916",
@@ -2587,13 +2603,14 @@
 "zip": "15009",
 "beds": 4.0,
 "baths": 1.5,
+"sqft": 1700.0,
 "year_built": 1916.0,
 "units": 1.0,
 "list_price": 195000.0,
-"first_seen": "2026-12-15",
+"first_seen": "2026-12-14",
 "last_seen": "2026-12-18",
 "dom_floor": 0,
-"dom_floor_date": "2026-12-15",
+"dom_floor_date": "2026-12-14",
 "ws_wholesaler": "New Western",
 "ws_wholesalers": [
 "New Western"
@@ -2609,6 +2626,16 @@
 "ws_last_news": "2026-12-18",
 "ws_county": "Beaver",
 "ws_sources": [
+{
+"wholesaler": "New Western",
+"date": "2026-12-14",
+"status": "coming_soon",
+"price": 195000.0,
+"price_type": "asking",
+"arv": null,
+"subject": "Coming Tomorrow: Beaver Flip",
+"deal_url": null
+},
 {
 "wholesaler": "New Western",
 "date": "2026-12-15",
@@ -2650,7 +2677,9 @@
 "deal_url": "http://url3715.newwestern.com/ls/click?upn=u001.MhFG69xyaqmPcRt6uauRjcSbKamlaH-2FHaARxNQT7sppyYlvqKS06F6FA2KJ3POXUFaG-2BE3R51m7KJXtyS0IfDOA-2BofXrBQcjMWYjDghzyeKQu8XxFHQMcIscXfu4Cz6CLnTP3bxdfAdtBNKB1ME6HfT2UBtrVCWbA2w4JBNNRm5J68YCsEHO7hvxjqZm9lPaDqMU2-2F6HsT7LE3F5PZRcNA-3D-3DqGmV_2D0x9TnhyAcVbawViDI8ILdqmexvE9Yv-2B8pNCMJzYUEtdO1UQ3rhhMYV0-2FMZYRGOZ4Y8ZLrA67YdsTBiv7I3JhQlilx1w-2FSXptnwCnHyFxDVqexFaHOiEiQcCCWcCpdp5A9aFWAkwoM34aSKbk-2B4sNE1eJeuWI43nI1wNWNlXU1VYMedN-2FeURX7rKb9SimdzOhUYviA0vCCGwN2bh-2BBn5DQNMS3-2FapbCERaf8t4LO-2FOrVRZ4HOh-2FuamC6RyDKZ-2BzJvY8vl-2F8CnuVVoxs3-2BB2BE6rw26DHoMYULTvPyDkPGxcKcePJtIBHvjYB4eiJHTRi5Ar-2FmikvKdu12-2Fx-2F3wala7I80am5oOFOSKews7T-2FYhACPu8DY3ZxqIwMXwHcS9bQ-2BVoGBXq0pGhSuHvVnv5s9uyxNOQw4EzmNDyPI1sQo5Jf7-2FEXQp1yH4nih6hjN2pRUrYJConedW6RIAf6S9UOIVVvPTW6Y-2BUGXTzQ-2FxsamfHiIFdrd0n-2BevKGHA6lnRLaVVMRC963HkVomwvunMKtw-3D-3D"
 }
 ],
-"ws_condition_words": [],
+"ws_condition_words": [
+"Cosmetic rehab + roof"
+],
 "ws_video_urls": [],
 "broker_photo_urls": [],
 "broker_remarks": "Big 4 bed 1.5 bath house in the heart of Beaver, very spacious with a ton of potential; walkable town, close to 376. Cash price $195,000, off-street parking.",
@@ -2775,7 +2804,7 @@
 "status": "active",
 "address": "510 Jones St",
 "city": "Verona",
-"zip": "",
+"zip": "15147",
 "year_built": 1920.0,
 "units": 1,
 "list_price": 70000.0,
@@ -2834,7 +2863,10 @@
 "homestead": false,
 "area_name": "Verona",
 "sqft_used": 1840.0,
-"hud_rent_note": "ZIP  is not in HUD's Pittsburgh-area Small Area FMR list.",
+"hud_rent": 1870,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15147, 4BR $1,870. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 1870,
 "county_arv": 227000.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 3,
@@ -2904,8 +2936,15 @@
 "mao_flip_60k": -17290,
 "property_tax": 1297,
 "property_tax_note": "Verona Borough, Riverview schools, 43.96 mills (2026) on $29,500 assessed",
+"brrrr_cash_left": 75764,
 "brrrr_score": 0,
-"refi_terms": "no rent estimate",
+"refi_terms": "75% LTV, 5yr interest-only, 3 pts @ 6.4%",
+"refi_cash_flow": 217,
+"refi_dscr": 1.71,
+"refi_ok": true,
+"mao_brrrr_0k": -22,
+"mao_brrrr_15k": 13841,
+"mao_brrrr_30k": 27704,
 "offer_price": 70000.0,
 "priority_score": 10,
 "dom_bonus": 0,
@@ -2918,7 +2957,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $208,800 (county sales x 92% (medium confidence); $361,394 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price). Offer $70,000 (100% of $70,000 asking); rehab $119,600 (Heavy, $65/sqft: county condition fair; listing says \"full rehab\"; built 1920) + $11,960 contingency; closing $2,500 + transfer tax $700 (buyer's half of 2.0%). At the offer: flip profit $-34,448 (flip score 0); BRRRR: no rent estimate (BRRRR score 0). MAO flip $10,436 / $-3,427 / $-17,290; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20.",
+"score_notes": "ARV $208,800 (county sales x 92% (medium confidence); $361,394 by size-adjusted price, $92,509 by price/assessed (3 flip resales within 1 mi, 24 months, median 0.6 mi away); medium confidence: the two methods differ by 118%; CHECK: ARV is 3.2x the list price). Offer $70,000 (100% of $70,000 asking); rehab $119,600 (Heavy, $65/sqft: county condition fair; listing says \"full rehab\"; built 1920) + $11,960 contingency; closing $2,500 + transfer tax $700 (buyer's half of 2.0%). At the offer: flip profit $-34,448 (flip score 0); BRRRR 75% LTV, 5yr interest-only, 3 pts @ 6.4%, $217/mo, $75,764 left (BRRRR score 0). MAO flip $10,436 / $-3,427 / $-17,290; MAO BRRRR $-22 / $13,841 / $27,704. Points: BRRRR 0/45, flip 0/35, confidence 10/20. Rent used $1,870/mo: HUD Small Area FMR (no Zillow rent).",
 "ws_max_offer": 10436,
 "ws_max_offer_pct": 0.149,
 "ws_strong": false
@@ -3159,9 +3198,9 @@
 "last_seen": "2026-12-21",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-21",
-"ws_wholesaler": "BuyBox",
+"ws_wholesaler": "BuyBox HQ",
 "ws_wholesalers": [
-"BuyBox"
+"BuyBox HQ"
 ],
 "ws_deal_name": "Cute Little Cape - Forest Hills",
 "ws_price_type": "starting",
@@ -3215,9 +3254,9 @@
 "last_seen": "2026-12-21",
 "dom_floor": 0,
 "dom_floor_date": "2026-12-21",
-"ws_wholesaler": "BuyBox",
+"ws_wholesaler": "BuyBox HQ",
 "ws_wholesalers": [
-"BuyBox"
+"BuyBox HQ"
 ],
 "ws_deal_name": "Stone-Front Cape Full Rehab Special - Natrona Heights",
 "ws_price_type": "starting",
@@ -3526,10 +3565,11 @@
 "status": "active",
 "address": "806 Gallion",
 "city": "Brookline",
-"zip": "",
+"zip": "15226",
 "beds": 3.0,
 "baths": 2.0,
-"units": 1.0,
+"year_built": 1925.0,
+"units": 1,
 "list_price": 170000.0,
 "first_seen": "2026-12-30",
 "last_seen": "2026-12-30",
@@ -3573,9 +3613,134 @@
 "broker_photo_urls": [],
 "broker_remarks": "Estate sale back on the market at $170,000; listing agent expects it can get done around $150,000. His $28,400 contractor rehab estimate is listed apart from $8,000 sewer repair and $1,500 water heater.",
 "ideal_box": false,
-"hud_rent_note": "ZIP  is not in HUD's Pittsburgh-area Small Area FMR list.",
-"score_notes": "No county parcel matched this address, so no county ARV: needs your ARV.",
-"needs_arv": true,
+"parid": "0062S00142000000",
+"municipality": "19th Ward - PITTSBURGH",
+"neighborhood": "11903",
+"county_sqft": 1218.0,
+"county_beds": 3.0,
+"condition": "GOOD",
+"assessed_value": 99200.0,
+"last_sale_price": 1.0,
+"homestead": true,
+"area_name": "Pittsburgh: Brookline",
+"sqft_used": 1218.0,
+"hud_rent": 2020,
+"hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15226, 3BR $2,020. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
+"rent_source": "HUD Small Area FMR (no Zillow rent)",
+"rent_est": 2020,
+"county_arv": 241500.0,
+"county_arv_conf": "high",
+"county_arv_comps": 3,
+"county_arv_flips": 3,
+"county_arv_method": "flips",
+"county_arv_radius_mi": 1.0,
+"county_arv_parts": [
+235001.40139981045,
+248000.0
+],
+"county_arv_note": "$235,001 by size-adjusted price, $248,000 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence",
+"county_arv_top": [
+{
+"addr": "2559 WENZELL AVE",
+"date": "2026-07-29",
+"price": 164900.0,
+"sqft": 1304.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.56
+},
+{
+"addr": "1213 MCNEILLY AVE",
+"date": "2026-02-10",
+"price": 237000.0,
+"sqft": 1232.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.66
+},
+{
+"addr": "1140 ARKANSAS AVE",
+"date": "2026-05-11",
+"price": 257500.0,
+"sqft": 1258.0,
+"beds": 3.0,
+"flip": true,
+"miles": 0.67
+}
+],
+"county_arv_check": false,
+"danger_points": 0,
+"danger_reasons": [],
+"area_flip_rate": 0.0541,
+"flips_nearby": [
+{
+"addr": "751 WOODBOURNE AVE",
+"buy": 160000.0,
+"buy_date": "2024-07-12",
+"sale": 330000.0,
+"sale_date": "2025-06-03",
+"days": 326,
+"beds": 3.0,
+"sqft": 1283.0
+},
+{
+"addr": "371 LAMARIDO ST",
+"buy": 105000.0,
+"buy_date": "2023-10-25",
+"sale": 235000.0,
+"sale_date": "2025-03-17",
+"days": 509,
+"beds": 3.0,
+"sqft": 1495.0
+}
+],
+"flips_nearby_count": 2,
+"flips_work": true,
+"arv": 241500.0,
+"arv_source": "county sales (high confidence)",
+"needs_arv": false,
+"rehab_level": "Medium",
+"rehab_level_why": [
+"county condition good",
+"built 1925"
+],
+"rehab_est": 54800.0,
+"rehab_rate": 45,
+"contingency": 10000,
+"transfer_rate": 0.05,
+"transfer_tax": 4250,
+"flip_profit": -43824,
+"flip_score": 0,
+"buy_closing": 2500,
+"mao_flip_30k": 102704,
+"mao_flip_45k": 89030,
+"mao_flip_60k": 75356,
+"property_tax": 2709,
+"property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $99,200 assessed",
+"brrrr_cash_left": 115787,
+"brrrr_score": 0,
+"refi_terms": "65% LTV, 5yr interest-only, 4 pts @ 6.2%",
+"refi_cash_flow": 224,
+"refi_dscr": 1.7,
+"refi_ok": true,
+"mao_brrrr_0k": 64451,
+"mao_brrrr_15k": 78125,
+"mao_brrrr_30k": 91798,
+"offer_price": 170000.0,
+"priority_score": 35,
+"dom_bonus": 0,
+"flip_area_bonus": 20,
+"score_points": {
+"brrrr": 0.0,
+"flip": 0.0,
+"confidence": 15,
+"flips_work": 20,
+"days_on_market": 0,
+"danger": 0
+},
+"score_notes": "ARV $241,500 (county sales (high confidence); $235,001 by size-adjusted price, $248,000 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.7 mi away); high confidence). Offer $170,000 (100% of $170,000 asking); rehab $54,800 (Medium, $45/sqft: county condition good; built 1925) + $10,000 contingency; closing $2,500 + transfer tax $4,250 (buyer's half of 5.0%). At the offer: flip profit $-43,824 (flip score 0); BRRRR 65% LTV, 5yr interest-only, 4 pts @ 6.2%, $224/mo, $115,787 left (BRRRR score 0). MAO flip $102,704 / $89,030 / $75,356; MAO BRRRR $64,451 / $78,125 / $91,798. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (2 similar flips nearby). Rent used $2,020/mo: HUD Small Area FMR (no Zillow rent).",
+"ws_max_offer": 102704,
+"ws_max_offer_pct": 0.604,
 "ws_strong": false
 },
 {

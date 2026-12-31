@@ -129,7 +129,7 @@
 "2026-12-30T2038.json",
 "2026-12-30T2211.json"
 ],
-"updated_at": "2026-12-30T22:12:25+00:00",
+"updated_at": "2026-12-31T09:47:24+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -1260,6 +1260,24 @@
 "assignment_fee": null,
 "deal_url": null,
 "comps_url": null
+},
+{
+"wholesaler": "InvestorLift",
+"sender": "deals@investorlift.com",
+"date": "2026-12-04",
+"subject": "Investorlift DAILY Deals Digest",
+"message_id": "1a242aa8739ba97a",
+"status": "available",
+"price": 60000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 150000.0,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": null,
+"comps_url": null
 }
 ],
 "status": "active",
@@ -1321,7 +1339,8 @@
 "package": false,
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-04"
+"last_news": "2026-12-04",
+"merged_into": "ws:investorlift:15698:3:1920"
 },
 "ws:buybox-hq:15001:2:1932": {
 "key": "ws:buybox-hq:15001:2:1932",
@@ -2420,12 +2439,31 @@
 ],
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-14"
+"last_news": "2026-12-14",
+"merged_into": "ws:new-western:15009:4:1916"
 },
 "ws:new-western:15009:4:1916": {
 "key": "ws:new-western:15009:4:1916",
-"first_seen": "2026-12-15",
+"first_seen": "2026-12-14",
 "sources": [
+{
+"wholesaler": "New Western",
+"sender": "brody.bartenstein@newwestern.com",
+"date": "2026-12-14",
+"subject": "Coming Tomorrow: Beaver Flip",
+"message_id": "1a276abf9877a751",
+"status": "coming_soon",
+"price": 195000.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": null,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": null,
+"comps_url": null
+},
 {
 "wholesaler": "New Western",
 "sender": "brody.bartenstein@newwestern.com",
@@ -2513,7 +2551,11 @@
 "package": false,
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-18"
+"last_news": "2026-12-18",
+"sqft": 1700,
+"condition_words": [
+"Cosmetic rehab + roof"
+]
 },
 "ws:buybox-hq:15005:4:1940": {
 "key": "ws:buybox-hq:15005:4:1940",
@@ -3166,7 +3208,8 @@
 ],
 "video_urls": [],
 "photo_urls": [],
-"last_news": "2026-12-30"
+"last_news": "2026-12-30",
+"parid": "0062S00142000000"
 },
 "ws:buybox-hq:15057:4:1957": {
 "key": "ws:buybox-hq:15057:4:1957",
