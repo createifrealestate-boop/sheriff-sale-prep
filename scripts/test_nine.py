@@ -36,3 +36,13 @@ act = Counter((x.get("source") or "on market", x.get("county_arv_conf")) for x i
 json.dump({"hits": hits, "active_by_conf": {str(k): v for k, v in act.items()}}, open(out / "alerts.json", "w"), indent=1)
 json.dump(j(N / "state/wholesale/crm.json")["listings"], open(out / "wholesale.json", "w"), indent=0)
 json.dump(j(O / "state/wholesale/crm.json")["listings"], open(out / "wholesale_old.json", "w"), indent=0)
+L = j(O / "state/onmarket/listings.json")["listings"]
+far, near = [], []
+for r in L.values():
+    p = C.P.get(r.get("parid"))
+    if not p: continue
+    d = C.miles(r["parid"], r.get("lat"), r.get("lng"))
+    if d is None: print("no point", r["line1"], r["zip"], p["zip"], p["muni"], r["city"]); continue
+    (near if p["zip"] == r["zip"] else far).append((round(d, 3), r["line1"], r["city"], r["zip"], p["zip"], p["muni"], r["status"]))
+near.sort(); print("same zip", len(near), near[len(near)//2][0], near[int(len(near)*.99)][0], near[-12:])
+far.sort(); print("other zip", len(far)); [print("  ", x) for x in far]
