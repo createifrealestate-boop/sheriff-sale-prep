@@ -777,18 +777,6 @@ null,
 "price": 130000,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Heavy",
-"Medium"
-],
-"mao_flip_30k": [
--49481,
--6135
-],
-"mao_brrrr_0k": [
--46621,
--3276
-],
 "last_sale_date": [
 null,
 "2026-07-28"
@@ -797,8 +785,7 @@ null,
 "why": [
 "county condition fair",
 "listing says \"tlc\"",
-"built 1900",
-"bought for $25,000 5 months ago, now listed at $130,000 (probably redone)"
+"built 1900"
 ]
 },
 "11445455": {
@@ -1531,18 +1518,6 @@ null,
 "price": 33000,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Gut",
-"Medium"
-],
-"mao_flip_30k": [
--112961,
--59885
-],
-"mao_brrrr_0k": [
--91497,
--38421
-],
 "last_sale_date": [
 null,
 "2026-03-23"
@@ -1554,8 +1529,7 @@ null,
 "listing says \"investor special\"",
 "listing says \"needs work\"",
 "listed at 78% of the ARV",
-"built 1900",
-"bought for $11,000 9 months ago, now listed at $33,000 (probably redone)"
+"built 1900"
 ]
 },
 "11537049": {
@@ -1971,22 +1945,6 @@ null,
 "price": 105000,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Heavy",
-"Cosmetic"
-],
-"mao_flip_30k": [
-6791,
-52806
-],
-"mao_brrrr_0k": [
-8212,
-54227
-],
-"priority_score": [
-18,
-37
-],
 "last_sale_date": [
 null,
 "2025-07-08"
@@ -1994,8 +1952,7 @@ null,
 },
 "why": [
 "county condition average",
-"listing says \"as-is\"",
-"bought for $24,000 18 months ago, now listed at $105,000 (probably redone)"
+"listing says \"as-is\""
 ]
 },
 "2093369476": {
@@ -2022,18 +1979,6 @@ null,
 "price": 134900,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Heavy",
-"Cosmetic"
-],
-"mao_flip_30k": [
-63194,
-122808
-],
-"priority_score": [
-38,
-63
-],
 "last_sale_date": [
 null,
 "2026-08-31"
@@ -2041,8 +1986,7 @@ null,
 },
 "why": [
 "county condition average",
-"listing says \"investor special\"",
-"bought for $55,000 4 months ago, now listed at $134,900 (probably redone)"
+"listing says \"investor special\""
 ]
 },
 "11417165": {
@@ -4624,22 +4568,6 @@ null,
 "price": 59900,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Heavy",
-"Medium"
-],
-"mao_flip_30k": [
--40399,
--6384
-],
-"mao_brrrr_0k": [
--34431,
--416
-],
-"priority_score": [
-27,
-37
-],
 "last_sale_date": [
 null,
 "2026-07-09"
@@ -4648,8 +4576,7 @@ null,
 "why": [
 "county condition average",
 "listing says \"investor special\"",
-"built 1910",
-"bought for $31,250 5 months ago, now listed at $59,900 (probably redone)"
+"built 1910"
 ]
 },
 "458666930": {
@@ -5148,22 +5075,6 @@ null,
 "price": 129900,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Heavy",
-"Cosmetic"
-],
-"mao_flip_30k": [
-5076,
-83216
-],
-"mao_brrrr_0k": [
--25696,
-52444
-],
-"priority_score": [
-15,
-18
-],
 "last_sale_date": [
 null,
 "2026-05-14"
@@ -5172,8 +5083,7 @@ null,
 "why": [
 "county condition average",
 "listing says \"as-is\"",
-"built 1906",
-"bought for $35,000 7 months ago, now listed at $129,900 (probably redone)"
+"built 1906"
 ]
 },
 "11388819": {
@@ -5183,18 +5093,6 @@ null,
 "price": 189900,
 "now": "active",
 "diff": {
-"rehab_level": [
-"Gut",
-"Heavy"
-],
-"mao_flip_30k": [
--74928,
-9942
-],
-"mao_brrrr_0k": [
--112419,
--27550
-],
 "last_sale_date": [
 null,
 "2026-04-22"
@@ -5207,8 +5105,7 @@ null,
 "why": [
 "county condition poor",
 "listing says \"as-is\"",
-"built 1900",
-"bought for $40,000 8 months ago, now listed at $189,900 (probably redone)"
+"built 1900"
 ]
 },
 "11382553": {

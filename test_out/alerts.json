@@ -179,36 +179,6 @@
    "note": "$211,870 by size-adjusted price, $593,378 by price/assessed (2 flip resales within 1.5 mi, 24 months, median 0.9 mi away); medium confidence: only 2 flips, the two methods differ by 95%"
   },
   {
-   "key": "11493365",
-   "address": "309 Duff Rd",
-   "city": "Pittsburgh",
-   "zip": "15235",
-   "asking": 134900,
-   "max_offer": 122808,
-   "max_offer_pct": 0.91,
-   "arv": 244000.0,
-   "arv_confidence": "high",
-   "rehab": 37600,
-   "rehab_level": "Cosmetic",
-   "danger": [],
-   "tax_risk": null,
-   "source": "on market",
-   "wholesaler": null,
-   "deadline": null,
-   "first_seen": "2026-11-20",
-   "motivation": 17,
-   "url": "https://www.zillow.com/homedetails/309-Duff-Rd-Pittsburgh-PA-15235/11493365_zpid",
-   "photos": null,
-   "check": false,
-   "broker_status": "Active",
-   "why": [
-    "county condition average",
-    "listing says \"investor special\"",
-    "bought for $55,000 4 months ago, now listed at $134,900 (probably redone)"
-   ],
-   "note": "$233,956 by size-adjusted price, $254,087 by price/assessed (6 flip resales within 1 mi, 18 months, median 0.8 mi away); high confidence"
-  },
-  {
    "key": "11611448",
    "address": "107 Maryland Ave",
    "city": "Pittsburgh",
@@ -461,8 +431,8 @@
   "('on market', 'medium')": 670,
   "('on market', 'low')": 197,
   "('on market', 'high')": 275,
-  "('wholesale', None)": 47,
+  "('wholesale', None)": 45,
   "('wholesale', 'medium')": 2,
-  "('wholesale', 'high')": 1
+  "('wholesale', 'high')": 2
  }
 }

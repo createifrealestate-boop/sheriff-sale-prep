@@ -409,7 +409,7 @@
     "opening_bid": 3537.49,
     "flags": [
      "OK-to-sell note dated 1/4/26, not this sale \u2013 verify",
-     "Check the house size: Zillow says 1,932 sqft (max bid $-1,960), the county says 1,630 sqft (max bid $1,054). Using the lower max bid."
+     "Check the house size: Zillow says 1,932 sqft (max bid -$1,960), the county says 1,630 sqft (max bid $1,054). Using the lower max bid."
     ],
     "bucket": "ok"
    }
@@ -508,7 +508,9 @@
     "assessed_value": 68800,
     "expected_bid": 66300,
     "opening_bid": 7384.09,
-    "flags": [],
+    "flags": [
+     "Check the house size: Zillow says 1,344 sqft (max bid $62,687), the county says 1,504 sqft (max bid $75,498). Using the lower max bid."
+    ],
     "bucket": "ok"
    }
   ],
@@ -591,15 +593,15 @@
     "zip": "15235",
     "parcels": "368-G-74",
     "portal_parcel": "0368-G-00074-0000-00",
-    "sqft": 1161,
+    "sqft": 1136.0,
     "county_sqft": 1136.0,
-    "arv": 187500,
+    "arv": 185900,
     "arv_source": "county sales (high confidence)",
-    "county_arv": 187500.0,
+    "county_arv": 185900.0,
     "county_arv_conf": "high",
-    "rehab_est": 52200,
+    "rehab_est": 51100.0,
     "rehab_level": "Medium",
-    "mao_flip_30k": 64248,
+    "mao_flip_30k": 64013,
     "mao_brrrr_0k": null,
     "prelim_score": 46,
     "condition": "AVERAGE",
@@ -687,22 +689,24 @@
     "zip": "15221",
     "parcels": "233-F-101",
     "portal_parcel": "0233-F-00101-0000-00",
-    "sqft": 2624,
+    "sqft": 2295.0,
     "county_sqft": 2295.0,
-    "arv": 291600,
+    "arv": 170100,
     "arv_source": "county sales x 85% (low confidence)",
-    "county_arv": 343000.0,
+    "county_arv": 200100.0,
     "county_arv_conf": "low",
-    "rehab_est": 118100,
+    "rehab_est": 103300.0,
     "rehab_level": "Medium",
-    "mao_flip_30k": 83565,
-    "mao_brrrr_0k": null,
+    "mao_flip_30k": -2149,
+    "mao_brrrr_0k": -2095,
     "prelim_score": 0,
     "condition": "AVERAGE",
     "assessed_value": 108000,
     "expected_bid": 107100,
     "opening_bid": 5634.91,
-    "flags": [],
+    "flags": [
+     "Check the house size: Zillow says 2,624 sqft (max bid $83,565), the county says 2,295 sqft (max bid -$2,095). Using the lower max bid."
+    ],
     "bucket": "ok"
    }
   ],

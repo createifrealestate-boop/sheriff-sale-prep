@@ -2,7 +2,7 @@
 cache:
 total 43220
 drwxr-xr-x  2 runner runner     4096 Dec  7 11:51 .
-drwxr-xr-x 12 runner runner     4096 Dec 31 09:40 ..
+drwxr-xr-x 12 runner runner     4096 Dec 31 09:43 ..
 -rw-r--r--  1 runner runner       11 Dec 28 11:53 county.built
 -rw-r--r--  1 runner runner 31878853 Dec 28 11:53 county.pkl.gz
 -rw-r--r--  1 runner runner 12363384 Dec 28 11:53 county_xy.pkl.gz
@@ -10,7 +10,7 @@ drwxr-xr-x 12 runner runner     4096 Dec 31 09:40 ..
 cache_milwaukee:
 total 9972
 drwxr-xr-x  2 runner runner    4096 Dec 22 16:16 .
-drwxr-xr-x 12 runner runner    4096 Dec 31 09:40 ..
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:43 ..
 -rw-r--r--  1 runner runner      11 Dec 22 16:16 county.built
 -rw-r--r--  1 runner runner 7841727 Dec 22 16:16 county.pkl.gz
 -rw-r--r--  1 runner runner 2354009 Dec 22 16:16 county_xy.pkl.gz
@@ -18,7 +18,7 @@ drwxr-xr-x 12 runner runner    4096 Dec 31 09:40 ..
 cache_southbend:
 total 6084
 drwxr-xr-x  2 runner runner    4096 Dec 22 22:38 .
-drwxr-xr-x 12 runner runner    4096 Dec 31 09:40 ..
+drwxr-xr-x 12 runner runner    4096 Dec 31 09:43 ..
 -rw-r--r--  1 runner runner      11 Dec 22 22:38 county.built
 -rw-r--r--  1 runner runner 4765998 Dec 22 22:38 county.pkl.gz
 -rw-r--r--  1 runner runner 1447679 Dec 22 22:38 county_xy.pkl.gz
@@ -53,15 +53,15 @@ rescored: 94 of 119 on the county ARV, 6 without any ARV
 + python3 scripts/wholesale.py --no-crm
 {"deals": 53, "active": 51, "new_or_updated": 0, "scored": 3, "needs_address": 46, "outside_county": 19, "strong_new": 0}
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:40:58+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1145, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:43:34+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1145, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/old/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:41:04+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:43:40+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=southbend
 + COUNTY_CACHE=/tmp/old/cache_southbend/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:41:06+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:43:42+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + for w in old new
 + cd /tmp/new
 + cp state/crm.json /tmp/crm_new.json
@@ -75,20 +75,25 @@ county ARV on 95 of 119 sheriff properties, 25 fit the good-deal pattern (county
 + python3 -I scripts/score.py --rescore /tmp/crm_new.json
 rescored: 96 of 119 on the county ARV, 6 without any ARV
 + python3 scripts/wholesale.py --no-crm
-{"deals": 53, "active": 50, "new_or_updated": 0, "scored": 3, "needs_address": 46, "outside_county": 18, "strong_new": 0, "folded_now": 1, "folded": 1}
+{"deals": 53, "active": 49, "new_or_updated": 0, "scored": 4, "needs_address": 44, "outside_county": 17, "strong_new": 0, "folded_now": 2, "folded": 2}
 + python3 scripts/onmarket_update.py
 21 sold prices recovered from old Zillow pulls
-{"updated_at": "2026-12-31T09:41:25+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1142, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 6}
+{"updated_at": "2026-12-31T09:43:59+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-28", "active": 1342, "gone": 435, "scored": 1142, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 4}
 + MARKET=milwaukee
 + COUNTY_CACHE=/tmp/new/cache_milwaukee/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:41:31+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:44:05+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 417, "gone": 26, "scored": 322, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + MARKET=southbend
 + COUNTY_CACHE=/tmp/new/cache_southbend/county.pkl.gz
 + python3 scripts/onmarket_update.py
-{"updated_at": "2026-12-31T09:41:33+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
+{"updated_at": "2026-12-31T09:44:07+00:00", "last_sweep": "2026-12-28", "county_data": "2026-12-22", "active": 63, "gone": 5, "scored": 57, "new_today": 0, "events": {"new": 0, "drop": 0, "back": 0}, "alerts": 0, "rent_todo": 0}
 + cd /home/runner/work/sheriff-sale-prep/sheriff-sale-prep
 + python3 scripts/test_nine.py
+1100|MAPLE AVE [('0456H00092000000', '15148', 'Wilmerding', 'WILMERDING', 0.43)]
+414|GRANT AVE [('0079C00162000000', '15209', 'Millvale', 'PITTSBURGH', 10.0)]
+521|GRANT AVE [('0101B00184000000', '15106', 'Heidelberg', 'CARNEGIE', 12.92)]
+33|WOOD ST [('0302K00105000000', '15104', 'Braddock', 'BRADDOCK', 15.73)]
+806|GALLION AVE [('0062S00142000000', '15226', '19th Ward - PITTSBURGH', 'PITTSBURGH', 0.0)]
 onmarket 1777 changed 308
 onmarket_milwaukee 443 changed 0
 onmarket_southbend 68 changed 0
