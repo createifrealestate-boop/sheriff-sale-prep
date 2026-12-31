@@ -132,9 +132,10 @@
 "2026-12-31T1438.json",
 "2026-12-31T1612.json",
 "2026-12-31T1737.json",
-"2026-12-31T1911.json"
+"2026-12-31T1911.json",
+"2026-12-31T2045.json"
 ],
-"updated_at": "2026-12-31T19:12:18+00:00",
+"updated_at": "2026-12-31T20:45:34+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -3261,6 +3262,43 @@
 ],
 "photo_urls": [],
 "last_news": "2026-12-30"
+},
+"ws:investorlift:15136:8:x": {
+"key": "ws:investorlift:15136:8:x",
+"first_seen": "2026-12-31",
+"sources": [
+{
+"wholesaler": "InvestorLift",
+"sender": "deals@investorlift.com",
+"date": "2026-12-31",
+"subject": "Investorlift DAILY Deals Digest",
+"message_id": "1a2cd85d3a1974ad",
+"status": "available",
+"price": 88500.0,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 190000.0,
+"rehab": null,
+"rent": null,
+"deadline": null,
+"assignment_fee": null,
+"deal_url": "http://url2158.investorlift.com/ls/click?upn=u001.rpscZB0-2FkqQqnynXN1NpemB4C5lkwCG-2BDsKv3V07k8U4XHGPQztrouTyb6TxotUvNxgI_2D0x9TnhyAcVbawViDI8IGQ-2BQhkDvVU4aQawH7q0W5FSpehdjpXT-2FkMQhhd-2FAUqJH1iZy7fRPH2J3EdCtq-2FOWvP9iktVGe-2Bp0NDsohNlb9NsNyn8EJZUB0vHwfEOWg6XaeGH4YXUG-2F32LkulwB5dydA14GI4cJDGekIY01VYWSQ0IRlb2TjfU-2FP9sL9AHqxrN2hAXE-2FanQMHgLZoydxrSWzhLG9jjsxXmsu9XvSwMHTd9H6PZA-2FRUmwSjFVvDnuH6C8mY10aSpLHa-2FccO-2BHtv0LE2RhO7MPaohwlDSdV2X-2BIgXWMi6h9VbVWq2jjygzk09rLG1F3OgD5s3abzBG2iAh7xOC-2BeNT5BvpaTLoeMAtl8Qz4lN-2BQr827YJ49RYdUtky5VhzTf7bzSCGqVEQ15RH9X0mZFqNd4h7Oik9oldShU7ymXdhISvg0ISrqQ-2BPM",
+"comps_url": null
+}
+],
+"status": "active",
+"city": "McKees Rocks",
+"state": "PA",
+"zip": "15136",
+"county": "Allegheny",
+"beds": 8,
+"baths": 3,
+"sqft": 1989,
+"deal_name": "McKees Rocks 15136 8 bed",
+"package": false,
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2026-12-31"
 }
 }
 }
