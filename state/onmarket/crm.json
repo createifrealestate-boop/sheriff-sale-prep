@@ -1,6 +1,6 @@
 {
 "run": {
-"updated_at": "2026-12-31T12:12:08+00:00",
+"updated_at": "2026-12-31T12:13:27+00:00",
 "last_sweep": "2026-12-31",
 "county_data": "2026-12-28",
 "active": 1288,
@@ -861,7 +861,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "115 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -1051,7 +1051,7 @@
 },
 "motivation_reasons": [
 "184 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ],
 "address": "1111 Soles St",
 "list_price": 60000,
@@ -9926,7 +9926,7 @@
 "motivation_reasons": [
 "Down 15% from $65,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 19 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 55000,
@@ -10380,7 +10380,7 @@
 "motivation_reasons": [
 "Down 15% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 7 days ago)",
-"Listing says: as-is, contractor special, handyman special, tlc"
+"Listing says: handyman special, as-is, contractor special, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 50000,
@@ -19137,7 +19137,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, handyman special, investor special"
+"Listing says: handyman special, investor special, as-is"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -28049,7 +28049,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 24 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -71782,7 +71782,7 @@
 },
 "motivation_reasons": [
 "72 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -75914,7 +75914,7 @@
 },
 "motivation_reasons": [
 "83 days on the market",
-"Listing says: fixer upper, needs work"
+"Listing says: needs work, fixer upper"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -77239,7 +77239,7 @@
 },
 "motivation_reasons": [
 "71 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ],
 "address": "1149 Stowe Ave",
 "list_price": 33000,
@@ -176147,7 +176147,7 @@
 "motivation_reasons": [
 "Down 19% from $26,000 in 1 cut",
 "151 days on the market",
-"Listing says: as-is, handyman special, investor special",
+"Listing says: handyman special, investor special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -192066,7 +192066,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "148 days on the market",
-"Listing says: fixer upper, needs work"
+"Listing says: needs work, fixer upper"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -205268,7 +205268,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 30 days ago)",
 "189 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "721 Monongahela Ave",
 "list_price": 30000,
@@ -271312,7 +271312,7 @@
 },
 "motivation_reasons": [
 "358 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1303 Olivant St",
 "list_price": 33500,
@@ -306137,7 +306137,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc"
+"Listing says: investor special, as-is, needs work, tlc"
 ],
 "address": "2614 Merwyn Ave",
 "list_price": 50000,
@@ -352593,10 +352593,11 @@
 "homestead": true,
 "area_name": "West Mifflin",
 "sqft_used": 1560,
+"rent_zestimate": 1701,
 "hud_rent": 1190,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15122, 2BR $1,190. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1190,
+"rent_source": "Rent Zestimate",
+"rent_est": 1701,
 "county_arv": 270600.0,
 "county_arv_conf": "high",
 "county_arv_comps": 3,
@@ -352698,8 +352699,8 @@
 "property_tax_note": "West Mifflin Borough, West Mifflin Area schools, 46.57 mills (2026) on $113,300 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -547,
-"refi_terms": "no refi reaches $200/mo (best $-547/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -205,
+"refi_terms": "no refi reaches $200/mo (best $-205/mo at 60% 5yr interest-only)",
 "offer_price": 143100.0,
 "priority_score": 35,
 "dom_bonus": 0,
@@ -352712,7 +352713,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $270,600 (county sales (high confidence); $239,000 by size-adjusted price, $302,133 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.8 mi away); high confidence). Offer $143,100 (90% of $159,000 list); rehab $101,400 (Heavy, $65/sqft: county condition average; listing says \"tlc\") + $10,140 contingency; closing $2,500 + transfer tax $1,431 (buyer's half of 2.0%). At the offer: flip profit $-36,446 (flip score 0); BRRRR: no refi reaches $200/mo (best $-547/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $81,689 / $67,826 / $53,963; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby). Rent used $1,190/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $270,600 (county sales (high confidence); $239,000 by size-adjusted price, $302,133 by price/assessed (3 flip resales within 1 mi, 18 months, median 0.8 mi away); high confidence). Offer $143,100 (90% of $159,000 list); rehab $101,400 (Heavy, $65/sqft: county condition average; listing says \"tlc\") + $10,140 contingency; closing $2,500 + transfer tax $1,431 (buyer's half of 2.0%). At the offer: flip profit $-36,446 (flip score 0); BRRRR: no refi reaches $200/mo (best $-205/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $81,689 / $67,826 / $53,963; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (3 similar flips nearby). Rent used $1,701/mo: Rent Zestimate.",
 "motivation_score": 13,
 "motivation_points": {
 "cuts": 4,
@@ -374298,7 +374299,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant",
+"Listing says: investor special, as-is, vacant",
 "Owner bought it in 2006 for $7,122 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -374529,7 +374530,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "3432 Allendale St",
 "list_price": 35000,
@@ -375036,7 +375037,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2008 for $36,999",
 "Not owner-occupied (no homestead)"
 ],
@@ -376083,10 +376084,11 @@
 "homestead": true,
 "area_name": "Pittsburgh: Lincoln Place",
 "sqft_used": 1040.0,
+"rent_zestimate": 1575,
 "hud_rent": 1850,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15207, 3BR $1,850. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1850,
+"rent_source": "Rent Zestimate",
+"rent_est": 1575,
 "county_arv": 217600.0,
 "county_arv_conf": "high",
 "county_arv_comps": 4,
@@ -376185,15 +376187,10 @@
 "mao_flip_60k": 84102,
 "property_tax": 2133,
 "property_tax_note": "City of Pittsburgh, Pittsburgh schools, 27.31 mills (2026) on $78,100 assessed",
-"brrrr_cash_left": 91523,
 "brrrr_score": 0,
-"refi_terms": "70% LTV, 5yr interest-only, 5 pts @ 6.0%",
-"refi_cash_flow": 207,
-"refi_dscr": 1.7,
-"refi_ok": true,
-"mao_brrrr_0k": 87470,
-"mao_brrrr_15k": 101143,
-"mao_brrrr_30k": 114817,
+"refi_ok": false,
+"refi_cash_flow": 132,
+"refi_terms": "no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only)",
 "offer_price": 170900.0,
 "priority_score": 35,
 "dom_bonus": 0,
@@ -376206,7 +376203,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $217,600 (county sales (high confidence); $213,929 by size-adjusted price, $221,353 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.7 mi away); high confidence). Offer $170,900 (90% of $189,900 list); rehab $26,000 (Cosmetic, $25/sqft: county condition average; listed at 87% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $4,272 (buyer's half of 5.0%). At the offer: flip profit $-35,217 (flip score 0); BRRRR 70% LTV, 5yr interest-only, 5 pts @ 6.0%, $207/mo, $91,523 left (BRRRR score 0). MAO flip $111,449 / $97,776 / $84,102; MAO BRRRR $87,470 / $101,143 / $114,817. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (2 similar flips nearby). Rent used $1,850/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $217,600 (county sales (high confidence); $213,929 by size-adjusted price, $221,353 by price/assessed (4 flip resales within 1 mi, 24 months, median 0.7 mi away); high confidence). Offer $170,900 (90% of $189,900 list); rehab $26,000 (Cosmetic, $25/sqft: county condition average; listed at 87% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $4,272 (buyer's half of 5.0%). At the offer: flip profit $-35,217 (flip score 0); BRRRR: no refi reaches $200/mo (best $132/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,449 / $97,776 / $84,102; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 15/20, flips work here +20 (2 similar flips nearby). Rent used $1,575/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],
