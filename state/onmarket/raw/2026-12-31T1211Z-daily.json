@@ -1,0 +1,22 @@
+{
+"kind": "daily",
+"taken_at": "2026-12-31T12:11:37+00:00",
+"since": "2026-12-31T12:11:15Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"4941 Barberry St, Pittsburgh, PA 15207": {
+"rent": 1575,
+"comp_rent": null,
+"date": "2026-12-31",
+"note": null
+},
+"820 Brierly Ln, West Mifflin, PA 15122": {
+"rent": 1701,
+"comp_rent": null,
+"date": "2026-12-31",
+"note": null
+}
+}
+}
