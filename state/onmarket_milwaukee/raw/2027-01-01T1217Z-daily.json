@@ -1,0 +1,28 @@
+{
+"kind": "daily",
+"taken_at": "2027-01-01T12:17:40+00:00",
+"since": "2027-01-01T12:17:19Z",
+"complete": false,
+"searches": [],
+"listings": [],
+"rents": {
+"1925 W Center STREET, Milwaukee, WI 53206": {
+"rent": 1327,
+"comp_rent": null,
+"date": "2027-01-01",
+"note": null
+},
+"3269 S 49th STREET, Milwaukee, WI 53219": {
+"rent": 1528,
+"comp_rent": null,
+"date": "2027-01-01",
+"note": null
+},
+"3531 N 8th STREET, Milwaukee, WI 53206": {
+"rent": 1133,
+"comp_rent": null,
+"date": "2027-01-01",
+"note": null
+}
+}
+}
