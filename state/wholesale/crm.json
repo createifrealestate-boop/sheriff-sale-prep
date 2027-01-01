@@ -30,7 +30,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-10",
 "ws_sources": [
 {
@@ -1800,7 +1800,7 @@
 "ws_package": false,
 "ws_needs_address": true,
 "ws_out_of_county": false,
-"ws_stale": false,
+"ws_stale": true,
 "ws_last_news": "2026-12-10",
 "ws_sources": [
 {
@@ -3847,6 +3847,60 @@
 "broker_photo_urls": [],
 "needs_arv": true,
 "score_notes": "Not scored: no street address in the wholesaler's email: add it on the page and it is scored on the next run."
+},
+{
+"zpid": "ws:1806 NEW YORK AVE|15133",
+"source": "wholesale",
+"status": "active",
+"address": "1806 New York Ave",
+"city": "Port Vue",
+"zip": "15133",
+"beds": 3.0,
+"baths": 1.0,
+"sqft": 1248.0,
+"year_built": 1930.0,
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"dom_floor": 0,
+"dom_floor_date": "2027-01-01",
+"ws_wholesaler": "Royce Hearn (CRH Real Estate Solutions)",
+"ws_wholesalers": [
+"Royce Hearn (CRH Real Estate Solutions)"
+],
+"ws_deal_name": "1806 New York Ave, Port Vue",
+"ws_price_type": "asking",
+"ws_arv": 110000.0,
+"ws_rehab": 46000.0,
+"ws_rent": 1370.0,
+"ws_deadline": "2027-01-04",
+"ws_description": "Homeowner faces a sheriff sale on Monday, January 4, 2027; looking for a cash buyer or JV partner who can close quickly. ARV given as about $110,000 (range $110,000 to $125,000); photos promised by January 2.",
+"ws_package": false,
+"ws_needs_address": false,
+"ws_out_of_county": false,
+"ws_stale": false,
+"ws_last_news": "2027-01-01",
+"ws_sources": [
+{
+"wholesaler": "Royce Hearn (CRH Real Estate Solutions)",
+"date": "2027-01-01",
+"status": "available",
+"price": null,
+"price_type": "asking",
+"arv": 110000.0,
+"subject": "Off-market cash opportunity, Port Vue 15133, needs to close fast",
+"deal_url": null
+}
+],
+"ws_condition_words": [
+"fair condition",
+"no central air"
+],
+"ws_rehab_per_sqft": 37,
+"ws_video_urls": [],
+"broker_photo_urls": [],
+"broker_remarks": "Homeowner faces a sheriff sale on Monday, January 4, 2027; looking for a cash buyer or JV partner who can close quickly. ARV given as about $110,000 (range $110,000 to $125,000); photos promised by January 2.",
+"needs_arv": true,
+"score_notes": "Not scored: no asking price in the email."
 }
 ]
 }

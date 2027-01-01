@@ -134,9 +134,10 @@
 "2026-12-31T1737.json",
 "2026-12-31T1911.json",
 "2026-12-31T2045.json",
-"2026-12-31T2212.json"
+"2026-12-31T2212.json",
+"2027-01-01T1312.json"
 ],
-"updated_at": "2026-12-31T22:12:20+00:00",
+"updated_at": "2027-01-01T13:12:30+00:00",
 "county_data": "2026-12-28"
 },
 "deals": {
@@ -3300,6 +3301,49 @@
 "video_urls": [],
 "photo_urls": [],
 "last_news": "2026-12-31"
+},
+"ws:1806 NEW YORK AVE|15133": {
+"key": "ws:1806 NEW YORK AVE|15133",
+"first_seen": "2027-01-01",
+"sources": [
+{
+"wholesaler": "Royce Hearn (CRH Real Estate Solutions)",
+"sender": "roycegetsreal@gmail.com",
+"date": "2027-01-01",
+"subject": "Off-market cash opportunity, Port Vue 15133, needs to close fast",
+"message_id": "1a2d15892e149fcb",
+"status": "available",
+"price": null,
+"price_type": "asking",
+"buy_now_price": null,
+"arv": 110000.0,
+"rehab": 46000.0,
+"rent": 1370.0,
+"deadline": "2027-01-04",
+"assignment_fee": null,
+"deal_url": null,
+"comps_url": null
+}
+],
+"status": "active",
+"address": "1806 New York Ave",
+"city": "Port Vue",
+"state": "PA",
+"zip": "15133",
+"beds": 3,
+"baths": 1,
+"sqft": 1248,
+"year_built": 1930,
+"description": "Homeowner faces a sheriff sale on Monday, January 4, 2027; looking for a cash buyer or JV partner who can close quickly. ARV given as about $110,000 (range $110,000 to $125,000); photos promised by January 2.",
+"deal_name": "1806 New York Ave, Port Vue",
+"package": false,
+"condition_words": [
+"fair condition",
+"no central air"
+],
+"video_urls": [],
+"photo_urls": [],
+"last_news": "2027-01-01"
 }
 }
 }
