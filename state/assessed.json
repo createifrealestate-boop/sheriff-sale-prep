@@ -252,6 +252,17 @@
   "school": "Pittsburgh",
   "fetched": "2026-11-30"
  },
+ "0045E00293000000": {
+  "fmv": 27200,
+  "county": 27200,
+  "land": 7900,
+  "bldg": 19300,
+  "lot": 1455,
+  "cond": "AVERAGE",
+  "muni": "27th Ward - PITTSBURGH",
+  "school": "Pittsburgh",
+  "fetched": "2027-01-01"
+ },
  "0049F00254000000": {
   "fmv": 80000,
   "county": 62000,
@@ -2034,6 +2045,17 @@
   "school": "Penn Hills Twp",
   "fetched": "2026-11-22"
  },
+ "0448K00114000000": {
+  "fmv": 77000,
+  "county": 59000,
+  "land": 12500,
+  "bldg": 64500,
+  "lot": 10778,
+  "cond": "AVERAGE",
+  "muni": "Penn Hills",
+  "school": "Penn Hills Twp",
+  "fetched": "2027-01-01"
+ },
  "0449E00079000000": {
   "fmv": 85400,
   "county": 85400,
@@ -2121,6 +2143,17 @@
   "muni": "White Oak",
   "school": "McKeesport Area",
   "fetched": "2026-12-04"
+ },
+ "0461K00076000000": {
+  "fmv": 103600,
+  "county": 85600,
+  "land": 26600,
+  "bldg": 77000,
+  "lot": 11152,
+  "cond": "AVERAGE",
+  "muni": "White Oak",
+  "school": "McKeesport Area",
+  "fetched": "2027-01-01"
  },
  "0461L00133000000": {
   "fmv": 81800,
