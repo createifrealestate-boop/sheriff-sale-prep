@@ -1,8 +1,8 @@
 {
 "run": {
-"updated_at": "2027-01-01T12:11:33+00:00",
+"updated_at": "2027-01-01T12:58:50+00:00",
 "last_sweep": "2026-12-31",
-"county_data": "2026-12-22",
+"county_data": "2027-01-01",
 "active": 58,
 "gone": 12,
 "scored": 52,
@@ -194,7 +194,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 KENILWORTH RD",
@@ -348,7 +348,7 @@
 "county_arv_note": "too few comparable sales nearby",
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.15,
+"area_flip_rate": 0.1475,
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
@@ -511,7 +511,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -891,7 +891,7 @@
 ],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "529 Euclid Ave",
 "market": "southbend",
 "list_price": 50000,
@@ -1024,7 +1024,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -1237,7 +1237,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -1534,7 +1534,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -1797,7 +1797,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -2102,7 +2102,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -2408,7 +2408,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -2696,7 +2696,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -2995,7 +2995,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -3282,7 +3282,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -3525,7 +3525,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -3734,7 +3734,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -3975,7 +3975,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -4224,7 +4224,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "3409 E JEFFERSON BLVD",
@@ -4625,7 +4625,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "753 Cleveland Ave",
 "market": "southbend",
 "list_price": 76500,
@@ -4780,7 +4780,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "26408 Tyris Ave",
 "market": "southbend",
 "list_price": 84900,
@@ -4954,7 +4954,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -5203,7 +5203,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -5526,7 +5526,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -5767,7 +5767,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -6042,7 +6042,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1758 OBRIEN ST",
@@ -6355,7 +6355,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -6749,7 +6749,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "713 S Edison Ave",
 "market": "southbend",
 "list_price": 80000,
@@ -6892,7 +6892,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -7177,7 +7177,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -7503,7 +7503,7 @@
 "motivation_reasons": [],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "1322 E Indiana Ave",
 "market": "southbend",
 "list_price": 83750,
@@ -7659,7 +7659,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -8074,7 +8074,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "1649 N Adams St",
 "market": "southbend",
 "list_price": 79000,
@@ -8379,7 +8379,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "1150 Fremont St",
 "market": "southbend",
 "list_price": 79000,
@@ -8512,7 +8512,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1849 N MEADE ST",
@@ -8794,7 +8794,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -9179,7 +9179,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "2022 Roger St",
 "market": "southbend",
 "list_price": 97000,
@@ -9313,7 +9313,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -9617,7 +9617,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -9881,7 +9881,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -10200,7 +10200,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -10554,7 +10554,7 @@
 "motivation_reasons": [],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "1709 Swygart Ave",
 "market": "southbend",
 "list_price": 109900,
@@ -10748,7 +10748,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -10991,7 +10991,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -11267,7 +11267,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -11542,7 +11542,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -11752,7 +11752,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -12153,7 +12153,7 @@
 "gone_reason": "sold",
 "sold_price": 125000,
 "sold_source": "Zillow",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "518 E Irvington Ave",
 "market": "southbend",
 "list_price": 124900,
@@ -12306,7 +12306,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "502 S 28TH ST",
@@ -12524,7 +12524,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 MICHIGAN ST",
@@ -12745,7 +12745,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1509 WILBER ST",
@@ -13008,7 +13008,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -13315,7 +13315,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -13607,7 +13607,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -13859,7 +13859,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -14116,7 +14116,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -14509,7 +14509,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "1733 Caroline St",
 "market": "southbend",
 "list_price": 110000,
@@ -14681,7 +14681,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -14899,7 +14899,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -15271,7 +15271,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)",
+"sold_check": "waiting for the county sale (checked to 2027-01-01)",
 "address": "710 Laporte Ave",
 "market": "southbend",
 "list_price": 125000,
@@ -15369,7 +15369,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -15691,7 +15691,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -15998,7 +15998,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -16293,7 +16293,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -16576,7 +16576,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -16845,7 +16845,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -17090,7 +17090,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1509 WILBER ST",

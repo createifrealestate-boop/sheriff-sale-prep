@@ -164,8 +164,8 @@
 "2026-12-31T1223Z-daily.json",
 "2027-01-01T1210Z-daily.json"
 ],
-"updated_at": "2027-01-01T12:11:33+00:00",
-"county_data": "2026-12-22",
+"updated_at": "2027-01-01T12:58:50+00:00",
+"county_data": "2027-01-01",
 "last_sweep": "2026-12-31",
 "words_backfill": "2026-12-22"
 },
@@ -382,7 +382,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 KENILWORTH RD",
@@ -558,7 +558,7 @@
 "county_arv_method": null,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.15,
+"area_flip_rate": 0.1475,
 "flips_nearby": [],
 "flips_nearby_count": 0,
 "flips_work": false,
@@ -741,7 +741,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -1151,7 +1151,7 @@
 ],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77032276": {
 "zpid": "77032276",
@@ -1294,7 +1294,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -1529,7 +1529,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -1836,7 +1836,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -2120,7 +2120,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -2437,7 +2437,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -2785,7 +2785,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -3085,7 +3085,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -3396,7 +3396,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -3696,7 +3696,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -3960,7 +3960,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -4191,7 +4191,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -4445,7 +4445,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -4713,7 +4713,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "3409 E JEFFERSON BLVD",
@@ -5132,7 +5132,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77038482": {
 "zpid": "77038482",
@@ -5307,7 +5307,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77024783": {
 "zpid": "77024783",
@@ -5482,7 +5482,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -5743,7 +5743,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -6075,7 +6075,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -6338,7 +6338,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -6625,7 +6625,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1758 OBRIEN ST",
@@ -6946,7 +6946,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -7358,7 +7358,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "94571983": {
 "zpid": "94571983",
@@ -7513,7 +7513,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -7810,7 +7810,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -8166,7 +8166,7 @@
 "motivation_reasons": [],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77035915": {
 "zpid": "77035915",
@@ -8323,7 +8323,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -8757,7 +8757,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "94563917": {
 "zpid": "94563917",
@@ -9074,7 +9074,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "450568497": {
 "zpid": "450568497",
@@ -9217,7 +9217,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1849 N MEADE ST",
@@ -9511,7 +9511,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -9918,7 +9918,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "99214802": {
 "zpid": "99214802",
@@ -10064,7 +10064,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -10378,7 +10378,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -10663,7 +10663,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -11004,7 +11004,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -11379,7 +11379,7 @@
 "motivation_reasons": [],
 "gone_date": "2026-12-26",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77026084": {
 "zpid": "77026084",
@@ -11576,7 +11576,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -11829,7 +11829,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -12116,7 +12116,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -12404,7 +12404,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "442 S ALBERT AVE",
@@ -12634,7 +12634,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -13056,7 +13056,7 @@
 "gone_reason": "sold",
 "sold_price": 125000,
 "sold_source": "Zillow",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "466252425": {
 "zpid": "466252425",
@@ -13241,7 +13241,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "502 S 28TH ST",
@@ -13480,7 +13480,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.2229,
+"area_flip_rate": 0.2202,
 "flips_nearby": [
 {
 "addr": "50632 MICHIGAN ST",
@@ -13711,7 +13711,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1509 WILBER ST",
@@ -13985,7 +13985,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -14300,7 +14300,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "730 S 34TH ST",
@@ -14601,7 +14601,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -14874,7 +14874,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1609 E DONALD ST",
@@ -15150,7 +15150,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -15562,7 +15562,7 @@
 ],
 "gone_date": "2026-12-28",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "450583865": {
 "zpid": "450583865",
@@ -15733,7 +15733,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2321 HURON ST",
@@ -15971,7 +15971,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -16373,7 +16373,7 @@
 ],
 "gone_date": "2026-12-31",
 "gone_reason": "left the market (pending, sold or withdrawn)",
-"sold_check": "waiting for the county sale (checked to 2026-12-22)"
+"sold_check": "waiting for the county sale (checked to 2027-01-01)"
 },
 "77036722": {
 "zpid": "77036722",
@@ -16483,7 +16483,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "613 S 36TH ST",
@@ -16816,7 +16816,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "107 S COQUILLARD DR",
@@ -17134,7 +17134,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1233 VAN BUREN ST",
@@ -17462,7 +17462,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "2617 DUNHAM ST",
@@ -17755,7 +17755,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1741 KESSLER BLVD",
@@ -18037,7 +18037,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "523 HOWARD ST",
@@ -18304,7 +18304,7 @@
 "county_arv_check": false,
 "danger_points": 0,
 "danger_reasons": [],
-"area_flip_rate": 0.133,
+"area_flip_rate": 0.1327,
 "flips_nearby": [
 {
 "addr": "1509 WILBER ST",
