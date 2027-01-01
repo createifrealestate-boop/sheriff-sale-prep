@@ -1,0 +1,592 @@
+{
+"kind": "daily",
+"taken_at": "2027-01-01T12:10:18+00:00",
+"since": "2027-01-01T11:51:00Z",
+"complete": false,
+"searches": [
+{
+"at": "2027-01-01T12:00:17.773+00:00",
+"sold": false,
+"kw": null,
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 2,
+"shown": 2,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"kw": null,
+"price": {
+"min": 0,
+"max": 160000
+},
+"dom": {
+"max": 7
+},
+"total": 7,
+"shown": 7,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"recentlySold"
+]
+},
+{
+"at": "2027-01-01T12:00:20.621+00:00",
+"sold": false,
+"kw": "as-is",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 2,
+"shown": 2,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:22.273+00:00",
+"sold": false,
+"kw": "cash only",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:23.773+00:00",
+"sold": false,
+"kw": "investor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:25.421+00:00",
+"sold": false,
+"kw": "contractor special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:26.921+00:00",
+"sold": false,
+"kw": "handyman special",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:28.572+00:00",
+"sold": false,
+"kw": "fixer upper",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:30.071+00:00",
+"sold": false,
+"kw": "needs work",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:31.722+00:00",
+"sold": false,
+"kw": "tlc",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:33.221+00:00",
+"sold": false,
+"kw": "fire damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:34.871+00:00",
+"sold": false,
+"kw": "foundation issues",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:36.372+00:00",
+"sold": false,
+"kw": "water damage",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:38.021+00:00",
+"sold": false,
+"kw": "renovated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 1,
+"shown": 1,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:39.521+00:00",
+"sold": false,
+"kw": "fully updated",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:41.171+00:00",
+"sold": false,
+"kw": "move-in ready",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:42.822+00:00",
+"sold": false,
+"kw": "new kitchen",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+},
+{
+"at": "2027-01-01T12:00:44.321+00:00",
+"sold": false,
+"kw": "new roof",
+"price": {
+"min": 0,
+"max": 125000
+},
+"dom": {
+"max": 2
+},
+"total": 0,
+"shown": 0,
+"home_types": [
+"singleFamily",
+"multiFamily"
+],
+"statuses": [
+"fsba",
+"fsbo"
+]
+}
+],
+"listings": [
+{
+"zpid": "77021456",
+"line1": "1706 Fassnacht Ave",
+"city": "South Bend",
+"zip": "46628",
+"lat": 41.68201,
+"lng": -86.27612,
+"beds": 4,
+"baths": 1,
+"sqft": 1776,
+"lot_sqft": 4290,
+"home_type": "singleFamily",
+"price": 80000,
+"url": "https://www.zillow.com/homedetails/1706-Fassnacht-Ave-South-Bend-IN-46628/77021456_zpid",
+"seen_at": "2027-01-01T12:00:38.021+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"as-is",
+"needs work",
+"renovated"
+]
+},
+{
+"zpid": "77034714",
+"line1": "3515 S Saint Joseph St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.63829,
+"lng": -86.24661,
+"beds": 3,
+"baths": 1,
+"sqft": 960,
+"lot_sqft": 6534,
+"home_type": "singleFamily",
+"price": 111500,
+"url": "https://www.zillow.com/homedetails/3515-S-Saint-Joseph-St-South-Bend-IN-46614/77034714_zpid",
+"seen_at": "2027-01-01T12:00:20.621+00:00",
+"sold": false,
+"dom_min": 0,
+"dom_max": 2,
+"words": [
+"as-is"
+]
+},
+{
+"zpid": "94571451",
+"line1": "2729 Hilltop Dr",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.646236,
+"lng": -86.222466,
+"beds": 3,
+"baths": 1,
+"sqft": 960,
+"lot_sqft": 10019,
+"home_type": "singleFamily",
+"price": 158900,
+"url": "https://www.zillow.com/homedetails/2729-Hilltop-Dr-South-Bend-IN-46614/94571451_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77032422",
+"line1": "527 S 24th St",
+"city": "South Bend",
+"zip": "46615",
+"lat": 41.670628,
+"lng": -86.21313,
+"beds": 2,
+"baths": 1,
+"sqft": 1128,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 89000,
+"url": "https://www.zillow.com/homedetails/527-S-24th-St-South-Bend-IN-46615/77032422_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77033950",
+"line1": "518 E Irvington Ave",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.64699,
+"lng": -86.243546,
+"beds": 2,
+"baths": 1,
+"sqft": 920,
+"lot_sqft": 4792,
+"home_type": "singleFamily",
+"price": 125000,
+"url": "https://www.zillow.com/homedetails/518-E-Irvington-Ave-South-Bend-IN-46614/77033950_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "94573612",
+"line1": "2005 Chapin St",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.652985,
+"lng": -86.26138,
+"beds": 3,
+"baths": 2,
+"sqft": 1068,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 37500,
+"url": "https://www.zillow.com/homedetails/2005-Chapin-St-South-Bend-IN-46613/94573612_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "99220556",
+"line1": "1729 Robinson St",
+"city": "South Bend",
+"zip": "46613",
+"lat": 41.65607,
+"lng": -86.22236,
+"beds": 2,
+"baths": 1,
+"sqft": 1152,
+"lot_sqft": 5663,
+"home_type": "singleFamily",
+"price": 35000,
+"url": "https://www.zillow.com/homedetails/1729-Robinson-St-South-Bend-IN-46613/99220556_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77033270",
+"line1": "922 E Victoria St",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.648937,
+"lng": -86.237015,
+"beds": 2,
+"baths": 1,
+"sqft": 1439,
+"lot_sqft": 5227,
+"home_type": "singleFamily",
+"price": 154900,
+"url": "https://www.zillow.com/homedetails/922-E-Victoria-St-South-Bend-IN-46614/77033270_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+},
+{
+"zpid": "77055383",
+"line1": "60150 Myrtle Rd",
+"city": "South Bend",
+"zip": "46614",
+"lat": 41.61857,
+"lng": -86.30637,
+"beds": 3,
+"baths": 2,
+"sqft": 1074,
+"lot_sqft": 79715,
+"home_type": "singleFamily",
+"price": 150000,
+"url": "https://www.zillow.com/homedetails/60150-Myrtle-Rd-South-Bend-IN-46614/77055383_zpid",
+"seen_at": "2027-01-01T12:00:19.121+00:00",
+"sold": true,
+"dom_min": null,
+"dom_max": null,
+"words": []
+}
+],
+"rents": {}
+}
