@@ -90,7 +90,13 @@ def sales(work):
                 print(f"::warning::no {y} sales file yet")
                 continue
             raise
-        z = zipfile.ZipFile(work / f"sdf_{y}.zip")
+        try:
+            z = zipfile.ZipFile(work / f"sdf_{y}.zip")
+        except zipfile.BadZipFile:  # before the new year's file is out, the site can answer with a page instead of an error
+            if y == dt.date.today().year and dt.date.today().month < 4:
+                print(f"::warning::no {y} sales file yet (the download is not a zip)")
+                continue
+            raise RuntimeError(f"the {y} sales file is not a zip")
         D, on = {}, defaultdict(set)
         for x in _rows(z, "SALEDISC.txt"):
             if (x.get("County_ID") or "").strip().lstrip("0") == "71":
