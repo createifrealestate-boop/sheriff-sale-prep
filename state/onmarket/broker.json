@@ -913,7 +913,7 @@
 "zillow_price": 114000
 },
 "11254415": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-08",
@@ -983,7 +983,7 @@
 "photos": 34,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -1665,7 +1665,7 @@
 "zillow_price": 160000
 },
 "11255693": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-04",
@@ -1697,7 +1697,7 @@
 "mls": "1767746",
 "original_price": 129900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1767746/84d245C386BB44b/full.webp",
+"https://m.cbhomes.com/p/716/1767746/84d245C386BB44b/full.webp",
 "https://m1.cbhomes.com/p/716/1767746/D695F739CD5A4B4/full.webp",
 "https://m.cbhomes.com/p/716/1767746/16Ac22A091D04d3/full.webp",
 "https://m1.cbhomes.com/p/716/1767746/Cf67335c8F234b7/full.webp",
@@ -1736,7 +1736,17 @@
 "https://m.cbhomes.com/p/716/1767746/58078355D5E9435/full.webp",
 "https://m1.cbhomes.com/p/716/1767746/2821113F97704B5/full.webp",
 "https://m.cbhomes.com/p/716/1767746/20EcC96b7bB94f2/full.webp",
-"https://m1.cbhomes.com/p/716/1767746/CF422DbA43Ab41c/full.webp"
+"https://m1.cbhomes.com/p/716/1767746/CF422DbA43Ab41c/full.webp",
+"https://m.cbhomes.com/p/716/1767746/35bA0155280d4E5/full.webp",
+"https://m1.cbhomes.com/p/716/1767746/02adBeed55F5493/full.webp",
+"https://m.cbhomes.com/p/716/1767746/fF39d9bA5c2c450/full.webp",
+"https://m1.cbhomes.com/p/716/1767746/2A441607E5484f3/full.webp",
+"https://m.cbhomes.com/p/716/1767746/60c836e829434bF/full.webp",
+"https://m1.cbhomes.com/p/716/1767746/1C53371A0A4a4FA/full.webp",
+"https://m.cbhomes.com/p/716/1767746/0f1Aac0CD82D45e/full.webp",
+"https://m1.cbhomes.com/p/716/1767746/aAF8A75dFb40478/full.webp",
+"https://m.cbhomes.com/p/716/1767746/62e0Fa03B3C04A8/full.webp",
+"https://m1.cbhomes.com/p/716/1767746/bAbdB428446a44b/full.webp"
 ],
 "photos": 50,
 "price_cuts": 2,
@@ -1823,7 +1833,7 @@
 "zillow_price": 185000
 },
 "11255841": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-20",
@@ -1888,7 +1898,11 @@
 "https://m.cbhomes.com/p/716/1780120/4070f216bC544FD/full.webp",
 "https://m1.cbhomes.com/p/716/1780120/0b262c1F7F8F4Ae/full.webp",
 "https://m.cbhomes.com/p/716/1780120/3f6259D49440473/full.webp",
-"https://m1.cbhomes.com/p/716/1780120/c3c78d5d1d27442/full.webp"
+"https://m1.cbhomes.com/p/716/1780120/c3c78d5d1d27442/full.webp",
+"https://m.cbhomes.com/p/716/1780120/0eb529A7C80644b/full.webp",
+"https://m1.cbhomes.com/p/716/1780120/e2dd4A67ED80406/full.webp",
+"https://m.cbhomes.com/p/716/1780120/23d72c8cCd14401/full.webp",
+"https://m1.cbhomes.com/p/716/1780120/5f32708F7A504eb/full.webp"
 ],
 "photos": 44,
 "price_cuts": 0,
@@ -4617,7 +4631,7 @@
 "zillow_price": 59900
 },
 "11273194": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-03",
@@ -4649,12 +4663,12 @@
 "mls": "1781915",
 "original_price": 169000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1781915/D95F466eEEfD4DB/full.webp"
+"https://m.cbhomes.com/p/716/1781915/D95F466eEEfD4DB/full.webp"
 ],
 "photos": 1,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -7611,7 +7625,7 @@
 "zillow_price": 125000
 },
 "11291764": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -13972,7 +13986,7 @@
 "zillow_price": 164900
 },
 "11306656": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-02-27",
@@ -14094,7 +14108,7 @@
 "photos": 32,
 "price_cuts": 10,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -16292,7 +16306,7 @@
 "zillow_price": 130000
 },
 "11315256": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-02",
@@ -16351,7 +16365,7 @@
 "photos": 17,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -17321,7 +17335,7 @@
 "zillow_price": 68000
 },
 "11317031": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -17679,7 +17693,7 @@
 "zillow_price": 184900
 },
 "11322125": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-11",
@@ -17749,7 +17763,7 @@
 "photos": 34,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -20091,7 +20105,7 @@
 "zillow_price": 174900
 },
 "11333355": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -20117,7 +20131,7 @@
 "mls": "1785222",
 "original_price": 137500.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785222/cba98833C1304FD/full.webp",
+"https://m.cbhomes.com/p/716/1785222/cba98833C1304FD/full.webp",
 "https://m1.cbhomes.com/p/716/1785222/D68A539f73D3481/full.webp",
 "https://m.cbhomes.com/p/716/1785222/3b65a3959E4f4bd/full.webp",
 "https://m1.cbhomes.com/p/716/1785222/426f599cA319451/full.webp",
@@ -22640,7 +22654,7 @@
 "zillow_price": 55000
 },
 "11344316": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-26",
@@ -22708,7 +22722,7 @@
 "photos": 26,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -24881,7 +24895,7 @@
 "zillow_price": 176000
 },
 "11352970": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -25859,7 +25873,7 @@
 "zillow_price": 175000
 },
 "11355444": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -25892,45 +25906,45 @@
 "mls": "1770327",
 "original_price": 165000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1770327/f428FFB1301641d/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/2EB8AB55FC2E496/full.webp",
-"https://m.cbhomes.com/p/716/1770327/D3619AFF32f745d/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/100D514dd9fD44D/full.webp",
-"https://m.cbhomes.com/p/716/1770327/DA3c044361094D3/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/3f3496D53e9e455/full.webp",
-"https://m.cbhomes.com/p/716/1770327/0EA55f4e18BF4A2/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/23924b303e3c4AD/full.webp",
-"https://m.cbhomes.com/p/716/1770327/31875809E78D45a/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/7cECAfbF14f640C/full.webp",
-"https://m.cbhomes.com/p/716/1770327/371E94c0971844f/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/81177Ff9265B40c/full.webp",
-"https://m.cbhomes.com/p/716/1770327/145d90fa3cAb444/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/24D55Cc1d9c14d4/full.webp",
-"https://m.cbhomes.com/p/716/1770327/595074dFE4174D5/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/7Fb9a0a11150437/full.webp",
-"https://m.cbhomes.com/p/716/1770327/8b48f014ED38415/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/6406D1f963634c9/full.webp",
-"https://m.cbhomes.com/p/716/1770327/625ab296b6Af443/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/87bca7368EDe420/full.webp",
-"https://m.cbhomes.com/p/716/1770327/CdcC191Aa2e24Fe/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/5736322A6f0B4A3/full.webp",
-"https://m.cbhomes.com/p/716/1770327/Dd585714B40B46C/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/65a02dc7D7d1473/full.webp",
-"https://m.cbhomes.com/p/716/1770327/0AEE083a92a74FC/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/0a3a4e337c4B4d3/full.webp",
-"https://m.cbhomes.com/p/716/1770327/fd9205b6DC4F405/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/93f8c7B8Ad8C4Ba/full.webp",
-"https://m.cbhomes.com/p/716/1770327/233af1De03E048d/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/4456a456A80340e/full.webp",
-"https://m.cbhomes.com/p/716/1770327/848F6735367349A/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/c5679CD536Ab454/full.webp",
-"https://m.cbhomes.com/p/716/1770327/3175F10f347d46B/full.webp",
-"https://m1.cbhomes.com/p/716/1770327/D0872e39a407431/full.webp"
+"https://m.cbhomes.com/p/716/1770327/C97B2241a2d54E4/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/eE06A08710b049C/full.webp",
+"https://m.cbhomes.com/p/716/1770327/60EdCFACE5094c8/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/2c88955FEf0E4cF/full.webp",
+"https://m.cbhomes.com/p/716/1770327/E00286D1942C488/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/8cd6B256E15947e/full.webp",
+"https://m.cbhomes.com/p/716/1770327/8f920F87bb814f8/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/Bd7CC1Fa84AB440/full.webp",
+"https://m.cbhomes.com/p/716/1770327/54D5679BbdfB4A3/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/3016a3C2043B4c5/full.webp",
+"https://m.cbhomes.com/p/716/1770327/2f78b371929c481/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/6c2388547Cf14cB/full.webp",
+"https://m.cbhomes.com/p/716/1770327/D5AB9b8961f1415/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/7380caC747B84c9/full.webp",
+"https://m.cbhomes.com/p/716/1770327/B01E94C45c794d7/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/BD8338BC60Ba41D/full.webp",
+"https://m.cbhomes.com/p/716/1770327/3181476D9bea418/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/AD363B2D7DC5472/full.webp",
+"https://m.cbhomes.com/p/716/1770327/36D743294De54A6/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/5632F8465EaA435/full.webp",
+"https://m.cbhomes.com/p/716/1770327/F7C523F347704D7/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/937C52cc365e4f6/full.webp",
+"https://m.cbhomes.com/p/716/1770327/7B20c540A75a47F/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/3154F847bEb74ee/full.webp",
+"https://m.cbhomes.com/p/716/1770327/Fc9bE035833147A/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/B363dFD0883E4E4/full.webp",
+"https://m.cbhomes.com/p/716/1770327/f485AeFdA4E942e/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/Be21faE789A7431/full.webp",
+"https://m.cbhomes.com/p/716/1770327/81cD15f302E746e/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/F85490E41E5f4F9/full.webp",
+"https://m.cbhomes.com/p/716/1770327/153D180F11A740f/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/c87339a94bFc4EC/full.webp",
+"https://m.cbhomes.com/p/716/1770327/571063FA219C40d/full.webp",
+"https://m1.cbhomes.com/p/716/1770327/980a5dcc629144c/full.webp"
 ],
 "photos": 34,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Contingent",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -26194,7 +26208,7 @@
 "zillow_price": 84900
 },
 "11358432": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -29467,7 +29481,7 @@
 "zillow_price": 169900
 },
 "11376015": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -38056,6 +38070,12 @@
 "url": "https://www.coldwellbankerhomes.com/pa/bridgeville/333-greenwood-pl/pid_72255738/",
 "zillow_price": 199900
 },
+"11400115": {
+"checked": "2027-01-02",
+"note": "not found on Coldwell Banker",
+"url": null,
+"zillow_price": 175000
+},
 "11401655": {
 "checked": "2026-12-05",
 "detail": {
@@ -40951,7 +40971,7 @@
 "zillow_price": 140000
 },
 "11417182": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-03-11",
@@ -42645,7 +42665,7 @@
 "zillow_price": 194000
 },
 "11422787": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-06",
@@ -42677,7 +42697,7 @@
 "mls": "1768590",
 "original_price": 150000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1768590/aa9DD414798a4cB/full.webp",
+"https://m.cbhomes.com/p/716/1768590/aa9DD414798a4cB/full.webp",
 "https://m1.cbhomes.com/p/716/1768590/d25C51A529eF43c/full.webp",
 "https://m.cbhomes.com/p/716/1768590/3ac68dB7CcCE436/full.webp",
 "https://m1.cbhomes.com/p/716/1768590/E2E763a63b714F2/full.webp",
@@ -42716,12 +42736,13 @@
 "https://m.cbhomes.com/p/716/1768590/2be3B2246FB14d1/full.webp",
 "https://m1.cbhomes.com/p/716/1768590/3644de7Bb38441E/full.webp",
 "https://m.cbhomes.com/p/716/1768590/F825cf374bA04Ff/full.webp",
-"https://m1.cbhomes.com/p/716/1768590/2B031B5C878b4e5/full.webp"
+"https://m1.cbhomes.com/p/716/1768590/2B031B5C878b4e5/full.webp",
+"https://m.cbhomes.com/p/716/1768590/b8CCc340a25347f/full.webp"
 ],
 "photos": 41,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -43041,7 +43062,7 @@
 "zillow_price": 52500
 },
 "11423950": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-04-23",
@@ -44003,7 +44024,7 @@
 "zillow_price": 119900
 },
 "11426361": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-20",
@@ -44023,7 +44044,7 @@
 "mls": "1779969",
 "original_price": 85000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1779969/5341212e23C240C/full.webp",
+"https://m.cbhomes.com/p/716/1779969/5341212e23C240C/full.webp",
 "https://m1.cbhomes.com/p/716/1779969/2cA00ad7478D4Be/full.webp",
 "https://m.cbhomes.com/p/716/1779969/2187Ba4D6442495/full.webp",
 "https://m1.cbhomes.com/p/716/1779969/a23a806dbFA9489/full.webp",
@@ -51315,7 +51336,7 @@
 "zillow_price": 130000
 },
 "11450836": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-31",
 "detail": {
 "back_on_market": false,
@@ -51409,7 +51430,7 @@
 },
 "note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/pittsburgh/9020-marilynn-rd/pid_73855133/",
-"zillow_price": 199900
+"zillow_price": 195000
 },
 "11450972": {
 "checked": "2027-01-01",
@@ -54387,7 +54408,7 @@
 "zillow_price": 149900
 },
 "11458489": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-08",
@@ -62901,7 +62922,7 @@
 "zillow_price": 179900
 },
 "11482531": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -62921,19 +62942,19 @@
 "mls": "1784967",
 "original_price": 69900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1784967/49CE568F55604Dd/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/1f45702E005c40f/full.webp",
-"https://m.cbhomes.com/p/716/1784967/4e52767A5b7F410/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/Ab2D56F04B96484/full.webp",
-"https://m.cbhomes.com/p/716/1784967/0F6B2278d872461/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/03179D16a9774ea/full.webp",
-"https://m.cbhomes.com/p/716/1784967/aAC6a6EA94a6499/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/44456fEaF9d848A/full.webp",
-"https://m.cbhomes.com/p/716/1784967/7e312cBb477C428/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/286D0DD25E0D4f7/full.webp",
-"https://m.cbhomes.com/p/716/1784967/8c7fD50B92e1458/full.webp",
-"https://m1.cbhomes.com/p/716/1784967/beb08c9F01904fd/full.webp",
-"https://m.cbhomes.com/p/716/1784967/f5e5B3C93556446/full.webp"
+"https://m.cbhomes.com/p/716/1784967/B8D7efE25BbD4E1/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/48ddF95E852C4a7/full.webp",
+"https://m.cbhomes.com/p/716/1784967/75969548B3004A3/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/7D08c0e6304343B/full.webp",
+"https://m.cbhomes.com/p/716/1784967/CF7d39a810EF466/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/DDBd1529358b446/full.webp",
+"https://m.cbhomes.com/p/716/1784967/2fF06D7C82854b6/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/46F58a91c4b94A2/full.webp",
+"https://m.cbhomes.com/p/716/1784967/2D71Dbc943E44F6/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/7984A8F2F7F64f3/full.webp",
+"https://m.cbhomes.com/p/716/1784967/36edae6C99D9498/full.webp",
+"https://m1.cbhomes.com/p/716/1784967/aF51117c03f44Ef/full.webp",
+"https://m.cbhomes.com/p/716/1784967/Bdcb638d155443b/full.webp"
 ],
 "photos": 13,
 "price_cuts": 0,
@@ -64451,7 +64472,7 @@
 "zillow_price": 124900
 },
 "11488073": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-18",
@@ -64477,7 +64498,7 @@
 "mls": "1783463",
 "original_price": 70000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1783463/B94B299DD9534F4/full.webp",
+"https://m1.cbhomes.com/p/716/1783463/B94B299DD9534F4/full.webp",
 "https://m1.cbhomes.com/p/716/1783463/a8b1fE5Fe60E441/full.webp",
 "https://m.cbhomes.com/p/716/1783463/587f4b71204e4aB/full.webp",
 "https://m1.cbhomes.com/p/716/1783463/4791737Dcc9040c/full.webp",
@@ -64501,7 +64522,7 @@
 "photos": 20,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -65481,7 +65502,7 @@
 "zillow_price": 175000
 },
 "11491442": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-12",
@@ -68760,11 +68781,11 @@
 "zillow_price": 104900
 },
 "11498176": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
-"description": "This three-bedroom split-level home makes a striking first impression with its classic brick exterior and lush, mature landscaping. Situated on approximately 0.21 acres, the property offers plenty of outdoor versatility, featuring a fenced backyard, convenient side yard access, a covered porch, and an elevated deck with crisp white railings-perfect for morning coffee or hosting weekend gatherings. An integral garage adds both convenience and seamless curb appeal.  Step inside to an inviting open floor plan where natural light pours into every corner. The main living areas feature durable, modern luxury vinyl tile flooring that blends style with easy maintenance. In the heart of the home, the kitchen offers a functional layout with dark cabinetry, tile flooring, and a ceiling fan. The bathroom features a tile shower, vanity storage, and modern fixtures. Downstairs, the finished basement provides an excellent secondary living space, complete with recessed lighting and character-rich wood paneling that gives the room a cozy, distinct feel.",
+"description": "This three-bedroom ranch home makes a striking first impression with its classic brick exterior and lush, mature landscaping. Situated on approximately 0.21 acres, the property offers plenty of outdoor versatility, featuring a fenced backyard, convenient side yard access, a covered porch, and an elevated deck with crisp white railings-perfect for morning coffee or hosting weekend gatherings. An integral garage adds both convenience and seamless curb appeal.  Step inside to an inviting open floor plan where natural light pours into every corner. The main living areas feature durable, modern luxury vinyl tile flooring that blends style with easy maintenance. In the heart of the home, the kitchen offers a functional layout with dark cabinetry, tile flooring, and a ceiling fan. The bathroom features a tile shower, vanity storage, and modern fixtures. Downstairs, the finished basement provides an excellent secondary living space, complete with recessed lighting and character-rich wood paneling that gives the room a cozy, distinct feel.",
 "history": [
 {
 "date": "2020-11-10",
@@ -68786,22 +68807,22 @@
 "mls": "1785022",
 "original_price": 125000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785022/2Cc51723f7194b2/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/D0884d5AEEc443A/full.webp",
-"https://m.cbhomes.com/p/716/1785022/3f6b71CB301141F/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/3070F4F8Ab294F2/full.webp",
-"https://m.cbhomes.com/p/716/1785022/A7D57958a16B40c/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/3dd7A9306b48420/full.webp",
-"https://m.cbhomes.com/p/716/1785022/5078B6F96375440/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/f9C3c615524a433/full.webp",
-"https://m.cbhomes.com/p/716/1785022/b4d964A948DB4Cb/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/55cE71BBDACE423/full.webp",
-"https://m.cbhomes.com/p/716/1785022/46610C752D24426/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/e43027714043469/full.webp",
-"https://m.cbhomes.com/p/716/1785022/CDe0aa9A605247F/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/4f3c81dD3daa405/full.webp",
-"https://m.cbhomes.com/p/716/1785022/204bEffe2255410/full.webp",
-"https://m1.cbhomes.com/p/716/1785022/A8B4A9dDF6B4499/full.webp"
+"https://m1.cbhomes.com/p/716/1785022/5dD99bfBA668405/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/C5146626079448F/full.webp",
+"https://m.cbhomes.com/p/716/1785022/28E4fC65b79141a/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/C64575aCEC8B41a/full.webp",
+"https://m.cbhomes.com/p/716/1785022/667a86e3996444b/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/94eBef7dfac8474/full.webp",
+"https://m.cbhomes.com/p/716/1785022/1b73d28032814c7/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/0fCC705231ca471/full.webp",
+"https://m.cbhomes.com/p/716/1785022/96a107835F1C428/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/ad750195cc2e4cC/full.webp",
+"https://m.cbhomes.com/p/716/1785022/2A292b5b74734Dd/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/7ecfb430c84247c/full.webp",
+"https://m.cbhomes.com/p/716/1785022/e113E5957BF54dE/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/46474631888248D/full.webp",
+"https://m.cbhomes.com/p/716/1785022/6cf3218D95dc463/full.webp",
+"https://m1.cbhomes.com/p/716/1785022/9C0DD5c50478406/full.webp"
 ],
 "photos": 16,
 "price_cuts": 0,
@@ -70709,7 +70730,7 @@
 "zillow_price": 169500
 },
 "11501251": {
-"checked": "2026-12-14",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-14",
 "detail": {
 "back_on_market": false,
@@ -70786,7 +70807,7 @@
 },
 "note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/mckeesport/1616-fawcett-ave/pid_71169624/",
-"zillow_price": 185000
+"zillow_price": 175000
 },
 "11501350": {
 "checked": "2026-12-31",
@@ -72877,7 +72898,7 @@
 "zillow_price": 149000
 },
 "11503900": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -72903,24 +72924,24 @@
 "mls": "1785221",
 "original_price": 119900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1785221/907495567b3e49c/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/A2207d57a489474/full.webp",
-"https://m.cbhomes.com/p/716/1785221/da7f33c8ad0A435/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/7df5c69Dc7cE476/full.webp",
-"https://m.cbhomes.com/p/716/1785221/3442BD99162D4b0/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/602BB2dB4B55414/full.webp",
-"https://m.cbhomes.com/p/716/1785221/eAE12Aca74724a9/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/b324A6cB8A6b482/full.webp",
-"https://m.cbhomes.com/p/716/1785221/94608F764554458/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/85De820Bb3ed451/full.webp",
-"https://m.cbhomes.com/p/716/1785221/6781b9f60bB84B3/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/4190750b17EC4A4/full.webp",
-"https://m.cbhomes.com/p/716/1785221/E4f577ee46e8468/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/6dCcadB05146431/full.webp",
-"https://m.cbhomes.com/p/716/1785221/A9122c851deb4a1/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/5Ff2b16554D04a0/full.webp",
-"https://m.cbhomes.com/p/716/1785221/31Cc8d0e4EA848C/full.webp",
-"https://m1.cbhomes.com/p/716/1785221/79afcF85Ea94497/full.webp"
+"https://m1.cbhomes.com/p/716/1785221/1eC42d22779B400/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/390087AD46BD4E6/full.webp",
+"https://m.cbhomes.com/p/716/1785221/86c695D5868B49d/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/6Fce79eEfE27485/full.webp",
+"https://m.cbhomes.com/p/716/1785221/227C95AD96af43c/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/8A9E4E0bbfB24c2/full.webp",
+"https://m.cbhomes.com/p/716/1785221/a17354aFF05B4Da/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/0f0b55649dA04Cb/full.webp",
+"https://m.cbhomes.com/p/716/1785221/f2cBE14ACF1447a/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/1B94F7814D3e4c2/full.webp",
+"https://m.cbhomes.com/p/716/1785221/5201bC3931984dA/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/A841bE24BE034DA/full.webp",
+"https://m.cbhomes.com/p/716/1785221/1b6740682673406/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/94Ff1fB9366548b/full.webp",
+"https://m.cbhomes.com/p/716/1785221/dcb86AE43CDE42f/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/D97D5E6162864fB/full.webp",
+"https://m.cbhomes.com/p/716/1785221/134b1d1EDD80433/full.webp",
+"https://m1.cbhomes.com/p/716/1785221/c9d3CD0ef62a4f8/full.webp"
 ],
 "photos": 18,
 "price_cuts": 0,
@@ -74647,7 +74668,7 @@
 "zillow_price": 180000
 },
 "11505629": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-03",
@@ -74698,7 +74719,7 @@
 "photos": 15,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -74706,7 +74727,7 @@
 "zillow_price": 139900
 },
 "11505717": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-03-09",
@@ -74764,7 +74785,7 @@
 "photos": 22,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -79950,7 +79971,7 @@
 "zillow_price": 109900
 },
 "11537294": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-03",
 "detail": {
 "back_on_market": false,
@@ -81021,6 +81042,62 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/north-versailles/244-james-ave/pid_74773968/",
 "zillow_price": 82500
+},
+"11538597": {
+"checked": "2027-01-02",
+"detail": {
+"back_on_market": false,
+"date_posted": "2027-01-01",
+"description": "Situated on an end lot along a cul-de-sac, this charming ranch-style home in North Versailles offers convenient one-level living with a fully finished basement. The inviting living room features abundant natural light, while the functional kitchen includes a pass-through opening that connects the living spaces. Comfortable bedrooms offer closet storage, and the finished lower level features a bar area and additional living space ideal for entertaining, recreation or relaxing. A separate laundry area and garage provide added convenience and storage. Step outside to a spacious backyard with ample room for outdoor gatherings, gardening and recreation. This home combines a versatile floor plan, generous indoor and outdoor living space, and a desirable cul-de-sac location.",
+"history": [
+{
+"date": "2019-01-04",
+"event": "Sold",
+"price": 136000.0,
+"source": "Public Record"
+},
+{
+"date": "2027-01-01",
+"event": "Listed",
+"price": 189900.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2019-01-04",
+"last_sale_price": 136000.0,
+"list_date": "2027-01-01",
+"list_price": 189900,
+"mls": "1787482",
+"original_price": 189900.0,
+"photo_urls": [
+"https://m.cbhomes.com/p/716/1787482/8d5eBc1cEB004E5/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/387Ea7B595104c0/full.webp",
+"https://m.cbhomes.com/p/716/1787482/3F1C779248024Ea/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/d6F6e67eeb204A9/full.webp",
+"https://m.cbhomes.com/p/716/1787482/8cecBa0e313b40C/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/1F8FF4D7014d47d/full.webp",
+"https://m.cbhomes.com/p/716/1787482/C1442FD84FE1401/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/041CCe868051406/full.webp",
+"https://m.cbhomes.com/p/716/1787482/D10Cca874B4c47b/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/5214f05CcE274a9/full.webp",
+"https://m.cbhomes.com/p/716/1787482/FAea46F90D2D49C/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/0fD50C5A5b48447/full.webp",
+"https://m.cbhomes.com/p/716/1787482/975649Ca9aF2443/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/16ae0f4378374B8/full.webp",
+"https://m.cbhomes.com/p/716/1787482/bdEAD145BE9b4aa/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/5E9d572a720F43B/full.webp",
+"https://m.cbhomes.com/p/716/1787482/24599933d78d4b9/full.webp",
+"https://m1.cbhomes.com/p/716/1787482/d5DC608Fdc2F42D/full.webp"
+],
+"photos": 18,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/north-versailles/1209-center-ave/pid_75243998/",
+"zillow_price": 189900
 },
 "11538633": {
 "checked": "2026-12-14",
@@ -83141,7 +83218,7 @@
 "zillow_price": 77000
 },
 "11543566": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-28",
@@ -83215,7 +83292,7 @@
 "photos": 32,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -83314,7 +83391,7 @@
 "zillow_price": 99000
 },
 "11543673": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-08-14",
@@ -83371,7 +83448,7 @@
 "photos": 27,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -85276,7 +85353,7 @@
 "zillow_price": 49900
 },
 "11551076": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-02",
@@ -85302,7 +85379,7 @@
 "mls": "1772710",
 "original_price": 95000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1772710/357bDc36193e4b6/full.webp",
+"https://m1.cbhomes.com/p/716/1772710/357bDc36193e4b6/full.webp",
 "https://m1.cbhomes.com/p/716/1772710/127ecc91e69E453/full.webp",
 "https://m.cbhomes.com/p/716/1772710/9A88D6BF9D28403/full.webp",
 "https://m1.cbhomes.com/p/716/1772710/453658C1Eb46409/full.webp",
@@ -85312,7 +85389,7 @@
 "photos": 6,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -88036,7 +88113,7 @@
 "zillow_price": 175000
 },
 "11566388": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-18",
@@ -88129,7 +88206,7 @@
 "photos": 33,
 "price_cuts": 5,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -90290,7 +90367,7 @@
 "zillow_price": 69000
 },
 "11574923": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-04-23",
@@ -90355,7 +90432,7 @@
 "photos": 23,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -91195,7 +91272,7 @@
 "zillow_price": 16000
 },
 "11576887": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-05",
@@ -91284,12 +91361,20 @@
 "https://m.cbhomes.com/p/716/1758503/64f1725a8C7b44a/full.webp",
 "https://m1.cbhomes.com/p/716/1758503/D9c4b0E93e95455/full.webp",
 "https://m.cbhomes.com/p/716/1758503/c460d1799Cc64A7/full.webp",
-"https://m1.cbhomes.com/p/716/1758503/95520C2cF0Af435/full.webp"
+"https://m1.cbhomes.com/p/716/1758503/95520C2cF0Af435/full.webp",
+"https://m.cbhomes.com/p/716/1758503/cEc3369C641F49b/full.webp",
+"https://m1.cbhomes.com/p/716/1758503/D13dBaDDA5564F0/full.webp",
+"https://m.cbhomes.com/p/716/1758503/05a95A9229414e3/full.webp",
+"https://m1.cbhomes.com/p/716/1758503/e2531c09b6F34FA/full.webp",
+"https://m.cbhomes.com/p/716/1758503/0cc7bE1A92F3495/full.webp",
+"https://m1.cbhomes.com/p/716/1758503/4D2BF8399dB5446/full.webp",
+"https://m.cbhomes.com/p/716/1758503/7bcA6124bBe5414/full.webp",
+"https://m1.cbhomes.com/p/716/1758503/095ae41727a245f/full.webp"
 ],
 "photos": 48,
 "price_cuts": 4,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -93782,7 +93867,7 @@
 "zillow_price": 125000
 },
 "11594728": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-24",
@@ -93828,7 +93913,7 @@
 "photos": 10,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -95315,6 +95400,53 @@
 "note": "the broker page is gone (listing removed)",
 "url": "https://www.coldwellbankerhomes.com/pa/stowe-township/1219-woodward-ave/pid_70912842/",
 "zillow_price": 140000
+},
+"11598566": {
+"checked": "2027-01-02",
+"detail": {
+"back_on_market": false,
+"date_posted": "2027-01-01",
+"description": "Attention all investors!! This income-generating triplex in the heart of Stowe Twp offers 2,398 sq ft of living space, featuring 3 well-sized units. First-floor unit is 2-bed, 1-bath w/ level entry; Second-floor unit is 2-bed, 1-bath w/ many updates throughout; & third-floor unit is a cozy 1-bed, 1-bath studio. Each unit has its own separate utilities (3 separate water meters) providing flexibility for tenants. Additional features include a 1-car garage and a great back porch & deck for each unit. Great location within walking distance to public transportation and business district. Currently tenant-occupied , this property is a fantastic addition to any investor's portfolio!! 3 large units, separate utilities, & prime location, this property brings in more than $2,700 per month when fully rented out! This versatile investment is ready for your vision... Don't miss out on this rare opportunity!!",
+"history": [
+{
+"date": "2025-05-19",
+"event": "Sold",
+"price": 100000.0,
+"source": "Public Record"
+},
+{
+"date": "2027-01-01",
+"event": "Listed",
+"price": 195000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2025-05-19",
+"last_sale_price": 100000.0,
+"list_date": "2027-01-01",
+"list_price": 195000,
+"mls": "1787479",
+"original_price": 195000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1787479/6fD8F76eB3a34FD/full.webp",
+"https://m1.cbhomes.com/p/716/1787479/1Cadda85B09049D/full.webp",
+"https://m.cbhomes.com/p/716/1787479/4C276E5CF7Ef4A6/full.webp",
+"https://m1.cbhomes.com/p/716/1787479/46B1E35EAa2F475/full.webp",
+"https://m.cbhomes.com/p/716/1787479/54B7382192c048D/full.webp",
+"https://m1.cbhomes.com/p/716/1787479/9E8d287a0FBA4B9/full.webp",
+"https://m.cbhomes.com/p/716/1787479/DE24348b0356486/full.webp",
+"https://m1.cbhomes.com/p/716/1787479/51C290587A124FB/full.webp",
+"https://m.cbhomes.com/p/716/1787479/ec22523F00b14b6/full.webp"
+],
+"photos": 9,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/mckees-rocks/1116-woodward-ave/pid_75243747/",
+"zillow_price": 195000
 },
 "11598595": {
 "checked": "2026-12-28",
@@ -98047,7 +98179,7 @@
 "zillow_price": 159900
 },
 "11602247": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-10-08",
@@ -98079,7 +98211,7 @@
 "mls": "1778279",
 "original_price": 145000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1778279/b41cF23f5bf84A5/full.webp",
+"https://m1.cbhomes.com/p/716/1778279/b41cF23f5bf84A5/full.webp",
 "https://m1.cbhomes.com/p/716/1778279/7eB9c6A5868D4c3/full.webp",
 "https://m.cbhomes.com/p/716/1778279/ba3A0a301e9049F/full.webp",
 "https://m1.cbhomes.com/p/716/1778279/5FEAf474b6Dc404/full.webp",
@@ -98118,12 +98250,18 @@
 "https://m.cbhomes.com/p/716/1778279/F6031E5df0fD463/full.webp",
 "https://m1.cbhomes.com/p/716/1778279/CDa292BDdDA74F4/full.webp",
 "https://m.cbhomes.com/p/716/1778279/d4360AD709F5488/full.webp",
-"https://m1.cbhomes.com/p/716/1778279/308f49826339489/full.webp"
+"https://m1.cbhomes.com/p/716/1778279/308f49826339489/full.webp",
+"https://m.cbhomes.com/p/716/1778279/540C2d00A82A40A/full.webp",
+"https://m1.cbhomes.com/p/716/1778279/F1ce74181f0F44c/full.webp",
+"https://m.cbhomes.com/p/716/1778279/1863506211A140d/full.webp",
+"https://m1.cbhomes.com/p/716/1778279/702644246555430/full.webp",
+"https://m.cbhomes.com/p/716/1778279/Ed9D4BA52c97415/full.webp",
+"https://m1.cbhomes.com/p/716/1778279/59Ca092b5d6B43f/full.webp"
 ],
 "photos": 46,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -99304,6 +99442,59 @@
 "note": null,
 "url": "https://www.coldwellbankerhomes.com/pa/clairton/520-n-8th/pid_72104594/",
 "zillow_price": 110000
+},
+"11604840": {
+"checked": "2027-01-02",
+"detail": {
+"back_on_market": false,
+"date_posted": "2027-01-01",
+"description": "Bring your vision and creativity to this stately two-story brick home filled with endless possibilities! This spacious home offers a welcoming covered front porch and a large foyer featuring a wood staircase. Pocket doors lead into the living room, complete with stained glass windows and a gas fireplace, while additional pocket doors open into the generously sized dining room. The large kitchen has an abundance of cabinetry and counter space, with appliances included. A convenient bath completes the main level. Upstairs, you'll find three bedrooms and a full bathroom that is awaiting your vision and personal touch. Building materials are already on site to help get your project started! A walk-up attic provides additional storage space. Outside, enjoy a partially fenced yard and a detached one-car garage. The best part? Some of the big-ticket items have already been taken care of for you! Enjoy the peace of mind of a new metal roof on both the house and garage, a new furnace installed in 2025, and a new hot water tank in 2024. If you're looking for a property with classic architectural details and the opportunity to bring new life to a home, this one is full of potential! Property is being sold AS-IS.",
+"history": [
+{
+"date": "2019-02-27",
+"event": "Sold",
+"price": 13965.0,
+"source": "Public Record"
+},
+{
+"date": "2027-01-01",
+"event": "Listed",
+"price": 50000.0,
+"source": "MLS"
+}
+],
+"last_sale_date": "2019-02-27",
+"last_sale_price": 13965.0,
+"list_date": "2027-01-01",
+"list_price": 50000,
+"mls": "1787478",
+"original_price": 50000.0,
+"photo_urls": [
+"https://m1.cbhomes.com/p/716/1787478/b2B7c442fc3e4e8/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/60D94a2F72bD436/full.webp",
+"https://m.cbhomes.com/p/716/1787478/34f2EcFb32F0471/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/0Caa0B0A7FaB4a0/full.webp",
+"https://m.cbhomes.com/p/716/1787478/fa43693645b0461/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/52763A2DDCc64E5/full.webp",
+"https://m.cbhomes.com/p/716/1787478/7921bc6c1FD94d9/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/4951395c19dd484/full.webp",
+"https://m.cbhomes.com/p/716/1787478/ad307F2E467a486/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/0AE08F5712664cB/full.webp",
+"https://m.cbhomes.com/p/716/1787478/4987bd0e29F942c/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/483D70Bf8E6d49e/full.webp",
+"https://m.cbhomes.com/p/716/1787478/f3C4AdB198624B8/full.webp",
+"https://m1.cbhomes.com/p/716/1787478/C409e11911D142a/full.webp",
+"https://m.cbhomes.com/p/716/1787478/528836A3488d4Cc/full.webp"
+],
+"photos": 15,
+"price_cuts": 0,
+"prior_listings": 0,
+"status": "Active",
+"went_pending": false
+},
+"note": null,
+"url": "https://www.coldwellbankerhomes.com/pa/clairton/316-n-4th-st/pid_75243746/",
+"zillow_price": 50000
 },
 "11604851": {
 "checked": "2027-01-01",
@@ -100671,7 +100862,7 @@
 "zillow_price": 138000
 },
 "11610365": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-17",
@@ -100703,36 +100894,36 @@
 "mls": "1783739",
 "original_price": 140000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1783739/a523f585f3eC4E4/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/3513d90c9E484Bb/full.webp",
-"https://m.cbhomes.com/p/716/1783739/78d5a1c3a5bb460/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/66d2307F34ef4e2/full.webp",
-"https://m.cbhomes.com/p/716/1783739/67A732c39bB34B1/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/9209C18B0eFa4A1/full.webp",
-"https://m.cbhomes.com/p/716/1783739/3747b9334f4b456/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/179123c017554a9/full.webp",
-"https://m.cbhomes.com/p/716/1783739/0f06D7f45d9B4AD/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/75d4Aead3d81479/full.webp",
-"https://m.cbhomes.com/p/716/1783739/6f4017199518410/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/8B6336bE6241417/full.webp",
-"https://m.cbhomes.com/p/716/1783739/029a7014d05347A/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/EBB5740c4EBd45D/full.webp",
-"https://m.cbhomes.com/p/716/1783739/d9095F4105cF442/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/f262a0bdF1e2436/full.webp",
-"https://m.cbhomes.com/p/716/1783739/ecE9c19F70A44fd/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/84428bCcf6B0421/full.webp",
-"https://m.cbhomes.com/p/716/1783739/5354C5b95C92492/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/2016aDcCaF7b43f/full.webp",
-"https://m.cbhomes.com/p/716/1783739/eC1beA1364524b2/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/19676F726C254F0/full.webp",
-"https://m.cbhomes.com/p/716/1783739/39E7BC572057494/full.webp",
-"https://m1.cbhomes.com/p/716/1783739/2430462c64284d9/full.webp",
+"https://m.cbhomes.com/p/716/1783739/A41cAc26FfcA4c4/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/E432F19E378B461/full.webp",
+"https://m.cbhomes.com/p/716/1783739/110b279166C5472/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/da23035ab02E4BD/full.webp",
+"https://m.cbhomes.com/p/716/1783739/3E0EED7e407D4fb/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/01C57951068b4c0/full.webp",
+"https://m.cbhomes.com/p/716/1783739/27BCfCe17654498/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/dE3D51e70A8E497/full.webp",
+"https://m.cbhomes.com/p/716/1783739/7ca5a6EaE609449/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/AB5931820Bd84a3/full.webp",
+"https://m.cbhomes.com/p/716/1783739/bEa8d0d5a82f468/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/ac991Bb40755462/full.webp",
+"https://m.cbhomes.com/p/716/1783739/9460A97AaB8540A/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/1f2FFB210f1341E/full.webp",
+"https://m.cbhomes.com/p/716/1783739/d26973eDE9B347e/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/D39cB28a34Dc428/full.webp",
+"https://m.cbhomes.com/p/716/1783739/2cb8dD9EBEB34F2/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/34bF9566a711443/full.webp",
+"https://m.cbhomes.com/p/716/1783739/C97CB4D4195242b/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/0a9B50C57F1F494/full.webp",
+"https://m.cbhomes.com/p/716/1783739/6Cd77b3213e1480/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/7d2E86671E1f496/full.webp",
+"https://m.cbhomes.com/p/716/1783739/6720BCB31aD348e/full.webp",
+"https://m1.cbhomes.com/p/716/1783739/02C63f3569ac43e/full.webp",
 "https://m.cbhomes.com/p/716/1783739/cF1C5120AfC147b/full.webp"
 ],
 "photos": 25,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -101293,7 +101484,7 @@
 "zillow_price": 184000
 },
 "11615325": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-04",
@@ -101319,12 +101510,12 @@
 "mls": "1781883",
 "original_price": 135900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1781883/eaE21e74591e406/full.webp"
+"https://m.cbhomes.com/p/716/1781883/eaE21e74591e406/full.webp"
 ],
 "photos": 1,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -103597,7 +103788,7 @@
 "zillow_price": 143000
 },
 "11634181": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-03",
@@ -103653,7 +103844,7 @@
 "photos": 14,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -104868,7 +105059,7 @@
 "zillow_price": 130000
 },
 "11640423": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-11-05",
@@ -104900,7 +105091,7 @@
 "mls": "1782240",
 "original_price": 135000.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1782240/d3C5487A37814f8/full.webp",
+"https://m.cbhomes.com/p/716/1782240/d3C5487A37814f8/full.webp",
 "https://m1.cbhomes.com/p/716/1782240/2683AD15CFdd485/full.webp",
 "https://m.cbhomes.com/p/716/1782240/88639ec14969410/full.webp",
 "https://m1.cbhomes.com/p/716/1782240/0753ee90b069440/full.webp",
@@ -104935,7 +105126,7 @@
 "photos": 31,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -108528,7 +108719,7 @@
 "zillow_price": 200000
 },
 "11656937": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-07-03",
@@ -108572,7 +108763,7 @@
 "mls": "1763115",
 "original_price": 199000.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1763115/34Af4Ed4e13f400/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/34Af4Ed4e13f400/full.webp",
 "https://m1.cbhomes.com/p/716/1763115/3AB3217eB4dc44F/full.webp",
 "https://m.cbhomes.com/p/716/1763115/853458e8Cac3482/full.webp",
 "https://m1.cbhomes.com/p/716/1763115/817C3A248c774b4/full.webp",
@@ -108611,12 +108802,22 @@
 "https://m.cbhomes.com/p/716/1763115/D382499cf6ff4Fc/full.webp",
 "https://m1.cbhomes.com/p/716/1763115/F0f754279e25417/full.webp",
 "https://m.cbhomes.com/p/716/1763115/4c866f34b7DF4C1/full.webp",
-"https://m1.cbhomes.com/p/716/1763115/c4c253722d4E4cA/full.webp"
+"https://m1.cbhomes.com/p/716/1763115/c4c253722d4E4cA/full.webp",
+"https://m.cbhomes.com/p/716/1763115/0F70f420122942E/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/351b082f9014487/full.webp",
+"https://m.cbhomes.com/p/716/1763115/2e65Ad18857048a/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/D89A4cB96f614Cc/full.webp",
+"https://m.cbhomes.com/p/716/1763115/263a5FB28078433/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/28f987D3573B42B/full.webp",
+"https://m.cbhomes.com/p/716/1763115/1F217EAfb900495/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/D2F5ee84Cc1544b/full.webp",
+"https://m.cbhomes.com/p/716/1763115/eB99642b313F4E1/full.webp",
+"https://m1.cbhomes.com/p/716/1763115/00c3871d6c3f4Ac/full.webp"
 ],
 "photos": 50,
 "price_cuts": 4,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -109378,7 +109579,7 @@
 "zillow_price": 5000
 },
 "2059211940": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "checked_gone": "2026-12-01",
 "detail": {
 "back_on_market": false,
@@ -109399,7 +109600,7 @@
 "mls": "1783828",
 "original_price": 164900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1783828/BD371B4CB162440/full.webp",
+"https://m1.cbhomes.com/p/716/1783828/BD371B4CB162440/full.webp",
 "https://m1.cbhomes.com/p/716/1783828/8Bdc022f64dA479/full.webp",
 "https://m.cbhomes.com/p/716/1783828/55242614Cf1b416/full.webp",
 "https://m1.cbhomes.com/p/716/1783828/dC131eC00259498/full.webp",
@@ -110679,7 +110880,7 @@
 "zillow_price": 135000
 },
 "442868218": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-06-25",
@@ -110733,7 +110934,7 @@
 "photos": 12,
 "price_cuts": 3,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -111607,7 +111808,7 @@
 "zillow_price": 14900
 },
 "460650885": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-02-23",
@@ -111645,7 +111846,7 @@
 "mls": "1740980",
 "original_price": 99900.0,
 "photo_urls": [
-"https://m.cbhomes.com/p/716/1740980/aFc8841E2Ed84Dd/full.webp",
+"https://m1.cbhomes.com/p/716/1740980/aFc8841E2Ed84Dd/full.webp",
 "https://m1.cbhomes.com/p/716/1740980/7277520b4b4e443/full.webp",
 "https://m.cbhomes.com/p/716/1740980/7fF5Ea29725d4DD/full.webp",
 "https://m1.cbhomes.com/p/716/1740980/2c2fce9086bf46f/full.webp",
@@ -111671,7 +111872,7 @@
 "photos": 22,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -113776,7 +113977,7 @@
 "zillow_price": 85000
 },
 "466895635": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-12-02",
@@ -113802,7 +114003,7 @@
 "mls": "1785300",
 "original_price": 129900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1785300/57f129DADba5495/full.webp",
+"https://m.cbhomes.com/p/716/1785300/57f129DADba5495/full.webp",
 "https://m1.cbhomes.com/p/716/1785300/9C3f24C0a4b148a/full.webp",
 "https://m.cbhomes.com/p/716/1785300/958e1c9EEB414E2/full.webp",
 "https://m1.cbhomes.com/p/716/1785300/db883b23C9A44a5/full.webp",
@@ -114878,7 +115079,7 @@
 "zillow_price": 183999
 },
 "59855603": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-09-02",
@@ -114910,7 +115111,7 @@
 "mls": "1772766",
 "original_price": 179900.0,
 "photo_urls": [
-"https://m1.cbhomes.com/p/716/1772766/1fC9b50466Bf481/full.webp",
+"https://m.cbhomes.com/p/716/1772766/1fC9b50466Bf481/full.webp",
 "https://m1.cbhomes.com/p/716/1772766/086497ECaC1840C/full.webp",
 "https://m.cbhomes.com/p/716/1772766/16a82B00f105442/full.webp",
 "https://m1.cbhomes.com/p/716/1772766/42E9D02b3Ce9430/full.webp",
@@ -114934,7 +115135,7 @@
 "photos": 20,
 "price_cuts": 2,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
@@ -115093,7 +115294,7 @@
 "zillow_price": 97500
 },
 "67337922": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "detail": {
 "back_on_market": false,
 "date_posted": "2026-03-25",
@@ -115151,7 +115352,7 @@
 "photos": 22,
 "price_cuts": 1,
 "prior_listings": 0,
-"status": "Price Reduced",
+"status": "Active",
 "went_pending": false
 },
 "note": null,
