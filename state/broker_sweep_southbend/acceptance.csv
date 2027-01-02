@@ -1044,6 +1044,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74242322,"1123 Georgiana St, South Bend 46617",46617,SingleFamilyResidence,2,Sold,2026-10-13,955097.0,,0,,,False,0,2026-10-13,955097.0,,1.0
 74243718,"18632 Bracken Fern Ct, South Bend 46637",46637,SingleFamilyResidence,1,Sold,2026-10-13,606255.0,,0,,,False,0,2026-10-13,606255.0,,1.0
 74244661,"1206 N St Louis Blvd, South Bend 46617",46617,SingleFamilyResidence,1,Sold,2026-10-13,1310122.0,,0,,,False,0,2026-10-13,1310122.0,,1.0
+75240381,"1217 E Fox St, South Bend 46613",46613,SingleFamilyResidence,0,Sold,2026-10-13,85000.0,,0,,,False,0,2026-10-13,85000.0,,1.0
 72055260,"51595 Harvester Dr, Granger 46530",46530,SingleFamilyResidence,0,Sold,2026-06-18,395000.0,377900.0,1,0.0433,,False,118,2026-10-14,366000.0,0.9685,0.9266
 73028659,"753 S 32nd St, South Bend 46615",46615,SingleFamilyResidence,0,Sold,2026-08-12,169000.0,159000.0,1,0.0592,,False,63,2026-10-14,157000.0,0.9874,0.929
 73408683,"52722 Common Eider Trail, South Bend 46628",46628,SingleFamilyResidence,0,Sold,2026-09-03,299900.0,299900.0,0,0.0,,False,41,2026-10-14,299900.0,1.0,1.0
@@ -1504,5 +1505,6 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 72627036,"20408 Ozone St, South Bend 46614",46614,SingleFamilyResidence,0,Sold,2026-07-21,275000.0,224900.0,6,0.1822,2026-12-22,False,163,2026-12-31,205000.0,0.9115,0.7455
 73469659,"2729 Hilltop Dr, South Bend 46614",46614,SingleFamilyResidence,0,Sold,2026-09-04,159900.0,154900.0,1,0.0313,2026-12-22,False,118,2026-12-31,158900.0,1.0258,0.9937
 74645787,"51052 Green Hill Ct, South Bend 46628",46628,SingleFamilyResidence,2,Sold,2026-11-06,359900.0,359900.0,0,0.0,2026-12-22,False,55,2026-12-31,359900.0,1.0,1.0
+74728371,"3117 Sunnymede Ave, South Bend 46615",46615,SingleFamilyResidence,0,Sold,2026-12-01,199900.0,199900.0,0,0.0,2026-12-22,False,30,2026-12-31,205000.0,1.0255,1.0255
 74755784,"50595 Kenilworth Rd, South Bend 46637",46637,SingleFamilyResidence,0,Sold,2026-11-13,170000.0,170000.0,0,0.0,2026-12-22,False,48,2026-12-31,173000.0,1.0176,1.0176
 75216068,"916 Stanfield St, South Bend 46617",46617,SingleFamilyResidence,3,Sold,2026-12-29,720716.0,720716.0,0,0.0,2026-12-30,False,2,2026-12-31,720716.0,1.0,1.0
