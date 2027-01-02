@@ -1,12 +1,12 @@
 {
 "run": {
-"updated_at": "2027-01-02T11:54:57+00:00",
+"updated_at": "2027-01-02T12:06:38+00:00",
 "last_sweep": "2026-12-31",
 "county_data": "2026-12-28",
 "active": 1299,
 "gone": 491,
 "scored": 1102,
-"new_today": 4
+"new_today": 0
 },
 "listings": [
 {
@@ -849,7 +849,7 @@
 "motivation_reasons": [
 "Down 33% from $90,000 in 2 cuts",
 "117 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2010 for $11,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -1040,7 +1040,7 @@
 },
 "motivation_reasons": [
 "186 days on the market",
-"Listing says: as-is, investor special, seller will not repair"
+"Listing says: investor special, as-is, seller will not repair"
 ],
 "address": "1111 Soles St",
 "list_price": 60000,
@@ -5678,7 +5678,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, tlc"
+"Listing says: as-is, needs work, tlc, vacant"
 ],
 "address": "97 Werner Camp Rd",
 "list_price": 5000,
@@ -9921,7 +9921,7 @@
 "motivation_reasons": [
 "Down 15% from $65,000 in 2 cuts",
 "2 cuts in the last 45 days (latest 21 days ago)",
-"Listing says: as-is, needs work, fixer upper"
+"Listing says: as-is, fixer upper, needs work"
 ],
 "address": "1927 Robinson Blvd",
 "list_price": 55000,
@@ -10375,7 +10375,7 @@
 "motivation_reasons": [
 "Down 15% from $59,000 in 1 cut",
 "1 cut in the last 45 days (latest 9 days ago)",
-"Listing says: as-is, handyman special, contractor special, tlc"
+"Listing says: handyman special, as-is, contractor special, tlc"
 ],
 "address": "38 W Bellecrest Ave",
 "list_price": 50000,
@@ -19125,7 +19125,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, handyman special"
+"Listing says: handyman special, investor special, as-is"
 ],
 "address": "410 Grove St",
 "list_price": 93000,
@@ -20577,7 +20577,7 @@
 "words": 15
 },
 "motivation_reasons": [
-"Listing says: as-is, needs work, vacant, seller will not repair"
+"Listing says: as-is, needs work, seller will not repair, vacant"
 ],
 "address": "1602 Bevan Rd",
 "list_price": 109900,
@@ -28043,7 +28043,7 @@
 "motivation_reasons": [
 "Down 10% from $145,000 in 1 cut",
 "1 cut in the last 45 days (latest 26 days ago)",
-"Listing says: as-is, handyman special, tlc",
+"Listing says: handyman special, as-is, tlc",
 "Owner bought it in 2005 for $100,000"
 ],
 "address": "7144 Shannon Rd",
@@ -69263,7 +69263,7 @@
 "words": 8
 },
 "motivation_reasons": [
-"Listing says: vacant, tlc"
+"Listing says: tlc, vacant"
 ],
 "address": "52 & 54 Saint Michael St",
 "list_price": 180000,
@@ -71778,7 +71778,7 @@
 },
 "motivation_reasons": [
 "74 days on the market",
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2024 for $17,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -75918,7 +75918,7 @@
 },
 "motivation_reasons": [
 "85 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "1028 Grand Ave",
 "list_price": 50000,
@@ -77243,7 +77243,7 @@
 },
 "motivation_reasons": [
 "73 days on the market",
-"Listing says: as-is, investor special, needs work"
+"Listing says: investor special, as-is, needs work"
 ],
 "address": "1149 Stowe Ave",
 "list_price": 33000,
@@ -176183,7 +176183,7 @@
 "motivation_reasons": [
 "Down 19% from $26,000 in 1 cut",
 "153 days on the market",
-"Listing says: as-is, investor special, handyman special",
+"Listing says: handyman special, investor special, as-is",
 "Owner bought it in 2024 for $7,500 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -192097,7 +192097,7 @@
 "motivation_reasons": [
 "Down 9% from $184,600 in 2 cuts",
 "150 days on the market",
-"Listing says: needs work, fixer upper"
+"Listing says: fixer upper, needs work"
 ],
 "address": "634 6th Ave",
 "list_price": 168800,
@@ -205303,7 +205303,7 @@
 "Down 40% from $50,000 in 3 cuts",
 "1 cut in the last 45 days (latest 32 days ago)",
 "191 days on the market",
-"Listing says: as-is, investor special, vacant"
+"Listing says: investor special, as-is, vacant"
 ],
 "address": "721 Monongahela Ave",
 "list_price": 30000,
@@ -271388,7 +271388,7 @@
 },
 "motivation_reasons": [
 "360 days on the market",
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "1303 Olivant St",
 "list_price": 33500,
@@ -306227,7 +306227,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, needs work, tlc",
+"Listing says: investor special, as-is, needs work, tlc",
 "Owner bought it in 2001 for $20,000 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -374397,7 +374397,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special, vacant",
+"Listing says: investor special, as-is, vacant",
 "Owner bought it in 2006 for $7,122 (lots of equity)",
 "Not owner-occupied (no homestead)"
 ],
@@ -374628,7 +374628,7 @@
 "words": 12
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special"
+"Listing says: investor special, as-is"
 ],
 "address": "3432 Allendale St",
 "list_price": 35000,
@@ -375135,7 +375135,7 @@
 "absentee": 5
 },
 "motivation_reasons": [
-"Listing says: as-is, investor special",
+"Listing says: investor special, as-is",
 "Owner bought it in 2008 for $36,999",
 "Not owner-occupied (no homestead)"
 ],
@@ -377770,10 +377770,11 @@
 "homestead": true,
 "area_name": "North Versailles",
 "sqft_used": 1149,
+"rent_zestimate": 1611,
 "hud_rent": 1530,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15137, 3BR $1,530. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1530,
+"rent_source": "Rent Zestimate",
+"rent_est": 1611,
 "county_arv": 238200.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 8,
@@ -377930,8 +377931,8 @@
 "property_tax_note": "North Versailles Township, East Allegheny schools, 43.63 mills (2026) on $119,000 assessed",
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -158,
-"refi_terms": "no refi reaches $200/mo (best $-158/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -103,
+"refi_terms": "no refi reaches $200/mo (best $-103/mo at 60% 5yr interest-only)",
 "offer_price": 170900.0,
 "priority_score": 30,
 "dom_bonus": 0,
@@ -377944,7 +377945,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $219,100 (county sales x 92% (medium confidence); $165,792 by size-adjusted price, $310,653 by price/assessed (8 flip resales within 1.5 mi, 24 months, median 1.3 mi away); medium confidence: the two methods differ by 61%). Offer $170,900 (90% of $189,900 list); rehab $28,700 (Cosmetic, $25/sqft: county condition average; listed at 80% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,709 (buyer's half of 2.0%). At the offer: flip profit $-34,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $-158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,547 / $97,684 / $83,821; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,530/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $219,100 (county sales x 92% (medium confidence); $165,792 by size-adjusted price, $310,653 by price/assessed (8 flip resales within 1.5 mi, 24 months, median 1.3 mi away); medium confidence: the two methods differ by 61%). Offer $170,900 (90% of $189,900 list); rehab $28,700 (Cosmetic, $25/sqft: county condition average; listed at 80% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,709 (buyer's half of 2.0%). At the offer: flip profit $-34,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $-103/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,547 / $97,684 / $83,821; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,611/mo: Rent Zestimate.",
 "motivation_score": 0,
 "motivation_points": {},
 "motivation_reasons": [],

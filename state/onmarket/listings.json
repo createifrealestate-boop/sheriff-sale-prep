@@ -2,13 +2,6 @@
 "meta": {
 "pulls": [
 {
-"file": "2026-12-02T1156Z-daily.json",
-"kind": "daily",
-"complete": false,
-"listings": 0,
-"rents": 4
-},
-{
 "file": "2026-12-03T1150Z-sweep.json",
 "kind": "sweep",
 "complete": true,
@@ -420,6 +413,13 @@
 "complete": false,
 "listings": 64,
 "rents": 0
+},
+{
+"file": "2027-01-02T1205Z-daily.json",
+"kind": "daily",
+"complete": false,
+"listings": 0,
+"rents": 1
 }
 ],
 "processed": [
@@ -514,9 +514,10 @@
 "2026-12-31T1211Z-daily.json",
 "2027-01-01T1150Z-daily.json",
 "2027-01-01T1217Z-daily.json",
-"2027-01-02T1150Z-daily.json"
+"2027-01-02T1150Z-daily.json",
+"2027-01-02T1205Z-daily.json"
 ],
-"updated_at": "2027-01-02T11:54:57+00:00",
+"updated_at": "2027-01-02T12:06:38+00:00",
 "county_data": "2026-12-28",
 "last_sweep": "2026-12-31",
 "words_backfill": "2026-11-22"
@@ -386124,12 +386125,12 @@
 "homestead": true,
 "area_name": "North Versailles",
 "sqft_used": 1149,
-"rent_zestimate": null,
+"rent_zestimate": 1611,
 "rent_comp": null,
 "hud_rent": 1530,
 "hud_rent_note": "HUD FY2027 Small Area FMR, ZIP 15137, 3BR $1,530. Gross rent (incl. utilities); the Section 8 payment standard is 90-110% of it.",
-"rent_source": "HUD Small Area FMR (no Zillow rent)",
-"rent_est": 1530,
+"rent_source": "Rent Zestimate",
+"rent_est": 1611,
 "county_arv": 238200.0,
 "county_arv_conf": "medium",
 "county_arv_comps": 8,
@@ -386287,8 +386288,8 @@
 "brrrr_cash_left": null,
 "brrrr_score": 0,
 "refi_ok": false,
-"refi_cash_flow": -158,
-"refi_terms": "no refi reaches $200/mo (best $-158/mo at 60% 5yr interest-only)",
+"refi_cash_flow": -103,
+"refi_terms": "no refi reaches $200/mo (best $-103/mo at 60% 5yr interest-only)",
 "offer_price": 170900.0,
 "priority_score": 30,
 "dom_bonus": 0,
@@ -386301,7 +386302,7 @@
 "days_on_market": 0,
 "danger": 0
 },
-"score_notes": "ARV $219,100 (county sales x 92% (medium confidence); $165,792 by size-adjusted price, $310,653 by price/assessed (8 flip resales within 1.5 mi, 24 months, median 1.3 mi away); medium confidence: the two methods differ by 61%). Offer $170,900 (90% of $189,900 list); rehab $28,700 (Cosmetic, $25/sqft: county condition average; listed at 80% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,709 (buyer's half of 2.0%). At the offer: flip profit $-34,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $-158/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,547 / $97,684 / $83,821; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,530/mo: HUD Small Area FMR (no Zillow rent).",
+"score_notes": "ARV $219,100 (county sales x 92% (medium confidence); $165,792 by size-adjusted price, $310,653 by price/assessed (8 flip resales within 1.5 mi, 24 months, median 1.3 mi away); medium confidence: the two methods differ by 61%). Offer $170,900 (90% of $189,900 list); rehab $28,700 (Cosmetic, $25/sqft: county condition average; listed at 80% of the ARV) + $10,000 contingency; closing $2,500 + transfer tax $1,709 (buyer's half of 2.0%). At the offer: flip profit $-34,220 (flip score 0); BRRRR: no refi reaches $200/mo (best $-103/mo at 60% 5yr interest-only) (BRRRR score 0). MAO flip $111,547 / $97,684 / $83,821; MAO BRRRR n/a / n/a / n/a. Points: BRRRR 0/45, flip 0/35, confidence 10/20, flips work here +20 (4 similar flips nearby). Rent used $1,611/mo: Rent Zestimate.",
 "auction_date": null,
 "auction_outcome": null,
 "auction_price": null,
