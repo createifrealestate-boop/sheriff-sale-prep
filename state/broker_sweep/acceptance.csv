@@ -1,11 +1,11 @@
 pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cut_pct,pending_seen,back_on_market,days_on_market,sold_date,sold_price,sale_to_ask,sale_to_original
-68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,386,,12000,,1.0
+68775321,"618 Beaver Ave, Turtle Creek 15145",15145,SingleFamilyResidence,2,Sold,2025-12-11,12000,,0,,,False,387,,12000,,1.0
 69274698,"515 Indiana Ave, Glassport 15045",15045,SingleFamilyResidence,2,Sold,,,,0,,2026-12-02,False,,,52000,,
 70582514,"825 Morewood Ave #PH2, Pittsburgh 15213",15213,SingleFamilyResidence,1,Sold,,,,0,,2026-12-02,False,,,265000,,
 70885269,"2501 College Park Rd, Pittsburgh 15101",15101,SingleFamilyResidence,4,Sold,,,,0,,2026-12-02,False,,,289000,,
-71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,234,,52000,,1.0
-71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,209,,225000,,1.0
-73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,132,,525000,,1.0
+71200796,"2760 Glenny Ln, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-05-12,52000,,0,,,False,235,,52000,,1.0
+71802017,"3022 Harcum Wy, Pittsburgh 15203",15203,SingleFamilyResidence,2,Sold,2026-06-06,225000,,0,,,False,210,,225000,,1.0
+73147932,"3926 Howley St, Pittsburgh 15224",15224,SingleFamilyResidence,3,Sold,2026-08-22,525000,,0,,,False,133,,525000,,1.0
 73734969,"131 E Bruceton Rd, Pittsburgh 15236",15236,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,370000,,
 74065246,"145 Rivercrest, Moon/Crescent Twp 15108",15108,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,305000,,
 74150354,"1625 Elderslee Rd, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,,,,0,,2026-12-02,False,,,232000,,
@@ -7849,6 +7849,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74952867,"210 Oak Brook Cir, Banksville/Westwood 15220",15220,SingleFamilyResidence,3,Sold,2026-12-01,350000.0,350000.0,0,0.0,2026-12-05,False,28,2026-12-29,350000.0,1.0,1.0
 74955928,"1236 Filson St, Pittsburgh 15212",15212,SingleFamilyResidence,0,Sold,2026-12-01,550000.0,550000.0,0,0.0,2026-12-05,False,28,2026-12-29,495000.0,0.9,0.9
 74964832,"434 Woodland Rd, Edgeworth 15143",15143,SingleFamilyResidence,4,Sold,2026-12-02,950000.0,950000.0,0,0.0,2026-12-14,False,27,2026-12-29,875000.0,0.9211,0.9211
+69423116,"154 N Bellefield Ave #44, Pittsburgh 15213",15213,SingleFamilyResidence,2,Sold,2026-01-31,379000.0,299000.0,3,0.2111,2026-12-02,False,333,2026-12-30,289000.0,0.9666,0.7625
 71110614,"16 Surf Dr, Forward Township 15020",15020,SingleFamilyResidence,3,Sold,2026-05-07,100000.0,90000.0,1,0.1,2026-12-04,False,237,2026-12-30,98000.0,1.0889,0.98
 71186601,"23 Edith Pl, Pittsburgh 15213",15213,SingleFamilyResidence,2,Sold,2026-05-11,152000.0,148000.0,1,0.0263,2026-12-02,False,233,2026-12-30,148000.0,1.0,0.9737
 71526561,"2254 S Braddock Ave, Pittsburgh 15218",15218,SingleFamilyResidence,4,Sold,2026-05-22,164900.0,149900.0,2,0.091,2026-12-02,False,222,2026-12-30,130000.0,0.8672,0.7884
@@ -7875,6 +7876,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 74380986,"112 Creston Dr, West Mifflin 15122",15122,SingleFamilyResidence,3,Sold,2026-10-21,199000.0,199000.0,0,0.0,2026-12-02,False,70,2026-12-30,195000.0,0.9799,0.9799
 74398807,"2335 Cassidy Dr, Bethel Park 15102",15102,SingleFamilyResidence,4,Sold,2026-10-22,485000.0,475000.0,1,0.0206,2026-12-02,False,69,2026-12-30,467500.0,0.9842,0.9639
 74420219,"6 Hodel St Rear, Cheswick 15024",15024,SingleFamilyResidence,4,Sold,2026-10-23,164900.0,164900.0,0,0.0,2026-12-02,False,68,2026-12-30,154000.0,0.9339,0.9339
+74429709,"149 Ida Dr, Pittsburgh 15116",15116,SingleFamilyResidence,3,Sold,2026-10-23,199900.0,199900.0,0,0.0,2026-12-02,False,68,2026-12-30,190800.0,0.9545,0.9545
 74437596,"115 Harden Ave, Duquesne 15110",15110,SingleFamilyResidence,3,Sold,2026-10-24,199000.0,194000.0,1,0.0251,2026-12-04,False,67,2026-12-30,187000.0,0.9639,0.9397
 74494697,"2461 Brook Ledge Rd #11A, South Fayette 15017",15017,SingleFamilyResidence,2,Sold,2026-10-29,105000.0,102000.0,1,0.0286,2026-12-05,False,62,2026-12-30,96000.0,0.9412,0.9143
 74525951,"2479 Alydar Dr, Pittsburgh 15090",15090,SingleFamilyResidence,4,Sold,2026-10-30,650000.0,599900.0,2,0.0771,2026-12-02,False,61,2026-12-30,550000.0,0.9168,0.8462
@@ -7906,6 +7908,7 @@ pid,address,zip,type,beds,status,list_date,original_price,last_ask,price_cuts,cu
 73491299,"5255 Wickliff St, Pittsburgh 15201",15201,SingleFamilyResidence,4,Sold,2026-09-04,799900.0,699900.0,1,0.125,2026-12-14,False,118,2026-12-31,699900.0,1.0,0.875
 73741530,"624 Fort Couch Rd, Pittsburgh 15241",15241,SingleFamilyResidence,3,Sold,2026-09-15,324900.0,309900.0,1,0.0462,2026-12-02,False,107,2026-12-31,310000.0,1.0003,0.9541
 73803710,"405 Harper Dr, Monroeville 15146",15146,SingleFamilyResidence,3,Sold,2026-09-18,286900.0,276000.0,1,0.038,2026-12-12,False,104,2026-12-31,269000.0,0.9746,0.9376
+73999074,"635 Northcrest Dr, Pittsburgh 15226",15226,SingleFamilyResidence,3,Sold,2026-09-29,249900.0,239900.0,2,0.04,2026-12-02,False,93,2026-12-31,234000.0,0.9754,0.9364
 74302001,"1318 Barr Ave, Banksville/Westwood 15205",15205,SingleFamilyResidence,4,Sold,2026-10-16,324900.0,289000.0,2,0.1105,2026-12-02,False,76,2026-12-31,285000.0,0.9862,0.8772
 74563556,"2544 Spinneweber, Pittsburgh 15227",15227,SingleFamilyResidence,3,Sold,2026-11-02,169000.0,169000.0,0,0.0,2026-12-02,False,59,2026-12-31,143000.0,0.8462,0.8462
 74636985,"8080 Dormar Dr, Pittsburgh 15237",15237,SingleFamilyResidence,3,Sold,2026-11-06,339900.0,325000.0,1,0.0438,2026-12-09,False,55,2026-12-31,316100.0,0.9726,0.93
